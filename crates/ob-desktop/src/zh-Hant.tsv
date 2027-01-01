@@ -1,0 +1,780 @@
+File	檔案
+Appearance	外觀
+Budget	預算
+Reports	報表
+All Accounts	所有帳戶
+Budget Accounts	預算內帳戶
+Off-Budget Accounts	預算外帳戶
+Closed Accounts	已關閉的帳戶
+Open Budget…	開啟預算…
+Open Budget	開啟預算
+Import transactions…	導入交易…
+Export budget ZIP…	將預算導出為 ZIP…
+Budget Properties…	預算設定…
+Budget Properties	預算設定
+Reload	重新載入
+Blue	藍色
+Forest	森林綠
+Plum	李子紫
+Custom accent…	自定義強調色…
+Currency	貨幣
+Language	語言
+Save Changes	儲存更改
+Cancel	取消
+Ready.	就緒。
+Budget formats saved.	預算格式已儲存。
+Search currencies	搜尋貨幣
+Import transactions	導入交易
+Choose statement…	選擇對帳單…
+Skip this guide next time	下次跳過此指南
+Download a statement from your bank or credit card provider.	請從銀行或信用卡發卡機構下載對帳單。
+Recommended when your bank offers either format.	如果銀行提供這兩種格式中的任意一種，建議使用。
+Choose an account and check the date format in the import preview.	請選擇帳戶並在導入預覽中檢查日期格式。
+Edit Transactions	編輯交易
+Import	導入
+Hide reconciled	隱藏已對帳交易
+All Dates	所有日期
+This Month	本月
+Last Month	上月
+This Year	今年
+Show	顯示
+Show all	顯示全部
+Account	帳戶
+Date	日期
+Payee	交易對象
+Category	類別
+Memo	備注
+Outflow	支出
+Inflow	收入
+Done	完成
+Check number	支票號碼
+Add a new transaction	新增交易
+Make a transfer	轉賬
+Scheduled Transactions	定期交易
+Cleared Balance	已確認餘額
+Uncleared Transactions	未確認交易
+Working Balance	目前餘額
+Reconcile Account	帳戶對帳
+Spending By Category	按類別查看支出
+Spending By Payee	按交易對象查看支出
+Spending Trends	支出趨勢
+Income v. Expense	收入與支出
+Net Worth	淨資產
+Debts	負債
+Assets	資產
+Month	月份
+Export	導出
+Timeframe:	時間範圍：
+Categories:	類別：
+Payees:	交易對象：
+Accounts:	帳戶：
+All Categories	所有類別
+All Payees	所有交易對象
+Budgeted	已分配
+Outflows	支出
+Balance	餘額
+Categories	類別
+Available to Budget	可分配金額
+Overbudgeted	超出預算
+Move money	調撥資金
+Move Money…	調撥資金…
+Save	儲存
+Search	搜尋
+Add	新增
+Approve Transaction	核准交易
+Calculator	計算器
+Close	關閉
+Close Account…	關閉帳戶…
+Close account	關閉帳戶
+Create Account	創建帳戶
+Custom accent	自定義強調色
+Dates are written as	日期順序
+Delete Scheduled Transaction	刪除定期交易
+Edit Transaction…	編輯交易…
+Enter a six-digit hex color.	請輸入六位十六進制顏色代碼。
+Export edited ZIP	導出修改後的 ZIP
+Import Preview	導入預覽
+Mark as Cleared	標記為已確認
+Mark as Uncleared	標記為未確認
+Memos:	備注：
+Name	名稱
+Reconcile	對帳
+Reopen Account	重新開啓帳戶
+Take overspending from next month	用下月預算抵扣超支
+Type	類型
+Use amount	使用此金額
+Uncategorized	未分類
+Choose category	選擇類別
+Search payees	搜尋交易對象
+Choose saved payee	選擇已儲存的交易對象
+Choose date	選擇日期
+Previous month	上個月
+Next month	下個月
+Calculate amount	計算金額
+Amount	金額
+Signed amount	帶符號的金額
+Split memo	拆分備注
+Remove split line	移除拆分項
+Add split line	新增拆分項
+No flag	無標記
+Red	紅色
+Orange	橙色
+Yellow	黃色
+Green	綠色
+Purple	紫色
+Show reconciled	顯示已對帳交易
+Last Year	去年
+Custom	自定義
+Open all	全部展開
+Close all	全部折疊
+Income	收入
+Expenses	支出
+Total	合計
+Choose destination	選擇目標
+Move	調撥
+Enter a positive amount.	請輸入正數金額。
+Enter a valid amount.	請輸入有效的金額。
+Enter a valid date.	請輸入有效的日期。
+Cannot divide by zero.	除數不能為零。
+Enter a second amount.	請輸入第二個金額。
+Result is out of range.	結果超出允許範圍。
+Enter a nonnegative amount.	請輸入大於或等於零的金額。
+Transaction saved.	交易已儲存。
+January	1月
+February	2月
+March	3月
+April	4月
+May	5月
+June	6月
+July	7月
+August	8月
+September	9月
+October	10月
+November	11月
+December	12月
+Jan	1月
+Feb	2月
+Mar	3月
+Apr	4月
+Jun	6月
+Jul	7月
+Aug	8月
+Sep	9月
+Oct	10月
+Nov	11月
+Dec	12月
+Latest 3 Months	最近 3 個月
+Timeframe	時間範圍
+From:	起始：
+Through:	截止：
+{0} to {1}	{0}至{1}
+Spending	支出
+All Other Categories	所有其他類別
+All Other Payees	所有其他交易對象
+Total Spending	總支出
+Select All	全選
+Select None	取消全選
+{0} of {1} Categories	已選 {0}/{1} 個類別
+{0} of {1} Payees	已選 {0}/{1} 個交易對象
+Not Budgeted in {0}	{0}未分配金額
+Overspent in {0}	{0}超支金額
+Income for {0}	{0}收入
+Budgeted in {0}	{0}已分配金額
+From {0} · {1}	來源：{0} · {1}
+Total Income	總收入
+Total Expenses	總支出
+Net Income	淨收入
+Save this report as a CSV file	將此報表儲存為 CSV 檔案
+Mo	一
+Tu	二
+We	三
+Th	四
+Fr	五
+Sa	六
+Su	日
+Month year	{1}年{0}
+Short month year	{1} {0}
+Transfer : {0}	轉賬：{0}
+month.January	1月
+month.February	2月
+month.March	3月
+month.April	4月
+month.May	5月
+month.June	6月
+month.July	7月
+month.August	8月
+month.September	9月
+month.October	10月
+month.November	11月
+month.December	12月
+month.Jan	1月
+month.Feb	2月
+month.Mar	3月
+month.Apr	4月
+month.Jun	6月
+month.Jul	7月
+month.Aug	8月
+month.Sep	9月
+month.Oct	10月
+month.Nov	11月
+month.Dec	12月
+month.May.short	5月
+Add a Category	新增類別
+Added {0}.	已新增{0}。
+Income for this month	本月收入
+Income for next month	下月收入
+This needs a category	此交易需要指定類別
+ Split (Multiple Categories)…	 拆分（多個類別）…
+Category…	類別…
+(none)	（無）
+Transfer	轉賬
+into:	至：
+(remembered)	（已記住）
+Negative for outflow, positive for inflow	支出為負數，收入為正數
+Add a Master Category	新增類別組
+Add a master category	新增類別組
+Carry overspending forward (red arrow)	將超支結轉至下月（紅色箭頭）
+Clear search	清除搜尋
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	請輸入對帳單上的餘額和日期。截至該日期的已確認交易將標記為已對帳，差額將記為調整。
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	從銀行檔案導入交易（OFX、QFX、QIF 或 CSV）
+Export budget ZIP	將預算導出為 ZIP
+Import Transactions	導入交易
+Import successful	導入成功
+Import transactions from a bank file	從銀行檔案導入交易
+Open a YNAB 4 budget (.ynab4)	開啟 YNAB 4 預算（.ynab4）
+Export report	導出報表
+Schedule a new transaction	安排新交易
+Schedule a transfer	安排轉賬
+Search {0}	搜尋{0}
+Search All Accounts	搜尋所有帳戶
+Frequency	頻率
+Once	一次
+Daily	每天
+Weekly	每周
+Every other week	每兩周
+Twice a month	每月兩次
+Every 4 weeks	每四周
+Monthly	每月
+Every other month	每兩個月
+Every 3 months	每三個月
+Every 4 months	每四個月
+Twice a year	每年兩次
+Yearly	每年
+Every other year	每兩年
+Frequency…	頻率…
+All Income Sources	所有收入來源
+category.MasterCategory/__Hidden__	隱藏的類別
+category.A4	捐贈
+category.A5	什一奉獻
+category.A6	慈善捐贈
+category.A7	每月帳單
+category.A8	房租或房貸
+category.A9	電話費
+category.A10	網路費
+category.A11	有線電視
+category.A12	電費
+category.A13	水費
+category.A14	天然氣、丙烷或燃油
+category.A15	日常開支
+category.A16	食品雜貨
+category.A17	汽車燃油
+category.A18	個人零用
+category.A19	外出就餐
+category.A20	醫療費用
+category.A21	服裝
+category.A22	家居用品
+category.A23	備用資金
+category.A24	應急基金
+category.A25	車輛維修
+category.A26	住房維護
+category.A27	汽車保險
+category.A28	人壽保險
+category.A29	醫療保險
+category.A30	生日
+category.A31	聖誕節
+category.A32	儲蓄目標
+category.A33	更換車輛
+category.A34	度假
+category.A35	債務
+category.A36	車貸還款
+category.A37	助學貸款還款
+category.A38	個人貸款還款
+Checking	活期帳戶
+Savings	儲蓄帳戶
+Credit Card	信用卡
+Cash	現金
+Line of Credit	信用額度
+PayPal	PayPal
+Merchant Account	商戶帳戶
+Investment Account	投資帳戶
+Mortgage	抵押貸款
+Other Asset	其他資產
+Other Liability	其他負債
+Budget account	預算內帳戶
+Arabic	阿拉伯語
+Open from Google Drive…	從 Google 雲端硬盤開啟…
+Open iCloud Drive budget…	開啟 iCloud 雲盤中的預算…
+Sync now	立即同步
+Cloud accounts	雲端帳戶
+Sign out of	退出
+synced	已同步
+syncing…	正在同步…
+read-only	只讀
+Budget updated from	已從以下位置更新預算：
+OK	確定
+Upload to	上傳到
+Move to	移動到
+Pair with mobile over Wi-Fi…	通過 Wi-Fi 與手機配對…
+On your phone, open Wi-Fi Sync and scan this code.	在手機上開啟 Wi-Fi 同步，然後掃描此二維碼。
+OR	或
+Rose	玫瑰粉
+Gold	金色
+Use system language	使用系統語言
+Formats	格式
+Saved in the budget, so every device shows amounts and dates this way.	儲存在預算中，所有裝置都會這樣顯示金額和日期。
+Numbers	數字
+Dates	日期
+How amounts and dates will look.	金額和日期的顯示效果。
+This computer	此電腦
+Only changes how Jolly Budget looks here.	只改變 Jolly Budget 在此電腦上的顯示方式。
+Time	時間
+Sync	同步
+Keep this budget up to date on your other devices.	讓此預算在你的其他裝置上保持最新。
+Synced with	已同步到
+Syncing now…	正在同步…
+Last synced at	上次同步時間
+Waiting for the first sync.	正在等待首次同步。
+In your Dropbox folder	在你的 Dropbox 資料夾中
+The Dropbox desktop app keeps it in sync.	由 Dropbox 桌面應用保持同步。
+In iCloud Drive	在 iCloud 雲盤中
+macOS keeps it in sync.	由 macOS 保持同步。
+Only on this computer	僅在此電腦上
+Upload it to sync with your phone and other computers.	上傳後即可與手機和其他電腦同步。
+Using the Dropbox desktop app?	在使用 Dropbox 桌面應用？
+Copy to your Dropbox folder	複製到你的 Dropbox 資料夾
+Nothing has changed.	沒有任何更改。
+Quick Budget	快速預算
+Amount budgeted last month	上月預算金額
+Outflows last month	上月支出
+Average outflows for last year	去年平均支出
+Total scheduled outflows this month	本月計劃支出總額
+Updated {0} empty allocations.	已更新 {0} 項空白分配。
+Average outflows for last {0} months	最近 {0} 個月平均支出
+Average outflows for last year (only {0} months available)	去年平均支出（僅有 {0} 個月資料）
+Balance to {0}	餘額歸 {0}
+Load Another Version	載入其他版本
+There are no backups available yet	暫無備份
+Make a Fresh Start…	重新開始…
+Load the version saved on {0}?	載入 {0} 儲存的版本？
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	會先備份目前預算，你可以從此選單再次載入它。其他裝置下次開啟預算時會載入你選擇的版本。
+Load This Version	載入此版本
+Make a fresh start with your budget	重新開始你的預算
+Delete everything before:	刪除此日期之前的所有內容：
+ALL DATES	所有日期
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	你的帳戶、排程交易和預算類別將被保留，所有交易和預算資料將被刪除。這樣你可以從今天開始做預算，而無需重新設定。目前預算會儲存一份副本，以備日後需要。
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	帳戶餘額只計算保留的交易。之後請對每個帳戶進行對帳以設定餘額。
+Make a Fresh Start	重新開始
+Loaded the version saved on {0}.	已載入 {0} 儲存的版本。
+Erased all transactions and budget data prior to {0}.	已清除 {0} 之前的所有交易和預算資料。
+Erased all transactions and budget data.	已清除所有交易和預算資料。
+A copy was saved as "{0}".	副本已儲存為“{0}”。
+Move to Group	移到分組
+Category moved.	類別已移動。
+Category group moved.	類別分組已移動。
+Account moved.	帳戶已移動。
+Transfer updated.	轉賬已更新。
+{0} transactions	{0} 筆交易
+Move Up	上移
+Move Down	下移
+Light	淺色
+Dark	深色
+High Contrast	高對比度
+Active budget	目前使用的預算
+Activity	活動
+Add Account	新增帳戶
+All transactions	所有交易
+Amount needed: {0}	所需金額：{0}
+Browse for a budget snapshot	尋找已儲存的預算副本
+Budget name	預算名稱
+Changes synced.	變更已同步。
+Cleared	已入帳
+Could not enter scheduled transactions: {0}	無法登錄排程交易：{0}
+Could not open or save that budget.	無法開啟或儲存此預算。
+Could not select a budget archive.	無法選取預算封存檔。
+Cover Overspending	彌補超支
+Create a new budget	建立新預算
+Delete	刪除
+Download	下載
+Dropbox Sync	Dropbox 同步
+Edit	編輯
+Edit Scheduled Transfer	編輯排程轉帳
+Edit budget	編輯預算
+End pairing	結束配對
+Enter a budget name.	請輸入預算名稱。
+Enter a name for your first account.	請輸入第一個帳戶的名稱。
+Enter due transactions	登錄到期交易
+Entered scheduled transactions ({0}). They’re waiting for approval.	已登錄排程交易（{0} 筆），等待核准。
+Expected a YNAB 4 budget snapshot.	需要已儲存的 YNAB 4 預算副本。
+First account name	第一個帳戶的名稱
+Flag	旗標
+Go	前往
+Hidden Categories	隱藏的類別
+Hide Category	隱藏類別
+IP address	IP 位址
+Needs approval	等待核准
+New Budget…	新增預算…
+New transaction	新增交易
+No matches	沒有相符項目
+No matching transactions	沒有相符的交易
+No transactions this month	本月沒有交易
+No transfer	不轉帳
+None due	沒有到期交易
+Note	備註
+On-Budget Accounts	預算內帳戶
+Open Recent	開啟最近使用的預算
+Open a budget on this device	開啟此裝置上的預算
+Open from Dropbox	從 Dropbox 開啟
+Open from Google Drive	從 Google 雲端硬碟開啟
+Open from iCloud Drive	從 iCloud Drive 開啟
+Opened {0}.	已開啟預算「{0}」。
+Pair manually	手動配對
+Passcode	配對碼
+Pending sync	等待同步
+Reconciled	已對帳
+Restore a budget from ZIP	從 ZIP 檔案還原預算
+Restore budget ZIP…	從 ZIP 檔案還原預算…
+Saved budgets	已儲存的預算
+Scan desktop QR code	掃描電腦上的 QR 碼
+Search transactions	搜尋交易
+Set allocation	設定分配金額
+Set up your budget	設定預算
+Settings	設定
+Split	拆分
+Start pairing	開始配對
+Sync with a computer over Wi-Fi	透過 Wi-Fi 與電腦同步
+System default	系統預設
+The budget file is larger than 64 MB.	預算檔案超過 64 MB。
+Transaction	交易
+Transactions	交易
+Transfer to	轉入帳戶
+Try again	再試一次
+Uncleared	未入帳
+Unhide Category	取消隱藏類別
+Upload	上傳
+Waiting for desktop…	正在等待電腦連線…
+Wi-Fi Sync	Wi-Fi 同步
+Amount to cover {0}	需彌補的金額：{0}
+Budget refreshed from Dropbox.	已從 Dropbox 重新整理預算。
+Budget refreshed from iCloud Drive.	已從 iCloud Drive 重新整理預算。
+Budget refreshed.	預算已重新整理。
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	找不到這台電腦的設定資料夾，因此無法儲存雲端登入資訊。
+Choose a payee to rename it or combine others into it.	選擇一個交易對象以重新命名，或將其他交易對象合併到其中。
+Choose where to restore the budget	選擇還原預算的位置
+Close all master categories	收合所有類別組
+Cloud budgets	雲端預算
+Cloud sync failed: {0}	雲端同步失敗：{0}
+Combine payees	合併交易對象
+Copy to Dropbox with a new name	以新名稱複製到 Dropbox
+Could not set up this computer’s budget identity.	無法設定這台電腦的預算身分。
+Cover Overspending…	彌補超支…
+Deleted {0}.	已刪除 {0}。
+Downloading the budget from {0}…	正在從 {0} 下載預算…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	登入 Dropbox 需要一個具有檔案存取權限的 Dropbox 應用程式的應用程式金鑰。請在啟動 Jolly Budget 之前設定 OB_DROPBOX_APP_KEY。
+Edit Account	編輯帳戶
+Edit Account…	編輯帳戶…
+End Wi-Fi pairing before opening another budget.	請先結束 Wi-Fi 配對，再開啟其他預算。
+Enter details manually	手動輸入資訊
+Export budget and register	匯出預算和帳簿
+Export budget and register (CSV, QIF)…	匯出預算和帳簿（CSV, QIF）…
+Finish signing in to Dropbox in your web browser.	請在網頁瀏覽器中完成 Dropbox 登入。
+Finish signing in to Google Drive in your web browser.	請在網頁瀏覽器中完成 Google Drive 登入。
+Looking for budgets in {0}…	正在 {0} 中尋找預算…
+Master category	類別組
+Mobile budget synced.	行動版預算已同步。
+Month note saved.	月份備註已儲存。
+New Budget	新增預算
+No category can cover the shortfall in this view.	在此檢視中，沒有類別能彌補這筆缺口。
+On your phone, open Wi-Fi Sync and choose Start pairing.	在手機上開啟「Wi-Fi 同步」，然後選擇「開始配對」。
+Only a category no transaction uses can be deleted.	只能刪除沒有任何交易使用的類別。
+Only an empty master category can be deleted.	只能刪除空的類別組。
+Open Dropbox budget…	開啟 Dropbox 預算…
+Open all master categories	展開所有類別組
+Payee Settings	交易對象設定
+Phone IP address	手機 IP 位址
+Phone passcode	手機配對碼
+Rename	重新命名
+Rename, Note or Delete…	重新命名、備註或刪除…
+Renamed to {0}.	已重新命名為 {0}。
+Restore budget ZIP	從 ZIP 還原預算
+Scan QR code	掃描 QR 碼
+Sign in to {0} from the File menu to sync this budget.	請從「檔案」選單登入 {0} 以同步此預算。
+Signed out of {0}.	已登出 {0}。
+Syncing…	正在同步…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	預算現已位於 {0} {1}。Jolly Budget 已開啟雲端副本並保持同步。請繼續使用此副本；這台電腦上的原始預算將不再更新。
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	此操作會將預算上傳到 {0} {1}，並改為在那裡同步，而不是在 {2}。{2} 中的副本會保留，但不再接收這台電腦的變更。請將其他裝置也切換到新副本，否則兩份副本會逐漸不一致。
+Undo	復原
+Uploading the budget to {0}…	正在將預算上傳到 {0}…
+Apply	套用
+Swap with Payees	與交易對象互換
++ Line	+ 行
+Close {0}?	關閉 {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	此帳戶將移至「已關閉帳戶」。其交易仍保留在預算中。
+Imported and matched with a transaction you entered: approve it to accept the match	已匯入並與你輸入的交易配對：核准即可接受此配對
+Entered automatically: approve it to accept it	自動輸入：核准即可接受
+Open from Yandex Disk	從 Yandex 雲端硬碟開啟
+Open from Yandex Disk…	從 Yandex 雲端硬碟開啟…
+Finish signing in to Yandex Disk in your web browser.	請在網頁瀏覽器中完成 Yandex Disk 登入。
+Sync Yandex Disk now	立即與 Yandex 雲端硬碟同步
+No YNAB budgets were found in Yandex Disk /jolly-budget.	在 Yandex 雲端硬碟 /jolly-budget 中未找到 YNAB 預算。
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	請將預算的 .ynab4 資料夾放入 Yandex 雲端硬碟 /jolly-budget，等待上傳完成後重試。
+Save a Version	儲存版本
+Version saved.	版本已儲存。
+Open as a copy	以副本開啟
+Open from Dropbox account…	從 Dropbox 帳戶開啟…
+Open from local Dropbox folder…	從本機 Dropbox 資料夾開啟…
+(No Category)	（無類別）
+1 transaction	1 筆交易
+Add a New Rename Rule	新增重新命名規則
+Approve	核准
+Autocomplete (all payees):	自動填寫（所有交易對象）：
+Automatically categorize this payee as:	自動將此交易對象分類為：
+Categorize As	分類為
+Category changed.	已變更類別。
+Changed the category of {0} transactions.	已變更 {0} 筆交易的類別。
+Click to rename	按一下以重新命名
+Combine {0} into {1}? Their transactions will be renamed.	將 {0} 合併到 {1}？它們的交易將重新命名。
+Combined {0} payees.	已合併 {0} 個交易對象。
+Contains	包含
+Ends with	結尾是
+For one transaction dated in the future.	用於一筆日期在未來的交易。
+Imported transactions can't be renamed to a transfer.	導入的交易不能重新命名為轉賬。
+Imported transactions named like this get this payee from now on.	今後名稱類似的導入交易將使用此交易對象。
+Is	是
+List and Autocomplete this payee	列出並自動填寫此交易對象
+Make recurring…	設為定期…
+Match	配對
+Matched. Approve it to accept the match.	已配對。核准後即接受配對。
+Matches: {0}	符合：{0}
+Move to account	移到帳戶
+Move to scheduler…	移到定期交易…
+Moved 1 transaction.	已移動 1 筆交易。
+Moved to Scheduled Transactions.	已移到定期交易。
+Moved {0} transactions.	已移動 {0} 筆交易。
+No other payee matches these rules.	沒有其他交易對象符合這些規則。
+Nothing to change.	沒有需要變更的內容。
+Nothing was moved.	沒有移動任何內容。
+Only the rule is added; no payee changes name.	只新增規則；沒有交易對象改名。
+Payee saved.	已儲存交易對象。
+Payee settings…	交易對象設定…
+Payees renamed: {0}	已重新命名的交易對象：{0}
+Reject (Delete)	拒絕（刪除）
+Remove this rule	移除此規則
+Rename Existing Payees	重新命名現有交易對象
+Rename Like Payees	重新命名相似交易對象
+Rename imported transactions to {0} if payee:	若交易對象符合以下條件，將導入的交易重新命名為 {0}：
+Rename like payees…	重新命名相似交易對象…
+Rename payees that	重新命名符合以下條件的交易對象
+Rename rules saved.	已儲存重新命名規則。
+Starts with	開頭是
+That payee no longer exists.	該交易對象已不存在。
+Their old names become rename rules.	它們的舊名稱將成為重新命名規則。
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	請勾選同一帳戶中金額相同的一筆導入交易和一筆手動輸入的交易。
+Transfer payees can't be combined.	轉賬交易對象不能合併。
+Transfers don't get a category automatically.	轉賬不會自動取得類別。
+Unmatch	取消配對
+Unmatched.	已取消配對。
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	關閉後，輸入時不會建議此交易對象。它的交易保持不變。
+Rename them to	重新命名為
+(used in {0})	（用於 {0}）
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} 筆保持原位（已對帳，或無法移到該處的轉賬）。
+{0} payees will become one:	{0} 個交易對象將合併為一個：
+Back	返回
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	請在儲存服務的桌面應用程式中檢查同步狀態，並讓完整預算可離線使用。詳細資訊：{0}
+Close guide	關閉指南
+Cloud sync	雲端同步
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	雲端同步無法啟動。請檢查應用程式設定資料夾，並從「雲端帳戶」重新登入。
+Details	詳細資訊
+Dismiss	關閉
+Edit balance	修改餘額
+Is {0} your starting balance?	{0} 是你的起始餘額嗎？
+Keep zero balance	保留零餘額
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	請確認你登入的是正確的帳戶，且完整的 .ynab4 套件位於其 jolly-budget 資料夾中。
+Personal/Family	個人/家庭
+Small Business	小型企業
+Start walkthrough	開始導覽
+Starting categories	初始類別
+Step {0} of {1}	第 {0} 步，共 {1} 步
+Take a short tour of categories, accounts, and planning your first month.	快速了解類別、帳戶以及如何規劃你的第一個月。
+The app settings folder is unavailable.	應用程式設定資料夾無法使用。
+You can keep this balance or go back and enter another amount.	你可以保留這個餘額，或返回輸入其他金額。
+Your new budget is ready	你的新預算已準備就緒
+Date of Current Balance:	目前餘額日期：
+You can always change this later	您以後隨時可以變更
+Select an Account Type…	選擇帳戶類型…
+This account should affect my budget	此帳戶應影響我的預算
+This account should not affect my budget	此帳戶不應影響我的預算
+Edit category	編輯類別
+Hide this category	隱藏此類別
+Delete this category	刪除此類別
+Delete Note	刪除備註
+Click to add a note here	按一下即可在此新增備註
+Edit Payees	編輯交易對象
+Budget Categories	預算類別
+What date do you want to reconcile against?	您要以哪個日期對帳？
+What is your account balance on that date?	該日期的帳戶餘額是多少？
+Fill in all empty budget cells with:	將所有空白預算儲存格填入：
+Remove Flag	移除標記
+Create a New Account	新增帳戶
+Budget Account	預算內帳戶
+Off-Budget	預算外帳戶
+Add Category	新增類別
+Memorized Payees	已儲存的交易對象
+Budget values used last month	上月預算金額
+Average outflows for the last {0} months	最近 {0} 個月平均支出
+Average outflows for the last year	去年平均支出
+Name:	名稱：
+Current Balance:	目前餘額：
+Type:	類型：
+Go to Accounts	前往帳戶
+Go to Budget	前往預算
+Go to Reports	前往報表
+Go to Payee Settings	前往交易對象設定
+Help	輔助說明
+User Guide (English)	使用手冊（英文）
+Getting Started	開始使用
+About {0}	關於 {0}
+Quit {0}	結束 {0}
+Hide {0}	隱藏 {0}
+Hide Others	隱藏其他
+Services	服務
+Window	視窗
+Minimize	縮到最小
+Zoom	縮放
+Meet your budget	認識您的預算
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	「已分配」是您安排的錢，「支出」是您花掉的錢，「餘額」是剩下的錢。
+Choose your categories	選擇類別
+Expand a group to see its categories. Use + to add a group or category.	展開群組即可查看其中的類別。點按 + 可新增群組或類別。
+Add your first account	新增第一個帳戶
+Add an on-budget account with its current balance and date to continue.	如要繼續，請新增一個預算內帳戶，並填寫目前餘額和日期。
+Check the starting balance	核對期初餘額
+Check the account’s starting balance in its register.	在帳戶明細中核對期初餘額。
+Give Every Dollar a Job	讓每一塊錢都有用處
+Assign money in the Budgeted column, starting with what you need before payday.	在「已分配」欄中分配資金，先安排發薪日前必需的開支。
+Save for a Rainy Day	未雨綢繆
+Set aside a little each month for future bills. Unspent amounts carry forward.	每月為將來的帳單留一些錢。未用完的金額會結轉到下個月。
+Roll with the Punches	隨機應變
+Open an overspent category’s balance and use Cover Overspending to move money.	打開超支類別的餘額，用「彌補超支」轉移資金。
+Live on Last Month’s Income	用上個月的收入生活
+After covering this month’s bills, set aside what you can for next month.	付清本月帳單後，盡量為下個月留一些錢。
+Next	下一步
+Account saved.	帳戶已儲存。
+Category saved.	類別已儲存。
+Scheduled transaction saved.	定期交易已儲存。
+Scheduled transaction deleted.	定期交易已刪除。
+Transaction added.	交易已新增。
+Transactions approved: {0}	已核准的交易：{0}
+Transactions updated: {0}	已更新的交易：{0}
+Transactions deleted: {0}	已刪除的交易：{0}
+Transactions restored: {0}	已還原的交易：{0}
+Account closed.	帳戶已關閉。
+Account reopened.	帳戶已重新開啟。
+Category hidden.	類別已隱藏。
+Category restored.	類別已還原。
+Budgeted {0} in {1}.	已為{1}分配 {0}。
+Covered {0} from another category.	已從其他類別彌補 {0}。
+Moved {0} between categories.	已在類別間轉移 {0}。
+Overspending will come out of next month’s Available to Budget.	超支將從下個月的可分配金額中扣除。
+Overspending will carry forward in this category.	超支將在此類別中結轉。
+Exported to {0}.	已輸出到 {0}。
+Could not export: {0}	無法輸出：{0}
+Could not import: {0}	無法匯入：{0}
+Could not read {0}.	無法讀取 {0}。
+No transactions to import in {0}.	{0} 中沒有可匯入的交易。
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget 無法讀取此檔案中的日期。請使用 MM/DD/YYYY、DD/MM/YYYY 或 YYYY/MM/DD。
+Open a budget before importing a bank file.	請先開啟預算，再匯入銀行檔案。
+Transactions to import: {0}	要匯入的交易：{0}
+Choose an account…	選擇帳戶…
+Reconciled transactions: {0}. Reconciled up to {1}.	已對帳的交易：{0}。已對帳至 {1}。
+A balance adjustment was added for the difference.	已為差額新增餘額調整。
+Could not restore the budget ZIP: {0}	無法還原預算 ZIP：{0}
+Could not create the budget: {0}	無法建立預算：{0}
+Pick an account.	請選擇帳戶。
+Pick the account to transfer to.	請選擇轉入帳戶。
+Choose how often it repeats.	請選擇重複頻率。
+Enter an outflow or an inflow.	請輸入支出或收入。
+Enter the amount to transfer as an outflow.	請將轉帳金額輸入為支出。
+Enter a signed amount on each split line.	請在每個分拆行輸入帶正負號的金額。
+Split amounts must add up to {0}.	分拆金額的總和必須為 {0}。
+The date should look like {0}.	日期應類似於 {0}。
+Give the account a name.	請為帳戶命名。
+This transaction has changed. Open it again to edit it.	此交易已變更。請重新開啟後再編輯。
+Cleared: click to mark uncleared	已確認：點按以標為未確認
+Uncleared: click to mark cleared	未確認：點按以標為已確認
+Edit Scheduled Transaction	編輯定期交易
+Save and add another	儲存並繼續新增
+To account…	轉入帳戶…
+From account…	轉出帳戶…
+Bank:	銀行：
+Yours:	您的：
+No spending in this timeframe	此期間沒有支出
+Could not save: {0}	無法儲存：{0}
+Saved to {0}.	已儲存到 {0}。
+Could not open cloud budgets	無法開啟雲端預算
+Could not download the budget	無法下載預算
+Could not upload the budget	無法上傳預算
+The provider did not authorize this connection. Sign in again and approve access in your browser.	供應商未授權此連線。請重新登入，並在瀏覽器中核准存取。
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	供應商拒絕了存取。請確認您有權讀寫此預算，或使用擁有此預算的帳號登入。
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	雲端已有同名預算。請開啟現有副本，或在上傳前為本機預算另取名稱。
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	找不到所需檔案。請確認完整的 .ynab4 套件在雲端，且未被移動或刪除。
+The provider has run out of storage. Free space in your cloud account, then try again.	供應商的儲存空間已滿。請在雲端帳號中騰出空間，然後再試一次。
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	供應商暫時無法使用或正在限制要求。請稍候再試。
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget 無法連線到供應商。請檢查網路連線，然後再試一次。
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Jolly Budget 處理期間，雲端預算有所變更。請等其他裝置同步完成後再試一次。
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	瀏覽器沒有返回 Jolly Budget。請關閉其他登入視窗後再試一次。如果供應商回報重新導向錯誤，請將詳細資料傳送給支援團隊。
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget 無法寫入此電腦。請檢查磁碟空間，並確認您可以寫入預算或設定資料夾。
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	雲端操作意外停止。請再試一次。如果再次停止，請將詳細資料傳送給支援團隊。
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	請確認您能在雲端帳號中開啟此預算，然後再試一次。如果問題仍然存在，請將詳細資料傳送給支援團隊。
+Open a cloud budget	開啟雲端預算
+No budgets found	找不到預算
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	從 Jolly Budget 上傳預算，並在每部裝置上使用同一個 Google 帳號登入。
+Check cloud folder	檢查雲端資料夾
+Move cloud budget	移動雲端預算
+Find existing budget	尋找現有預算
+Sign in again	重新登入
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Jolly Budget 的共享 iCloud 資料夾無法使用。請在此 Mac 上啟用 iCloud 雲碟，並在使用同一 Apple 帳號的 iPhone 或 iPad 上開啟 Jolly Budget。
+Enter the phone’s local IPv4 address.	請輸入手機的本機 IPv4 位址。
+Enter the eight-character passcode shown on the phone.	請輸入手機上顯示的八位配對碼。
+Wi-Fi pairing expired.	Wi-Fi 配對已過期。
+Could not open the user guide.	無法開啟使用手冊。
+Previous topic	上一個主題
+Saving…	正在儲存…
+Rename budget	重新命名預算
+My budget	我的預算
+This budget is read-only.	此預算為唯讀。
+The cloud upload is still pending.	上傳到雲端仍未完成。
+The synced budget changed. This transaction is outside the current filter.	已同步的預算有所變更。此交易不在目前的篩選範圍內。
+Enter at least two splits that add up to the transaction amount.	請至少輸入兩個分拆項目，且總和等於交易金額。
+Frequency unavailable	無法取得頻率
+Getting location…	正在取得位置…
+Find nearby	尋找附近
+No saved payees are nearby.	附近沒有已儲存的交易對象。
+No saved payee locations for this budget.	此預算沒有已儲存的交易對象位置。
+Location saved for {0} on this device.	已在此裝置上儲存{0}的位置。
+Could not complete the location action. You can still choose or enter a payee.	無法完成位置操作。您仍可選擇或輸入交易對象。
+Remove from ZIP copy	從 ZIP 副本中移除
+Remove transaction from the exported copy?	要從輸出的副本中移除此交易嗎？
+iCloud Drive is not available.	iCloud 雲碟無法使用。
+A different budget with the same name already exists in /jolly-budget.	/jolly-budget 中已有另一個同名預算。
+category.MasterCategory/__PreYNABDebtMaster__	在你開始預算之前的負債
+Turquoise	綠松石
+Indigo	靛藍
+Graphite	石墨
+Sign in to {0}…	登入 {0}…
+Stop syncing…	停止同步…
+Stop syncing this budget	停止同步此預算
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	這會將副本儲存到你選擇的檔案夾並開啟。{0} 中的副本會保留，但不再接收此電腦上的變更。
+Changes made on other devices since the last sync aren’t included.	不包含上次同步後在其他裝置上所做的變更。
+Signed in to {0}.	已登入 {0}。
+This budget is now only on this computer, in {0}.	此預算現在僅在此電腦上：{0}
+Choose folder…	選擇檔案夾…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	請選擇未由 Dropbox 或 iCloud Drive 同步的檔案夾。

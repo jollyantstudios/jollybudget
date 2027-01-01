@@ -1,0 +1,231 @@
+A budget write is already in progress.	Já está em curso uma gravação do orçamento.
+A location update is already in progress.	Já está em curso uma atualização da localização.
+A queued transaction has no matching account.	Uma transação em fila não tem conta correspondente.
+Action	Ação
+Add budget	Adicionar orçamento
+Add transaction in this category	Adicionar transação nesta categoria
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Depois de autorizar no Dropbox, volte aqui e cole o código que o Dropbox mostra.
+Allow location access in your device settings to find nearby payees.	Permita o acesso à localização nas definições do dispositivo para encontrar beneficiários próximos.
+Amount to move	Montante a mover
+App lock	Bloqueio da aplicação
+Authorization code	Código de autorização
+Authorization link copied	Ligação de autorização copiada
+Authorize Dropbox	Autorizar o Dropbox
+Back up now	Fazer cópia agora
+Budget archive is larger than 64 MB.	O arquivo do orçamento tem mais de 64 MB.
+Camera unavailable. Allow camera access to scan the pairing code.	Câmara indisponível. Permita o acesso à câmara para ler o código de emparelhamento.
+Carry in this category	Transitar nesta categoria
+Check number (optional)	Número do cheque (opcional)
+Check the desktop register	Verifique o registo no computador
+Checking Dropbox…	A verificar o Dropbox…
+Choose a Jolly Budget recovery file.	Escolha um ficheiro de recuperação do Jolly Budget.
+Choose budget month	Escolher o mês do orçamento
+Choose payee	Escolher beneficiário
+Choose the phone’s Wi-Fi address	Escolha o endereço Wi-Fi do telemóvel
+Choose {0}	Escolher {0}
+Clear search and filters	Limpar pesquisa e filtros
+Clear sent batch	Limpar lote enviado
+Cloud budget file is too large.	O ficheiro do orçamento na nuvem é demasiado grande.
+Cloud package contains ambiguous file names.	O pacote na nuvem contém nomes de ficheiros ambíguos.
+Cloud package is nested too deeply.	O pacote na nuvem tem demasiados níveis de pastas.
+Cloud recovery copy saved.	Cópia de recuperação guardada na nuvem.
+Cloud sync for this budget	Sincronização na nuvem deste orçamento
+Connect this phone to Wi-Fi first.	Ligue primeiro este telemóvel ao Wi-Fi.
+Connected to Dropbox	Ligado ao Dropbox
+Copy authorization link	Copiar ligação de autorização
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Copie o orçamento para o Dropbox a partir da aplicação para computador, aguarde que o Dropbox sincronize e verifique se ambos os dispositivos usam a mesma conta Dropbox.
+Could not confirm the cloud edit. Sync before trying again.	Não foi possível confirmar a edição na nuvem. Sincronize antes de tentar novamente.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Não foi possível ligar ao Jolly Budget no computador. Verifique o Wi-Fi e leia um novo código.
+Could not export the edited budget ZIP.	Não foi possível exportar o ZIP do orçamento editado.
+Could not import the cloud budget.	Não foi possível importar o orçamento da nuvem.
+Could not link your Dropbox account.	Não foi possível associar a sua conta Dropbox.
+Could not listen on Wi-Fi port {0}.	Não foi possível escutar na porta Wi-Fi {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Não foi possível abrir o Dropbox. Copie a ligação de autorização e abra-a no navegador.
+Could not open the budget from Dropbox.	Não foi possível abrir o orçamento do Dropbox.
+Could not open the cloud backup folder.	Não foi possível abrir a pasta de cópias na nuvem.
+Could not read saved locations.	Não foi possível ler as localizações guardadas.
+Could not read the app lock setting.	Não foi possível ler a definição de bloqueio da aplicação.
+Could not refresh the budget from Dropbox.	Não foi possível atualizar o orçamento a partir do Dropbox.
+Could not register this device. Try again.	Não foi possível registar este dispositivo. Tente novamente.
+Could not register this phone with the Dropbox budget.	Não foi possível registar este telemóvel no orçamento do Dropbox.
+Could not remove the saved location.	Não foi possível remover a localização guardada.
+Could not save the app lock setting.	Não foi possível guardar a definição de bloqueio da aplicação.
+Could not save the appearance preference.	Não foi possível guardar a preferência de aspeto.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Não foi possível guardar a cópia de recuperação na nuvem. Experimente Fazer cópia agora nas Definições.
+Could not save the cloud sync preference.	Não foi possível guardar a preferência de sincronização na nuvem.
+Could not save the language preference.	Não foi possível guardar a preferência de idioma.
+Could not save the transaction queue.	Não foi possível guardar a fila de transações.
+Could not send the queued transactions to Dropbox.	Não foi possível enviar as transações em fila para o Dropbox.
+Deduct from Available to Budget	Descontar de Disponível para orçamentar
+Desktop budget received.	Orçamento do computador recebido.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	O computador recusou a sincronização Wi-Fi. Verifique se está aberto o mesmo orçamento e leia um novo código.
+Desktop did not confirm the transaction queue.	O computador não confirmou a fila de transações.
+Desktop did not request the transaction queue.	O computador não pediu a fila de transações.
+Desktop disconnected before receiving the response.	O computador desligou-se antes de receber a resposta.
+Desktop upload timed out.	O envio a partir do computador excedeu o tempo limite.
+Device authentication could not finish ({0}). Try again.	A autenticação do dispositivo não foi concluída ({0}). Tente novamente.
+Device authentication was canceled.	A autenticação do dispositivo foi cancelada.
+Discard	Descartar
+Discard budget changes?	Descartar as alterações ao orçamento?
+Discard transaction changes?	Descartar as alterações à transação?
+Disconnect Dropbox for this session	Desligar o Dropbox nesta sessão
+Download a budget from Dropbox. Phone edits stay in the local queue.	Transfira um orçamento do Dropbox. As edições no telemóvel ficam na fila local.
+Dropbox app key	Chave da aplicação Dropbox
+Dropbox authorization is temporarily unavailable.	A autorização do Dropbox está temporariamente indisponível.
+Dropbox budget downloaded.	Orçamento do Dropbox transferido.
+Dropbox budget synced.	Orçamento do Dropbox sincronizado.
+Dropbox did not accept the authorization code. Start authorization again.	O Dropbox não aceitou o código de autorização. Inicie a autorização novamente.
+Dropbox did not return a file revision.	O Dropbox não devolveu uma revisão do ficheiro.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	O Dropbox não voltou ao Jolly Budget. Permita que o navegador abra ligações em aplicações ou use um código de autorização manual.
+Edit budget ZIP	Editar ZIP do orçamento
+Edit queued transaction	Editar transação em fila
+Edit synced budget	Editar orçamento sincronizado
+Edit transactions in ZIP	Editar transações no ZIP
+Edited budget ZIP exported.	ZIP do orçamento editado exportado.
+Enter a month in YYYY-MM format	Introduza um mês no formato AAAA-MM
+Enter a unique budget name.	Introduza um nome de orçamento único.
+Enter a valid amount, including zero	Introduza um montante válido, incluindo zero
+Enter due transactions and export ZIP	Introduzir transações vencidas e exportar ZIP
+Enter scheduled transactions in ZIP	Introduzir transações agendadas no ZIP
+Expected a multipart YNAB 4 upload.	Esperava-se um envio multiparte do YNAB 4.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Conclua a autorização no Dropbox e volte ao Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Conclua a revisão do lote enviado por Wi-Fi antes de atualizar a partir do Dropbox.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Conclua a revisão do lote enviado por Wi-Fi antes de atualizar a partir da nuvem.
+Forget	Esquecer
+Forget this location	Esquecer esta localização
+Forget this location for {0}?	Esquecer esta localização de {0}?
+From category	Da categoria
+From the last desktop snapshot. Manage schedules in the desktop application.	Da última cópia do computador. Faça a gestão dos agendamentos na aplicação para computador.
+Google Drive budget synced.	Orçamento do Google Drive sincronizado.
+Google Drive contains duplicate budget file names.	O Google Drive contém nomes de ficheiros de orçamento duplicados.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Se nenhuma das transações enviadas chegou, volte a colocá-las na fila. Se chegaram todas e a última cópia já as mostra, limpe o lote enviado. Caso contrário, deixe-o pendente.
+Import a budget from this provider to pull its changes.	Importe um orçamento deste fornecedor para obter as respetivas alterações.
+Import budget ZIP	Importar orçamento de ZIP
+Import from Dropbox	Importar do Dropbox
+Import from Google Drive	Importar do Google Drive
+Import from iCloud Drive	Importar do iCloud Drive
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	No Jolly Budget do computador, escolha Ficheiro → Emparelhar com o telemóvel por Wi-Fi.
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	No YNAB 4, abra “{0}” antes de sincronizar. A aplicação antiga pede as transações em fila antes de enviar a sua cópia.
+Invalid budget amount.	Montante de orçamento inválido.
+Invalid cursor.	Cursor inválido.
+Invalid saved budget identifier.	Identificador de orçamento guardado inválido.
+Invalid transaction date.	Data de transação inválida.
+Keep editing	Continuar a editar
+Last Dropbox download	Última transferência do Dropbox
+Last Wi-Fi sync	Última sincronização Wi-Fi
+Left to allocate	Por distribuir
+Light Sidebar	Barra lateral clara
+Link Account	Associar conta
+Link your Dropbox account again.	Associe novamente a sua conta Dropbox.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Associe novamente a sua conta Dropbox. Para enviar alterações é necessária permissão de escrita no Dropbox.
+Linked budget	Orçamento associado
+Manage locations saved on this device	Gerir localizações guardadas neste dispositivo
+Month (YYYY-MM)	Mês (AAAA-MM)
+My Drive has more than one jolly-budget folder. Keep one and try again.	O meu disco tem mais de uma pasta jolly-budget. Mantenha uma e tente novamente.
+Nearby payees	Beneficiários próximos
+Needs desktop approval	Precisa de aprovação no computador
+New total budgeted	Novo total orçamentado
+Newest first	Mais recentes primeiro
+Next year	Ano seguinte
+No YNAB budgets were found in Dropbox /jolly-budget.	Não foram encontrados orçamentos YNAB em Dropbox /jolly-budget.
+No YNAB budgets were found in Google Drive /jolly-budget.	Não foram encontrados orçamentos YNAB em Google Drive /jolly-budget.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	Não foram encontrados orçamentos YNAB em iCloud Drive /jolly-budget.
+No locations saved on this device.	Nenhuma localização guardada neste dispositivo.
+No payee	Sem beneficiário
+No scheduled transactions in the latest snapshot.	Nenhuma transação agendada na última cópia.
+No transactions	Sem transações
+Oldest first	Mais antigas primeiro
+Open Dropbox again	Abrir o Dropbox novamente
+Over-allocated	Distribuído em excesso
+Overspending treatment	Tratamento do excesso de gastos
+Pairing session ended.	A sessão de emparelhamento terminou.
+Paste authorization code	Colar código de autorização
+Previous year	Ano anterior
+Pull changes	Obter alterações
+Push changes	Enviar alterações
+Push saves a recovery copy of your budget and queued transactions.	O envio guarda uma cópia de recuperação do orçamento e das transações em fila.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Coloque a pasta .ynab4 do seu orçamento em iCloud Drive › Jolly Budget › jolly-budget, aguarde que o envio termine e tente novamente.
+Queue again	Colocar novamente na fila
+Queued	Em fila
+Receiving desktop budget…	A receber o orçamento do computador…
+Refresh from Dropbox	Atualizar a partir do Dropbox
+Register again	Registar novamente
+Remove	Remover
+Remove queued transaction?	Remover transação em fila?
+Remove this transaction from the synced budget?	Remover esta transação do orçamento sincronizado?
+Removing a transfer also removes its linked entry.	Remover uma transferência também remove o movimento associado.
+Rename active budget	Mudar o nome do orçamento ativo
+Restore cloud recovery file	Restaurar ficheiro de recuperação da nuvem
+Review sent transactions	Rever transações enviadas
+Review sent transactions before starting another Wi-Fi sync.	Reveja as transações enviadas antes de iniciar outra sincronização Wi-Fi.
+Save line	Guardar linha
+Save payee location	Guardar localização do beneficiário
+Saved budget is missing.	Falta o orçamento guardado.
+Saved payee locations	Localizações de beneficiários guardadas
+Scheduled transaction	Transação agendada
+Search or enter a payee	Procure ou introduza um beneficiário
+Select a Dropbox budget	Selecionar um orçamento do Dropbox
+Select a Google Drive budget	Selecionar um orçamento do Google Drive
+Select an iCloud Drive budget	Selecionar um orçamento do iCloud Drive
+Send queued transactions?	Enviar transações em fila?
+Sent	Enviada
+Set up a screen lock in your device settings first.	Configure primeiro um bloqueio de ecrã nas definições do dispositivo.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Algumas alterações de outros dispositivos ainda estão a ser enviadas. Serão importadas na próxima atualização.
+Split line	Linha da divisão
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Inicie o emparelhamento para mostrar o endereço IP e o código de acesso do telemóvel. Introduza-os no Jolly Budget ou no YNAB 4 no computador.
+Starting…	A iniciar…
+Sync Dropbox now	Sincronizar o Dropbox agora
+Sync Google Drive now	Sincronizar o Google Drive agora
+Sync failed. Your last saved budget is still available.	A sincronização falhou. O último orçamento guardado continua disponível.
+Sync iCloud Drive now	Sincronizar o iCloud Drive agora
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Esse orçamento do Dropbox já não está disponível. Abra Importar do Dropbox para atualizar a lista.
+The Dropbox file is too large.	O ficheiro do Dropbox é demasiado grande.
+The Wi-Fi transaction queue is too large.	A fila de transações Wi-Fi é demasiado grande.
+The active saved budget is missing.	Falta o orçamento guardado ativo.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	O orçamento na nuvem é mais antigo ou está incompleto. Aguarde que termine a sincronização.
+The cloud budget kept changing while it downloaded. Try again.	O orçamento na nuvem esteve sempre a mudar durante a transferência. Tente novamente.
+The desktop snapshot exceeds 64 MB.	A cópia do computador excede 64 MB.
+The desktop upload has an invalid boundary.	O envio do computador tem um delimitador inválido.
+The desktop upload was incomplete.	O envio do computador ficou incompleto.
+The edited ZIP is too large to export on mobile.	O ZIP editado é demasiado grande para exportar no telemóvel.
+The exported copy will include all occurrences due through {0}.	A cópia exportada incluirá todas as ocorrências até {0}.
+The incoming budget is missing an account or category used by a queued transaction.	Falta no orçamento recebido uma conta ou categoria usada por uma transação em fila.
+The linked Dropbox folder is missing.	Falta a pasta do Dropbox associada.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Falta a pasta do Dropbox associada. Abra Orçamentos guardados e escolha Importar do Dropbox para selecionar uma substituição. O orçamento guardado e as transações pendentes continuam neste dispositivo.
+The recovery file is too large.	O ficheiro de recuperação é demasiado grande.
+The saved budget could not be opened.	Não foi possível abrir o orçamento guardado.
+The source category cannot cover {0}.	A categoria de origem não pode cobrir {0}.
+The synced budget changed. Reopen the editor and try again.	O orçamento sincronizado mudou. Reabra o editor e tente novamente.
+The upload did not contain syncFile.ynab4.	O envio não continha syncFile.ynab4.
+Theme	Tema
+This Dropbox budget contains unresolved changes.	Este orçamento do Dropbox contém alterações por resolver.
+This category has no overspending.	Esta categoria não tem excesso de gastos.
+This is a different cloud budget folder.	Esta é uma pasta de orçamento diferente na nuvem.
+This phone is registered with the budget again.	Este telemóvel está novamente registado no orçamento.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Esta cópia parece pertencer a outro orçamento. Mude de orçamento no telemóvel antes de sincronizar.
+To category	Para a categoria
+Transaction export requested by desktop.	O computador pediu a exportação de transações.
+Transfer from {0}	Transferência de {0}
+Transfer to {0}	Transferência para {0}
+Try automatic authorization	Tentar autorização automática
+Turn on location services to find nearby payees.	Ative os serviços de localização para encontrar beneficiários próximos.
+Unexpected cloud storage URL.	URL inesperado do armazenamento na nuvem.
+Unknown upload mode.	Modo de envio desconhecido.
+Unlock Jolly Budget	Desbloquear o Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	Desbloqueie o telemóvel com o PIN ou a palavra-passe e tente novamente.
+Use a manual authorization code	Usar um código de autorização manual
+Use last month’s allocation	Usar a dotação do mês passado
+Use last month’s net spending	Usar as despesas líquidas do mês passado
+Use previous month’s setting	Usar a definição do mês anterior
+Use your device screen lock or biometrics to reopen Jolly Budget.	Use o bloqueio de ecrã ou os dados biométricos do dispositivo para reabrir o Jolly Budget.
+Use “{0}”	Usar “{0}”
+Verify your identity to enable app lock	Confirme a sua identidade para ativar o bloqueio da aplicação
+Verify your identity to turn off app lock	Confirme a sua identidade para desativar o bloqueio da aplicação
+Wi-Fi connection interrupted.	Ligação Wi-Fi interrompida.
+iCloud Drive budget synced.	Orçamento do iCloud Drive sincronizado.
+iCloud Drive did not return a revision.	O iCloud Drive não devolveu uma revisão.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	O iCloud Drive não está disponível. Inicie sessão no iCloud e ative o iCloud Drive para o Jolly Budget nas Definições.
+{0} (active)	{0} (ativo)
+{0} carries into next month	{0} transita para o mês seguinte
+{0} flag	Bandeira: {0}
+{0} queued · {1} awaiting desktop snapshot	{0} em fila · {1} a aguardar a cópia do computador

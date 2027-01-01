@@ -1,0 +1,23 @@
+[package]
+name = "ob-cli"
+description = "Command-line tool for YNAB 4 budgets: inspect, balances, monthly budget, merged JSON"
+version = "1.0.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "jb-cli"
+path = "src/main.rs"
+
+[dependencies]
+ob-model.workspace = true
+ob-format.workspace = true
+ob-engine.workspace = true
+ob-app.workspace = true
+ob-cloud.workspace = true
+ob-mobile = { path = "../ob-mobile", features = ["wifi-client"] }
+ob-import.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+clap.workspace = true

@@ -1,0 +1,780 @@
+File	Fail
+Appearance	Välimus
+Budget	Eelarve
+Reports	Aruanded
+All Accounts	Kõik kontod
+Budget Accounts	Eelarve kontod
+Off-Budget Accounts	Eelarvevälised kontod
+Closed Accounts	Suletud kontod
+Open Budget…	Ava eelarve…
+Open Budget	Ava eelarve
+Import transactions…	Impordi tehingud…
+Export budget ZIP…	Ekspordi eelarve ZIP-failina…
+Budget Properties…	Eelarve atribuudid…
+Budget Properties	Eelarve atribuudid
+Reload	Laadi uuesti
+Blue	Sinine
+Forest	Metsaroheline
+Plum	Ploomililla
+Custom accent…	Kohandatud rõhuvärv…
+Currency	Valuuta
+Language	Keel
+Save Changes	Salvesta muudatused
+Cancel	Loobu
+Ready.	Valmis.
+Budget formats saved.	Eelarve vormingud on salvestatud.
+Search currencies	Otsi valuutasid
+Import transactions	Impordi tehingud
+Choose statement…	Vali väljavõte…
+Skip this guide next time	Ära näita seda juhendit järgmisel korral
+Download a statement from your bank or credit card provider.	Laadi väljavõte alla oma pangast või krediitkaardi väljastajalt.
+Recommended when your bank offers either format.	Soovitatav, kui sinu pank pakub mõnda neist vormingutest.
+Choose an account and check the date format in the import preview.	Vali konto ja kontrolli impordi eelvaates kuupäevavormingut.
+Edit Transactions	Muuda tehinguid
+Import	Impordi
+Hide reconciled	Peida kooskõlastatud
+All Dates	Kõik kuupäevad
+This Month	See kuu
+Last Month	Eelmine kuu
+This Year	See aasta
+Show	Näita
+Show all	Näita kõiki
+Account	Konto
+Date	Kuupäev
+Payee	Saaja
+Category	Kategooria
+Memo	Selgitus
+Outflow	Väljaminek
+Inflow	Sissetulek
+Done	Valmis
+Check number	Tšeki number
+Add a new transaction	Lisa uus tehing
+Make a transfer	Tee ülekanne
+Scheduled Transactions	Plaanitud tehingud
+Cleared Balance	Kinnitatud saldo
+Uncleared Transactions	Kinnitamata tehingud
+Working Balance	Praegune saldo
+Reconcile Account	Kooskõlasta konto
+Spending By Category	Kulud kategooriate kaupa
+Spending By Payee	Kulud saajate kaupa
+Spending Trends	Kulude trendid
+Income v. Expense	Tulud ja kulud
+Net Worth	Netoväärtus
+Debts	Võlad
+Assets	Varad
+Month	Kuu
+Export	Ekspordi
+Timeframe:	Ajavahemik:
+Categories:	Kategooriad:
+Payees:	Saajad:
+Accounts:	Kontod:
+All Categories	Kõik kategooriad
+All Payees	Kõik saajad
+Budgeted	Eelarves
+Outflows	Väljaminekud
+Balance	Saldo
+Categories	Kategooriad
+Available to Budget	Eelarvestamiseks vaba
+Overbudgeted	Üle eelarvestatud
+Move money	Liiguta raha
+Move Money…	Liiguta raha…
+Save	Salvesta
+Search	Otsi
+Add	Lisa
+Approve Transaction	Kiida tehing heaks
+Calculator	Kalkulaator
+Close	Sulge
+Close Account…	Sulge konto…
+Close account	Sulge konto
+Create Account	Loo konto
+Custom accent	Kohandatud rõhuvärv
+Dates are written as	Kuupäevi kirjutatakse kujul
+Delete Scheduled Transaction	Kustuta plaanitud tehing
+Edit Transaction…	Muuda tehingut…
+Enter a six-digit hex color.	Sisesta kuuekohaline kuueteistkümnendsüsteemi värvikood.
+Export edited ZIP	Ekspordi muudetud ZIP
+Import Preview	Impordi eelvaade
+Mark as Cleared	Märgi kinnitatuks
+Mark as Uncleared	Märgi kinnitamata
+Memos:	Selgitused:
+Name	Nimi
+Reconcile	Kooskõlasta
+Reopen Account	Ava konto uuesti
+Take overspending from next month	Lahuta ülekulu järgmisest kuust
+Type	Tüüp
+Use amount	Kasuta summat
+Uncategorized	Kategooriata
+Choose category	Vali kategooria
+Search payees	Otsi saajaid
+Choose saved payee	Vali salvestatud saaja
+Choose date	Vali kuupäev
+Previous month	Eelmine kuu
+Next month	Järgmine kuu
+Calculate amount	Arvuta summa
+Amount	Summa
+Signed amount	Märgiga summa
+Split memo	Jaotuse selgitus
+Remove split line	Eemalda jaotuse rida
+Add split line	Lisa jaotuse rida
+No flag	Lipp puudub
+Red	Punane
+Orange	Oranž
+Yellow	Kollane
+Green	Roheline
+Purple	Lilla
+Show reconciled	Näita kooskõlastatuid
+Last Year	Eelmine aasta
+Custom	Kohandatud
+Open all	Ava kõik
+Close all	Sulge kõik
+Income	Tulud
+Expenses	Kulud
+Total	Kokku
+Choose destination	Vali sihtkoht
+Move	Liiguta
+Enter a positive amount.	Sisesta positiivne summa.
+Enter a valid amount.	Sisesta kehtiv summa.
+Enter a valid date.	Sisesta kehtiv kuupäev.
+Cannot divide by zero.	Nulliga ei saa jagada.
+Enter a second amount.	Sisesta teine summa.
+Result is out of range.	Tulemus on lubatud vahemikust väljas.
+Enter a nonnegative amount.	Sisesta summa, mis ei ole negatiivne.
+Transaction saved.	Tehing on salvestatud.
+January	jaanuar
+February	veebruar
+March	märts
+April	aprill
+May	mai
+June	juuni
+July	juuli
+August	august
+September	september
+October	oktoober
+November	november
+December	detsember
+Jan	jaan
+Feb	veebr
+Mar	märts
+Apr	apr
+Jun	juuni
+Jul	juuli
+Aug	aug
+Sep	sept
+Oct	okt
+Nov	nov
+Dec	dets
+Latest 3 Months	Viimased 3 kuud
+Timeframe	Ajavahemik
+From:	Alates:
+Through:	Kuni:
+{0} to {1}	{0} – {1}
+Spending	Kulud
+All Other Categories	Kõik muud kategooriad
+All Other Payees	Kõik muud saajad
+Total Spending	Kulud kokku
+Select All	Vali kõik
+Select None	Tühista valik
+{0} of {1} Categories	{0}/{1} kategooriat
+{0} of {1} Payees	{0}/{1} saajat
+Not Budgeted in {0}	Eelarvestamata ({0})
+Overspent in {0}	Ülekulu ({0})
+Income for {0}	Tulu ({0})
+Budgeted in {0}	Eelarves ({0})
+From {0} · {1}	Allikas: {0} · {1}
+Total Income	Tulud kokku
+Total Expenses	Kulud kokku
+Net Income	Netotulu
+Save this report as a CSV file	Salvesta see aruanne CSV-failina
+Mo	E
+Tu	T
+We	K
+Th	N
+Fr	R
+Sa	L
+Su	P
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	Ülekanne: {0}
+month.January	jaanuar
+month.February	veebruar
+month.March	märts
+month.April	aprill
+month.May	mai
+month.June	juuni
+month.July	juuli
+month.August	august
+month.September	september
+month.October	oktoober
+month.November	november
+month.December	detsember
+month.Jan	jaan
+month.Feb	veebr
+month.Mar	märts
+month.Apr	apr
+month.Jun	juuni
+month.Jul	juuli
+month.Aug	aug
+month.Sep	sept
+month.Oct	okt
+month.Nov	nov
+month.Dec	dets
+month.May.short	mai
+Add a Category	Lisa kategooria
+Added {0}.	Lisatud: {0}.
+Income for this month	Selle kuu tulu
+Income for next month	Järgmise kuu tulu
+This needs a category	Vajab kategooriat
+ Split (Multiple Categories)…	 Jaotatud (mitu kategooriat)…
+Category…	Kategooria…
+(none)	(puudub)
+Transfer	Ülekanne
+into:	kontole:
+(remembered)	(meelde jäetud)
+Negative for outflow, positive for inflow	Väljaminek negatiivsena, sissetulek positiivsena
+Add a Master Category	Lisa põhikategooria
+Add a master category	Lisa põhikategooria
+Carry overspending forward (red arrow)	Kanna ülekulu edasi (punane nool)
+Clear search	Tühjenda otsing
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Sisesta väljavõtte saldo ja kuupäev. Selle kuupäevani (kaasa arvatud) kinnitatud tehingud märgitakse kooskõlastatuks ja võimalik erinevus sisestatakse korrektsioonina.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Impordi tehingud pangafailist (OFX, QFX, QIF või CSV)
+Export budget ZIP	Ekspordi eelarve ZIP-failina
+Import Transactions	Impordi tehingud
+Import successful	Import õnnestus
+Import transactions from a bank file	Impordi tehingud pangafailist
+Open a YNAB 4 budget (.ynab4)	Ava YNAB 4 eelarve (.ynab4)
+Export report	Ekspordi aruanne
+Schedule a new transaction	Plaani uus tehing
+Schedule a transfer	Plaani ülekanne
+Search {0}	Otsi: {0}
+Search All Accounts	Otsi kõigist kontodest
+Frequency	Sagedus
+Once	Üks kord
+Daily	Iga päev
+Weekly	Iga nädal
+Every other week	Üle nädala
+Twice a month	Kaks korda kuus
+Every 4 weeks	Iga 4 nädala järel
+Monthly	Iga kuu
+Every other month	Üle kuu
+Every 3 months	Iga 3 kuu järel
+Every 4 months	Iga 4 kuu järel
+Twice a year	Kaks korda aastas
+Yearly	Iga aasta
+Every other year	Üle aasta
+Frequency…	Sagedus…
+All Income Sources	Kõik tuluallikad
+category.MasterCategory/__Hidden__	Peidetud kategooriad
+category.A4	Annetused
+category.A5	Kümnis
+category.A6	Heategevus
+category.A7	Igakuised arved
+category.A8	Üür/Kodulaen
+category.A9	Telefon
+category.A10	Internet
+category.A11	Kaabeltelevisioon
+category.A12	Elekter
+category.A13	Vesi
+category.A14	Gaas/Propaan/Kütteõli
+category.A15	Igapäevased kulud
+category.A16	Toidukaubad
+category.A17	Kütus
+category.A18	Taskuraha
+category.A19	Restoranid
+category.A20	Tervis
+category.A21	Riided
+category.A22	Majapidamistarbed
+category.A23	Mustade päevade fondid
+category.A24	Hädaolukorra fond
+category.A25	Autoremont
+category.A26	Kodu hooldus
+category.A27	Autokindlustus
+category.A28	Elukindlustus
+category.A29	Tervisekindlustus
+category.A30	Sünnipäevad
+category.A31	Jõulud
+category.A32	Säästueesmärgid
+category.A33	Uus auto
+category.A34	Puhkus
+category.A35	Võlad
+category.A36	Auto osamakse
+category.A37	Õppelaenu makse
+category.A38	Isikliku laenu makse
+Checking	Arvelduskonto
+Savings	Säästukonto
+Credit Card	Krediitkaart
+Cash	Sularaha
+Line of Credit	Krediidiliin
+PayPal	PayPal
+Merchant Account	Kaupmehekonto
+Investment Account	Investeerimiskonto
+Mortgage	Kodulaen
+Other Asset	Muu vara
+Other Liability	Muu kohustus
+Budget account	Eelarve konto
+Arabic	araabia
+Open from Google Drive…	Ava Google Drive’ist…
+Open iCloud Drive budget…	Ava iCloud Drive’i eelarve…
+Sync now	Sünkrooni kohe
+Cloud accounts	Pilvekontod
+Sign out of	Logi välja:
+synced	sünkroonitud
+syncing…	sünkroonimine…
+read-only	kirjutuskaitstud
+Budget updated from	Eelarve uuendatud allikast
+OK	OK
+Upload to	Laadi üles:
+Move to	Teisalda:
+Pair with mobile over Wi-Fi…	Seo telefoniga Wi-Fi kaudu…
+On your phone, open Wi-Fi Sync and scan this code.	Ava telefonis Wi-Fi sünkroonimine ja skanni see kood.
+OR	VÕI
+Rose	Roosa
+Gold	Kuldne
+Use system language	Kasuta süsteemi keelt
+Formats	Vormingud
+Saved in the budget, so every device shows amounts and dates this way.	Salvestatakse eelarvesse, nii et kõik seadmed näitavad summasid ja kuupäevi ühtemoodi.
+Numbers	Arvud
+Dates	Kuupäevad
+How amounts and dates will look.	Kuidas summad ja kuupäevad välja näevad.
+This computer	See arvuti
+Only changes how Jolly Budget looks here.	Muudab ainult seda, kuidas Jolly Budget siin välja näeb.
+Time	Kellaaeg
+Sync	Sünkroonimine
+Keep this budget up to date on your other devices.	Hoia see eelarve ka oma teistes seadmetes ajakohane.
+Synced with	Sünkroonitud teenusega
+Syncing now…	Sünkroonimine…
+Last synced at	Viimati sünkroonitud kell
+Waiting for the first sync.	Esimese sünkroonimise ootel.
+In your Dropbox folder	Sinu Dropboxi kaustas
+The Dropbox desktop app keeps it in sync.	Seda hoiab sünkroonis Dropboxi arvutirakendus.
+In iCloud Drive	iCloud Drive’is
+macOS keeps it in sync.	Seda hoiab sünkroonis macOS.
+Only on this computer	Ainult selles arvutis
+Upload it to sync with your phone and other computers.	Laadi see üles, et sünkroonida telefoni ja teiste arvutitega.
+Using the Dropbox desktop app?	Kas kasutad Dropboxi arvutirakendust?
+Copy to your Dropbox folder	Kopeeri oma Dropboxi kausta
+Nothing has changed.	Midagi ei ole muutunud.
+Quick Budget	Kiireelarve
+Amount budgeted last month	Eelmisel kuul eelarvestatud summa
+Outflows last month	Eelmise kuu väljaminekud
+Average outflows for last year	Viimase aasta keskmised väljaminekud
+Total scheduled outflows this month	Selle kuu plaanitud väljaminekud kokku
+Updated {0} empty allocations.	Täidetud tühjad lahtrid: {0}.
+Average outflows for last {0} months	Viimase {0} kuu keskmised väljaminekud
+Average outflows for last year (only {0} months available)	Viimase aasta keskmised väljaminekud (andmeid on ainult {0} kuu kohta)
+Balance to {0}	Saldo väärtuseni {0}
+Load Another Version	Laadi teine versioon
+There are no backups available yet	Varukoopiaid veel ei ole
+Make a Fresh Start…	Alusta puhtalt lehelt…
+Load the version saved on {0}?	Kas laadida versioon, mis salvestati {0}?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Praegusest eelarvest tehakse enne varukoopia, nii et saad selle siit menüüst uuesti laadida. Teised seadmed laadivad valitud versiooni, kui need järgmine kord eelarve avavad.
+Load This Version	Laadi see versioon
+Make a fresh start with your budget	Alusta eelarvega puhtalt lehelt
+Delete everything before:	Kustuta kõik enne kuupäeva:
+ALL DATES	KÕIK KUUPÄEVAD
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Kontod, plaanitud tehingud ja eelarve kategooriad jäävad alles ning kõik tehingud ja eelarveandmed kustutatakse. Nii saad alustada eelarvestamist tänasest, ilma et peaksid kõike uuesti seadistama. Praegusest eelarvest salvestatakse koopia, kui seda peaks hiljem vaja minema.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Kontode saldodes arvestatakse ainult allesjäetud tehinguid. Seejärel kooskõlasta iga konto, et selle saldo määrata.
+Make a Fresh Start	Alusta puhtalt lehelt
+Loaded the version saved on {0}.	Laaditud on versioon, mis salvestati {0}.
+Erased all transactions and budget data prior to {0}.	Kõik tehingud ja eelarveandmed enne kuupäeva {0} on kustutatud.
+Erased all transactions and budget data.	Kõik tehingud ja eelarveandmed on kustutatud.
+A copy was saved as "{0}".	Koopia salvestati nimega „{0}“.
+Move to Group	Teisalda gruppi
+Category moved.	Kategooria on teisaldatud.
+Category group moved.	Kategooriagrupp on teisaldatud.
+Account moved.	Konto on teisaldatud.
+Transfer updated.	Ülekanne on uuendatud.
+{0} transactions	Tehinguid: {0}
+Move Up	Liiguta üles
+Move Down	Liiguta alla
+Light	Hele
+Dark	Tume
+High Contrast	Suur kontrastsus
+Active budget	Aktiivne eelarve
+Activity	Tegevus
+Add Account	Lisa konto
+All transactions	Kõik tehingud
+Amount needed: {0}	Vajalik summa: {0}
+Browse for a budget snapshot	Otsi eelarve hetktõmmist
+Budget name	Eelarve nimi
+Changes synced.	Muudatused on sünkroonitud.
+Cleared	Kinnitatud
+Could not enter scheduled transactions: {0}	Plaanitud tehinguid ei õnnestunud sisestada: {0}
+Could not open or save that budget.	Seda eelarvet ei õnnestunud avada ega salvestada.
+Could not select a budget archive.	Eelarve arhiivi ei õnnestunud valida.
+Cover Overspending	Kata ülekulu
+Create a new budget	Loo uus eelarve
+Delete	Kustuta
+Download	Laadi alla
+Dropbox Sync	Dropboxi sünkroonimine
+Edit	Muuda
+Edit Scheduled Transfer	Muuda plaanitud ülekannet
+Edit budget	Muuda eelarvet
+End pairing	Lõpeta sidumine
+Enter a budget name.	Sisesta eelarve nimi.
+Enter a name for your first account.	Sisesta oma esimese konto nimi.
+Enter due transactions	Sisesta tähtajalised tehingud
+Entered scheduled transactions ({0}). They’re waiting for approval.	Plaanitud tehingud on sisestatud ({0}). Need ootavad heakskiitu.
+Expected a YNAB 4 budget snapshot.	Oodati YNAB 4 eelarve hetktõmmist.
+First account name	Esimese konto nimi
+Flag	Lipp
+Go	Mine
+Hidden Categories	Peidetud kategooriad
+Hide Category	Peida kategooria
+IP address	IP-aadress
+Needs approval	Vajab heakskiitu
+New Budget…	Uus eelarve…
+New transaction	Uus tehing
+No matches	Vasteid pole
+No matching transactions	Sobivaid tehinguid pole
+No transactions this month	Sel kuul tehinguid pole
+No transfer	Ülekannet pole
+None due	Midagi pole tähtajas
+Note	Märkus
+On-Budget Accounts	Eelarve kontod
+Open Recent	Ava hiljutised
+Open a budget on this device	Ava eelarve sellest seadmest
+Open from Dropbox	Ava Dropboxist
+Open from Google Drive	Ava Google Drive’ist
+Open from iCloud Drive	Ava iCloud Drive’ist
+Opened {0}.	Avatud: {0}.
+Pair manually	Seo käsitsi
+Passcode	Pääsukood
+Pending sync	Sünkroonimise ootel
+Reconciled	Kooskõlastatud
+Restore a budget from ZIP	Taasta eelarve ZIP-failist
+Restore budget ZIP…	Taasta eelarve ZIP-failist…
+Saved budgets	Salvestatud eelarved
+Scan desktop QR code	Skanni arvuti QR-kood
+Search transactions	Otsi tehinguid
+Set allocation	Määra eraldis
+Set up your budget	Seadista oma eelarve
+Settings	Seaded
+Split	Jaota
+Start pairing	Alusta sidumist
+Sync with a computer over Wi-Fi	Sünkrooni arvutiga Wi-Fi kaudu
+System default	Süsteemi vaikeväärtus
+The budget file is larger than 64 MB.	Eelarvefail on suurem kui 64 MB.
+Transaction	Tehing
+Transactions	Tehingud
+Transfer to	Kanna üle kontole
+Try again	Proovi uuesti
+Uncleared	Kinnitamata
+Unhide Category	Too kategooria nähtavale
+Upload	Laadi üles
+Waiting for desktop…	Arvuti ootel…
+Wi-Fi Sync	Wi-Fi sünkroonimine
+Amount to cover {0}	Summa, et katta: {0}
+Budget refreshed from Dropbox.	Eelarve värskendati Dropboxist.
+Budget refreshed from iCloud Drive.	Eelarve värskendati iCloud Drive’ist.
+Budget refreshed.	Eelarve on värskendatud.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Selle arvuti seadete kausta ei leitud, seega ei saa pilveteenuste sisselogimisi salvestada.
+Choose a payee to rename it or combine others into it.	Vali saaja, keda ümber nimetada või kellega teised ühendada.
+Choose where to restore the budget	Vali, kuhu eelarve taastada
+Close all master categories	Sulge kõik põhikategooriad
+Cloud budgets	Pilve-eelarved
+Cloud sync failed: {0}	Pilvega sünkroonimine ebaõnnestus: {0}
+Combine payees	Ühenda saajad
+Copy to Dropbox with a new name	Kopeeri Dropboxi uue nimega
+Could not set up this computer’s budget identity.	Selle arvuti eelarve-identiteeti ei õnnestunud seadistada.
+Cover Overspending…	Kata ülekulu…
+Deleted {0}.	Kustutatud: {0}.
+Downloading the budget from {0}…	Eelarvet laaditakse alla: {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Dropboxi sisselogimiseks on vaja failidele ligipääsuga Dropboxi rakenduse võtit. Määra enne Jolly Budgeti käivitamist OB_DROPBOX_APP_KEY.
+Edit Account	Muuda kontot
+Edit Account…	Muuda kontot…
+End Wi-Fi pairing before opening another budget.	Lõpeta enne teise eelarve avamist Wi-Fi sidumine.
+Enter details manually	Sisesta andmed käsitsi
+Export budget and register	Ekspordi eelarve ja register
+Export budget and register (CSV, QIF)…	Ekspordi eelarve ja register (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Lõpeta Dropboxi sisselogimine veebibrauseris.
+Finish signing in to Google Drive in your web browser.	Lõpeta Google Drive’i sisselogimine veebibrauseris.
+Looking for budgets in {0}…	Eelarvete otsimine: {0}…
+Master category	Põhikategooria
+Mobile budget synced.	Telefoni eelarve on sünkroonitud.
+Month note saved.	Kuu märkus on salvestatud.
+New Budget	Uus eelarve
+No category can cover the shortfall in this view.	Ükski selle vaate kategooria ei saa puudujääki katta.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Ava telefonis Wi-Fi sünkroonimine ja vali Alusta sidumist.
+Only a category no transaction uses can be deleted.	Kustutada saab ainult kategooria, mida ükski tehing ei kasuta.
+Only an empty master category can be deleted.	Kustutada saab ainult tühja põhikategooria.
+Open Dropbox budget…	Ava Dropboxi eelarve…
+Open all master categories	Ava kõik põhikategooriad
+Payee Settings	Saajate seaded
+Phone IP address	Telefoni IP-aadress
+Phone passcode	Telefoni pääsukood
+Rename	Nimeta ümber
+Rename, Note or Delete…	Nimeta ümber, lisa märkus või kustuta…
+Renamed to {0}.	Uus nimi: {0}.
+Restore budget ZIP	Taasta eelarve ZIP-failist
+Scan QR code	Skanni QR-kood
+Sign in to {0} from the File menu to sync this budget.	Selle eelarve sünkroonimiseks logi menüüs Fail sisse teenusesse {0}.
+Signed out of {0}.	Välja logitud: {0}.
+Syncing…	Sünkroonimine…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Eelarve asub nüüd siin: {0} {1}. Jolly Budget avas pilvekoopia ja hoiab seda sünkroonis. Kasuta edaspidi seda koopiat; selle arvuti originaali enam ei uuendata.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Eelarve laaditakse üles asukohta {0} {1} ja sünkroonitakse seal, mitte teenuses {2}. Teenuses {2} olev koopia jääb alles, kuid ei saa enam selle arvuti muudatusi. Vii uuele koopiale üle ka oma teised seadmed, muidu hakkavad koopiad erinema.
+Undo	Võta tagasi
+Uploading the budget to {0}…	Eelarvet laaditakse üles: {0}…
+Apply	Rakenda
+Swap with Payees	Vaheta saajatega
++ Line	+ Rida
+Close {0}?	Kas sulgeda {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Konto viiakse suletud kontode alla. Selle tehingud jäävad eelarvesse.
+Imported and matched with a transaction you entered: approve it to accept the match	Imporditud ja seotud sinu sisestatud tehinguga: seose vastuvõtmiseks kiida see heaks
+Entered automatically: approve it to accept it	Sisestatud automaatselt: vastuvõtmiseks kiida see heaks
+Open from Yandex Disk	Ava Yandex Diskist
+Open from Yandex Disk…	Ava Yandex Diskist…
+Finish signing in to Yandex Disk in your web browser.	Lõpeta Yandex Diski sisselogimine veebibrauseris.
+Sync Yandex Disk now	Sünkrooni Yandex Disk kohe
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Asukohast Yandex Disk /jolly-budget ei leitud ühtegi YNAB-i eelarvet.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Pane oma eelarve .ynab4 kaust asukohta Yandex Disk /jolly-budget, oota, kuni see on üles laaditud, ja proovi uuesti.
+Save a Version	Salvesta versioon
+Version saved.	Versioon on salvestatud.
+Open as a copy	Ava koopiana
+Open from Dropbox account…	Ava Dropboxi kontolt…
+Open from local Dropbox folder…	Ava kohalikust Dropboxi kaustast…
+(No Category)	(Kategooriata)
+1 transaction	1 tehing
+Add a New Rename Rule	Lisa uus ümbernimetamise reegel
+Approve	Kiida heaks
+Autocomplete (all payees):	Automaatne lõpetamine (kõik saajad):
+Automatically categorize this payee as:	Määra sellele saajale automaatselt kategooria:
+Categorize As	Määra kategooria
+Category changed.	Kategooria on muudetud.
+Changed the category of {0} transactions.	Tehinguid, mille kategooria muudeti: {0}.
+Click to rename	Ümbernimetamiseks klõpsa
+Combine {0} into {1}? Their transactions will be renamed.	Kas ühendada {0} saajaga {1}? Nende tehingud nimetatakse ümber.
+Combined {0} payees.	Ühendatud saajaid: {0}.
+Contains	Sisaldab
+Ends with	Lõpeb
+For one transaction dated in the future.	Ühe tuleviku kuupäevaga tehingu jaoks.
+Imported transactions can't be renamed to a transfer.	Imporditud tehinguid ei saa ülekandeks ümber nimetada.
+Imported transactions named like this get this payee from now on.	Edaspidi saavad sellise nimega imporditud tehingud selle saaja.
+Is	On
+List and Autocomplete this payee	Näita ja paku seda saajat automaatselt
+Make recurring…	Muuda korduvaks…
+Match	Seo
+Matched. Approve it to accept the match.	Seotud. Seose vastuvõtmiseks kiida tehing heaks.
+Matches: {0}	Vasteid: {0}
+Move to account	Teisalda kontole
+Move to scheduler…	Teisalda plaanitute hulka…
+Moved 1 transaction.	Teisaldatud on 1 tehing.
+Moved to Scheduled Transactions.	Teisaldatud plaanitud tehingute hulka.
+Moved {0} transactions.	Teisaldatud tehinguid: {0}.
+No other payee matches these rules.	Ükski teine saaja ei vasta nendele reeglitele.
+Nothing to change.	Midagi pole muuta.
+Nothing was moved.	Midagi ei teisaldatud.
+Only the rule is added; no payee changes name.	Lisatakse ainult reegel; ühegi saaja nimi ei muutu.
+Payee saved.	Saaja on salvestatud.
+Payee settings…	Saajate seaded…
+Payees renamed: {0}	Ümbernimetatud saajaid: {0}
+Reject (Delete)	Lükka tagasi (kustuta)
+Remove this rule	Eemalda see reegel
+Rename Existing Payees	Nimeta olemasolevad saajad ümber
+Rename Like Payees	Nimeta sarnased saajad ümber
+Rename imported transactions to {0} if payee:	Nimeta imporditud tehingud ümber nimeks {0}, kui saaja:
+Rename like payees…	Nimeta sarnased saajad ümber…
+Rename payees that	Nimeta ümber saajad, kelle nimi
+Rename rules saved.	Ümbernimetamise reeglid on salvestatud.
+Starts with	Algab
+That payee no longer exists.	Seda saajat enam pole.
+Their old names become rename rules.	Nende vanadest nimedest saavad ümbernimetamise reeglid.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Märgi samal kontol üks imporditud ja üks käsitsi sisestatud tehing, mille summa on sama.
+Transfer payees can't be combined.	Ülekannete saajaid ei saa ühendada.
+Transfers don't get a category automatically.	Ülekanded ei saa kategooriat automaatselt.
+Unmatch	Eemalda seos
+Unmatched.	Seos on eemaldatud.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Kui see on välja lülitatud, ei pakuta saajat kirjutamise ajal. Tema tehingud jäävad samaks.
+Rename them to	Uus nimi
+(used in {0})	(kasutusel: {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} jäid oma kohale (kooskõlastatud või ülekanded, mida ei saa sinna teisaldada).
+{0} payees will become one:	Need saajad ({0}) ühendatakse üheks:
+Back	Tagasi
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Kontrolli salvestusruumi pakkuja arvutirakenduses sünkroonimise olekut ja tee kogu eelarve võrguühenduseta kättesaadavaks. Üksikasjad: {0}
+Close guide	Sulge juhend
+Cloud sync	Pilvega sünkroonimine
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Pilvega sünkroonimist ei õnnestunud alustada. Kontrolli rakenduse seadete kausta ja logi pilvekontode alt uuesti sisse.
+Details	Üksikasjad
+Dismiss	Sulge teade
+Edit balance	Muuda saldot
+Is {0} your starting balance?	Kas {0} on sinu algsaldo?
+Keep zero balance	Jäta saldo nulliks
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Kontrolli, et oled sisse loginud õigele kontole ja et kogu .ynab4 pakett on selle kaustas jolly-budget.
+Personal/Family	Isiklik/Pere
+Small Business	Väikeettevõte
+Start walkthrough	Alusta tutvustust
+Starting categories	Algkategooriad
+Step {0} of {1}	Samm {0}/{1}
+Take a short tour of categories, accounts, and planning your first month.	Tutvu lühidalt kategooriate, kontode ja esimese kuu plaanimisega.
+The app settings folder is unavailable.	Rakenduse seadete kaust pole saadaval.
+You can keep this balance or go back and enter another amount.	Võid selle saldo alles jätta või minna tagasi ja sisestada teise summa.
+Your new budget is ready	Sinu uus eelarve on valmis
+Date of Current Balance:	Praeguse saldo kuupäev:
+You can always change this later	Seda saab hiljem alati muuta
+Select an Account Type…	Vali konto tüüp…
+This account should affect my budget	See konto peaks minu eelarvet mõjutama
+This account should not affect my budget	See konto ei peaks minu eelarvet mõjutama
+Edit category	Muuda kategooriat
+Hide this category	Peida see kategooria
+Delete this category	Kustuta see kategooria
+Delete Note	Kustuta märkus
+Click to add a note here	Märkuse lisamiseks klõpsa siin
+Edit Payees	Muuda saajaid
+Budget Categories	Eelarve kategooriad
+What date do you want to reconcile against?	Mis kuupäeva seisuga soovid kooskõlastada?
+What is your account balance on that date?	Milline on konto saldo sel kuupäeval?
+Fill in all empty budget cells with:	Täida kõik tühjad eelarve lahtrid:
+Remove Flag	Eemalda lipp
+Create a New Account	Loo uus konto
+Budget Account	Eelarve konto
+Off-Budget	Eelarveväline
+Add Category	Lisa kategooria
+Memorized Payees	Meelde jäetud saajad
+Budget values used last month	Eelmise kuu eelarve summad
+Average outflows for the last {0} months	Viimase {0} kuu keskmised väljaminekud
+Average outflows for the last year	Viimase aasta keskmised väljaminekud
+Name:	Nimi:
+Current Balance:	Praegune saldo:
+Type:	Tüüp:
+Go to Accounts	Mine kontode juurde
+Go to Budget	Mine eelarve juurde
+Go to Reports	Mine aruannete juurde
+Go to Payee Settings	Mine saajate seadete juurde
+Help	Abi
+User Guide (English)	Kasutusjuhend (inglise keeles)
+Getting Started	Alustamine
+About {0}	Teave: {0}
+Quit {0}	Lõpeta {0}
+Hide {0}	Peida {0}
+Hide Others	Peida teised
+Services	Teenused
+Window	Aken
+Minimize	Minimeeri
+Zoom	Suumi
+Meet your budget	Tutvu oma eelarvega
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Eelarves on see, mille eraldad. Väljaminekud on see, mille kulutad. Saldo on see, mis üle jääb.
+Choose your categories	Vali oma kategooriad
+Expand a group to see its categories. Use + to add a group or category.	Ava grupp, et näha selle kategooriaid. Nupuga + saad lisada grupi või kategooria.
+Add your first account	Lisa oma esimene konto
+Add an on-budget account with its current balance and date to continue.	Jätkamiseks lisa eelarve konto koos praeguse saldo ja kuupäevaga.
+Check the starting balance	Kontrolli algsaldot
+Check the account’s starting balance in its register.	Kontrolli konto algsaldot selle registris.
+Give Every Dollar a Job	Anna igale eurole ülesanne
+Assign money in the Budgeted column, starting with what you need before payday.	Eralda raha veerus Eelarves, alustades sellest, mida vajad enne palgapäeva.
+Save for a Rainy Day	Säästa mustadeks päevadeks
+Set aside a little each month for future bills. Unspent amounts carry forward.	Pane iga kuu natuke tulevaste arvete jaoks kõrvale. Kulutamata summad kanduvad edasi.
+Roll with the Punches	Kohane ootamatustega
+Open an overspent category’s balance and use Cover Overspending to move money.	Ava ülekuluga kategooria saldo ja kasuta raha liigutamiseks valikut Kata ülekulu.
+Live on Last Month’s Income	Ela eelmise kuu tulust
+After covering this month’s bills, set aside what you can for next month.	Kui selle kuu arved on kaetud, pane nii palju kui saad järgmise kuu jaoks kõrvale.
+Next	Edasi
+Account saved.	Konto on salvestatud.
+Category saved.	Kategooria on salvestatud.
+Scheduled transaction saved.	Plaanitud tehing on salvestatud.
+Scheduled transaction deleted.	Plaanitud tehing on kustutatud.
+Transaction added.	Tehing on lisatud.
+Transactions approved: {0}	Heaks kiidetud tehinguid: {0}
+Transactions updated: {0}	Uuendatud tehinguid: {0}
+Transactions deleted: {0}	Kustutatud tehinguid: {0}
+Transactions restored: {0}	Taastatud tehinguid: {0}
+Account closed.	Konto on suletud.
+Account reopened.	Konto on uuesti avatud.
+Category hidden.	Kategooria on peidetud.
+Category restored.	Kategooria on taastatud.
+Budgeted {0} in {1}.	Eelarvestatud {0} ({1}).
+Covered {0} from another category.	Teisest kategooriast kaeti {0}.
+Moved {0} between categories.	Kategooriate vahel liigutati {0}.
+Overspending will come out of next month’s Available to Budget.	Ülekulu lahutatakse järgmise kuu eelarvestamiseks vabast summast.
+Overspending will carry forward in this category.	Ülekulu kantakse selles kategoorias edasi.
+Exported to {0}.	Eksporditud: {0}.
+Could not export: {0}	Eksportimine ebaõnnestus: {0}
+Could not import: {0}	Importimine ebaõnnestus: {0}
+Could not read {0}.	Ei õnnestunud lugeda: {0}.
+No transactions to import in {0}.	Failis {0} pole imporditavaid tehinguid.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget ei oska selle faili kuupäevi lugeda. Kasuta kuju MM/DD/YYYY, DD/MM/YYYY või YYYY/MM/DD.
+Open a budget before importing a bank file.	Ava enne pangafaili importimist eelarve.
+Transactions to import: {0}	Imporditavaid tehinguid: {0}
+Choose an account…	Vali konto…
+Reconciled transactions: {0}. Reconciled up to {1}.	Kooskõlastatud tehinguid: {0}. Kooskõlastatud kuni {1}.
+A balance adjustment was added for the difference.	Erinevuse jaoks lisati saldo korrektsioon.
+Could not restore the budget ZIP: {0}	Eelarvet ei õnnestunud ZIP-failist taastada: {0}
+Could not create the budget: {0}	Eelarvet ei õnnestunud luua: {0}
+Pick an account.	Vali konto.
+Pick the account to transfer to.	Vali konto, kuhu üle kanda.
+Choose how often it repeats.	Vali, kui sageli see kordub.
+Enter an outflow or an inflow.	Sisesta väljaminek või sissetulek.
+Enter the amount to transfer as an outflow.	Sisesta ülekantav summa väljaminekuna.
+Enter a signed amount on each split line.	Sisesta igale jaotuse reale märgiga summa.
+Split amounts must add up to {0}.	Jaotuse summad peavad kokku andma {0}.
+The date should look like {0}.	Kuupäev peaks välja nägema selline: {0}.
+Give the account a name.	Anna kontole nimi.
+This transaction has changed. Open it again to edit it.	See tehing on muutunud. Muutmiseks ava see uuesti.
+Cleared: click to mark uncleared	Kinnitatud: klõpsa, et märkida kinnitamata
+Uncleared: click to mark cleared	Kinnitamata: klõpsa, et märkida kinnitatuks
+Edit Scheduled Transaction	Muuda plaanitud tehingut
+Save and add another	Salvesta ja lisa veel üks
+To account…	Kontole…
+From account…	Kontolt…
+Bank:	Pank:
+Yours:	Sinu:
+No spending in this timeframe	Selles ajavahemikus kulusid pole
+Could not save: {0}	Salvestamine ebaõnnestus: {0}
+Saved to {0}.	Salvestatud: {0}.
+Could not open cloud budgets	Pilve-eelarveid ei õnnestunud avada
+Could not download the budget	Eelarvet ei õnnestunud alla laadida
+Could not upload the budget	Eelarvet ei õnnestunud üles laadida
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Pakkuja ei andnud sellele ühendusele luba. Logi uuesti sisse ja kinnita brauseris juurdepääs.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Pakkuja keelas juurdepääsu. Kontrolli, et sul on luba eelarvet lugeda ja kirjutada, või logi sisse kontoga, millele see kuulub.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Sellise nimega eelarve on pilves juba olemas. Ava olemasolev koopia või anna kohalikule eelarvele enne üleslaadimist teine nimi.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Vajalikku faili ei leitud. Kontrolli, et kogu .ynab4 pakett on pilves olemas ning seda pole teisaldatud ega kustutatud.
+The provider has run out of storage. Free space in your cloud account, then try again.	Pakkuja salvestusruum on täis. Vabasta oma pilvekontol ruumi ja proovi uuesti.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Pakkuja pole ajutiselt saadaval või piirab päringuid. Oota hetk ja proovi uuesti.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget ei saanud pakkujaga ühendust. Kontrolli internetiühendust ja proovi uuesti.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Pilve-eelarve muutus, kui Jolly Budget sellega töötas. Lase teistel seadmetel sünkroonimine lõpetada ja proovi uuesti.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Brauser ei naasnud Jolly Budgetisse. Sulge teised sisselogimisaknad ja proovi uuesti. Kui pakkuja teatab ümbersuunamise veast, saada üksikasjad kasutajatoele.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget ei saanud sellesse arvutisse kirjutada. Kontrolli vaba kettaruumi ja seda, kas saad eelarve või seadete kausta kirjutada.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Pilvetoiming katkes ootamatult. Proovi uuesti. Kui see kordub, saada üksikasjad kasutajatoele.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Kontrolli, kas saad eelarve oma pilvekontol avada, ja proovi uuesti. Kui probleem püsib, saada üksikasjad kasutajatoele.
+Open a cloud budget	Ava pilve-eelarve
+No budgets found	Eelarveid ei leitud
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Laadi eelarve Jolly Budgetist üles ja logi igas seadmes sisse sama Google’i kontoga.
+Check cloud folder	Kontrolli pilvekausta
+Move cloud budget	Teisalda pilve-eelarve
+Find existing budget	Leia olemasolev eelarve
+Sign in again	Logi uuesti sisse
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Jolly Budgeti jagatud iCloudi kaust pole saadaval. Lülita selles Macis iCloud Drive sisse ja ava Jolly Budget oma iPhone’is või iPadis sama Apple’i kontoga.
+Enter the phone’s local IPv4 address.	Sisesta telefoni kohalik IPv4-aadress.
+Enter the eight-character passcode shown on the phone.	Sisesta telefonis näidatav kaheksakohaline pääsukood.
+Wi-Fi pairing expired.	Wi-Fi sidumine aegus.
+Could not open the user guide.	Kasutusjuhendit ei õnnestunud avada.
+Previous topic	Eelmine teema
+Saving…	Salvestamine…
+Rename budget	Nimeta eelarve ümber
+My budget	Minu eelarve
+This budget is read-only.	See eelarve on kirjutuskaitstud.
+The cloud upload is still pending.	Pilve üleslaadimine on veel ootel.
+The synced budget changed. This transaction is outside the current filter.	Sünkroonitud eelarve muutus. See tehing ei vasta praegusele filtrile.
+Enter at least two splits that add up to the transaction amount.	Sisesta vähemalt kaks rida, mille summa võrdub tehingu summaga.
+Frequency unavailable	Sagedus pole saadaval
+Getting location…	Asukoha määramine…
+Find nearby	Otsi lähedalt
+No saved payees are nearby.	Lähedal pole salvestatud saajaid.
+No saved payee locations for this budget.	Selle eelarve jaoks pole saajate asukohti salvestatud.
+Location saved for {0} on this device.	Saaja {0} asukoht on sellesse seadmesse salvestatud.
+Could not complete the location action. You can still choose or enter a payee.	Asukohatoimingut ei õnnestunud lõpetada. Saad saaja siiski valida või sisestada.
+Remove from ZIP copy	Eemalda ZIP-koopiast
+Remove transaction from the exported copy?	Kas eemaldada tehing eksporditud koopiast?
+iCloud Drive is not available.	iCloud Drive pole saadaval.
+A different budget with the same name already exists in /jolly-budget.	Asukohas /jolly-budget on juba teine sama nimega eelarve.
+category.MasterCategory/__PreYNABDebtMaster__	Eelarve-eelsed võlad
+Turquoise	Türkiis
+Indigo	Indigo
+Graphite	Grafiit
+Sign in to {0}…	Logi sisse: {0}…
+Stop syncing…	Lõpeta sünkroonimine…
+Stop syncing this budget	Lõpeta selle eelarve sünkroonimine
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Sinu valitud kausta salvestatakse koopia ja see avatakse. Koopia teenuses {0} jääb alles, kuid ei saa enam selle arvuti muudatusi.
+Changes made on other devices since the last sync aren’t included.	Teistes seadmetes pärast viimast sünkroonimist tehtud muudatusi ei kaasata.
+Signed in to {0}.	Sisse logitud: {0}.
+This budget is now only on this computer, in {0}.	See eelarve on nüüd ainult selles arvutis: {0}.
+Choose folder…	Vali kaust…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Vali kaust, mida Dropbox ega iCloud Drive ei sünkrooni.

@@ -1,0 +1,780 @@
+File	ملف
+Appearance	المظهر
+Budget	الميزانية
+Reports	التقارير
+All Accounts	جميع الحسابات
+Budget Accounts	حسابات الميزانية
+Off-Budget Accounts	حسابات خارج الميزانية
+Closed Accounts	الحسابات المغلقة
+Open Budget…	فتح ميزانية…
+Open Budget	فتح ميزانية
+Import transactions…	استيراد المعاملات…
+Export budget ZIP…	تصدير الميزانية…
+Budget Properties…	خصائص الميزانية…
+Budget Properties	خصائص الميزانية
+Reload	إعادة تحميل
+Currency	العملة
+Language	اللغة
+Arabic	العربية
+Save Changes	حفظ التغييرات
+Cancel	إلغاء
+Ready.	جاهز.
+Budget formats saved.	تم حفظ إعدادات الميزانية.
+Search currencies	البحث عن عملة
+Import transactions	استيراد المعاملات
+Choose statement…	اختيار كشف الحساب…
+Skip this guide next time	تخطي هذا الدليل في المرة القادمة
+Edit Transactions	تعديل المعاملات
+Edit Transaction…	تعديل المعاملة…
+Import	استيراد
+Hide reconciled	إخفاء المعاملات المطابَقة
+All Dates	جميع التواريخ
+This Month	هذا الشهر
+Last Month	الشهر الماضي
+This Year	هذا العام
+Show	عرض
+Show all	عرض الكل
+Account	الحساب
+Date	التاريخ
+Payee	الطرف
+Category	الفئة
+Memo	ملاحظة
+Outflow	المبلغ الصادر
+Inflow	المبلغ الوارد
+Done	تم
+Check number	رقم الشيك
+Add a new transaction	إضافة معاملة
+Make a transfer	إجراء تحويل
+Scheduled Transactions	المعاملات المجدولة
+Cleared Balance	الرصيد المؤكد
+Uncleared Transactions	المعاملات غير المؤكدة
+Working Balance	الرصيد الحالي
+Reconcile Account	مطابقة الحساب
+Spending By Category	الإنفاق حسب الفئة
+Spending By Payee	الإنفاق حسب الطرف
+Spending Trends	اتجاهات الإنفاق
+Income v. Expense	الدخل والمصروفات
+Net Worth	صافي الثروة
+Debts	الديون
+Assets	الأصول
+Month	الشهر
+Export	تصدير
+Timeframe:	الفترة:
+Categories:	الفئات:
+Payees:	الأطراف:
+Accounts:	الحسابات:
+All Categories	جميع الفئات
+All Payees	جميع الأطراف
+Budgeted	المبلغ المخصص
+Outflows	المبالغ الصادرة
+Balance	الرصيد
+Categories	الفئات
+Available to Budget	المتاح للتخصيص
+Overbudgeted	تجاوز المبلغ المتاح
+Move money	نقل الأموال
+Move Money…	نقل الأموال…
+Save	حفظ
+Search	بحث
+Calculator	آلة حاسبة
+Search payees	البحث عن طرف
+Use amount	استخدام المبلغ
+Amount	المبلغ
+Uncategorized	بلا فئة
+Choose category	اختيار فئة
+Approve Transaction	الموافقة على المعاملة
+Name	الاسم
+Type	النوع
+Close Account…	إغلاق الحساب…
+Reopen Account	إعادة فتح الحساب
+Latest 3 Months	آخر ثلاثة أشهر
+Timeframe	الفترة
+From:	من:
+Through:	إلى:
+{0} to {1}	من {0} إلى {1}
+Spending	الإنفاق
+All Other Categories	جميع الفئات الأخرى
+All Other Payees	جميع الأطراف الأخرى
+Total Spending	إجمالي الإنفاق
+Select All	تحديد الكل
+Select None	إلغاء تحديد الكل
+{0} of {1} Categories	{0} من أصل {1} فئة
+{0} of {1} Payees	{0} من أصل {1} طرف
+Not Budgeted in {0}	غير مخصص في {0}
+Overspent in {0}	تجاوز الميزانية في {0}
+Income for {0}	دخل {0}
+Budgeted in {0}	المخصص في {0}
+From {0} · {1}	من {0} · {1}
+Income	الدخل
+Expenses	المصروفات
+Total Income	إجمالي الدخل
+Total Expenses	إجمالي المصروفات
+Net Income	صافي الدخل
+Save this report as a CSV file	حفظ هذا التقرير بصيغة CSV
+Mo	اث
+Tu	ثل
+We	أر
+Th	خم
+Fr	جم
+Sa	سب
+Su	أح
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	تحويل: {0}
+month.January	يناير
+month.February	فبراير
+month.March	مارس
+month.April	أبريل
+month.May	مايو
+month.June	يونيو
+month.July	يوليو
+month.August	أغسطس
+month.September	سبتمبر
+month.October	أكتوبر
+month.November	نوفمبر
+month.December	ديسمبر
+month.Jan	يناير
+month.Feb	فبراير
+month.Mar	مارس
+month.Apr	أبريل
+month.Jun	يونيو
+month.Jul	يوليو
+month.Aug	أغسطس
+month.Sep	سبتمبر
+month.Oct	أكتوبر
+month.Nov	نوفمبر
+month.Dec	ديسمبر
+month.May.short	مايو
+Add a Category	إضافة فئة
+Add a Master Category	إضافة مجموعة فئات
+Added {0}.	تمت إضافة {0}.
+Last Year	العام الماضي
+Income for this month	دخل هذا الشهر
+Income for next month	دخل الشهر التالي
+This needs a category	يلزم تعيين فئة
+ Split (Multiple Categories)…	 تقسيم (عدة فئات)…
+Category…	الفئة…
+(none)	(بلا فئة)
+Transfer	تحويل
+into:	إلى:
+(remembered)	(محفوظ)
+Negative for outflow, positive for inflow	سالب للصادر وموجب للوارد
+Add	إضافة
+Add split line	إضافة بند تقسيم
+Blue	أزرق
+Calculate amount	حساب المبلغ
+Cannot divide by zero.	لا يمكن القسمة على صفر.
+Choose an account and check the date format in the import preview.	اختر حسابًا وتحقق من تنسيق التاريخ في معاينة الاستيراد.
+Choose date	اختر التاريخ
+Choose destination	اختر الوجهة
+Choose saved payee	اختر طرفًا محفوظًا
+Close	إغلاق
+Close account	إغلاق الحساب
+Close all	طي الكل
+Create Account	إنشاء حساب
+Custom	مخصص
+Custom accent	لون تمييز مخصص
+Custom accent…	لون تمييز مخصص…
+Dates are written as	صيغة كتابة التواريخ
+Delete Scheduled Transaction	حذف المعاملة المجدولة
+Download a statement from your bank or credit card provider.	نزّل كشف حساب من البنك أو جهة إصدار البطاقة.
+Enter a nonnegative amount.	أدخل مبلغًا غير سالب.
+Enter a positive amount.	أدخل مبلغًا موجبًا.
+Enter a second amount.	أدخل مبلغًا ثانيًا.
+Enter a six-digit hex color.	أدخل رمز لون سداسي من ست خانات.
+Enter a valid amount.	أدخل مبلغًا صالحًا.
+Enter a valid date.	أدخل تاريخًا صالحًا.
+Export edited ZIP	تصدير ملف ZIP المعدّل
+Forest	أخضر غابي
+Green	أخضر
+Import Preview	معاينة الاستيراد
+Mark as Cleared	وضع علامة تسوية
+Mark as Uncleared	إزالة علامة التسوية
+Memos:	الملاحظات:
+Move	نقل
+Next month	الشهر التالي
+No flag	بلا علامة
+Open all	توسيع الكل
+Orange	برتقالي
+Plum	أرجواني داكن
+Previous month	الشهر السابق
+Purple	أرجواني
+Recommended when your bank offers either format.	موصى به إذا كان البنك يوفّر أحد التنسيقين.
+Reconcile	مطابقة
+Red	أحمر
+Remove split line	حذف بند التقسيم
+Result is out of range.	النتيجة خارج النطاق.
+Show reconciled	عرض المعاملات المطابقة
+Signed amount	المبلغ مع الإشارة
+Split memo	ملاحظة بند التقسيم
+Take overspending from next month	تغطية الإنفاق الزائد من الشهر التالي
+Total	الإجمالي
+Transaction saved.	تم حفظ المعاملة.
+Yellow	أصفر
+Add a master category	إضافة مجموعة فئات
+Carry overspending forward (red arrow)	ترحيل الإنفاق الزائد إلى الشهر التالي (السهم الأحمر)
+Clear search	مسح البحث
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	أدخل الرصيد والتاريخ من كشف الحساب. تُطابَق المعاملات المسوّاة حتى ذلك التاريخ، ويُسجّل أي فرق كتعديل.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	استيراد معاملات من ملف مصرفي (OFX أو QFX أو QIF أو CSV)
+Export budget ZIP	تصدير الميزانية بصيغة ZIP
+Import Transactions	استيراد المعاملات
+Import successful	اكتمل الاستيراد
+Import transactions from a bank file	استيراد معاملات من ملف مصرفي
+Open a YNAB 4 budget (.ynab4)	فتح ميزانية YNAB 4 ‏(.ynab4)
+Export report	تصدير التقرير
+Schedule a new transaction	جدولة معاملة جديدة
+Schedule a transfer	جدولة تحويل
+Search {0}	البحث في {0}
+Search All Accounts	البحث في جميع الحسابات
+Frequency	التكرار
+Once	مرة واحدة
+Daily	يوميًا
+Weekly	أسبوعيًا
+Every other week	كل أسبوعين
+Twice a month	مرتين في الشهر
+Every 4 weeks	كل ٤ أسابيع
+Monthly	شهريًا
+Every other month	كل شهرين
+Every 3 months	كل ٣ أشهر
+Every 4 months	كل ٤ أشهر
+Twice a year	مرتين في السنة
+Yearly	سنويًا
+Every other year	كل سنتين
+Frequency…	التكرار…
+All Income Sources	جميع مصادر الدخل
+category.MasterCategory/__Hidden__	الفئات المخفية
+category.A4	التبرعات
+category.A5	العُشور
+category.A6	التبرعات الخيرية
+category.A7	الفواتير الشهرية
+category.A8	الإيجار أو الرهن العقاري
+category.A9	الهاتف
+category.A10	الإنترنت
+category.A11	التلفزيون بالكابل
+category.A12	الكهرباء
+category.A13	المياه
+category.A14	الغاز الطبيعي أو البروبان أو الوقود
+category.A15	المصروفات اليومية
+category.A16	البقالة
+category.A17	الوقود
+category.A18	المصروف الشخصي
+category.A19	المطاعم
+category.A20	المصروفات الطبية
+category.A21	الملابس
+category.A22	مستلزمات المنزل
+category.A23	احتياطيات الطوارئ
+category.A24	صندوق الطوارئ
+category.A25	إصلاح السيارة
+category.A26	صيانة المنزل
+category.A27	تأمين السيارة
+category.A28	التأمين على الحياة
+category.A29	التأمين الصحي
+category.A30	أعياد الميلاد
+category.A31	عيد الميلاد المجيد
+category.A32	أهداف الادخار
+category.A33	استبدال السيارة
+category.A34	العطلة
+category.A35	الديون
+category.A36	قسط السيارة
+category.A37	قسط القرض الطلابي
+category.A38	قسط القرض الشخصي
+Checking	حساب جارٍ
+Savings	حساب توفير
+Credit Card	بطاقة ائتمان
+Cash	نقد
+Line of Credit	خط ائتمان
+PayPal	باي بال
+Merchant Account	حساب تاجر
+Investment Account	حساب استثمار
+Mortgage	رهن عقاري
+Other Asset	أصل آخر
+Other Liability	التزام آخر
+Budget account	حساب ضمن الميزانية
+Open from Google Drive…	فتح من Google Drive…
+Open iCloud Drive budget…	فتح ميزانية من iCloud Drive…
+Sync now	مزامنة الآن
+Cloud accounts	حسابات السحابة
+Sign out of	تسجيل الخروج من
+synced	تمت المزامنة
+syncing…	جارٍ المزامنة…
+read-only	للقراءة فقط
+Budget updated from	تم تحديث الميزانية من
+OK	موافق
+Upload to	رفع إلى
+Move to	نقل إلى
+Pair with mobile over Wi-Fi…	إقران الهاتف عبر Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	على الهاتف، افتح مزامنة Wi-Fi وامسح هذا الرمز.
+OR	أو
+Rose	وردي
+Gold	ذهبي
+Use system language	استخدام لغة النظام
+Formats	التنسيقات
+Saved in the budget, so every device shows amounts and dates this way.	يُحفظ في الميزانية، فتعرض كل الأجهزة المبالغ والتواريخ بهذا الشكل.
+Numbers	الأرقام
+Dates	التواريخ
+How amounts and dates will look.	هكذا ستظهر المبالغ والتواريخ.
+This computer	هذا الكمبيوتر
+Only changes how Jolly Budget looks here.	يغيّر فقط شكل Jolly Budget هنا.
+Time	الوقت
+Sync	المزامنة
+Keep this budget up to date on your other devices.	حافظ على تحديث هذه الميزانية على أجهزتك الأخرى.
+Synced with	متزامنة مع
+Syncing now…	جارٍ المزامنة…
+Last synced at	آخر مزامنة في
+Waiting for the first sync.	في انتظار أول مزامنة.
+In your Dropbox folder	في مجلد Dropbox
+The Dropbox desktop app keeps it in sync.	يحافظ تطبيق Dropbox لسطح المكتب على مزامنتها.
+In iCloud Drive	في iCloud Drive
+macOS keeps it in sync.	يحافظ macOS على مزامنتها.
+Only on this computer	على هذا الكمبيوتر فقط
+Upload it to sync with your phone and other computers.	ارفعها لمزامنتها مع هاتفك وأجهزة الكمبيوتر الأخرى.
+Using the Dropbox desktop app?	هل تستخدم تطبيق Dropbox لسطح المكتب؟
+Copy to your Dropbox folder	نسخ إلى مجلد Dropbox
+Nothing has changed.	لم يتغير شيء.
+Quick Budget	ميزانية سريعة
+Amount budgeted last month	المبلغ المخصص الشهر الماضي
+Outflows last month	المصروفات الشهر الماضي
+Average outflows for last year	متوسط المصروفات للسنة الماضية
+Total scheduled outflows this month	إجمالي المصروفات المجدولة هذا الشهر
+Updated {0} empty allocations.	تم تحديث {0} من المخصصات الفارغة.
+Average outflows for last {0} months	متوسط المصروفات لآخر {0} أشهر
+Average outflows for last year (only {0} months available)	متوسط المصروفات للسنة الماضية (متاح {0} أشهر فقط)
+Balance to {0}	الرصيد إلى {0}
+Load Another Version	تحميل إصدار آخر
+There are no backups available yet	لا توجد نسخ احتياطية بعد
+Make a Fresh Start…	بداية جديدة…
+Load the version saved on {0}?	هل تريد تحميل الإصدار المحفوظ في {0}؟
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	يتم أولاً حفظ نسخة احتياطية من الميزانية بحالتها الحالية، لتتمكن من تحميلها مجدداً من هذه القائمة. تحمّل الأجهزة الأخرى الإصدار الذي تختاره عند فتح الميزانية في المرة القادمة.
+Load This Version	تحميل هذا الإصدار
+Make a fresh start with your budget	ابدأ ميزانيتك من جديد
+Delete everything before:	حذف كل شيء قبل:
+ALL DATES	كل التواريخ
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	سيتم الاحتفاظ بحساباتك ومعاملاتك المجدولة وفئات الميزانية، وحذف جميع المعاملات وبيانات الميزانية. يتيح لك ذلك بدء الميزانية من اليوم دون إعادة الإعداد كله. ستُحفظ نسخة من ميزانيتك الحالية في حال احتجت إليها لاحقاً.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	لن تحتسب أرصدة الحسابات إلا المعاملات التي تحتفظ بها. قم بتسوية كل حساب بعد ذلك لتحديد رصيده.
+Make a Fresh Start	بداية جديدة
+Loaded the version saved on {0}.	تم تحميل الإصدار المحفوظ في {0}.
+Erased all transactions and budget data prior to {0}.	تم مسح جميع المعاملات وبيانات الميزانية قبل {0}.
+Erased all transactions and budget data.	تم مسح جميع المعاملات وبيانات الميزانية.
+A copy was saved as "{0}".	تم حفظ نسخة باسم "{0}".
+Move to Group	نقل إلى مجموعة
+Category moved.	تم نقل الفئة.
+Category group moved.	تم نقل مجموعة الفئات.
+Account moved.	تم نقل الحساب.
+Transfer updated.	تم تحديث التحويل.
+{0} transactions	{0} معاملات
+Move Up	نقل لأعلى
+Move Down	نقل لأسفل
+Light	فاتح
+Dark	داكن
+High Contrast	تباين عالٍ
+Active budget	الميزانية النشطة
+Activity	النشاط
+Add Account	إضافة حساب
+All transactions	كل المعاملات
+Amount needed: {0}	المبلغ المطلوب: {0}
+Apr	أبريل
+April	أبريل
+Aug	أغسطس
+August	أغسطس
+Browse for a budget snapshot	استعراض نسخة محفوظة من الميزانية
+Budget name	اسم الميزانية
+Changes synced.	تمت مزامنة التغييرات.
+Cleared	تمت تسويتها
+Could not enter scheduled transactions: {0}	تعذّر تسجيل المعاملات المجدولة: {0}
+Could not open or save that budget.	تعذّر فتح هذه الميزانية أو حفظها.
+Could not select a budget archive.	تعذّر اختيار ملف أرشيف للميزانية.
+Cover Overspending	تغطية الإنفاق الزائد
+Create a new budget	إنشاء ميزانية جديدة
+Dec	ديسمبر
+December	ديسمبر
+Delete	حذف
+Download	تنزيل
+Dropbox Sync	المزامنة مع Dropbox
+Edit	تعديل
+Edit Scheduled Transfer	تعديل التحويل المجدول
+Edit budget	تعديل الميزانية
+End pairing	إنهاء الاقتران
+Enter a budget name.	أدخل اسمًا للميزانية.
+Enter a name for your first account.	أدخل اسمًا لحسابك الأول.
+Enter due transactions	تسجيل المعاملات المستحقة
+Entered scheduled transactions ({0}). They’re waiting for approval.	تم تسجيل المعاملات المجدولة ({0}). وهي بانتظار الموافقة.
+Expected a YNAB 4 budget snapshot.	يلزم اختيار نسخة محفوظة من ميزانية YNAB 4.
+Feb	فبراير
+February	فبراير
+First account name	اسم الحساب الأول
+Flag	علامة
+Go	انتقال
+Hidden Categories	الفئات المخفية
+Hide Category	إخفاء الفئة
+IP address	عنوان IP
+Jan	يناير
+January	يناير
+Jul	يوليو
+July	يوليو
+Jun	يونيو
+June	يونيو
+Mar	مارس
+March	مارس
+May	مايو
+Needs approval	بانتظار الموافقة
+New Budget…	ميزانية جديدة…
+New transaction	معاملة جديدة
+No matches	لا نتائج مطابقة
+No matching transactions	لا معاملات مطابقة
+No transactions this month	لا معاملات هذا الشهر
+No transfer	بلا تحويل
+None due	لا معاملات مستحقة
+Note	ملاحظة
+Nov	نوفمبر
+November	نوفمبر
+Oct	أكتوبر
+October	أكتوبر
+On-Budget Accounts	الحسابات ضمن الميزانية
+Open Recent	فتح ميزانية حديثة
+Open a budget on this device	فتح ميزانية على هذا الجهاز
+Open from Dropbox	فتح من Dropbox
+Open from Google Drive	فتح من Google Drive
+Open from iCloud Drive	فتح من iCloud Drive
+Opened {0}.	فُتحت الميزانية «{0}».
+Pair manually	الاقتران يدويًا
+Passcode	رمز الدخول
+Pending sync	بانتظار المزامنة
+Reconciled	تمت مطابقتها
+Restore a budget from ZIP	استعادة ميزانية من ملف ZIP
+Restore budget ZIP…	استعادة ميزانية من ZIP…
+Saved budgets	الميزانيات المحفوظة
+Scan desktop QR code	مسح رمز QR على الكمبيوتر
+Search transactions	البحث عن معاملات
+Sep	سبتمبر
+September	سبتمبر
+Set allocation	تحديد المبلغ المخصص
+Set up your budget	إعداد ميزانيتك
+Settings	الإعدادات
+Split	تقسيم
+Start pairing	بدء الاقتران
+Sync with a computer over Wi-Fi	المزامنة مع كمبيوتر عبر Wi-Fi
+System default	إعداد النظام الافتراضي
+The budget file is larger than 64 MB.	حجم ملف الميزانية أكبر من 64 ميغابايت.
+Transaction	معاملة
+Transactions	المعاملات
+Transfer to	التحويل إلى
+Try again	إعادة المحاولة
+Uncleared	لم تتم تسويتها
+Unhide Category	إظهار الفئة
+Upload	رفع
+Waiting for desktop…	بانتظار الكمبيوتر…
+Wi-Fi Sync	المزامنة عبر Wi-Fi
+Amount to cover {0}	المبلغ المطلوب تغطيته: {0}
+Budget refreshed from Dropbox.	تم تحديث الميزانية من Dropbox.
+Budget refreshed from iCloud Drive.	تم تحديث الميزانية من iCloud Drive.
+Budget refreshed.	تم تحديث الميزانية.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	تعذّر العثور على مجلد إعدادات هذا الكمبيوتر، لذا لا يمكن حفظ عمليات تسجيل الدخول إلى السحابة.
+Choose a payee to rename it or combine others into it.	اختر طرفًا لإعادة تسميته أو لدمج أطراف أخرى فيه.
+Choose where to restore the budget	اختر مكان استعادة الميزانية
+Close all master categories	طي كل مجموعات الفئات
+Cloud budgets	ميزانيات السحابة
+Cloud sync failed: {0}	فشلت المزامنة مع السحابة: {0}
+Combine payees	دمج الأطراف
+Copy to Dropbox with a new name	النسخ إلى Dropbox باسم جديد
+Could not set up this computer’s budget identity.	تعذّر إعداد هوية الميزانية لهذا الكمبيوتر.
+Cover Overspending…	تغطية الإنفاق الزائد…
+Deleted {0}.	تم حذف {0}.
+Downloading the budget from {0}…	جارٍ تنزيل الميزانية من {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	يحتاج تسجيل الدخول إلى Dropbox إلى مفتاح تطبيق Dropbox لديه صلاحية الوصول إلى الملفات. عيّن OB_DROPBOX_APP_KEY قبل تشغيل Jolly Budget.
+Edit Account	تعديل الحساب
+Edit Account…	تعديل الحساب…
+End Wi-Fi pairing before opening another budget.	أنهِ الاقتران عبر Wi-Fi قبل فتح ميزانية أخرى.
+Enter details manually	إدخال التفاصيل يدويًا
+Export budget and register	تصدير الميزانية والسجل
+Export budget and register (CSV, QIF)…	تصدير الميزانية والسجل (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	أكمل تسجيل الدخول إلى Dropbox في متصفح الويب.
+Finish signing in to Google Drive in your web browser.	أكمل تسجيل الدخول إلى Google Drive في متصفح الويب.
+Looking for budgets in {0}…	جارٍ البحث عن ميزانيات في {0}…
+Master category	مجموعة فئات
+Mobile budget synced.	تمت مزامنة ميزانية الهاتف.
+Month note saved.	تم حفظ ملاحظة الشهر.
+New Budget	ميزانية جديدة
+No category can cover the shortfall in this view.	لا توجد فئة في هذا العرض يمكنها تغطية العجز.
+On your phone, open Wi-Fi Sync and choose Start pairing.	على هاتفك، افتح المزامنة عبر Wi-Fi واختر بدء الاقتران.
+Only a category no transaction uses can be deleted.	لا يمكن حذف إلا فئة لا تستخدمها أي معاملة.
+Only an empty master category can be deleted.	لا يمكن حذف إلا مجموعة فئات فارغة.
+Open Dropbox budget…	فتح ميزانية من Dropbox…
+Open all master categories	توسيع كل مجموعات الفئات
+Payee Settings	إعدادات الأطراف
+Phone IP address	عنوان IP للهاتف
+Phone passcode	رمز الدخول للهاتف
+Rename	إعادة التسمية
+Rename, Note or Delete…	إعادة تسمية أو ملاحظة أو حذف…
+Renamed to {0}.	تمت إعادة التسمية إلى {0}.
+Restore budget ZIP	استعادة ميزانية من ZIP
+Scan QR code	مسح رمز QR
+Sign in to {0} from the File menu to sync this budget.	سجّل الدخول إلى {0} من قائمة ملف لمزامنة هذه الميزانية.
+Signed out of {0}.	تم تسجيل الخروج من {0}.
+Syncing…	جارٍ المزامنة…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	أصبحت الميزانية الآن في {0} {1}. فتح Jolly Budget النسخة السحابية ويحافظ على مزامنتها. استمر في استخدام هذه النسخة؛ لم تعد النسخة الأصلية على هذا الكمبيوتر تُحدَّث.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	سيؤدي هذا إلى رفع الميزانية إلى {0} {1} ومزامنتها هناك بدلًا من {2}. تبقى النسخة الموجودة في {2}، لكنها لن تتلقى تغييرات هذا الكمبيوتر بعد الآن. انقل أجهزتك الأخرى إلى النسخة الجديدة أيضًا، وإلا فستختلف النسختان.
+Undo	تراجع
+Uploading the budget to {0}…	جارٍ رفع الميزانية إلى {0}…
+Apply	تطبيق
+Swap with Payees	التبديل مع الأطراف
++ Line	+ سطر
+Close {0}?	إغلاق {0}؟
+The account will move to Closed Accounts. Its transactions remain in the budget.	سينتقل الحساب إلى الحسابات المغلقة، وتبقى معاملاته في الميزانية.
+Imported and matched with a transaction you entered: approve it to accept the match	مستوردة ومطابقة لمعاملة أدخلتها: وافق عليها لقبول المطابقة
+Entered automatically: approve it to accept it	أُدخلت تلقائيًا: وافق عليها لقبولها
+Open from Yandex Disk	فتح من Yandex Disk
+Open from Yandex Disk…	فتح من Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	أكمل تسجيل الدخول إلى Yandex Disk في متصفح الويب.
+Sync Yandex Disk now	مزامنة Yandex Disk الآن
+No YNAB budgets were found in Yandex Disk /jolly-budget.	لم يتم العثور على ميزانيات YNAB في Yandex Disk /jolly-budget.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	ضع مجلد ‎.ynab4‎ الخاص بميزانيتك في Yandex Disk /jolly-budget، وانتظر حتى ينتهي الرفع، ثم حاول مرة أخرى.
+Save a Version	حفظ نسخة
+Version saved.	تم حفظ النسخة.
+Open as a copy	فتح كنسخة
+Open from Dropbox account…	فتح من حساب Dropbox…
+Open from local Dropbox folder…	فتح من مجلد Dropbox المحلي…
+(No Category)	(بلا فئة)
+1 transaction	معاملة واحدة
+Add a New Rename Rule	إضافة قاعدة إعادة تسمية
+Approve	موافقة
+Autocomplete (all payees):	الإكمال التلقائي (كل الأطراف):
+Automatically categorize this payee as:	تصنيف هذا الطرف تلقائيًا ضمن:
+Categorize As	تصنيف ضمن
+Category changed.	تم تغيير الفئة.
+Changed the category of {0} transactions.	تم تغيير فئة المعاملات: {0}.
+Click to rename	انقر لإعادة التسمية
+Combine {0} into {1}? Their transactions will be renamed.	دمج {0} في {1}؟ ستُعاد تسمية معاملاتها.
+Combined {0} payees.	عدد الأطراف المدمجة: {0}.
+Contains	يحتوي على
+Ends with	ينتهي بـ
+For one transaction dated in the future.	لمعاملة واحدة بتاريخ مستقبلي.
+Imported transactions can't be renamed to a transfer.	لا يمكن إعادة تسمية المعاملات المستوردة إلى تحويل.
+Imported transactions named like this get this payee from now on.	من الآن فصاعدًا ستأخذ المعاملات المستوردة بهذا الاسم هذا الطرف.
+Is	يساوي
+List and Autocomplete this payee	إظهار هذا الطرف وإكماله تلقائيًا
+Make recurring…	جعلها متكررة…
+Match	مطابقة
+Matched. Approve it to accept the match.	تمت المطابقة. وافق على المعاملة لقبول المطابقة.
+Matches: {0}	تطابق: {0}
+Move to account	نقل إلى حساب
+Move to scheduler…	نقل إلى المجدولة…
+Moved 1 transaction.	تم نقل معاملة واحدة.
+Moved to Scheduled Transactions.	تم النقل إلى المعاملات المجدولة.
+Moved {0} transactions.	عدد المعاملات المنقولة: {0}.
+No other payee matches these rules.	لا يطابق أي طرف آخر هذه القواعد.
+Nothing to change.	لا يوجد ما يُغيَّر.
+Nothing was moved.	لم يُنقل شيء.
+Only the rule is added; no payee changes name.	تُضاف القاعدة فقط؛ لا يتغير اسم أي طرف.
+Payee saved.	تم حفظ الطرف.
+Payee settings…	إعدادات الطرف…
+Payees renamed: {0}	الأطراف التي أُعيدت تسميتها: {0}
+Reject (Delete)	رفض (حذف)
+Remove this rule	إزالة هذه القاعدة
+Rename Existing Payees	إعادة تسمية الأطراف الموجودة
+Rename Like Payees	إعادة تسمية الأطراف المشابهة
+Rename imported transactions to {0} if payee:	إعادة تسمية المعاملات المستوردة إلى {0} إذا كان الطرف:
+Rename like payees…	إعادة تسمية الأطراف المشابهة…
+Rename payees that	إعادة تسمية الأطراف التي
+Rename rules saved.	تم حفظ قواعد إعادة التسمية.
+Starts with	يبدأ بـ
+That payee no longer exists.	هذا الطرف لم يعد موجودًا.
+Their old names become rename rules.	تصبح أسماؤها القديمة قواعد لإعادة التسمية.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	حدد معاملة مستوردة وأخرى مُدخلة يدويًا، في الحساب نفسه وبالمبلغ نفسه.
+Transfer payees can't be combined.	لا يمكن دمج أطراف التحويل.
+Transfers don't get a category automatically.	لا تحصل التحويلات على فئة تلقائيًا.
+Unmatch	إلغاء المطابقة
+Unmatched.	تم إلغاء المطابقة.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	عند الإيقاف لا يُقترح هذا الطرف أثناء الكتابة. تبقى معاملاته كما هي.
+Rename them to	إعادة تسميتها إلى
+(used in {0})	(مستخدم في {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	بقي في مكانه: {0} (مسوّاة، أو تحويل لا يمكن نقله إلى هناك).
+{0} payees will become one:	ستصبح الأطراف ({0}) طرفًا واحدًا:
+Back	رجوع
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	تحقق من حالة المزامنة في تطبيق سطح المكتب لمزوّد التخزين، واجعل الميزانية كاملة متاحة دون اتصال. التفاصيل: {0}
+Close guide	إغلاق الدليل
+Cloud sync	مزامنة السحابة
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	تعذّر بدء مزامنة السحابة. تحقق من مجلد إعدادات التطبيق وسجّل الدخول مجددًا من حسابات السحابة.
+Details	التفاصيل
+Dismiss	تجاهل
+Edit balance	تعديل الرصيد
+Is {0} your starting balance?	هل {0} هو رصيدك الافتتاحي؟
+Keep zero balance	الإبقاء على رصيد صفري
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	تأكد من أنك سجلت الدخول إلى الحساب الصحيح وأن حزمة ‎.ynab4 الكاملة موجودة في مجلد jolly-budget الخاص بها.
+Personal/Family	شخصي/عائلي
+Small Business	عمل صغير
+Start walkthrough	بدء الجولة
+Starting categories	الفئات الأولية
+Step {0} of {1}	الخطوة {0} من {1}
+Take a short tour of categories, accounts, and planning your first month.	جولة قصيرة في الفئات والحسابات وتخطيط شهرك الأول.
+The app settings folder is unavailable.	مجلد إعدادات التطبيق غير متاح.
+You can keep this balance or go back and enter another amount.	يمكنك الإبقاء على هذا الرصيد أو الرجوع وإدخال مبلغ آخر.
+Your new budget is ready	ميزانيتك الجديدة جاهزة
+Date of Current Balance:	تاريخ الرصيد الحالي:
+You can always change this later	يمكنك تغيير هذا لاحقًا في أي وقت
+Select an Account Type…	اختر نوع الحساب…
+This account should affect my budget	يؤثر هذا الحساب في ميزانيتي
+This account should not affect my budget	لا يؤثر هذا الحساب في ميزانيتي
+Edit category	تعديل الفئة
+Hide this category	إخفاء هذه الفئة
+Delete this category	حذف هذه الفئة
+Delete Note	حذف الملاحظة
+Click to add a note here	انقر لإضافة ملاحظة هنا
+Edit Payees	تعديل الأطراف
+Budget Categories	فئات الميزانية
+What date do you want to reconcile against?	ما التاريخ الذي تريد المطابقة عليه؟
+What is your account balance on that date?	ما رصيد حسابك في ذلك التاريخ؟
+Fill in all empty budget cells with:	املأ كل خانات الميزانية الفارغة بـ:
+Remove Flag	إزالة العلامة
+Create a New Account	إضافة حساب جديد
+Budget Account	حساب ضمن الميزانية
+Off-Budget	حساب خارج الميزانية
+Add Category	إضافة فئة
+Memorized Payees	الأطراف المحفوظة
+Budget values used last month	المبلغ المخصص الشهر الماضي
+Average outflows for the last {0} months	متوسط المصروفات لآخر {0} أشهر
+Average outflows for the last year	متوسط المصروفات للسنة الماضية
+Name:	الاسم:
+Current Balance:	الرصيد الحالي:
+Type:	النوع:
+Go to Accounts	الانتقال إلى الحسابات
+Go to Budget	الانتقال إلى الميزانية
+Go to Reports	الانتقال إلى التقارير
+Go to Payee Settings	الانتقال إلى إعدادات الأطراف
+Help	مساعدة
+User Guide (English)	دليل المستخدم (بالإنجليزية)
+Getting Started	بدء الاستخدام
+About {0}	حول {0}
+Quit {0}	إنهاء {0}
+Hide {0}	إخفاء {0}
+Hide Others	إخفاء البقية
+Services	الخدمات
+Window	نافذة
+Minimize	تصغير
+Zoom	تكبير/تصغير
+Meet your budget	تعرّف على ميزانيتك
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	المبلغ المخصص هو ما تخصصه، والمبالغ الصادرة هي ما تنفقه، والرصيد هو ما يتبقى.
+Choose your categories	اختر فئاتك
+Expand a group to see its categories. Use + to add a group or category.	وسّع مجموعة لرؤية فئاتها. استخدم + لإضافة مجموعة أو فئة.
+Add your first account	أضف حسابك الأول
+Add an on-budget account with its current balance and date to continue.	للمتابعة، أضف حسابًا ضمن الميزانية مع رصيده الحالي وتاريخه.
+Check the starting balance	تحقق من الرصيد الافتتاحي
+Check the account’s starting balance in its register.	تحقق من الرصيد الافتتاحي للحساب في سجله.
+Give Every Dollar a Job	امنح كل مبلغ مهمة
+Assign money in the Budgeted column, starting with what you need before payday.	خصص المال في عمود المبلغ المخصص، بدءًا بما تحتاج إليه قبل يوم الراتب.
+Save for a Rainy Day	ادخر لوقت الشدة
+Set aside a little each month for future bills. Unspent amounts carry forward.	ادخر قليلًا كل شهر للفواتير المقبلة. تُرحَّل المبالغ غير المنفقة.
+Roll with the Punches	تكيّف مع المفاجآت
+Open an overspent category’s balance and use Cover Overspending to move money.	افتح رصيد فئة تجاوزت ميزانيتها واستخدم «تغطية الإنفاق الزائد» لنقل المال.
+Live on Last Month’s Income	عش بدخل الشهر الماضي
+After covering this month’s bills, set aside what you can for next month.	بعد تغطية فواتير هذا الشهر، خصص ما تستطيع للشهر التالي.
+Next	التالي
+Account saved.	تم حفظ الحساب.
+Category saved.	تم حفظ الفئة.
+Scheduled transaction saved.	تم حفظ المعاملة المجدولة.
+Scheduled transaction deleted.	تم حذف المعاملة المجدولة.
+Transaction added.	تمت إضافة المعاملة.
+Transactions approved: {0}	المعاملات الموافق عليها: {0}
+Transactions updated: {0}	المعاملات المحدَّثة: {0}
+Transactions deleted: {0}	المعاملات المحذوفة: {0}
+Transactions restored: {0}	المعاملات المستعادة: {0}
+Account closed.	تم إغلاق الحساب.
+Account reopened.	تمت إعادة فتح الحساب.
+Category hidden.	تم إخفاء الفئة.
+Category restored.	تمت استعادة الفئة.
+Budgeted {0} in {1}.	تم تخصيص {0} في {1}.
+Covered {0} from another category.	تمت تغطية {0} من فئة أخرى.
+Moved {0} between categories.	تم نقل {0} بين الفئات.
+Overspending will come out of next month’s Available to Budget.	سيُخصم الإنفاق الزائد من المبلغ المتاح للتخصيص في الشهر التالي.
+Overspending will carry forward in this category.	سيُرحَّل الإنفاق الزائد في هذه الفئة.
+Exported to {0}.	تم التصدير إلى {0}.
+Could not export: {0}	تعذّر التصدير: {0}
+Could not import: {0}	تعذّر الاستيراد: {0}
+Could not read {0}.	تعذّرت قراءة {0}.
+No transactions to import in {0}.	لا توجد معاملات لاستيرادها في {0}.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	لا يستطيع Jolly Budget قراءة التواريخ في هذا الملف. استخدم MM/DD/YYYY أو DD/MM/YYYY أو YYYY/MM/DD.
+Open a budget before importing a bank file.	افتح ميزانية قبل استيراد ملف مصرفي.
+Transactions to import: {0}	المعاملات المراد استيرادها: {0}
+Choose an account…	اختر حسابًا…
+Reconciled transactions: {0}. Reconciled up to {1}.	المعاملات المطابَقة: {0}. تمت المطابقة حتى {1}.
+A balance adjustment was added for the difference.	أُضيفت تسوية للرصيد بمقدار الفرق.
+Could not restore the budget ZIP: {0}	تعذّرت استعادة الميزانية من ملف ZIP: {0}
+Could not create the budget: {0}	تعذّر إنشاء الميزانية: {0}
+Pick an account.	اختر حسابًا.
+Pick the account to transfer to.	اختر الحساب المراد التحويل إليه.
+Choose how often it repeats.	اختر عدد مرات التكرار.
+Enter an outflow or an inflow.	أدخل مبلغًا صادرًا أو واردًا.
+Enter the amount to transfer as an outflow.	أدخل مبلغ التحويل كمبلغ صادر.
+Enter a signed amount on each split line.	أدخل مبلغًا بإشارة في كل سطر تقسيم.
+Split amounts must add up to {0}.	يجب أن يكون مجموع المبالغ المقسّمة {0}.
+The date should look like {0}.	يجب أن يكون التاريخ على الشكل {0}.
+Give the account a name.	امنح الحساب اسمًا.
+This transaction has changed. Open it again to edit it.	تغيّرت هذه المعاملة. افتحها مجددًا لتعديلها.
+Cleared: click to mark uncleared	مسوّاة: انقر لجعلها غير مسوّاة
+Uncleared: click to mark cleared	غير مسوّاة: انقر لجعلها مسوّاة
+Edit Scheduled Transaction	تعديل المعاملة المجدولة
+Save and add another	حفظ وإضافة أخرى
+To account…	إلى حساب…
+From account…	من حساب…
+Bank:	المصرف:
+Yours:	معاملتك:
+No spending in this timeframe	لا يوجد إنفاق في هذه الفترة
+Could not save: {0}	تعذّر الحفظ: {0}
+Saved to {0}.	تم الحفظ في {0}.
+Could not open cloud budgets	تعذّر فتح الميزانيات السحابية
+Could not download the budget	تعذّر تنزيل الميزانية
+Could not upload the budget	تعذّر رفع الميزانية
+The provider did not authorize this connection. Sign in again and approve access in your browser.	لم يصرّح مقدّم الخدمة بهذا الاتصال. سجّل الدخول مجددًا ووافق على الوصول في المتصفح.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	رفض مقدّم الخدمة الوصول. تأكد من أن لديك إذنًا بقراءة الميزانية وكتابتها، أو سجّل الدخول بالحساب المالك لها.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	توجد بالفعل ميزانية بهذا الاسم في السحابة. افتح النسخة الموجودة أو امنح الميزانية المحلية اسمًا آخر قبل الرفع.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	تعذّر العثور على ملف مطلوب. تأكد من أن حزمة ‎.ynab4 الكاملة متوفرة في السحابة ولم تُنقل أو تُحذف.
+The provider has run out of storage. Free space in your cloud account, then try again.	نفدت مساحة التخزين لدى مقدّم الخدمة. وفّر مساحة في حسابك السحابي ثم حاول مجددًا.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	مقدّم الخدمة غير متاح مؤقتًا أو يحدّ من الطلبات. انتظر قليلًا ثم حاول مجددًا.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	تعذّر على Jolly Budget الوصول إلى مقدّم الخدمة. تحقق من اتصالك بالإنترنت ثم حاول مجددًا.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	تغيّرت الميزانية السحابية أثناء عمل Jolly Budget. دع الأجهزة الأخرى تُنهي المزامنة ثم حاول مجددًا.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	لم يعد المتصفح إلى Jolly Budget. أغلق نوافذ تسجيل الدخول الأخرى وحاول مجددًا. إذا أبلغ مقدّم الخدمة عن خطأ في إعادة التوجيه، فشارك التفاصيل مع الدعم.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	تعذّر على Jolly Budget الكتابة على هذا الكمبيوتر. تحقق من مساحة القرص ومن إمكانية الكتابة في مجلد الميزانية أو الإعدادات.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	توقفت العملية السحابية بشكل غير متوقع. حاول مجددًا. إذا تكرر ذلك، فشارك التفاصيل مع الدعم.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	تأكد من إمكانية فتح الميزانية في حسابك السحابي ثم حاول مجددًا. إذا استمرت المشكلة، فشارك التفاصيل مع الدعم.
+Open a cloud budget	فتح ميزانية سحابية
+No budgets found	لم يتم العثور على ميزانيات
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	ارفع الميزانية من Jolly Budget وسجّل الدخول بحساب Google نفسه على كل جهاز.
+Check cloud folder	فحص المجلد السحابي
+Move cloud budget	نقل الميزانية السحابية
+Find existing budget	البحث عن ميزانية موجودة
+Sign in again	تسجيل الدخول مجددًا
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	مجلد Jolly Budget المشترك في iCloud غير متاح. فعّل iCloud Drive على جهاز Mac هذا وافتح Jolly Budget على iPhone أو iPad بحساب Apple نفسه.
+Enter the phone’s local IPv4 address.	أدخل عنوان IPv4 المحلي للهاتف.
+Enter the eight-character passcode shown on the phone.	أدخل رمز الدخول المكوّن من ثمانية أحرف والظاهر على الهاتف.
+Wi-Fi pairing expired.	انتهت صلاحية الاقتران عبر Wi-Fi.
+Could not open the user guide.	تعذّر فتح دليل المستخدم.
+Previous topic	الموضوع السابق
+Saving…	جارٍ الحفظ…
+Rename budget	إعادة تسمية الميزانية
+My budget	ميزانيتي
+This budget is read-only.	هذه الميزانية للقراءة فقط.
+The cloud upload is still pending.	لا يزال الرفع إلى السحابة معلّقًا.
+The synced budget changed. This transaction is outside the current filter.	تغيّرت الميزانية المتزامنة. هذه المعاملة خارج عامل التصفية الحالي.
+Enter at least two splits that add up to the transaction amount.	أدخل قسمين على الأقل يساوي مجموعهما مبلغ المعاملة.
+Frequency unavailable	التكرار غير متاح
+Getting location…	جارٍ تحديد الموقع…
+Find nearby	البحث في الجوار
+No saved payees are nearby.	لا توجد أطراف محفوظة في الجوار.
+No saved payee locations for this budget.	لا توجد مواقع أطراف محفوظة لهذه الميزانية.
+Location saved for {0} on this device.	تم حفظ موقع {0} على هذا الجهاز.
+Could not complete the location action. You can still choose or enter a payee.	تعذّر إكمال إجراء الموقع. لا يزال بإمكانك اختيار طرف أو إدخاله.
+Remove from ZIP copy	إزالة من نسخة ZIP
+Remove transaction from the exported copy?	هل تريد إزالة المعاملة من النسخة المصدَّرة؟
+iCloud Drive is not available.	iCloud Drive غير متاح.
+A different budget with the same name already exists in /jolly-budget.	توجد بالفعل ميزانية مختلفة بالاسم نفسه في ‎/jolly-budget.
+category.MasterCategory/__PreYNABDebtMaster__	الديون قبل أن تبدأ في وضع الميزانية
+Turquoise	فيروزي
+Indigo	نيلي
+Graphite	غرافيت
+Sign in to {0}…	تسجيل الدخول إلى {0}…
+Stop syncing…	إيقاف المزامنة…
+Stop syncing this budget	إيقاف مزامنة هذه الميزانية
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	يحفظ هذا نسخة في مجلد تختاره ويفتحها. تبقى النسخة الموجودة في {0}، لكنها لن تتلقى تغييرات هذا الكمبيوتر بعد الآن.
+Changes made on other devices since the last sync aren’t included.	لا تتضمن النسخة التغييرات التي أُجريت على الأجهزة الأخرى منذ آخر مزامنة.
+Signed in to {0}.	تم تسجيل الدخول إلى {0}.
+This budget is now only on this computer, in {0}.	أصبحت هذه الميزانية الآن على هذا الكمبيوتر فقط، في {0}.
+Choose folder…	اختيار مجلد…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	اختر مجلدًا لا يزامنه Dropbox أو iCloud Drive.

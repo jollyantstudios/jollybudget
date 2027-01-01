@@ -1,0 +1,37 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ob-model",
+    "crates/ob-format",
+    "crates/ob-engine",
+    "crates/ob-import",
+    "crates/ob-app",
+    "crates/ob-cli",
+    "crates/ob-desktop",
+    "crates/ob-mobile",
+    "crates/ob-sync",
+    "crates/ob-cloud",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.96"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+indexmap = { version = "2", features = ["serde"] }
+thiserror = "2"
+uuid = { version = "1", features = ["v4"] }
+anyhow = "1"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+clap = { version = "4", features = ["derive"] }
+ob-model = { path = "crates/ob-model" }
+ob-format = { path = "crates/ob-format" }
+ob-engine = { path = "crates/ob-engine" }
+ob-app = { path = "crates/ob-app" }
+ob-import = { path = "crates/ob-import" }
+ob-sync = { path = "crates/ob-sync" }
+ob-cloud = { path = "crates/ob-cloud" }

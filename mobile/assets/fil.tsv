@@ -1,0 +1,231 @@
+A budget write is already in progress.	May kasalukuyan nang pagsusulat sa badyet.
+A location update is already in progress.	May kasalukuyan nang pag-update ng lokasyon.
+A queued transaction has no matching account.	Walang katugmang account ang isang transaksyong nakapila.
+Action	Aksyon
+Add budget	Magdagdag ng badyet
+Add transaction in this category	Magdagdag ng transaksyon sa kategoryang ito
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Pagkatapos mag-authorize sa Dropbox, bumalik dito at i-paste ang code na ipinapakita ng Dropbox.
+Allow location access in your device settings to find nearby payees.	Payagan ang access sa lokasyon sa settings ng iyong device para makahanap ng mga kalapit na binayaran.
+Amount to move	Halagang ililipat
+App lock	Lock ng app
+Authorization code	Authorization code
+Authorization link copied	Nakopya ang link ng authorization
+Authorize Dropbox	I-authorize ang Dropbox
+Back up now	Mag-back up na
+Budget archive is larger than 64 MB.	Mas malaki sa 64 MB ang archive ng badyet.
+Camera unavailable. Allow camera access to scan the pairing code.	Hindi available ang camera. Payagan ang access sa camera para ma-scan ang code ng pagpapares.
+Carry in this category	Dalhin sa susunod sa kategoryang ito
+Check number (optional)	Numero ng tseke (opsyonal)
+Check the desktop register	Suriin ang rehistro sa computer
+Checking Dropbox…	Sinusuri ang Dropbox…
+Choose a Jolly Budget recovery file.	Pumili ng recovery file ng Jolly Budget.
+Choose budget month	Pumili ng buwan ng badyet
+Choose payee	Pumili ng binayaran
+Choose the phone’s Wi-Fi address	Piliin ang Wi-Fi address ng telepono
+Choose {0}	Pumili ng {0}
+Clear search and filters	I-clear ang paghahanap at mga filter
+Clear sent batch	I-clear ang ipinadalang batch
+Cloud budget file is too large.	Masyadong malaki ang file ng cloud na badyet.
+Cloud package contains ambiguous file names.	May mga nakalilitong pangalan ng file ang cloud package.
+Cloud package is nested too deeply.	Masyadong maraming antas ng folder ang cloud package.
+Cloud recovery copy saved.	Na-save ang recovery copy sa cloud.
+Cloud sync for this budget	Cloud sync para sa badyet na ito
+Connect this phone to Wi-Fi first.	Ikonekta muna ang teleponong ito sa Wi-Fi.
+Connected to Dropbox	Nakakonekta sa Dropbox
+Copy authorization link	Kopyahin ang link ng authorization
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Kopyahin ang badyet mo sa Dropbox mula sa desktop app, hintaying mag-sync ang Dropbox, at tiyaking iisang Dropbox account ang gamit ng dalawang device.
+Could not confirm the cloud edit. Sync before trying again.	Hindi makumpirma ang pag-edit sa cloud. Mag-sync bago subukan muli.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Hindi makakonekta sa Jolly Budget sa computer mo. Suriin ang Wi-Fi at mag-scan ng bagong code.
+Could not export the edited budget ZIP.	Hindi ma-export ang na-edit na ZIP ng badyet.
+Could not import the cloud budget.	Hindi ma-import ang cloud na badyet.
+Could not link your Dropbox account.	Hindi ma-link ang iyong Dropbox account.
+Could not listen on Wi-Fi port {0}.	Hindi makapakinig sa Wi-Fi port {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Hindi mabuksan ang Dropbox. Kopyahin ang link ng authorization at buksan ito sa browser mo.
+Could not open the budget from Dropbox.	Hindi mabuksan ang badyet mula sa Dropbox.
+Could not open the cloud backup folder.	Hindi mabuksan ang folder ng cloud backup.
+Could not read saved locations.	Hindi mabasa ang mga naka-save na lokasyon.
+Could not read the app lock setting.	Hindi mabasa ang setting ng lock ng app.
+Could not refresh the budget from Dropbox.	Hindi ma-refresh ang badyet mula sa Dropbox.
+Could not register this device. Try again.	Hindi mairehistro ang device na ito. Subukan muli.
+Could not register this phone with the Dropbox budget.	Hindi mairehistro ang teleponong ito sa badyet sa Dropbox.
+Could not remove the saved location.	Hindi maalis ang naka-save na lokasyon.
+Could not save the app lock setting.	Hindi ma-save ang setting ng lock ng app.
+Could not save the appearance preference.	Hindi ma-save ang kagustuhan sa hitsura.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Hindi ma-save ang recovery copy sa cloud. Subukan ang Mag-back up na sa Mga Setting.
+Could not save the cloud sync preference.	Hindi ma-save ang kagustuhan sa cloud sync.
+Could not save the language preference.	Hindi ma-save ang kagustuhan sa wika.
+Could not save the transaction queue.	Hindi ma-save ang pila ng mga transaksyon.
+Could not send the queued transactions to Dropbox.	Hindi maipadala sa Dropbox ang mga transaksyong nakapila.
+Deduct from Available to Budget	Ibawas sa Puwedeng Ibadyet
+Desktop budget received.	Natanggap ang badyet mula sa computer.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Tinanggihan ng computer ang Wi-Fi sync. Tiyaking bukas ang parehong badyet at mag-scan ng bagong code.
+Desktop did not confirm the transaction queue.	Hindi kinumpirma ng computer ang pila ng mga transaksyon.
+Desktop did not request the transaction queue.	Hindi hiningi ng computer ang pila ng mga transaksyon.
+Desktop disconnected before receiving the response.	Nadiskonekta ang computer bago natanggap ang tugon.
+Desktop upload timed out.	Nag-time out ang pag-upload mula sa computer.
+Device authentication could not finish ({0}). Try again.	Hindi natapos ang pag-verify sa device ({0}). Subukan muli.
+Device authentication was canceled.	Kinansela ang pag-verify sa device.
+Discard	Itapon
+Discard budget changes?	Itapon ang mga pagbabago sa badyet?
+Discard transaction changes?	Itapon ang mga pagbabago sa transaksyon?
+Disconnect Dropbox for this session	Idiskonekta ang Dropbox para sa session na ito
+Download a budget from Dropbox. Phone edits stay in the local queue.	Mag-download ng badyet mula sa Dropbox. Mananatili sa lokal na pila ang mga pag-edit sa telepono.
+Dropbox app key	Dropbox app key
+Dropbox authorization is temporarily unavailable.	Pansamantalang hindi available ang authorization ng Dropbox.
+Dropbox budget downloaded.	Na-download ang badyet sa Dropbox.
+Dropbox budget synced.	Na-sync ang badyet sa Dropbox.
+Dropbox did not accept the authorization code. Start authorization again.	Hindi tinanggap ng Dropbox ang authorization code. Simulan muli ang authorization.
+Dropbox did not return a file revision.	Walang ibinalik na rebisyon ng file ang Dropbox.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Hindi bumalik ang Dropbox sa Jolly Budget. Payagan ang browser mo na magbukas ng mga link sa app, o gumamit ng manu-manong authorization code.
+Edit budget ZIP	I-edit ang ZIP ng badyet
+Edit queued transaction	I-edit ang transaksyong nakapila
+Edit synced budget	I-edit ang naka-sync na badyet
+Edit transactions in ZIP	I-edit ang mga transaksyon sa ZIP
+Edited budget ZIP exported.	Na-export ang na-edit na ZIP ng badyet.
+Enter a month in YYYY-MM format	Maglagay ng buwan sa format na YYYY-MM
+Enter a unique budget name.	Maglagay ng natatanging pangalan ng badyet.
+Enter a valid amount, including zero	Maglagay ng wastong halaga, puwede ang zero
+Enter due transactions and export ZIP	Ilagay ang mga takdang transaksyon at i-export ang ZIP
+Enter scheduled transactions in ZIP	Ilagay ang mga naka-iskedyul na transaksyon sa ZIP
+Expected a multipart YNAB 4 upload.	Inaasahan ang multipart na upload ng YNAB 4.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Tapusin ang pag-authorize sa Dropbox, saka bumalik sa Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Tapusin ang pagsuri sa ipinadalang Wi-Fi batch bago mag-refresh mula sa Dropbox.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Tapusin ang pagsuri sa ipinadalang Wi-Fi batch bago mag-refresh mula sa cloud.
+Forget	Kalimutan
+Forget this location	Kalimutan ang lokasyong ito
+Forget this location for {0}?	Kalimutan ang lokasyong ito para sa {0}?
+From category	Mula sa kategorya
+From the last desktop snapshot. Manage schedules in the desktop application.	Mula sa huling snapshot ng computer. Pamahalaan ang mga iskedyul sa desktop application.
+Google Drive budget synced.	Na-sync ang badyet sa Google Drive.
+Google Drive contains duplicate budget file names.	May magkakaparehong pangalan ng file ng badyet sa Google Drive.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Kung walang dumating sa mga ipinadalang transaksyon, ipila muli ang mga ito. Kung dumating lahat at makikita na sa pinakabagong snapshot, i-clear ang ipinadalang batch. Kung hindi, hayaan itong nakabinbin.
+Import a budget from this provider to pull its changes.	Mag-import ng badyet mula sa provider na ito para makuha ang mga pagbabago nito.
+Import budget ZIP	Mag-import ng badyet mula sa ZIP
+Import from Dropbox	Mag-import mula sa Dropbox
+Import from Google Drive	Mag-import mula sa Google Drive
+Import from iCloud Drive	Mag-import mula sa iCloud Drive
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	Sa Jolly Budget sa computer mo, piliin ang File → Ipares sa telepono gamit ang Wi-Fi.
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	Sa YNAB 4, buksan ang “{0}” bago mag-sync. Hinihingi ng lumang desktop app ang mga transaksyong nakapila bago i-upload ang snapshot nito.
+Invalid budget amount.	Hindi wasto ang halaga ng badyet.
+Invalid cursor.	Hindi wasto ang cursor.
+Invalid saved budget identifier.	Hindi wasto ang pagkakakilanlan ng naka-save na badyet.
+Invalid transaction date.	Hindi wasto ang petsa ng transaksyon.
+Keep editing	Magpatuloy sa pag-edit
+Last Dropbox download	Huling download mula sa Dropbox
+Last Wi-Fi sync	Huling Wi-Fi sync
+Left to allocate	Natitirang ilalaan
+Light Sidebar	Maliwanag na Sidebar
+Link Account	I-link ang Account
+Link your Dropbox account again.	I-link muli ang iyong Dropbox account.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	I-link muli ang iyong Dropbox account. Kailangan ng pahintulot na magsulat sa Dropbox para makapagpadala ng mga pagbabago.
+Linked budget	Naka-link na badyet
+Manage locations saved on this device	Pamahalaan ang mga lokasyong naka-save sa device na ito
+Month (YYYY-MM)	Buwan (YYYY-MM)
+My Drive has more than one jolly-budget folder. Keep one and try again.	Mahigit sa isa ang jolly-budget folder sa My Drive. Magtira ng isa at subukan muli.
+Nearby payees	Mga kalapit na binayaran
+Needs desktop approval	Kailangang aprubahan sa computer
+New total budgeted	Bagong kabuuang nakabadyet
+Newest first	Pinakabago muna
+Next year	Susunod na taon
+No YNAB budgets were found in Dropbox /jolly-budget.	Walang nahanap na badyet ng YNAB sa Dropbox /jolly-budget.
+No YNAB budgets were found in Google Drive /jolly-budget.	Walang nahanap na badyet ng YNAB sa Google Drive /jolly-budget.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	Walang nahanap na badyet ng YNAB sa iCloud Drive /jolly-budget.
+No locations saved on this device.	Walang naka-save na lokasyon sa device na ito.
+No payee	Walang binayaran
+No scheduled transactions in the latest snapshot.	Walang naka-iskedyul na transaksyon sa pinakabagong snapshot.
+No transactions	Walang transaksyon
+Oldest first	Pinakaluma muna
+Open Dropbox again	Buksan muli ang Dropbox
+Over-allocated	Sobra ang nailaan
+Overspending treatment	Pagtrato sa sobrang gastos
+Pairing session ended.	Natapos ang session ng pagpapares.
+Paste authorization code	I-paste ang authorization code
+Previous year	Nakaraang taon
+Pull changes	Kunin ang mga pagbabago
+Push changes	Ipadala ang mga pagbabago
+Push saves a recovery copy of your budget and queued transactions.	Nagse-save ang pagpapadala ng recovery copy ng iyong badyet at mga transaksyong nakapila.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Ilagay ang .ynab4 folder ng iyong badyet sa iCloud Drive › Jolly Budget › jolly-budget, hintaying matapos ang pag-upload at subukan muli.
+Queue again	Ipila muli
+Queued	Nakapila
+Receiving desktop budget…	Tinatanggap ang badyet mula sa computer…
+Refresh from Dropbox	I-refresh mula sa Dropbox
+Register again	Magrehistro muli
+Remove	Alisin
+Remove queued transaction?	Alisin ang transaksyong nakapila?
+Remove this transaction from the synced budget?	Alisin ang transaksyong ito sa naka-sync na badyet?
+Removing a transfer also removes its linked entry.	Kapag inalis ang isang transfer, aalisin din ang naka-link na entry nito.
+Rename active budget	Palitan ang pangalan ng aktibong badyet
+Restore cloud recovery file	I-restore ang recovery file mula sa cloud
+Review sent transactions	Suriin ang mga ipinadalang transaksyon
+Review sent transactions before starting another Wi-Fi sync.	Suriin ang mga ipinadalang transaksyon bago magsimula ng isa pang Wi-Fi sync.
+Save line	I-save ang linya
+Save payee location	I-save ang lokasyon ng binayaran
+Saved budget is missing.	Nawawala ang naka-save na badyet.
+Saved payee locations	Mga naka-save na lokasyon ng binayaran
+Scheduled transaction	Naka-iskedyul na transaksyon
+Search or enter a payee	Maghanap o maglagay ng binayaran
+Select a Dropbox budget	Pumili ng badyet sa Dropbox
+Select a Google Drive budget	Pumili ng badyet sa Google Drive
+Select an iCloud Drive budget	Pumili ng badyet sa iCloud Drive
+Send queued transactions?	Ipadala ang mga transaksyong nakapila?
+Sent	Naipadala
+Set up a screen lock in your device settings first.	Mag-set up muna ng lock ng screen sa settings ng iyong device.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Ina-upload pa ang ilang pagbabago mula sa ibang device. Mai-import ang mga ito sa susunod na refresh.
+Split line	Linya ng paghahati
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Simulan ang pagpapares para makita ang IP address at passcode ng telepono. Ilagay ang mga ito sa Jolly Budget o YNAB 4 sa computer mo.
+Starting…	Nagsisimula…
+Sync Dropbox now	I-sync ang Dropbox ngayon
+Sync Google Drive now	I-sync ang Google Drive ngayon
+Sync failed. Your last saved budget is still available.	Hindi nagtagumpay ang sync. Available pa rin ang huli mong naka-save na badyet.
+Sync iCloud Drive now	I-sync ang iCloud Drive ngayon
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Hindi na available ang badyet na iyon sa Dropbox. Buksan ang Mag-import mula sa Dropbox para i-refresh ang listahan.
+The Dropbox file is too large.	Masyadong malaki ang file sa Dropbox.
+The Wi-Fi transaction queue is too large.	Masyadong malaki ang pila ng transaksyon sa Wi-Fi.
+The active saved budget is missing.	Nawawala ang aktibong naka-save na badyet.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Mas luma o hindi kumpleto ang cloud na badyet. Hintaying matapos itong mag-sync.
+The cloud budget kept changing while it downloaded. Try again.	Patuloy na nagbago ang cloud na badyet habang dina-download. Subukan muli.
+The desktop snapshot exceeds 64 MB.	Lampas sa 64 MB ang snapshot ng computer.
+The desktop upload has an invalid boundary.	Hindi wasto ang boundary ng upload mula sa computer.
+The desktop upload was incomplete.	Hindi kumpleto ang upload mula sa computer.
+The edited ZIP is too large to export on mobile.	Masyadong malaki ang na-edit na ZIP para i-export sa telepono.
+The exported copy will include all occurrences due through {0}.	Isasama sa na-export na kopya ang lahat ng pag-uulit hanggang {0}.
+The incoming budget is missing an account or category used by a queued transaction.	Walang account o kategorya sa papasok na badyet na ginagamit ng isang transaksyong nakapila.
+The linked Dropbox folder is missing.	Nawawala ang naka-link na Dropbox folder.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Nawawala ang naka-link na Dropbox folder. Buksan ang Mga naka-save na badyet at piliin ang Mag-import mula sa Dropbox para pumili ng kapalit. Nasa device pa ring ito ang naka-save mong badyet at mga nakabinbing transaksyon.
+The recovery file is too large.	Masyadong malaki ang recovery file.
+The saved budget could not be opened.	Hindi mabuksan ang naka-save na badyet.
+The source category cannot cover {0}.	Hindi kayang takpan ng pinagmulang kategorya ang {0}.
+The synced budget changed. Reopen the editor and try again.	Nagbago ang naka-sync na badyet. Buksan muli ang editor at subukan muli.
+The upload did not contain syncFile.ynab4.	Walang syncFile.ynab4 sa upload.
+Theme	Tema
+This Dropbox budget contains unresolved changes.	May mga hindi pa nalulutas na pagbabago ang badyet na ito sa Dropbox.
+This category has no overspending.	Walang sobrang gastos ang kategoryang ito.
+This is a different cloud budget folder.	Ibang folder ito ng cloud na badyet.
+This phone is registered with the budget again.	Nakarehistro na muli ang teleponong ito sa badyet.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Mukhang sa ibang badyet ang snapshot na ito. Magpalit ng badyet sa telepono bago mag-sync.
+To category	Papunta sa kategorya
+Transaction export requested by desktop.	Humiling ang computer ng export ng mga transaksyon.
+Transfer from {0}	Transfer mula sa {0}
+Transfer to {0}	Transfer papunta sa {0}
+Try automatic authorization	Subukan ang awtomatikong authorization
+Turn on location services to find nearby payees.	I-on ang mga serbisyo ng lokasyon para makahanap ng mga kalapit na binayaran.
+Unexpected cloud storage URL.	Hindi inaasahang URL ng cloud storage.
+Unknown upload mode.	Hindi kilalang mode ng upload.
+Unlock Jolly Budget	I-unlock ang Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	I-unlock ang telepono gamit ang PIN o password ng device, saka subukan muli.
+Use a manual authorization code	Gumamit ng manu-manong authorization code
+Use last month’s allocation	Gamitin ang alokasyon noong nakaraang buwan
+Use last month’s net spending	Gamitin ang netong gastos noong nakaraang buwan
+Use previous month’s setting	Gamitin ang setting noong nakaraang buwan
+Use your device screen lock or biometrics to reopen Jolly Budget.	Gamitin ang lock ng screen o biometrics ng device mo para mabuksan muli ang Jolly Budget.
+Use “{0}”	Gamitin ang “{0}”
+Verify your identity to enable app lock	I-verify ang pagkakakilanlan mo para i-on ang lock ng app
+Verify your identity to turn off app lock	I-verify ang pagkakakilanlan mo para i-off ang lock ng app
+Wi-Fi connection interrupted.	Naputol ang koneksyon sa Wi-Fi.
+iCloud Drive budget synced.	Na-sync ang badyet sa iCloud Drive.
+iCloud Drive did not return a revision.	Walang ibinalik na rebisyon ang iCloud Drive.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	Hindi available ang iCloud Drive. Mag-sign in sa iCloud at i-on ang iCloud Drive para sa Jolly Budget sa Mga Setting.
+{0} (active)	{0} (aktibo)
+{0} carries into next month	{0} ang dadalhin sa susunod na buwan
+{0} flag	Bandilang {0}
+{0} queued · {1} awaiting desktop snapshot	{0} nakapila · {1} naghihintay sa snapshot ng computer

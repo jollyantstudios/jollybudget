@@ -1,0 +1,780 @@
+Language	Γλώσσα
+Settings	Ρυθμίσεις
+Budget	Προϋπολογισμός
+Reports	Αναφορές
+File	Αρχείο
+Appearance	Εμφάνιση
+All Accounts	Όλοι οι λογαριασμοί
+Budget Accounts	Λογαριασμοί εντός προϋπολογισμού
+Off-Budget Accounts	Λογαριασμοί εκτός προϋπολογισμού
+Saved budgets	Αποθηκευμένοι προϋπολογισμοί
+Active budget	Ενεργός προϋπολογισμός
+Set up your budget	Ρυθμίστε τον προϋπολογισμό σας
+Open a budget on this device	Άνοιγμα προϋπολογισμού σε αυτή τη συσκευή
+Sync with a computer over Wi-Fi	Συγχρονισμός με υπολογιστή μέσω Wi-Fi
+Open from Google Drive	Άνοιγμα από το Google Drive
+Open from Dropbox	Άνοιγμα από το Dropbox
+Open from iCloud Drive	Άνοιγμα από το iCloud Drive
+Restore a budget from ZIP	Επαναφορά προϋπολογισμού από αρχείο ZIP
+Create a new budget	Δημιουργία νέου προϋπολογισμού
+Browse for a budget snapshot	Αναζήτηση αποθηκευμένου αντιγράφου προϋπολογισμού
+First account name	Όνομα πρώτου λογαριασμού
+Budget name	Όνομα προϋπολογισμού
+Enter a name for your first account.	Πληκτρολογήστε όνομα για τον πρώτο λογαριασμό.
+Enter a budget name.	Πληκτρολογήστε όνομα για τον προϋπολογισμό.
+Could not open or save that budget.	Δεν ήταν δυνατό το άνοιγμα ή η αποθήκευση του προϋπολογισμού.
+Open Budget…	Άνοιγμα προϋπολογισμού…
+Open Budget	Άνοιγμα προϋπολογισμού
+Opened {0}.	Ο προϋπολογισμός «{0}» άνοιξε.
+Budget Properties	Ιδιότητες προϋπολογισμού
+Save	Αποθήκευση
+Save Changes	Αποθήκευση αλλαγών
+Cancel	Ακύρωση
+Close	Κλείσιμο
+Delete	Διαγραφή
+Edit	Επεξεργασία
+Categories	Κατηγορίες
+Category	Κατηγορία
+Account	Λογαριασμός
+Budgeted	Κατανεμημένα
+Balance	Υπόλοιπο
+Available to Budget	Διαθέσιμα για κατανομή
+Overbudgeted	Υπέρβαση προϋπολογισμού
+Not Budgeted in {0}	Μη κατανεμημένα, {0}
+Overspent in {0}	Υπέρβαση δαπανών, {0}
+Budgeted in {0}	Κατανεμημένα, {0}
+Income for {0}	Έσοδα, {0}
+Month year	{0} {1}
+Short month year	{0} {1}
+{0} to {1}	{0} έως {1}
+Transaction	Συναλλαγή
+New transaction	Νέα συναλλαγή
+Edit Transactions	Επεξεργασία συναλλαγών
+Needs approval	Αναμένει έγκριση
+Date	Ημερομηνία
+Amount	Ποσό
+Payee	Δικαιούχος
+Memo	Σημείωση
+Currency	Νόμισμα
+System default	Προεπιλογή συστήματος
+Wi-Fi Sync	Συγχρονισμός μέσω Wi-Fi
+Scan desktop QR code	Σάρωση κωδικού QR υπολογιστή
+Pair manually	Μη αυτόματη σύζευξη
+IP address	Διεύθυνση IP
+Passcode	Κωδικός πρόσβασης
+Try again	Νέα προσπάθεια
+Sync now	Συγχρονισμός τώρα
+Net Worth	Καθαρή περιουσία
+category.MasterCategory/__Hidden__	Κρυφές κατηγορίες
+category.A4	Δωρεές
+category.A5	Δεκάτη
+category.A6	Φιλανθρωπία
+category.A7	Μηνιαίοι λογαριασμοί
+category.A8	Ενοίκιο ή στεγαστικό δάνειο
+category.A9	Τηλέφωνο
+category.A10	Διαδίκτυο
+category.A11	Καλωδιακή τηλεόραση
+category.A12	Ηλεκτρικό ρεύμα
+category.A13	Νερό
+category.A14	Φυσικό αέριο, προπάνιο ή πετρέλαιο θέρμανσης
+category.A15	Καθημερινά έξοδα
+category.A16	Είδη παντοπωλείου
+category.A17	Καύσιμα
+category.A18	Προσωπικά έξοδα
+category.A19	Εστιατόρια
+category.A20	Ιατρικά έξοδα
+category.A21	Ρούχα
+category.A22	Είδη σπιτιού
+category.A23	Αποταμίευση για απρόοπτα
+category.A24	Αποθεματικό έκτακτης ανάγκης
+category.A25	Επισκευές αυτοκινήτου
+category.A26	Συντήρηση σπιτιού
+category.A27	Ασφάλιση αυτοκινήτου
+category.A28	Ασφάλιση ζωής
+category.A29	Ασφάλιση υγείας
+category.A30	Γενέθλια
+category.A31	Χριστούγεννα
+category.A32	Στόχοι αποταμίευσης
+category.A33	Αντικατάσταση αυτοκινήτου
+category.A34	Διακοπές
+category.A35	Χρέη
+category.A36	Δόση δανείου αυτοκινήτου
+category.A37	Δόση φοιτητικού δανείου
+category.A38	Δόση προσωπικού δανείου
+month.Jan	Ιαν
+month.Feb	Φεβ
+month.Mar	Μαρ
+month.Apr	Απρ
+month.May.short	Μαΐ
+month.Jun	Ιουν
+month.Jul	Ιουλ
+month.Aug	Αυγ
+month.Sep	Σεπ
+month.Oct	Οκτ
+month.Nov	Νοε
+month.Dec	Δεκ
+month.January	Ιανουαρίου
+month.February	Φεβρουαρίου
+month.March	Μαρτίου
+month.April	Απριλίου
+month.May	Μαΐου
+month.June	Ιουνίου
+month.July	Ιουλίου
+month.August	Αυγούστου
+month.September	Σεπτεμβρίου
+month.October	Οκτωβρίου
+month.November	Νοεμβρίου
+month.December	Δεκεμβρίου
+Closed Accounts	Κλειστοί λογαριασμοί
+Import transactions…	Εισαγωγή συναλλαγών…
+Export budget ZIP…	Εξαγωγή προϋπολογισμού σε ZIP…
+Budget Properties…	Ιδιότητες προϋπολογισμού…
+Reload	Επαναφόρτωση
+Blue	Μπλε
+Forest	Πράσινο του δάσους
+Plum	Δαμασκηνί
+Custom accent…	Προσαρμοσμένο χρώμα επισήμανσης…
+Ready.	Έτοιμο.
+Budget formats saved.	Οι μορφές του προϋπολογισμού αποθηκεύτηκαν.
+Search currencies	Αναζήτηση νομισμάτων
+Import transactions	Εισαγωγή συναλλαγών
+Choose statement…	Επιλογή αντιγράφου κίνησης…
+Skip this guide next time	Παράλειψη του οδηγού την επόμενη φορά
+Import	Εισαγωγή
+Hide reconciled	Απόκρυψη συμφωνημένων συναλλαγών
+All Dates	Όλες οι ημερομηνίες
+This Month	Αυτός ο μήνας
+Last Month	Προηγούμενος μήνας
+This Year	Αυτό το έτος
+Show	Εμφάνιση
+Show all	Εμφάνιση όλων
+Outflow	Εκροή
+Inflow	Εισροή
+Done	Τέλος
+Check number	Αριθμός επιταγής
+Add a new transaction	Προσθήκη νέας συναλλαγής
+Make a transfer	Μεταφορά χρημάτων
+Scheduled Transactions	Προγραμματισμένες συναλλαγές
+Cleared Balance	Εκκαθαρισμένο υπόλοιπο
+Uncleared Transactions	Μη εκκαθαρισμένες συναλλαγές
+Working Balance	Τρέχον υπόλοιπο
+Reconcile Account	Συμφωνία λογαριασμού
+Spending By Category	Δαπάνες ανά κατηγορία
+Spending By Payee	Δαπάνες ανά δικαιούχο
+Spending Trends	Τάσεις δαπανών
+Income v. Expense	Έσοδα και έξοδα
+Debts	Οφειλές
+Assets	Περιουσιακά στοιχεία
+Month	Μήνας
+Export	Εξαγωγή
+Timeframe:	Χρονικό διάστημα:
+Categories:	Κατηγορίες:
+Payees:	Δικαιούχοι:
+Accounts:	Λογαριασμοί:
+All Categories	Όλες οι κατηγορίες
+All Payees	Όλοι οι δικαιούχοι
+Outflows	Εκροές
+Move money	Μετακίνηση χρημάτων
+Move Money…	Μετακίνηση χρημάτων…
+Search	Αναζήτηση
+Add	Προσθήκη
+Approve Transaction	Έγκριση συναλλαγής
+Calculator	Αριθμομηχανή
+Close Account…	Κλείσιμο λογαριασμού…
+Close account	Κλείσιμο λογαριασμού
+Create Account	Δημιουργία λογαριασμού
+Delete Scheduled Transaction	Διαγραφή προγραμματισμένης συναλλαγής
+Edit Transaction…	Επεξεργασία συναλλαγής…
+Import Preview	Προεπισκόπηση εισαγωγής
+Mark as Cleared	Σήμανση ως εκκαθαρισμένη
+Mark as Uncleared	Σήμανση ως μη εκκαθαρισμένη
+Name	Όνομα
+Reconcile	Συμφωνία
+Reopen Account	Εκ νέου άνοιγμα λογαριασμού
+Type	Τύπος
+Use amount	Χρήση ποσού
+Uncategorized	Χωρίς κατηγορία
+Choose category	Επιλογή κατηγορίας
+Search payees	Αναζήτηση δικαιούχων
+Choose date	Επιλογή ημερομηνίας
+Previous month	Προηγούμενος μήνας
+Next month	Επόμενος μήνας
+Calculate amount	Υπολογισμός ποσού
+Signed amount	Ποσό με πρόσημο
+No flag	Χωρίς σημαία
+Red	Κόκκινο
+Orange	Πορτοκαλί
+Yellow	Κίτρινο
+Green	Πράσινο
+Purple	Μοβ
+Last Year	Προηγούμενο έτος
+Custom	Προσαρμοσμένο
+Open all	Ανάπτυξη όλων
+Close all	Σύμπτυξη όλων
+Income	Έσοδα
+Expenses	Έξοδα
+Total	Σύνολο
+Choose destination	Επιλογή προορισμού
+Move	Μετακίνηση
+Enter a positive amount.	Εισαγάγετε θετικό ποσό.
+Enter a valid amount.	Εισαγάγετε έγκυρο ποσό.
+Enter a valid date.	Εισαγάγετε έγκυρη ημερομηνία.
+Cannot divide by zero.	Δεν επιτρέπεται διαίρεση με το μηδέν.
+Enter a second amount.	Εισαγάγετε δεύτερο ποσό.
+Result is out of range.	Το αποτέλεσμα είναι εκτός ορίων.
+Enter a nonnegative amount.	Εισαγάγετε μη αρνητικό ποσό.
+Transaction saved.	Η συναλλαγή αποθηκεύτηκε.
+Jan	Ιαν
+January	Ιανουαρίου
+Feb	Φεβ
+February	Φεβρουαρίου
+Mar	Μαρ
+March	Μαρτίου
+Apr	Απρ
+April	Απριλίου
+May	Μαΐου
+Jun	Ιουν
+June	Ιουνίου
+Jul	Ιουλ
+July	Ιουλίου
+Aug	Αυγ
+August	Αυγούστου
+Sep	Σεπ
+September	Σεπτεμβρίου
+Oct	Οκτ
+October	Οκτωβρίου
+Nov	Νοε
+November	Νοεμβρίου
+Dec	Δεκ
+December	Δεκεμβρίου
+Start pairing	Έναρξη σύζευξης
+End pairing	Τερματισμός σύζευξης
+Waiting for desktop…	Αναμονή για τον υπολογιστή…
+Pending sync	Αναμονή συγχρονισμού
+Dropbox Sync	Συγχρονισμός με Dropbox
+Changes synced.	Οι αλλαγές συγχρονίστηκαν.
+Sync	Συγχρονισμός
+Last synced at	Τελευταίος συγχρονισμός
+Waiting for the first sync.	Αναμονή για τον πρώτο συγχρονισμό.
+Syncing now…	Συγχρονισμός σε εξέλιξη…
+Open from Google Drive…	Άνοιγμα από το Google Drive…
+Open iCloud Drive budget…	Άνοιγμα προϋπολογισμού από το iCloud Drive…
+Upload	Μεταφόρτωση
+Download	Λήψη
+The budget file is larger than 64 MB.	Το αρχείο προϋπολογισμού υπερβαίνει τα 64 MB.
+Expected a YNAB 4 budget snapshot.	Απαιτείται αποθηκευμένο αντίγραφο προϋπολογισμού YNAB 4.
+Could not select a budget archive.	Δεν ήταν δυνατή η επιλογή αρχείου προϋπολογισμού.
+No matches	Δεν βρέθηκαν αποτελέσματα
+No matching transactions	Δεν βρέθηκαν αντίστοιχες συναλλαγές
+No transactions this month	Δεν υπάρχουν συναλλαγές αυτόν τον μήνα
+Search transactions	Αναζήτηση συναλλαγών
+All transactions	Όλες οι συναλλαγές
+Cleared	Εκκαθαρισμένη
+Uncleared	Μη εκκαθαρισμένη
+Reconciled	Συμφωνημένη
+Account moved.	Ο λογαριασμός μετακινήθηκε.
+Category moved.	Η κατηγορία μετακινήθηκε.
+Category group moved.	Η ομάδα κατηγοριών μετακινήθηκε.
+Transfer updated.	Η μεταφορά ενημερώθηκε.
+Add a master category	Προσθήκη ομάδας κατηγοριών
+Added {0}.	Προστέθηκε: {0}.
+All Income Sources	Όλες οι πηγές εσόδων
+All Other Categories	Όλες οι άλλες κατηγορίες
+All Other Payees	Όλοι οι άλλοι δικαιούχοι
+Amount budgeted last month	Ποσό που κατανεμήθηκε τον περασμένο μήνα
+Arabic	Αραβικά
+Average outflows for last year	Μέσες εκροές των τελευταίων 12 μηνών
+Average outflows for last year (only {0} months available)	Μέσες εκροές των τελευταίων 12 μηνών (διαθέσιμα στοιχεία για {0} μήνες)
+Average outflows for last {0} months	Μέσες εκροές των τελευταίων {0} μηνών
+Balance to {0}	Υπόλοιπο έως {0}
+Budget account	Λογαριασμός εντός προϋπολογισμού
+Budget updated from	Ο προϋπολογισμός ενημερώθηκε από
+Copy to your Dropbox folder	Αντιγραφή στον φάκελο Dropbox
+Custom accent	Προσαρμοσμένο χρώμα επισήμανσης
+Dark	Σκούρο
+Dates	Ημερομηνίες
+Dates are written as	Μορφή εμφάνισης ημερομηνιών
+Delete everything before:	Διαγραφή όλων των δεδομένων πριν από:
+Erased all transactions and budget data prior to {0}.	Διαγράφηκαν όλες οι συναλλαγές και τα δεδομένα προϋπολογισμού πριν από {0}.
+Erased all transactions and budget data.	Διαγράφηκαν όλες οι συναλλαγές και τα δεδομένα προϋπολογισμού.
+Every 3 months	Κάθε 3 μήνες
+Every 4 months	Κάθε 4 μήνες
+Every 4 weeks	Κάθε 4 εβδομάδες
+Every other year	Κάθε δύο χρόνια
+Export edited ZIP	Εξαγωγή τροποποιημένου ZIP
+Formats	Μορφές
+Frequency…	Συχνότητα…
+From {0} · {1}	Από {0} · {1}
+From:	Από:
+Through:	Έως:
+Gold	Χρυσαφί
+High Contrast	Υψηλή αντίθεση
+How amounts and dates will look.	Προεπισκόπηση ποσών και ημερομηνιών.
+Import transactions from a bank file	Εισαγωγή συναλλαγών από τραπεζικό αρχείο
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Εισαγωγή συναλλαγών από τραπεζικό αρχείο (OFX, QFX, QIF ή CSV)
+In iCloud Drive	Στο iCloud Drive
+In your Dropbox folder	Στον φάκελο Dropbox
+Income for next month	Έσοδα για τον επόμενο μήνα
+Income for this month	Έσοδα για αυτόν τον μήνα
+Latest 3 Months	Τελευταίοι 3 μήνες
+Light	Φωτεινό
+Load This Version	Φόρτωση αυτής της έκδοσης
+Load the version saved on {0}?	Να φορτωθεί η έκδοση που αποθηκεύτηκε στις {0};
+Loaded the version saved on {0}.	Φορτώθηκε η έκδοση που αποθηκεύτηκε στις {0}.
+Make a Fresh Start	Νέα αρχή
+Memos:	Σημειώσεις:
+Merchant Account	Λογαριασμός εμπόρου
+Move to	Μετακίνηση σε
+Nothing has changed.	Δεν έγινε καμία αλλαγή.
+Numbers	Αριθμοί
+OR	Ή
+Only on this computer	Μόνο σε αυτόν τον υπολογιστή
+Outflows last month	Εκροές προηγούμενου μήνα
+Pair with mobile over Wi-Fi…	Σύζευξη με τηλέφωνο μέσω Wi-Fi…
+PayPal	PayPal
+Rose	Ροζ
+Save this report as a CSV file	Αποθήκευση αναφοράς ως αρχείου CSV
+Search All Accounts	Αναζήτηση σε όλους τους λογαριασμούς
+Sign out of	Αποσύνδεση από
+Spending	Δαπάνες
+Split memo	Σημείωση επιμερισμένης συναλλαγής
+Synced with	Συγχρονίστηκε με
+There are no backups available yet	Δεν υπάρχουν ακόμη διαθέσιμα αντίγραφα ασφαλείας
+This computer	Αυτός ο υπολογιστής
+This needs a category	Επιλέξτε κατηγορία
+Time	Ώρα
+Total scheduled outflows this month	Σύνολο προγραμματισμένων εκροών του μήνα
+Transfer : {0}	Μεταφορά: {0}
+Twice a year	Δύο φορές τον χρόνο
+Updated {0} empty allocations.	Ενημερώθηκαν κενές κατανομές: {0}.
+Upload to	Μεταφόρτωση σε
+Using the Dropbox desktop app?	Χρησιμοποιείτε την εφαρμογή Dropbox στον υπολογιστή;
+macOS keeps it in sync.	Το macOS συγχρονίζει τον προϋπολογισμό.
+read-only	μόνο για ανάγνωση
+synced	συγχρονίστηκε
+syncing…	συγχρονισμός…
+{0} of {1} Categories	Κατηγορίες: {0} από {1}
+{0} of {1} Payees	Δικαιούχοι: {0} από {1}
+{0} transactions	Αριθμός συναλλαγών: {0}
+ Split (Multiple Categories)…	 Επιμερισμός σε πολλές κατηγορίες…
+(none)	(κανένα)
+(remembered)	(αποθηκεύτηκε)
+A copy was saved as "{0}".	Αποθηκεύτηκε αντίγραφο ως «{0}».
+ALL DATES	ΟΛΕΣ ΟΙ ΗΜΕΡΟΜΗΝΙΕΣ
+Activity	Κίνηση
+Add Account	Προσθήκη λογαριασμού
+Add a Category	Προσθήκη κατηγορίας
+Add a Master Category	Προσθήκη ομάδας κατηγοριών
+Add split line	Προσθήκη γραμμής επιμερισμού
+Remove split line	Αφαίρεση γραμμής επιμερισμού
+Amount needed: {0}	Απαιτούμενο ποσό: {0}
+Cash	Μετρητά
+Category…	Κατηγορία…
+Checking	Τρεχούμενος λογαριασμός
+Choose saved payee	Επιλογή αποθηκευμένου δικαιούχου
+Clear search	Εκκαθάριση αναζήτησης
+Cloud accounts	Λογαριασμοί cloud
+Cover Overspending	Κάλυψη υπέρβασης δαπανών
+Credit Card	Πιστωτική κάρτα
+Daily	Καθημερινά
+Edit Scheduled Transfer	Επεξεργασία προγραμματισμένης μεταφοράς
+Edit budget	Επεξεργασία προϋπολογισμού
+Enter due transactions	Καταχώριση συναλλαγών που είναι πληρωτέες
+Every other month	Κάθε δύο μήνες
+Every other week	Κάθε δύο εβδομάδες
+Export budget ZIP	Εξαγωγή προϋπολογισμού σε ZIP
+Export report	Εξαγωγή αναφοράς
+Flag	Σημαία
+Frequency	Συχνότητα
+Go	Μετάβαση
+Hidden Categories	Κρυφές κατηγορίες
+Hide Category	Απόκρυψη κατηγορίας
+Import Transactions	Εισαγωγή συναλλαγών
+Import successful	Επιτυχής εισαγωγή
+Investment Account	Επενδυτικός λογαριασμός
+Line of Credit	Πιστωτικό όριο
+Load Another Version	Φόρτωση άλλης έκδοσης
+Make a Fresh Start…	Νέα αρχή…
+Monthly	Μηνιαία
+Mortgage	Στεγαστικό δάνειο
+Move Down	Μετακίνηση προς τα κάτω
+Move Up	Μετακίνηση προς τα πάνω
+Move to Group	Μετακίνηση σε ομάδα
+Net Income	Καθαρά έσοδα
+New Budget…	Νέος προϋπολογισμός…
+No transfer	Χωρίς μεταφορά
+None due	Καμία πληρωτέα συναλλαγή
+Note	Σημείωση
+OK	Εντάξει
+Once	Μία φορά
+Open Recent	Άνοιγμα πρόσφατου προϋπολογισμού
+Other Asset	Άλλο περιουσιακό στοιχείο
+Other Liability	Άλλη υποχρέωση
+Quick Budget	Γρήγορη κατάρτιση προϋπολογισμού
+Restore budget ZIP…	Επαναφορά προϋπολογισμού από ZIP…
+Savings	Λογαριασμός ταμιευτηρίου
+Schedule a new transaction	Προγραμματισμός νέας συναλλαγής
+Schedule a transfer	Προγραμματισμός μεταφοράς
+Search {0}	Αναζήτηση σε {0}
+Select All	Επιλογή όλων
+Select None	Κατάργηση επιλογής όλων
+Set allocation	Ορισμός κατανομής
+Show reconciled	Εμφάνιση συμφωνημένων συναλλαγών
+Split	Επιμερισμός
+Timeframe	Χρονικό διάστημα
+Total Expenses	Σύνολο εξόδων
+Total Income	Σύνολο εσόδων
+Total Spending	Σύνολο δαπανών
+Transactions	Συναλλαγές
+Transfer	Μεταφορά
+Transfer to	Μεταφορά προς
+Twice a month	Δύο φορές τον μήνα
+Unhide Category	Επανεμφάνιση κατηγορίας
+Use system language	Χρήση γλώσσας συστήματος
+Weekly	Εβδομαδιαία
+Yearly	Ετήσια
+into:	σε:
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Τα υπόλοιπα θα περιλαμβάνουν μόνο τις συναλλαγές που διατηρείτε. Έπειτα συμφωνήστε κάθε λογαριασμό για να ορίσετε το υπόλοιπό του.
+Carry overspending forward (red arrow)	Μεταφορά υπέρβασης δαπανών στον επόμενο μήνα (κόκκινο βέλος)
+Choose an account and check the date format in the import preview.	Επιλέξτε λογαριασμό και ελέγξτε τη μορφή ημερομηνίας στην προεπισκόπηση εισαγωγής.
+Could not enter scheduled transactions: {0}	Αδυναμία καταχώρισης προγραμματισμένων συναλλαγών: {0}
+Download a statement from your bank or credit card provider.	Κατεβάστε αντίγραφο κίνησης από την τράπεζα ή τον εκδότη της πιστωτικής κάρτας.
+Enter a six-digit hex color.	Εισαγάγετε εξαψήφιο δεκαεξαδικό κωδικό χρώματος.
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Εισαγάγετε το υπόλοιπο και την ημερομηνία του αντιγράφου κίνησης. Οι εκκαθαρισμένες συναλλαγές έως τότε σημειώνονται ως συμφωνημένες και τυχόν διαφορά καταχωρίζεται ως προσαρμογή.
+Entered scheduled transactions ({0}). They’re waiting for approval.	Καταχωρίστηκαν προγραμματισμένες συναλλαγές ({0}) και αναμένουν έγκριση.
+Fr	Πα
+Keep this budget up to date on your other devices.	Συγχρονίστε τον προϋπολογισμό με τις άλλες συσκευές σας.
+Make a fresh start with your budget	Κάντε μια νέα αρχή με τον προϋπολογισμό σας
+Mo	Δε
+Negative for outflow, positive for inflow	Αρνητικό για εκροή, θετικό για εισροή
+On your phone, open Wi-Fi Sync and scan this code.	Ανοίξτε τον συγχρονισμό μέσω Wi-Fi στο τηλέφωνο και σαρώστε τον κωδικό.
+On-Budget Accounts	Λογαριασμοί εντός προϋπολογισμού
+Only changes how Jolly Budget looks here.	Αλλάζει την εμφάνιση του Jolly Budget μόνο σε αυτή τη συσκευή.
+Open a YNAB 4 budget (.ynab4)	Άνοιγμα προϋπολογισμού YNAB 4 (.ynab4)
+Recommended when your bank offers either format.	Συνιστάται αν η τράπεζά σας προσφέρει και τις δύο μορφές.
+Sa	Σα
+Saved in the budget, so every device shows amounts and dates this way.	Οι μορφές αποθηκεύονται στον προϋπολογισμό για ενιαία εμφάνιση ποσών και ημερομηνιών σε όλες τις συσκευές.
+Su	Κυ
+Take overspending from next month	Κάλυψη της υπέρβασης από τον επόμενο μήνα
+Th	Πε
+The Dropbox desktop app keeps it in sync.	Η εφαρμογή Dropbox του υπολογιστή συγχρονίζει τον προϋπολογισμό.
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Δημιουργείται πρώτα αντίγραφο ασφαλείας του τρέχοντος προϋπολογισμού ώστε να μπορείτε να τον φορτώσετε ξανά από αυτό το μενού. Οι άλλες συσκευές θα φορτώσουν την επιλεγμένη έκδοση την επόμενη φορά που θα ανοίξουν τον προϋπολογισμό.
+Tu	Τρ
+Upload it to sync with your phone and other computers.	Μεταφορτώστε τον προϋπολογισμό για συγχρονισμό με το τηλέφωνο και άλλους υπολογιστές.
+We	Τε
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Οι λογαριασμοί, οι προγραμματισμένες συναλλαγές και οι κατηγορίες θα διατηρηθούν. Οι υπόλοιπες συναλλαγές και τα δεδομένα θα διαγραφούν. Μπορείτε να ξεκινήσετε από σήμερα με τις ίδιες ρυθμίσεις. Θα αποθηκευτεί αντίγραφο του τρέχοντος προϋπολογισμού για μελλοντική χρήση.
+Amount to cover {0}	Ποσό προς κάλυψη: {0}
+Budget refreshed from Dropbox.	Ο προϋπολογισμός ανανεώθηκε από το Dropbox.
+Budget refreshed from iCloud Drive.	Ο προϋπολογισμός ανανεώθηκε από το iCloud Drive.
+Budget refreshed.	Ο προϋπολογισμός ανανεώθηκε.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Δεν βρέθηκε ο φάκελος ρυθμίσεων αυτού του υπολογιστή, οπότε δεν είναι δυνατή η αποθήκευση των συνδέσεων στο cloud.
+Choose a payee to rename it or combine others into it.	Επιλέξτε έναν δικαιούχο για να τον μετονομάσετε ή να συγχωνεύσετε άλλους σε αυτόν.
+Choose where to restore the budget	Επιλέξτε πού θα γίνει η επαναφορά του προϋπολογισμού
+Close all master categories	Σύμπτυξη όλων των ομάδων κατηγοριών
+Cloud budgets	Προϋπολογισμοί στο cloud
+Cloud sync failed: {0}	Ο συγχρονισμός με το cloud απέτυχε: {0}
+Combine payees	Συγχώνευση δικαιούχων
+Copy to Dropbox with a new name	Αντιγραφή στο Dropbox με νέο όνομα
+Could not set up this computer’s budget identity.	Δεν ήταν δυνατή η ρύθμιση της ταυτότητας προϋπολογισμού αυτού του υπολογιστή.
+Cover Overspending…	Κάλυψη υπέρβασης δαπανών…
+Deleted {0}.	Διαγράφηκε: {0}.
+Downloading the budget from {0}…	Λήψη του προϋπολογισμού από {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Η σύνδεση στο Dropbox απαιτεί το κλειδί μιας εφαρμογής Dropbox με πρόσβαση σε αρχεία. Ορίστε το OB_DROPBOX_APP_KEY πριν ξεκινήσετε το Jolly Budget.
+Edit Account	Επεξεργασία λογαριασμού
+Edit Account…	Επεξεργασία λογαριασμού…
+End Wi-Fi pairing before opening another budget.	Τερματίστε τη σύζευξη μέσω Wi-Fi πριν ανοίξετε άλλον προϋπολογισμό.
+Enter details manually	Μη αυτόματη εισαγωγή στοιχείων
+Export budget and register	Εξαγωγή προϋπολογισμού και μητρώου
+Export budget and register (CSV, QIF)…	Εξαγωγή προϋπολογισμού και μητρώου (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Ολοκληρώστε τη σύνδεση στο Dropbox στο πρόγραμμα περιήγησης.
+Finish signing in to Google Drive in your web browser.	Ολοκληρώστε τη σύνδεση στο Google Drive στο πρόγραμμα περιήγησης.
+Looking for budgets in {0}…	Αναζήτηση προϋπολογισμών σε {0}…
+Master category	Ομάδα κατηγοριών
+Mobile budget synced.	Ο προϋπολογισμός κινητού συγχρονίστηκε.
+Month note saved.	Η σημείωση μήνα αποθηκεύτηκε.
+New Budget	Νέος προϋπολογισμός
+No category can cover the shortfall in this view.	Σε αυτή την προβολή καμία κατηγορία δεν μπορεί να καλύψει το έλλειμμα.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Στο τηλέφωνο, ανοίξτε τον Συγχρονισμό μέσω Wi-Fi και επιλέξτε Έναρξη σύζευξης.
+Only a category no transaction uses can be deleted.	Μπορεί να διαγραφεί μόνο κατηγορία που δεν χρησιμοποιείται από καμία συναλλαγή.
+Only an empty master category can be deleted.	Μπορεί να διαγραφεί μόνο κενή ομάδα κατηγοριών.
+Open Dropbox budget…	Άνοιγμα προϋπολογισμού από το Dropbox…
+Open all master categories	Ανάπτυξη όλων των ομάδων κατηγοριών
+Payee Settings	Ρυθμίσεις δικαιούχων
+Phone IP address	Διεύθυνση IP τηλεφώνου
+Phone passcode	Κωδικός πρόσβασης τηλεφώνου
+Rename	Μετονομασία
+Rename, Note or Delete…	Μετονομασία, σημείωση ή διαγραφή…
+Renamed to {0}.	Μετονομάστηκε σε {0}.
+Restore budget ZIP	Επαναφορά προϋπολογισμού από ZIP
+Scan QR code	Σάρωση κωδικού QR
+Sign in to {0} from the File menu to sync this budget.	Συνδεθείτε στο {0} από το μενού Αρχείο για να συγχρονίσετε αυτόν τον προϋπολογισμό.
+Signed out of {0}.	Αποσυνδεθήκατε από το {0}.
+Syncing…	Συγχρονισμός…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Ο προϋπολογισμός βρίσκεται πλέον στο {0} {1}. Το Jolly Budget άνοιξε το αντίγραφο στο cloud και το διατηρεί συγχρονισμένο. Συνεχίστε να χρησιμοποιείτε αυτό το αντίγραφο· το πρωτότυπο σε αυτόν τον υπολογιστή δεν ενημερώνεται πλέον.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Ο προϋπολογισμός θα μεταφορτωθεί στο {0} {1} και θα συγχρονίζεται εκεί αντί για το {2}. Το αντίγραφο στο {2} παραμένει, αλλά δεν λαμβάνει πλέον τις αλλαγές αυτού του υπολογιστή. Μεταφέρετε και τις άλλες συσκευές σας στο νέο αντίγραφο, αλλιώς τα δύο θα αποκλίνουν.
+Undo	Αναίρεση
+Uploading the budget to {0}…	Μεταφόρτωση του προϋπολογισμού στο {0}…
+Apply	Εφαρμογή
+Swap with Payees	Εναλλαγή με δικαιούχους
++ Line	+ γραμμή
+Close {0}?	Κλείσιμο του {0};
+The account will move to Closed Accounts. Its transactions remain in the budget.	Ο λογαριασμός θα μεταφερθεί στους Κλειστούς λογαριασμούς. Οι συναλλαγές του παραμένουν στον προϋπολογισμό.
+Imported and matched with a transaction you entered: approve it to accept the match	Εισήχθη και αντιστοιχίστηκε με μια συναλλαγή που καταχωρίσατε: εγκρίνετέ τη για να αποδεχτείτε την αντιστοίχιση
+Entered automatically: approve it to accept it	Καταχωρίστηκε αυτόματα: εγκρίνετέ τη για να την αποδεχτείτε
+Open from Yandex Disk	Άνοιγμα από το Yandex Disk
+Open from Yandex Disk…	Άνοιγμα από το Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	Ολοκληρώστε τη σύνδεση στο Yandex Disk στο πρόγραμμα περιήγησης.
+Sync Yandex Disk now	Συγχρονισμός με το Yandex Disk τώρα
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Δεν βρέθηκαν προϋπολογισμοί YNAB στον φάκελο /jolly-budget του Yandex Disk.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Τοποθετήστε τον φάκελο .ynab4 του προϋπολογισμού στο Yandex Disk /jolly-budget. Περιμένετε να ολοκληρωθεί η μεταφόρτωση και δοκιμάστε ξανά.
+Save a Version	Αποθήκευση έκδοσης
+Version saved.	Η έκδοση αποθηκεύτηκε.
+Open as a copy	Άνοιγμα ως αντίγραφο
+Open from Dropbox account…	Άνοιγμα από λογαριασμό Dropbox…
+Open from local Dropbox folder…	Άνοιγμα από τοπικό φάκελο Dropbox…
+(No Category)	(Χωρίς κατηγορία)
+1 transaction	Αριθμός συναλλαγών: 1
+Add a New Rename Rule	Προσθήκη κανόνα μετονομασίας
+Approve	Έγκριση
+Autocomplete (all payees):	Αυτόματη συμπλήρωση (όλοι οι δικαιούχοι):
+Automatically categorize this payee as:	Αυτόματη κατηγοριοποίηση αυτού του δικαιούχου ως:
+Categorize As	Κατηγοριοποίηση ως
+Category changed.	Η κατηγορία άλλαξε.
+Changed the category of {0} transactions.	Άλλαξε η κατηγορία συναλλαγών: {0}.
+Click to rename	Κάντε κλικ για μετονομασία
+Combine {0} into {1}? Their transactions will be renamed.	Συγχώνευση του {0} στον {1}; Οι συναλλαγές τους θα μετονομαστούν.
+Combined {0} payees.	Συγχωνεύτηκαν δικαιούχοι: {0}.
+Contains	Περιέχει
+Ends with	Τελειώνει σε
+For one transaction dated in the future.	Για μία συναλλαγή με μελλοντική ημερομηνία.
+Imported transactions can't be renamed to a transfer.	Οι εισαγόμενες συναλλαγές δεν μπορούν να μετονομαστούν σε μεταφορά.
+Imported transactions named like this get this payee from now on.	Από τώρα οι εισαγόμενες συναλλαγές με τέτοιο όνομα θα παίρνουν αυτόν τον δικαιούχο.
+Is	Είναι
+List and Autocomplete this payee	Εμφάνιση και αυτόματη συμπλήρωση αυτού του δικαιούχου
+Make recurring…	Ορισμός ως επαναλαμβανόμενης…
+Match	Αντιστοίχιση
+Matched. Approve it to accept the match.	Αντιστοιχίστηκε. Εγκρίνετε τη συναλλαγή για να αποδεχτείτε την αντιστοίχιση.
+Matches: {0}	Ταιριάζουν: {0}
+Move to account	Μετακίνηση σε λογαριασμό
+Move to scheduler…	Μετακίνηση στις προγραμματισμένες…
+Moved 1 transaction.	Μετακινήθηκε 1 συναλλαγή.
+Moved to Scheduled Transactions.	Μετακινήθηκε στις προγραμματισμένες συναλλαγές.
+Moved {0} transactions.	Μετακινήθηκαν συναλλαγές: {0}.
+No other payee matches these rules.	Κανένας άλλος δικαιούχος δεν ταιριάζει με αυτούς τους κανόνες.
+Nothing to change.	Δεν υπάρχει κάτι για αλλαγή.
+Nothing was moved.	Δεν μετακινήθηκε τίποτα.
+Only the rule is added; no payee changes name.	Προστίθεται μόνο ο κανόνας· κανένας δικαιούχος δεν αλλάζει όνομα.
+Payee saved.	Ο δικαιούχος αποθηκεύτηκε.
+Payee settings…	Ρυθμίσεις δικαιούχου…
+Payees renamed: {0}	Δικαιούχοι που μετονομάστηκαν: {0}
+Reject (Delete)	Απόρριψη (διαγραφή)
+Remove this rule	Αφαίρεση αυτού του κανόνα
+Rename Existing Payees	Μετονομασία υπαρχόντων δικαιούχων
+Rename Like Payees	Μετονομασία παρόμοιων δικαιούχων
+Rename imported transactions to {0} if payee:	Μετονομασία εισαγόμενων συναλλαγών σε {0} αν ο δικαιούχος:
+Rename like payees…	Μετονομασία παρόμοιων δικαιούχων…
+Rename payees that	Μετονομασία δικαιούχων που
+Rename rules saved.	Οι κανόνες μετονομασίας αποθηκεύτηκαν.
+Starts with	Αρχίζει με
+That payee no longer exists.	Αυτός ο δικαιούχος δεν υπάρχει πια.
+Their old names become rename rules.	Τα παλιά τους ονόματα γίνονται κανόνες μετονομασίας.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Επιλέξτε μία εισαγόμενη συναλλαγή και μία που καταχωρίστηκε με το χέρι, στον ίδιο λογαριασμό και για το ίδιο ποσό.
+Transfer payees can't be combined.	Οι δικαιούχοι μεταφορών δεν μπορούν να συγχωνευτούν.
+Transfers don't get a category automatically.	Οι μεταφορές δεν παίρνουν κατηγορία αυτόματα.
+Unmatch	Κατάργηση αντιστοίχισης
+Unmatched.	Η αντιστοίχιση καταργήθηκε.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Όταν είναι απενεργοποιημένο, ο δικαιούχος δεν προτείνεται καθώς πληκτρολογείτε. Οι συναλλαγές του δεν αλλάζουν.
+Rename them to	Μετονομασία σε
+(used in {0})	(σε συναλλαγές: {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	Έμειναν στη θέση τους: {0} (εκκαθαρισμένες ή μεταφορές που δεν μπορούν να μετακινηθούν εκεί).
+{0} payees will become one:	Δικαιούχοι που θα γίνουν ένας: {0}
+Back	Πίσω
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Ελέγξτε την κατάσταση συγχρονισμού στην εφαρμογή υπολογιστή του παρόχου αποθήκευσης και κάντε όλο τον προϋπολογισμό διαθέσιμο εκτός σύνδεσης. Λεπτομέρειες: {0}
+Close guide	Κλείσιμο οδηγού
+Cloud sync	Συγχρονισμός cloud
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Δεν ήταν δυνατή η έναρξη του συγχρονισμού cloud. Ελέγξτε τον φάκελο ρυθμίσεων της εφαρμογής και συνδεθείτε ξανά από τους Λογαριασμούς cloud.
+Details	Λεπτομέρειες
+Dismiss	Απόρριψη
+Edit balance	Επεξεργασία υπολοίπου
+Is {0} your starting balance?	Είναι το {0} το αρχικό σας υπόλοιπο;
+Keep zero balance	Διατήρηση μηδενικού υπολοίπου
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Βεβαιωθείτε ότι συνδεθήκατε στον σωστό λογαριασμό και ότι όλο το πακέτο .ynab4 βρίσκεται στον φάκελο jolly-budget του.
+Personal/Family	Προσωπικός/Οικογενειακός
+Small Business	Μικρή επιχείρηση
+Start walkthrough	Έναρξη ξενάγησης
+Starting categories	Αρχικές κατηγορίες
+Step {0} of {1}	Βήμα {0} από {1}
+Take a short tour of categories, accounts, and planning your first month.	Μια σύντομη ξενάγηση στις κατηγορίες, τους λογαριασμούς και τον προγραμματισμό του πρώτου σας μήνα.
+The app settings folder is unavailable.	Ο φάκελος ρυθμίσεων της εφαρμογής δεν είναι διαθέσιμος.
+You can keep this balance or go back and enter another amount.	Μπορείτε να κρατήσετε αυτό το υπόλοιπο ή να επιστρέψετε και να εισαγάγετε άλλο ποσό.
+Your new budget is ready	Ο νέος σας προϋπολογισμός είναι έτοιμος
+Date of Current Balance:	Ημερομηνία τρέχοντος υπολοίπου:
+You can always change this later	Μπορείτε να το αλλάξετε αργότερα όποτε θέλετε
+Select an Account Type…	Επιλέξτε τύπο λογαριασμού…
+This account should affect my budget	Αυτός ο λογαριασμός να επηρεάζει τον προϋπολογισμό μου
+This account should not affect my budget	Αυτός ο λογαριασμός να μην επηρεάζει τον προϋπολογισμό μου
+Edit category	Επεξεργασία κατηγορίας
+Hide this category	Απόκρυψη αυτής της κατηγορίας
+Delete this category	Διαγραφή αυτής της κατηγορίας
+Delete Note	Διαγραφή σημείωσης
+Click to add a note here	Κάντε κλικ για να προσθέσετε σημείωση εδώ
+Edit Payees	Επεξεργασία δικαιούχων
+Budget Categories	Κατηγορίες προϋπολογισμού
+What date do you want to reconcile against?	Με ποια ημερομηνία θέλετε να γίνει η συμφωνία;
+What is your account balance on that date?	Ποιο είναι το υπόλοιπο του λογαριασμού εκείνη την ημερομηνία;
+Fill in all empty budget cells with:	Συμπλήρωση όλων των κενών κελιών προϋπολογισμού με:
+Remove Flag	Αφαίρεση σημαίας
+Create a New Account	Προσθήκη νέου λογαριασμού
+Budget Account	Λογαριασμός εντός προϋπολογισμού
+Off-Budget	Λογαριασμός εκτός προϋπολογισμού
+Add Category	Προσθήκη κατηγορίας
+Memorized Payees	Αποθηκευμένοι δικαιούχοι
+Budget values used last month	Ποσό που κατανεμήθηκε τον περασμένο μήνα
+Average outflows for the last {0} months	Μέσες εκροές των τελευταίων {0} μηνών
+Average outflows for the last year	Μέσες εκροές των τελευταίων 12 μηνών
+Name:	Όνομα:
+Current Balance:	Τρέχον υπόλοιπο:
+Type:	Τύπος:
+Go to Accounts	Μετάβαση στους Λογαριασμούς
+Go to Budget	Μετάβαση στον Προϋπολογισμό
+Go to Reports	Μετάβαση στις Αναφορές
+Go to Payee Settings	Μετάβαση στις Ρυθμίσεις δικαιούχων
+Help	Βοήθεια
+User Guide (English)	Οδηγός χρήσης (στα αγγλικά)
+Getting Started	Πρώτα βήματα
+About {0}	Πληροφορίες για το {0}
+Quit {0}	Τερματισμός {0}
+Hide {0}	Απόκρυψη {0}
+Hide Others	Απόκρυψη άλλων
+Services	Υπηρεσίες
+Window	Παράθυρο
+Minimize	Ελαχιστοποίηση
+Zoom	Ζουμ
+Meet your budget	Γνωρίστε τον προϋπολογισμό σας
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Κατανεμημένα είναι όσα διαθέτετε. Εκροές είναι όσα ξοδεύετε. Υπόλοιπο είναι ό,τι απομένει.
+Choose your categories	Επιλέξτε τις κατηγορίες σας
+Expand a group to see its categories. Use + to add a group or category.	Αναπτύξτε μια ομάδα για να δείτε τις κατηγορίες της. Με το + προσθέτετε ομάδα ή κατηγορία.
+Add your first account	Προσθέστε τον πρώτο σας λογαριασμό
+Add an on-budget account with its current balance and date to continue.	Για να συνεχίσετε, προσθέστε έναν λογαριασμό προϋπολογισμού με το τρέχον υπόλοιπο και την ημερομηνία.
+Check the starting balance	Ελέγξτε το αρχικό υπόλοιπο
+Check the account’s starting balance in its register.	Ελέγξτε το αρχικό υπόλοιπο του λογαριασμού στο μητρώο του.
+Give Every Dollar a Job	Δώστε μια δουλειά σε κάθε ευρώ
+Assign money in the Budgeted column, starting with what you need before payday.	Διαθέστε χρήματα στη στήλη Κατανεμημένα, ξεκινώντας από όσα χρειάζεστε μέχρι την πληρωμή σας.
+Save for a Rainy Day	Αποταμιεύστε για δύσκολες μέρες
+Set aside a little each month for future bills. Unspent amounts carry forward.	Βάλτε κάτι στην άκρη κάθε μήνα για μελλοντικούς λογαριασμούς. Όσα δεν ξοδεύτηκαν μεταφέρονται.
+Roll with the Punches	Προσαρμοστείτε στα απρόοπτα
+Open an overspent category’s balance and use Cover Overspending to move money.	Ανοίξτε το υπόλοιπο μιας κατηγορίας με υπέρβαση και μετακινήστε χρήματα με την Κάλυψη υπέρβασης δαπανών.
+Live on Last Month’s Income	Ζήστε με το εισόδημα του προηγούμενου μήνα
+After covering this month’s bills, set aside what you can for next month.	Αφού καλύψετε τους λογαριασμούς του μήνα, βάλτε στην άκρη ό,τι μπορείτε για τον επόμενο.
+Next	Επόμενο
+Account saved.	Ο λογαριασμός αποθηκεύτηκε.
+Category saved.	Η κατηγορία αποθηκεύτηκε.
+Scheduled transaction saved.	Η προγραμματισμένη συναλλαγή αποθηκεύτηκε.
+Scheduled transaction deleted.	Η προγραμματισμένη συναλλαγή διαγράφηκε.
+Transaction added.	Η συναλλαγή προστέθηκε.
+Transactions approved: {0}	Εγκεκριμένες συναλλαγές: {0}
+Transactions updated: {0}	Ενημερωμένες συναλλαγές: {0}
+Transactions deleted: {0}	Διαγραμμένες συναλλαγές: {0}
+Transactions restored: {0}	Συναλλαγές που επαναφέρθηκαν: {0}
+Account closed.	Ο λογαριασμός έκλεισε.
+Account reopened.	Ο λογαριασμός άνοιξε ξανά.
+Category hidden.	Η κατηγορία αποκρύφτηκε.
+Category restored.	Η κατηγορία επαναφέρθηκε.
+Budgeted {0} in {1}.	Κατανεμήθηκαν {0} ({1}).
+Covered {0} from another category.	Καλύφθηκαν {0} από άλλη κατηγορία.
+Moved {0} between categories.	Μετακινήθηκαν {0} μεταξύ κατηγοριών.
+Overspending will come out of next month’s Available to Budget.	Η υπέρβαση θα αφαιρεθεί από το ποσό που θα είναι διαθέσιμο για κατανομή τον επόμενο μήνα.
+Overspending will carry forward in this category.	Η υπέρβαση θα μεταφέρεται σε αυτή την κατηγορία.
+Exported to {0}.	Έγινε εξαγωγή στο {0}.
+Could not export: {0}	Η εξαγωγή απέτυχε: {0}
+Could not import: {0}	Η εισαγωγή απέτυχε: {0}
+Could not read {0}.	Δεν είναι δυνατή η ανάγνωση του {0}.
+No transactions to import in {0}.	Δεν υπάρχουν συναλλαγές για εισαγωγή στο {0}.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Το Jolly Budget δεν μπορεί να διαβάσει τις ημερομηνίες σε αυτό το αρχείο. Χρησιμοποιήστε MM/DD/YYYY, DD/MM/YYYY ή YYYY/MM/DD.
+Open a budget before importing a bank file.	Ανοίξτε έναν προϋπολογισμό πριν εισαγάγετε αρχείο τράπεζας.
+Transactions to import: {0}	Συναλλαγές προς εισαγωγή: {0}
+Choose an account…	Επιλέξτε λογαριασμό…
+Reconciled transactions: {0}. Reconciled up to {1}.	Συναλλαγές που συμφωνήθηκαν: {0}. Συμφωνία έως {1}.
+A balance adjustment was added for the difference.	Προστέθηκε προσαρμογή υπολοίπου για τη διαφορά.
+Could not restore the budget ZIP: {0}	Δεν ήταν δυνατή η επαναφορά του προϋπολογισμού ZIP: {0}
+Could not create the budget: {0}	Δεν ήταν δυνατή η δημιουργία του προϋπολογισμού: {0}
+Pick an account.	Επιλέξτε λογαριασμό.
+Pick the account to transfer to.	Επιλέξτε τον λογαριασμό προορισμού της μεταφοράς.
+Choose how often it repeats.	Επιλέξτε πόσο συχνά επαναλαμβάνεται.
+Enter an outflow or an inflow.	Εισαγάγετε εκροή ή εισροή.
+Enter the amount to transfer as an outflow.	Εισαγάγετε το ποσό της μεταφοράς ως εκροή.
+Enter a signed amount on each split line.	Εισαγάγετε ποσό με πρόσημο σε κάθε γραμμή διαχωρισμού.
+Split amounts must add up to {0}.	Τα επιμέρους ποσά πρέπει να έχουν άθροισμα {0}.
+The date should look like {0}.	Η ημερομηνία πρέπει να έχει τη μορφή {0}.
+Give the account a name.	Δώστε όνομα στον λογαριασμό.
+This transaction has changed. Open it again to edit it.	Αυτή η συναλλαγή άλλαξε. Ανοίξτε την ξανά για επεξεργασία.
+Cleared: click to mark uncleared	Εκκαθαρισμένη: κάντε κλικ για σήμανση ως μη εκκαθαρισμένη
+Uncleared: click to mark cleared	Μη εκκαθαρισμένη: κάντε κλικ για σήμανση ως εκκαθαρισμένη
+Edit Scheduled Transaction	Επεξεργασία προγραμματισμένης συναλλαγής
+Save and add another	Αποθήκευση και προσθήκη άλλης
+To account…	Προς λογαριασμό…
+From account…	Από λογαριασμό…
+Bank:	Τράπεζα:
+Yours:	Δική σας:
+No spending in this timeframe	Δεν υπάρχουν δαπάνες σε αυτή την περίοδο
+Could not save: {0}	Η αποθήκευση απέτυχε: {0}
+Saved to {0}.	Αποθηκεύτηκε στο {0}.
+Could not open cloud budgets	Δεν ήταν δυνατό το άνοιγμα των προϋπολογισμών στο cloud
+Could not download the budget	Δεν ήταν δυνατή η λήψη του προϋπολογισμού
+Could not upload the budget	Δεν ήταν δυνατή η μεταφόρτωση του προϋπολογισμού
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Ο πάροχος δεν εξουσιοδότησε αυτή τη σύνδεση. Συνδεθείτε ξανά και εγκρίνετε την πρόσβαση στο πρόγραμμα περιήγησης.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Ο πάροχος αρνήθηκε την πρόσβαση. Βεβαιωθείτε ότι έχετε δικαίωμα ανάγνωσης και εγγραφής στον προϋπολογισμό ή συνδεθείτε με τον λογαριασμό στον οποίο ανήκει.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Υπάρχει ήδη στο cloud προϋπολογισμός με αυτό το όνομα. Ανοίξτε το υπάρχον αντίγραφο ή δώστε άλλο όνομα στον τοπικό προϋπολογισμό πριν τον μεταφορτώσετε.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Δεν βρέθηκε ένα απαραίτητο αρχείο. Βεβαιωθείτε ότι ολόκληρο το πακέτο .ynab4 βρίσκεται στο cloud και δεν έχει μετακινηθεί ή διαγραφεί.
+The provider has run out of storage. Free space in your cloud account, then try again.	Ο χώρος του παρόχου εξαντλήθηκε. Ελευθερώστε χώρο στον λογαριασμό σας στο cloud και δοκιμάστε ξανά.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Ο πάροχος δεν είναι προσωρινά διαθέσιμος ή περιορίζει τα αιτήματα. Περιμένετε λίγο και δοκιμάστε ξανά.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Το Jolly Budget δεν μπόρεσε να συνδεθεί με τον πάροχο. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και δοκιμάστε ξανά.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Ο προϋπολογισμός στο cloud άλλαξε ενώ το Jolly Budget εργαζόταν. Αφήστε τις άλλες συσκευές να ολοκληρώσουν τον συγχρονισμό και δοκιμάστε ξανά.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Το πρόγραμμα περιήγησης δεν επέστρεψε στο Jolly Budget. Κλείστε τα άλλα παράθυρα σύνδεσης και δοκιμάστε ξανά. Αν ο πάροχος αναφέρει σφάλμα ανακατεύθυνσης, στείλτε τις λεπτομέρειες στην υποστήριξη.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Το Jolly Budget δεν μπόρεσε να γράψει σε αυτόν τον υπολογιστή. Ελέγξτε τον χώρο στον δίσκο και αν μπορείτε να γράψετε στον φάκελο του προϋπολογισμού ή των ρυθμίσεων.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Η ενέργεια στο cloud σταμάτησε απροσδόκητα. Δοκιμάστε ξανά. Αν επαναληφθεί, στείλτε τις λεπτομέρειες στην υποστήριξη.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Βεβαιωθείτε ότι μπορείτε να ανοίξετε τον προϋπολογισμό στον λογαριασμό σας στο cloud και δοκιμάστε ξανά. Αν το πρόβλημα συνεχιστεί, στείλτε τις λεπτομέρειες στην υποστήριξη.
+Open a cloud budget	Άνοιγμα προϋπολογισμού από το cloud
+No budgets found	Δεν βρέθηκαν προϋπολογισμοί
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Μεταφορτώστε τον προϋπολογισμό από το Jolly Budget και συνδεθείτε με τον ίδιο λογαριασμό Google σε κάθε συσκευή.
+Check cloud folder	Έλεγχος φακέλου cloud
+Move cloud budget	Μετακίνηση προϋπολογισμού στο cloud
+Find existing budget	Εύρεση υπάρχοντος προϋπολογισμού
+Sign in again	Σύνδεση ξανά
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Ο κοινόχρηστος φάκελος iCloud του Jolly Budget δεν είναι διαθέσιμος. Ενεργοποιήστε το iCloud Drive σε αυτό το Mac και ανοίξτε το Jolly Budget στο iPhone ή το iPad σας με τον ίδιο λογαριασμό Apple.
+Enter the phone’s local IPv4 address.	Εισαγάγετε την τοπική διεύθυνση IPv4 του τηλεφώνου.
+Enter the eight-character passcode shown on the phone.	Εισαγάγετε τον κωδικό πρόσβασης οκτώ χαρακτήρων που εμφανίζεται στο τηλέφωνο.
+Wi-Fi pairing expired.	Η σύζευξη Wi-Fi έληξε.
+Could not open the user guide.	Δεν ήταν δυνατό το άνοιγμα του οδηγού χρήσης.
+Previous topic	Προηγούμενο θέμα
+Saving…	Αποθήκευση…
+Rename budget	Μετονομασία προϋπολογισμού
+My budget	Ο προϋπολογισμός μου
+This budget is read-only.	Αυτός ο προϋπολογισμός είναι μόνο για ανάγνωση.
+The cloud upload is still pending.	Η μεταφόρτωση στο cloud εκκρεμεί ακόμη.
+The synced budget changed. This transaction is outside the current filter.	Ο συγχρονισμένος προϋπολογισμός άλλαξε. Αυτή η συναλλαγή δεν περιλαμβάνεται στο τρέχον φίλτρο.
+Enter at least two splits that add up to the transaction amount.	Εισαγάγετε τουλάχιστον δύο μέρη με άθροισμα ίσο με το ποσό της συναλλαγής.
+Frequency unavailable	Η συχνότητα δεν είναι διαθέσιμη
+Getting location…	Εντοπισμός τοποθεσίας…
+Find nearby	Αναζήτηση κοντά
+No saved payees are nearby.	Δεν υπάρχουν αποθηκευμένοι δικαιούχοι κοντά.
+No saved payee locations for this budget.	Δεν υπάρχουν αποθηκευμένες τοποθεσίες δικαιούχων για αυτόν τον προϋπολογισμό.
+Location saved for {0} on this device.	Η τοποθεσία για {0} αποθηκεύτηκε σε αυτή τη συσκευή.
+Could not complete the location action. You can still choose or enter a payee.	Δεν ήταν δυνατή η ολοκλήρωση της ενέργειας τοποθεσίας. Μπορείτε ακόμα να επιλέξετε ή να εισαγάγετε δικαιούχο.
+Remove from ZIP copy	Αφαίρεση από το αντίγραφο ZIP
+Remove transaction from the exported copy?	Αφαίρεση της συναλλαγής από το αντίγραφο εξαγωγής;
+iCloud Drive is not available.	Το iCloud Drive δεν είναι διαθέσιμο.
+A different budget with the same name already exists in /jolly-budget.	Υπάρχει ήδη άλλος προϋπολογισμός με το ίδιο όνομα στο /jolly-budget.
+category.MasterCategory/__PreYNABDebtMaster__	Χρέος από πριν αρχίσετε τον προϋπολογισμό
+Turquoise	Τιρκουάζ
+Indigo	Λουλακί
+Graphite	Γραφίτης
+Sign in to {0}…	Σύνδεση στο {0}…
+Stop syncing…	Διακοπή συγχρονισμού…
+Stop syncing this budget	Διακοπή συγχρονισμού αυτού του προϋπολογισμού
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Αποθηκεύεται ένα αντίγραφο σε φάκελο που επιλέγετε και ανοίγει. Το αντίγραφο στο {0} παραμένει, αλλά δεν λαμβάνει πλέον τις αλλαγές αυτού του υπολογιστή.
+Changes made on other devices since the last sync aren’t included.	Δεν περιλαμβάνονται αλλαγές που έγιναν σε άλλες συσκευές μετά τον τελευταίο συγχρονισμό.
+Signed in to {0}.	Συνδεθήκατε στο {0}.
+This budget is now only on this computer, in {0}.	Αυτός ο προϋπολογισμός βρίσκεται πλέον μόνο σε αυτόν τον υπολογιστή: {0}.
+Choose folder…	Επιλογή φακέλου…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Επιλέξτε έναν φάκελο που δεν συγχρονίζεται από το Dropbox ή το iCloud Drive.

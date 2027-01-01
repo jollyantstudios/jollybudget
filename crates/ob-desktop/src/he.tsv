@@ -1,0 +1,780 @@
+File	קובץ
+Edit	עריכה
+Go	מעבר
+Appearance	מראה
+Settings	הגדרות
+Language	שפה
+Use system language	שימוש בשפת המערכת
+Budget	תקציב
+Reports	דוחות
+All Accounts	כל החשבונות
+On-Budget Accounts	חשבונות בתקציב
+Off-Budget Accounts	חשבונות מחוץ לתקציב
+Budget Accounts	חשבונות בתקציב
+Closed Accounts	חשבונות סגורים
+Add Account	הוספת חשבון
+Close Account…	סגירת חשבון…
+Reopen Account	פתיחה מחדש של החשבון
+Account	חשבון
+Name	שם
+Type	סוג
+Checking	חשבון עובר ושב
+Savings	חיסכון
+Credit Card	כרטיס אשראי
+Cash	מזומן
+Mortgage	משכנתה
+Investment Account	חשבון השקעות
+Line of Credit	מסגרת אשראי
+Other Asset	נכס אחר
+Other Liability	התחייבות אחרת
+Budget Properties	הגדרות תקציב
+Budget Properties…	הגדרות תקציב…
+Budget name	שם התקציב
+Currency	מטבע
+Set up your budget	הגדרת התקציב
+Browse for a budget snapshot	חיפוש קובץ תמונת מצב של התקציב
+First account name	שם החשבון הראשון
+Create a new budget	יצירת תקציב חדש
+New Budget…	תקציב חדש…
+Open Budget…	פתיחת תקציב…
+Open Budget	פתיחת תקציב
+Open a budget on this device	פתיחת תקציב במכשיר זה
+Open a YNAB 4 budget (.ynab4)	פתיחת תקציב YNAB 4 ‏(.ynab4)
+Open Recent	פתיחת תקציב אחרון
+Saved budgets	תקציבים שמורים
+Active budget	תקציב פעיל
+Restore a budget from ZIP	שחזור תקציב מקובץ ZIP
+Restore budget ZIP…	שחזור תקציב מקובץ ZIP…
+Export budget ZIP…	ייצוא תקציב לקובץ ZIP…
+Export budget ZIP	ייצוא תקציב לקובץ ZIP
+Load Another Version	טעינת גרסה אחרת
+Make a Fresh Start…	התחלה מחדש…
+Open from Dropbox	פתיחה מ-Dropbox
+Open from Google Drive	פתיחה מ-Google Drive
+Open from iCloud Drive	פתיחה מ-iCloud Drive
+Cloud accounts	חשבונות ענן
+Sync now	סנכרון עכשיו
+Sync with a computer over Wi-Fi	סנכרון עם מחשב דרך Wi-Fi
+Wi-Fi Sync	סנכרון דרך Wi-Fi
+Pair manually	צימוד ידני
+Passcode	קוד גישה
+IP address	כתובת IP
+Start pairing	התחלת צימוד
+End pairing	סיום צימוד
+Scan desktop QR code	סריקת קוד QR מהמחשב
+Waiting for desktop…	ממתין למחשב…
+Try again	ניסיון חוזר
+Download	הורדה
+Upload	העלאה
+Budgeted	הוקצה
+Available to Budget	סכום זמין להקצאה
+Balance	יתרה
+Outflows	תשלומים
+Inflow	תקבול
+Outflow	תשלום
+Activity	פעילות
+Income	הכנסות
+Expenses	הוצאות
+Overbudgeted	הקצאת יתר
+Categories	קטגוריות
+Category	קטגוריה
+Category…	קטגוריה…
+Uncategorized	ללא קטגוריה
+Hidden Categories	קטגוריות מוסתרות
+Hide Category	הסתרת קטגוריה
+Unhide Category	הצגת קטגוריה מוסתרת
+Add a Category	הוספת קטגוריה
+Add a Master Category	הוספת קבוצת קטגוריות
+Move Up	העברה למעלה
+Move Down	העברה למטה
+Move Money…	העברת סכום בין קטגוריות…
+Cover Overspending	כיסוי חריגה בתקציב
+Quick Budget	הקצאה מהירה
+Set allocation	קביעת סכום ההקצאה
+Edit budget	עריכת תקציב
+Date	תאריך
+Amount	סכום
+Payee	צד לעסקה
+Payees:	צדדים לעסקה:
+Memo	הערה
+Note	הערה
+Flag	דגל
+Check number	מספר המחאה
+No flag	ללא דגל
+Transaction	עסקה
+Transactions	עסקאות
+New transaction	עסקה חדשה
+Add a new transaction	הוספת עסקה
+Edit Transactions	עריכת עסקאות
+Approve Transaction	אישור עסקה
+Needs approval	ממתין לאישור
+Transfer	העברה
+Transfer to	העברה אל
+No transfer	ללא העברה
+Make a transfer	ביצוע העברה
+Split	פיצול
+Add split line	הוספת שורת פיצול
+Remove split line	הסרת שורת פיצול
+Cleared	נרשם בחשבון
+Uncleared	טרם נרשם בחשבון
+Cleared Balance	יתרה לפי תנועות שנרשמו בחשבון
+Uncleared Transactions	עסקאות שטרם נרשמו בחשבון
+Working Balance	יתרה כולל עסקאות שטרם נרשמו
+Reconciled	הותאם לדף החשבון
+Reconcile	התאמה לדף החשבון
+Reconcile Account	התאמת החשבון לדף החשבון
+Hide reconciled	הסתרת עסקאות שהותאמו
+Show reconciled	הצגת עסקאות שהותאמו
+Search	חיפוש
+Search transactions	חיפוש עסקאות
+Search payees	חיפוש צד לעסקה
+Search currencies	חיפוש מטבעות
+Clear search	ניקוי החיפוש
+No matches	לא נמצאו תוצאות
+No matching transactions	לא נמצאו עסקאות תואמות
+No transactions this month	אין עסקאות בחודש זה
+All transactions	כל העסקאות
+Scheduled Transactions	עסקאות מתוזמנות
+Schedule a new transaction	תזמון עסקה חדשה
+Schedule a transfer	תזמון העברה
+Edit Scheduled Transfer	עריכת העברה מתוזמנת
+Enter due transactions	רישום עסקאות שהגיע מועדן
+Frequency	תדירות
+Once	פעם אחת
+Daily	מדי יום
+Weekly	מדי שבוע
+Monthly	מדי חודש
+Yearly	מדי שנה
+Every other week	מדי שבועיים
+Every other month	מדי חודשיים
+Twice a month	פעמיים בחודש
+Previous month	החודש הקודם
+Next month	החודש הבא
+This Month	החודש
+Last Month	החודש שעבר
+This Year	השנה
+Last Year	השנה שעברה
+All Dates	כל התאריכים
+Timeframe	טווח תאריכים
+Spending By Category	הוצאות לפי קטגוריה
+Spending By Payee	הוצאות לפי צד לעסקה
+Spending Trends	מגמות בהוצאות
+Income v. Expense	הכנסות מול הוצאות
+Net Worth	שווי נקי
+Assets	נכסים
+Debts	חובות
+Total	סך הכול
+Total Income	סך ההכנסות
+Total Expenses	סך ההוצאות
+Export report	ייצוא דוח
+Import	ייבוא
+Import Transactions	ייבוא עסקאות
+Export	ייצוא
+Add	הוספה
+Cancel	ביטול
+Close	סגירה
+Done	סיום
+OK	אישור
+Save	שמירה
+Save Changes	שמירת שינויים
+Delete	מחיקה
+Show	הצגה
+Amount needed: {0}	הסכום הדרוש: {0}
+Budgeted in {0}	הוקצה ב{0}
+Income for {0}	הכנסות עבור {0}
+Month year	{0} {1}
+Short month year	{0} {1}
+category.A4	תרומות
+category.A5	מעשר
+category.A6	צדקה
+category.A7	חשבונות חודשיים
+category.A8	שכר דירה או משכנתה
+category.A9	טלפון
+category.A10	אינטרנט
+category.A11	טלוויזיה בכבלים
+category.A12	חשמל
+category.A13	מים
+category.A14	גז טבעי, פרופאן או דלק לחימום
+category.A15	הוצאות יומיומיות
+category.A16	מצרכים
+category.A17	דלק
+category.A18	הוצאות אישיות
+category.A19	מסעדות
+category.A20	הוצאות רפואיות
+category.A21	ביגוד
+category.A22	מוצרים לבית
+category.A23	חיסכון להוצאות בלתי צפויות
+category.A24	קרן חירום
+category.A25	תיקוני רכב
+category.A26	תחזוקת הבית
+category.A27	ביטוח רכב
+category.A28	ביטוח חיים
+category.A29	ביטוח בריאות
+category.A30	ימי הולדת
+category.A31	חג המולד
+category.A32	יעדי חיסכון
+category.A33	החלפת רכב
+category.A34	חופשה
+category.A35	חובות
+category.A36	החזר הלוואת רכב
+category.A37	החזר הלוואת לימודים
+category.A38	החזר הלוואה אישית
+category.MasterCategory/__Hidden__	קטגוריות מוסתרות
+Not Budgeted in {0}	לא הוקצה ב־{0}
+Overspent in {0}	חריגה בהוצאות ב־{0}
+Opened {0}.	התקציב „{0}” נפתח.
+Entered scheduled transactions ({0}). They’re waiting for approval.	הוזנו עסקאות מתוזמנות ({0}). הן ממתינות לאישור.
+Could not enter scheduled transactions: {0}	לא ניתן היה להזין עסקאות מתוזמנות: {0}
+{0} to {1}	מ־{0} עד {1}
+Enter a valid amount.	יש להזין סכום תקין.
+Enter a valid date.	יש להזין תאריך תקין.
+Transaction saved.	העסקה נשמרה.
+Budget formats saved.	תבניות התקציב נשמרו.
+Import successful	הייבוא הושלם בהצלחה
+Last synced at	סונכרן לאחרונה ב־
+Waiting for the first sync.	ממתין לסנכרון הראשון.
+Syncing now…	מתבצע סנכרון…
+Pending sync	ממתין לסנכרון
+Ready.	מוכן.
+Changes synced.	השינויים סונכרנו.
+None due	אין עסקאות לביצוע
+month.Jan	ינו׳
+month.Feb	פבר׳
+month.Mar	מרץ
+month.Apr	אפר׳
+month.May.short	מאי
+month.Jun	יוני
+month.Jul	יולי
+month.Aug	אוג׳
+month.Sep	ספט׳
+month.Oct	אוק׳
+month.Nov	נוב׳
+month.Dec	דצמ׳
+month.January	ינואר
+month.February	פברואר
+month.March	מרץ
+month.April	אפריל
+month.May	מאי
+month.June	יוני
+month.July	יולי
+month.August	אוגוסט
+month.September	ספטמבר
+month.October	אוקטובר
+month.November	נובמבר
+month.December	דצמבר
+Open from Google Drive…	פתיחה מ־Google Drive…
+Open iCloud Drive budget…	פתיחת תקציב מ־iCloud Drive…
+Import transactions…	ייבוא עסקאות…
+Import transactions	ייבוא עסקאות
+Import Preview	תצוגה מקדימה של הייבוא
+Choose statement…	בחירת דף חשבון…
+Reload	טעינה מחדש
+Move to Group	העברה לקבוצה
+Move money	העברת כספים
+Choose destination	בחירת יעד
+Choose category	בחירת קטגוריה
+Choose date	בחירת תאריך
+Create Account	יצירת חשבון
+Close account	סגירת חשבון
+Mark as Cleared	סימון כעסקה שנקלטה
+Edit Transaction…	עריכת עסקה…
+Delete Scheduled Transaction	מחיקת עסקה מתוזמנת
+Search {0}	חיפוש ב־{0}
+Net Income	הכנסה נטו
+Total Spending	סך ההוצאות
+Select All	בחירת הכול
+Select None	ביטול הבחירה
+ Split (Multiple Categories)…	 פיצול בין כמה קטגוריות…
+(none)	(ללא)
+(remembered)	(נשמר)
+A copy was saved as "{0}".	עותק נשמר בשם „{0}”.
+ALL DATES	כל התאריכים
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	היתרות יכללו רק את העסקאות שנשמרו. לאחר מכן יש להתאים כל חשבון כדי לקבוע את יתרתו.
+Account moved.	החשבון הועבר.
+Accounts:	חשבונות:
+Add a master category	הוספת קבוצת קטגוריות
+Added {0}.	נוסף: {0}.
+All Categories	כל הקטגוריות
+All Income Sources	כל מקורות ההכנסה
+All Other Categories	כל שאר הקטגוריות
+All Other Payees	כל שאר המוטבים
+All Payees	כל המוטבים
+Amount budgeted last month	הסכום שהוקצה בחודש שעבר
+Arabic	ערבית
+Average outflows for last year	הוצאות ממוצעות ב־12 החודשים האחרונים
+Average outflows for last year (only {0} months available)	הוצאות ממוצעות ב־12 החודשים האחרונים (יש נתונים ל־{0} חודשים)
+Average outflows for last {0} months	הוצאות ממוצעות ב־{0} החודשים האחרונים
+Balance to {0}	יתרה עד {0}
+Blue	כחול
+Budget account	חשבון בתקציב
+Budget updated from	התקציב עודכן מ־
+Calculate amount	חישוב סכום
+Calculator	מחשבון
+Cannot divide by zero.	אי אפשר לחלק באפס.
+Carry overspending forward (red arrow)	העברת הוצאות עודפות לחודש הבא (חץ אדום)
+Categories:	קטגוריות:
+Category group moved.	קבוצת הקטגוריות הועברה.
+Category moved.	הקטגוריה הועברה.
+Choose an account and check the date format in the import preview.	יש לבחור חשבון ולבדוק את פורמט התאריך בתצוגה המקדימה של הייבוא.
+Choose saved payee	בחירת מוטב שמור
+Close all	כיווץ הכול
+Copy to your Dropbox folder	העתקה לתיקיית Dropbox
+Could not open or save that budget.	לא ניתן לפתוח או לשמור את התקציב הזה.
+Could not select a budget archive.	לא ניתן לבחור ארכיון תקציב.
+Custom	מותאם אישית
+Custom accent	צבע הדגשה מותאם אישית
+Custom accent…	צבע הדגשה מותאם אישית…
+Dark	כהה
+Dates	תאריכים
+Dates are written as	תצוגת תאריכים
+Delete everything before:	מחיקת כל הנתונים לפני:
+Download a statement from your bank or credit card provider.	יש להוריד דף חשבון מהבנק או מחברת כרטיס האשראי.
+Dropbox Sync	סנכרון Dropbox
+Enter a budget name.	יש להזין שם לתקציב.
+Enter a name for your first account.	יש להזין שם לחשבון הראשון.
+Enter a nonnegative amount.	יש להזין אפס או סכום חיובי.
+Enter a positive amount.	יש להזין סכום חיובי.
+Enter a second amount.	יש להזין סכום שני.
+Enter a six-digit hex color.	יש להזין קוד צבע הקסדצימלי בן שש ספרות.
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	יש להזין את היתרה והתאריך מדף החשבון. עסקאות שנקלטו עד לתאריך זה יסומנו כמותאמות. כל הפרש יירשם כתיקון.
+Erased all transactions and budget data prior to {0}.	כל העסקאות ונתוני התקציב שלפני {0} נמחקו.
+Erased all transactions and budget data.	כל העסקאות ונתוני התקציב נמחקו.
+Every 3 months	כל שלושה חודשים
+Every 4 months	כל ארבעה חודשים
+Every 4 weeks	כל ארבעה שבועות
+Every other year	אחת לשנתיים
+Expected a YNAB 4 budget snapshot.	נדרש עותק שמור של תקציב YNAB 4.
+Export edited ZIP	ייצוא קובץ ZIP מעודכן
+Forest	ירוק יער
+Formats	פורמטים
+Fr	ו׳
+Frequency…	תדירות…
+From {0} · {1}	מ־{0} · {1}
+From:	מתאריך:
+Gold	זהב
+Green	ירוק
+High Contrast	ניגודיות גבוהה
+How amounts and dates will look.	תצוגה מקדימה של סכומים ותאריכים.
+Import transactions from a bank file	ייבוא עסקאות מקובץ בנק
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	ייבוא עסקאות מקובץ בנק (OFX, QFX, QIF או CSV)
+In iCloud Drive	ב־iCloud Drive
+In your Dropbox folder	בתיקיית Dropbox שלך
+Income for next month	הכנסה לחודש הבא
+Income for this month	הכנסה לחודש הנוכחי
+Keep this budget up to date on your other devices.	סנכרון התקציב עם המכשירים האחרים שלך.
+Latest 3 Months	שלושת החודשים האחרונים
+Light	בהיר
+Load This Version	טעינת הגרסה הזאת
+Load the version saved on {0}?	לטעון את הגרסה שנשמרה ב־{0}?
+Loaded the version saved on {0}.	נטענה הגרסה שנשמרה ב־{0}.
+Make a Fresh Start	התחלה מחדש
+Make a fresh start with your budget	התחלת התקציב מחדש
+Mark as Uncleared	סימון כעסקה שטרם נקלטה
+Memos:	הערות:
+Merchant Account	חשבון סליקה
+Mo	ב׳
+Month	חודש
+Move	העברה
+Move to	העברה אל
+Negative for outflow, positive for inflow	סכום שלילי להוצאה, חיובי להכנסה
+Nothing has changed.	לא בוצעו שינויים.
+Numbers	מספרים
+OR	או
+On your phone, open Wi-Fi Sync and scan this code.	בטלפון, יש לפתוח את הסנכרון דרך Wi-Fi ולסרוק את הקוד הזה.
+Only changes how Jolly Budget looks here.	משנה את מראה Jolly Budget רק במכשיר הזה.
+Only on this computer	רק במחשב הזה
+Open all	הרחבת הכול
+Orange	כתום
+Outflows last month	הוצאות בחודש שעבר
+Pair with mobile over Wi-Fi…	צימוד לטלפון דרך Wi-Fi…
+PayPal	PayPal
+Plum	שזיף
+Purple	סגול
+Recommended when your bank offers either format.	מומלץ כשהבנק מציע את שני הפורמטים.
+Red	אדום
+Result is out of range.	התוצאה מחוץ לטווח.
+Rose	ורוד
+Sa	ש׳
+Save this report as a CSV file	שמירת הדוח כקובץ CSV
+Saved in the budget, so every device shows amounts and dates this way.	הפורמטים נשמרים בתקציב כדי שסכומים ותאריכים יוצגו באותו אופן בכל המכשירים.
+Search All Accounts	חיפוש בכל החשבונות
+Show all	הצגת הכול
+Sign out of	התנתקות מ־
+Signed amount	סכום עם סימן
+Skip this guide next time	דילוג על המדריך בפעם הבאה
+Spending	הוצאות
+Split memo	הערה לחלק מהעסקה
+Su	א׳
+Sync	סנכרון
+Synced with	סונכרן עם
+System default	ברירת המחדל של המערכת
+Take overspending from next month	כיסוי ההוצאות העודפות מתקציב החודש הבא
+Th	ה׳
+The Dropbox desktop app keeps it in sync.	אפליקציית Dropbox במחשב מסנכרנת את התקציב.
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	התקציב הנוכחי יגובה תחילה כדי שיהיה אפשר לטעון אותו שוב מתפריט זה. המכשירים האחרים יטענו את הגרסה שנבחרה בפעם הבאה שיפתחו את התקציב.
+The budget file is larger than 64 MB.	קובץ התקציב גדול מ־64 מ״ב.
+There are no backups available yet	אין עדיין גיבויים זמינים
+This computer	המחשב הזה
+This needs a category	יש לבחור קטגוריה
+Through:	עד תאריך:
+Time	שעה
+Timeframe:	טווח תאריכים:
+Total scheduled outflows this month	סך ההוצאות המתוזמנות לחודש הזה
+Transfer : {0}	העברה: {0}
+Transfer updated.	ההעברה עודכנה.
+Tu	ג׳
+Twice a year	פעמיים בשנה
+Updated {0} empty allocations.	הקצאות ריקות שעודכנו: {0}.
+Upload it to sync with your phone and other computers.	יש להעלות את התקציב כדי לסנכרן אותו עם הטלפון ומחשבים אחרים.
+Upload to	העלאה אל
+Use amount	שימוש בסכום
+Using the Dropbox desktop app?	משתמשים באפליקציית Dropbox במחשב?
+We	ד׳
+Yellow	צהוב
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	החשבונות, העסקאות המתוזמנות והקטגוריות יישמרו. שאר העסקאות ונתוני התקציב יימחקו. כך יהיה אפשר להתחיל מחדש מהיום עם ההגדרות הקיימות. עותק של התקציב הנוכחי יישמר למקרה שיהיה בו צורך.
+into:	אל:
+macOS keeps it in sync.	macOS מסנכרנת את התקציב.
+read-only	לקריאה בלבד
+synced	מסונכרן
+syncing…	מסתנכרן…
+{0} of {1} Categories	קטגוריות: {0} מתוך {1}
+{0} of {1} Payees	מוטבים: {0} מתוך {1}
+{0} transactions	מספר העסקאות: {0}
+Jan	ינו׳
+Feb	פבר׳
+Mar	מרץ
+Apr	אפר׳
+May	מאי
+Jun	יוני
+Jul	יולי
+Aug	אוג׳
+Sep	ספט׳
+Oct	אוק׳
+Nov	נוב׳
+Dec	דצמ׳
+January	ינואר
+February	פברואר
+March	מרץ
+April	אפריל
+June	יוני
+July	יולי
+August	אוגוסט
+September	ספטמבר
+October	אוקטובר
+November	נובמבר
+December	דצמבר
+Amount to cover {0}	סכום לכיסוי: {0}
+Budget refreshed from Dropbox.	התקציב רוענן מ־Dropbox.
+Budget refreshed from iCloud Drive.	התקציב רוענן מ־iCloud Drive.
+Budget refreshed.	התקציב רוענן.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	תיקיית ההגדרות של המחשב הזה לא נמצאה, לכן אי אפשר לשמור את ההתחברויות לענן.
+Choose a payee to rename it or combine others into it.	יש לבחור צד לעסקה כדי לשנות את שמו או למזג לתוכו צדדים אחרים.
+Choose where to restore the budget	בחירת מיקום לשחזור התקציב
+Close all master categories	כיווץ כל קבוצות הקטגוריות
+Cloud budgets	תקציבים בענן
+Cloud sync failed: {0}	הסנכרון עם הענן נכשל: {0}
+Combine payees	מיזוג צדדים לעסקה
+Copy to Dropbox with a new name	העתקה ל־Dropbox בשם חדש
+Could not set up this computer’s budget identity.	לא ניתן להגדיר את זהות התקציב של המחשב הזה.
+Cover Overspending…	כיסוי חריגה בתקציב…
+Deleted {0}.	{0} נמחק.
+Downloading the budget from {0}…	התקציב מורד מ־{0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	התחברות ל־Dropbox דורשת מפתח של אפליקציית Dropbox עם גישה לקבצים. יש להגדיר את OB_DROPBOX_APP_KEY לפני הפעלת Jolly Budget.
+Edit Account	עריכת חשבון
+Edit Account…	עריכת חשבון…
+End Wi-Fi pairing before opening another budget.	יש לסיים את הצימוד דרך Wi-Fi לפני פתיחת תקציב אחר.
+Enter details manually	הזנת הפרטים ידנית
+Export budget and register	ייצוא התקציב ויומן התנועות
+Export budget and register (CSV, QIF)…	ייצוא התקציב ויומן התנועות (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	יש להשלים את ההתחברות ל־Dropbox בדפדפן.
+Finish signing in to Google Drive in your web browser.	יש להשלים את ההתחברות ל־Google Drive בדפדפן.
+Looking for budgets in {0}…	מתבצע חיפוש תקציבים ב־{0}…
+Master category	קבוצת קטגוריות
+Mobile budget synced.	התקציב בנייד סונכרן.
+Month note saved.	ההערה לחודש נשמרה.
+New Budget	תקציב חדש
+No category can cover the shortfall in this view.	בתצוגה הזו אין קטגוריה שיכולה לכסות את הגירעון.
+On your phone, open Wi-Fi Sync and choose Start pairing.	בטלפון, יש לפתוח את סנכרון דרך Wi-Fi ולבחור התחלת צימוד.
+Only a category no transaction uses can be deleted.	אפשר למחוק רק קטגוריה שאף עסקה לא משתמשת בה.
+Only an empty master category can be deleted.	אפשר למחוק רק קבוצת קטגוריות ריקה.
+Open Dropbox budget…	פתיחת תקציב מ־Dropbox…
+Open all master categories	הרחבת כל קבוצות הקטגוריות
+Payee Settings	הגדרות צדדים לעסקה
+Phone IP address	כתובת ה־IP של הטלפון
+Phone passcode	קוד הגישה של הטלפון
+Rename	שינוי שם
+Rename, Note or Delete…	שינוי שם, הערה או מחיקה…
+Renamed to {0}.	השם שונה ל־{0}.
+Restore budget ZIP	שחזור תקציב מקובץ ZIP
+Scan QR code	סריקת קוד QR
+Sign in to {0} from the File menu to sync this budget.	כדי לסנכרן את התקציב הזה, יש להתחבר ל־{0} מתפריט קובץ.
+Signed out of {0}.	בוצעה התנתקות מ־{0}.
+Syncing…	מסנכרן…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	התקציב נמצא עכשיו ב־{0} {1}. Jolly Budget פתח את העותק בענן ושומר אותו מסונכרן. יש להמשיך להשתמש בעותק הזה; המקור במחשב הזה כבר לא מתעדכן.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	הפעולה תעלה את התקציב ל־{0} {1} ותסנכרן אותו שם במקום ב־{2}. העותק ב־{2} יישאר, אבל יפסיק לקבל את השינויים מהמחשב הזה. יש להעביר גם את שאר המכשירים לעותק החדש, אחרת שני העותקים יתרחקו זה מזה.
+Undo	ביטול הפעולה האחרונה
+Uploading the budget to {0}…	התקציב מועלה ל־{0}…
+Apply	החל
+Swap with Payees	החלפה עם הצדדים לעסקה
++ Line	+ שורה
+Close {0}?	לסגור את {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	החשבון יעבור לחשבונות סגורים. התנועות שלו נשארות בתקציב.
+Imported and matched with a transaction you entered: approve it to accept the match	יובאה והותאמה לעסקה שהזנת: יש לאשר אותה כדי לקבל את ההתאמה
+Entered automatically: approve it to accept it	הוזנה אוטומטית: יש לאשר אותה כדי לקבל אותה
+Open from Yandex Disk	פתיחה מ-Yandex Disk
+Open from Yandex Disk…	פתיחה מ-Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	יש להשלים את ההתחברות ל־Yandex Disk בדפדפן.
+Sync Yandex Disk now	סנכרון עם Yandex Disk עכשיו
+No YNAB budgets were found in Yandex Disk /jolly-budget.	לא נמצאו תקציבי YNAB בתיקיית ‎/jolly-budget ב־Yandex Disk.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	יש למקם את תיקיית ‎.ynab4 של התקציב ב־Yandex Disk /jolly-budget, להמתין לסיום ההעלאה ולנסות שוב.
+Save a Version	שמירת גרסה
+Version saved.	הגרסה נשמרה.
+Open as a copy	פתיחה כעותק
+Open from Dropbox account…	פתיחה מחשבון Dropbox…
+Open from local Dropbox folder…	פתיחה מתיקיית Dropbox מקומית…
+(No Category)	(ללא קטגוריה)
+1 transaction	עסקה אחת
+Add a New Rename Rule	הוספת כלל לשינוי שם
+Approve	אישור
+Autocomplete (all payees):	השלמה אוטומטית (כל הצדדים לעסקה):
+Automatically categorize this payee as:	סיווג אוטומטי של הצד לעסקה הזה בתור:
+Categorize As	סיווג בתור
+Category changed.	הקטגוריה שונתה.
+Changed the category of {0} transactions.	הקטגוריה שונתה במספר עסקאות: {0}.
+Click to rename	יש ללחוץ כדי לשנות שם
+Combine {0} into {1}? Their transactions will be renamed.	למזג את {0} אל {1}? שמות העסקאות שלהם ישתנו.
+Combined {0} payees.	מספר הצדדים לעסקה שמוזגו: {0}.
+Contains	מכיל
+Ends with	מסתיים ב
+For one transaction dated in the future.	לעסקה אחת עם תאריך עתידי.
+Imported transactions can't be renamed to a transfer.	אי אפשר לשנות שם של עסקאות מיובאות להעברה.
+Imported transactions named like this get this payee from now on.	מעכשיו עסקאות מיובאות עם שם כזה יקבלו את הצד לעסקה הזה.
+Is	שווה ל
+List and Autocomplete this payee	הצגה והשלמה אוטומטית של הצד לעסקה הזה
+Make recurring…	הפיכה לחוזרת…
+Match	התאמה
+Matched. Approve it to accept the match.	הותאם. יש לאשר את העסקה כדי לקבל את ההתאמה.
+Matches: {0}	תואמים: {0}
+Move to account	העברה לחשבון
+Move to scheduler…	העברה לעסקאות מתוזמנות…
+Moved 1 transaction.	עסקה אחת הועברה.
+Moved to Scheduled Transactions.	הועבר לעסקאות מתוזמנות.
+Moved {0} transactions.	מספר העסקאות שהועברו: {0}.
+No other payee matches these rules.	אין צד אחר לעסקה שתואם לכללים האלה.
+Nothing to change.	אין מה לשנות.
+Nothing was moved.	שום דבר לא הועבר.
+Only the rule is added; no payee changes name.	רק הכלל נוסף; אף צד לעסקה לא משנה שם.
+Payee saved.	הצד לעסקה נשמר.
+Payee settings…	הגדרות הצד לעסקה…
+Payees renamed: {0}	צדדים לעסקה ששמם שונה: {0}
+Reject (Delete)	דחייה (מחיקה)
+Remove this rule	הסרת הכלל הזה
+Rename Existing Payees	שינוי שם של צדדים קיימים לעסקה
+Rename Like Payees	שינוי שם של צדדים דומים לעסקה
+Rename imported transactions to {0} if payee:	שינוי שם של עסקאות מיובאות ל־{0} אם הצד לעסקה:
+Rename like payees…	שינוי שם של צדדים דומים לעסקה…
+Rename payees that	שינוי שם של צדדים לעסקה ש
+Rename rules saved.	כללי שינוי השם נשמרו.
+Starts with	מתחיל ב
+That payee no longer exists.	הצד לעסקה הזה כבר לא קיים.
+Their old names become rename rules.	השמות הקודמים שלהם יהפכו לכללי שינוי שם.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	יש לסמן עסקה מיובאת אחת ועסקה אחת שהוזנה ידנית, באותו חשבון ובאותו סכום.
+Transfer payees can't be combined.	אי אפשר למזג צדדים של העברות.
+Transfers don't get a category automatically.	העברות לא מקבלות קטגוריה באופן אוטומטי.
+Unmatch	ביטול התאמה
+Unmatched.	ההתאמה בוטלה.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	כשהאפשרות כבויה, הצד לעסקה לא מוצע בזמן ההקלדה. העסקאות שלו לא משתנות.
+Rename them to	שינוי השם שלהם ל
+(used in {0})	(בשימוש ב־{0})
+{0} left where they were (reconciled, or a transfer that can't move there).	נשארו במקומן: {0} (נקלטו, או העברה שאי אפשר להעביר לשם).
+{0} payees will become one:	מספר הצדדים לעסקה שיהפכו לאחד: {0}
+Back	חזרה
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	יש לבדוק את מצב הסנכרון באפליקציית שולחן העבודה של ספק האחסון ולהפוך את התקציב המלא לזמין במצב לא מקוון. פרטים: {0}
+Close guide	סגירת המדריך
+Cloud sync	סנכרון ענן
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	לא ניתן היה להפעיל את סנכרון הענן. יש לבדוק את תיקיית ההגדרות של האפליקציה ולהתחבר מחדש דרך חשבונות ענן.
+Details	פרטים
+Dismiss	סגירה
+Edit balance	עריכת יתרה
+Is {0} your starting balance?	האם {0} היא יתרת הפתיחה שלך?
+Keep zero balance	השארת יתרה אפס
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	יש לוודא שהתחברת לחשבון הנכון ושחבילת ‎.ynab4 המלאה נמצאת בתיקיית jolly-budget שלה.
+Personal/Family	אישי/משפחתי
+Small Business	עסק קטן
+Start walkthrough	התחלת הסיור
+Starting categories	קטגוריות התחלתיות
+Step {0} of {1}	שלב {0} מתוך {1}
+Take a short tour of categories, accounts, and planning your first month.	סיור קצר בקטגוריות, בחשבונות ובתכנון החודש הראשון שלך.
+The app settings folder is unavailable.	תיקיית ההגדרות של האפליקציה אינה זמינה.
+You can keep this balance or go back and enter another amount.	אפשר להשאיר את היתרה הזו או לחזור ולהזין סכום אחר.
+Your new budget is ready	התקציב החדש שלך מוכן
+Date of Current Balance:	תאריך היתרה הנוכחית:
+You can always change this later	תמיד אפשר לשנות זאת מאוחר יותר
+Select an Account Type…	בחירת סוג חשבון…
+This account should affect my budget	חשבון זה ישפיע על התקציב שלי
+This account should not affect my budget	חשבון זה לא ישפיע על התקציב שלי
+Edit category	עריכת קטגוריה
+Hide this category	הסתרת קטגוריה זו
+Delete this category	מחיקת קטגוריה זו
+Delete Note	מחיקת ההערה
+Click to add a note here	יש ללחוץ כדי להוסיף כאן הערה
+Edit Payees	עריכת מוטבים
+Budget Categories	קטגוריות התקציב
+What date do you want to reconcile against?	לאיזה תאריך ברצונך לבצע התאמה?
+What is your account balance on that date?	מהי יתרת החשבון באותו תאריך?
+Fill in all empty budget cells with:	מילוי כל תאי התקציב הריקים לפי:
+Remove Flag	הסרת הדגל
+Create a New Account	הוספת חשבון חדש
+Budget Account	חשבון בתקציב
+Off-Budget	חשבון מחוץ לתקציב
+Add Category	הוספת קטגוריה
+Memorized Payees	מוטבים שמורים
+Budget values used last month	הסכום שהוקצה בחודש שעבר
+Average outflows for the last {0} months	הוצאות ממוצעות ב־{0} החודשים האחרונים
+Average outflows for the last year	הוצאות ממוצעות ב־12 החודשים האחרונים
+Name:	שם:
+Current Balance:	יתרה נוכחית:
+Type:	סוג:
+Go to Accounts	מעבר לחשבונות
+Go to Budget	מעבר לתקציב
+Go to Reports	מעבר לדוחות
+Go to Payee Settings	מעבר להגדרות צדדים לעסקה
+Help	עזרה
+User Guide (English)	מדריך למשתמש (באנגלית)
+Getting Started	צעדים ראשונים
+About {0}	אודות {0}
+Quit {0}	יציאה מ-{0}
+Hide {0}	הסתרת {0}
+Hide Others	הסתרת אחרים
+Services	שירותים
+Window	חלון
+Minimize	מזעור
+Zoom	שינוי גודל
+Meet your budget	היכרות עם התקציב שלך
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	״הוקצה״ הוא הסכום שהקצית. ״תשלומים״ הוא מה שהוצאת. ״יתרה״ היא מה שנשאר.
+Choose your categories	בחירת הקטגוריות
+Expand a group to see its categories. Use + to add a group or category.	יש להרחיב קבוצה כדי לראות את הקטגוריות שלה. בעזרת + מוסיפים קבוצה או קטגוריה.
+Add your first account	הוספת החשבון הראשון
+Add an on-budget account with its current balance and date to continue.	כדי להמשיך, יש להוסיף חשבון בתקציב עם היתרה הנוכחית והתאריך.
+Check the starting balance	בדיקת היתרה ההתחלתית
+Check the account’s starting balance in its register.	יש לבדוק את היתרה ההתחלתית של החשבון ברישום שלו.
+Give Every Dollar a Job	תפקיד לכל שקל
+Assign money in the Budgeted column, starting with what you need before payday.	יש להקצות כסף בעמודה ״הוקצה״, ולהתחיל במה שצריך עד המשכורת.
+Save for a Rainy Day	חיסכון לימים קשים
+Set aside a little each month for future bills. Unspent amounts carry forward.	כדאי להפריש מעט בכל חודש לחשבונות עתידיים. סכומים שלא הוצאו עוברים הלאה.
+Roll with the Punches	הסתגלות להפתעות
+Open an overspent category’s balance and use Cover Overspending to move money.	יש לפתוח את היתרה של קטגוריה בחריגה ולהשתמש ב״כיסוי חריגה בתקציב״ כדי להעביר כסף.
+Live on Last Month’s Income	לחיות מההכנסה של החודש שעבר
+After covering this month’s bills, set aside what you can for next month.	אחרי כיסוי החשבונות של החודש, כדאי להפריש ככל האפשר לחודש הבא.
+Next	הבא
+Account saved.	החשבון נשמר.
+Category saved.	הקטגוריה נשמרה.
+Scheduled transaction saved.	העסקה המתוזמנת נשמרה.
+Scheduled transaction deleted.	העסקה המתוזמנת נמחקה.
+Transaction added.	העסקה נוספה.
+Transactions approved: {0}	עסקאות שאושרו: {0}
+Transactions updated: {0}	עסקאות שעודכנו: {0}
+Transactions deleted: {0}	עסקאות שנמחקו: {0}
+Transactions restored: {0}	עסקאות ששוחזרו: {0}
+Account closed.	החשבון נסגר.
+Account reopened.	החשבון נפתח מחדש.
+Category hidden.	הקטגוריה הוסתרה.
+Category restored.	הקטגוריה שוחזרה.
+Budgeted {0} in {1}.	הוקצו {0} עבור {1}.
+Covered {0} from another category.	{0} כוסו מקטגוריה אחרת.
+Moved {0} between categories.	{0} הועברו בין קטגוריות.
+Overspending will come out of next month’s Available to Budget.	החריגה תנוכה מהסכום הזמין להקצאה בחודש הבא.
+Overspending will carry forward in this category.	החריגה תועבר הלאה בקטגוריה הזאת.
+Exported to {0}.	יוצא אל {0}.
+Could not export: {0}	לא ניתן לייצא: {0}
+Could not import: {0}	לא ניתן לייבא: {0}
+Could not read {0}.	לא ניתן לקרוא את {0}.
+No transactions to import in {0}.	אין עסקאות לייבוא ב-{0}.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget לא מצליח לקרוא את התאריכים בקובץ הזה. יש להשתמש ב-MM/DD/YYYY, ב-DD/MM/YYYY או ב-YYYY/MM/DD.
+Open a budget before importing a bank file.	יש לפתוח תקציב לפני ייבוא קובץ בנק.
+Transactions to import: {0}	עסקאות לייבוא: {0}
+Choose an account…	בחירת חשבון…
+Reconciled transactions: {0}. Reconciled up to {1}.	עסקאות שהותאמו: {0}. בוצעה התאמה עד {1}.
+A balance adjustment was added for the difference.	נוספה התאמת יתרה עבור ההפרש.
+Could not restore the budget ZIP: {0}	לא ניתן לשחזר את התקציב מקובץ ZIP: {0}
+Could not create the budget: {0}	לא ניתן ליצור את התקציב: {0}
+Pick an account.	יש לבחור חשבון.
+Pick the account to transfer to.	יש לבחור את החשבון שאליו מעבירים.
+Choose how often it repeats.	יש לבחור כל כמה זמן העסקה חוזרת.
+Enter an outflow or an inflow.	יש להזין תשלום או תקבול.
+Enter the amount to transfer as an outflow.	יש להזין את סכום ההעברה כתשלום.
+Enter a signed amount on each split line.	יש להזין סכום עם סימן בכל שורת פיצול.
+Split amounts must add up to {0}.	סך הסכומים המפוצלים חייב להיות {0}.
+The date should look like {0}.	התאריך צריך להיראות כך: {0}.
+Give the account a name.	יש לתת שם לחשבון.
+This transaction has changed. Open it again to edit it.	העסקה השתנתה. יש לפתוח אותה שוב כדי לערוך.
+Cleared: click to mark uncleared	נרשם בחשבון: יש ללחוץ כדי לסמן שטרם נרשם
+Uncleared: click to mark cleared	טרם נרשם בחשבון: יש ללחוץ כדי לסמן שנרשם
+Edit Scheduled Transaction	עריכת עסקה מתוזמנת
+Save and add another	שמירה והוספת עסקה נוספת
+To account…	לחשבון…
+From account…	מחשבון…
+Bank:	בנק:
+Yours:	שלך:
+No spending in this timeframe	אין הוצאות בתקופה הזאת
+Could not save: {0}	לא ניתן לשמור: {0}
+Saved to {0}.	נשמר אל {0}.
+Could not open cloud budgets	לא ניתן לפתוח תקציבי ענן
+Could not download the budget	לא ניתן להוריד את התקציב
+Could not upload the budget	לא ניתן להעלות את התקציב
+The provider did not authorize this connection. Sign in again and approve access in your browser.	הספק לא אישר את החיבור הזה. יש להתחבר שוב ולאשר את הגישה בדפדפן.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	הספק סירב לגישה. יש לוודא שיש לך הרשאה לקרוא ולכתוב את התקציב, או להתחבר עם החשבון שבבעלותו התקציב.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	כבר יש בענן תקציב בשם הזה. יש לפתוח את העותק הקיים או לתת שם אחר לתקציב המקומי לפני ההעלאה.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	קובץ נדרש לא נמצא. יש לוודא שחבילת ה-‎.ynab4 המלאה זמינה בענן ולא הועברה או נמחקה.
+The provider has run out of storage. Free space in your cloud account, then try again.	נגמר המקום אצל הספק. יש לפנות מקום בחשבון הענן ולנסות שוב.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	הספק אינו זמין זמנית או מגביל בקשות. יש להמתין רגע ולנסות שוב.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget לא הצליח להגיע לספק. יש לבדוק את החיבור לאינטרנט ולנסות שוב.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	תקציב הענן השתנה בזמן ש-Jolly Budget עבד. יש לאפשר למכשירים האחרים לסיים את הסנכרון ולנסות שוב.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	הדפדפן לא חזר אל Jolly Budget. יש לסגור חלונות התחברות אחרים ולנסות שוב. אם הספק מדווח על שגיאת הפניה, יש לשתף את הפרטים עם התמיכה.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget לא הצליח לכתוב במחשב הזה. יש לבדוק את שטח הדיסק ואם אפשר לכתוב בתיקיית התקציב או ההגדרות.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	פעולת הענן נעצרה באופן בלתי צפוי. יש לנסות שוב. אם זה חוזר, יש לשתף את הפרטים עם התמיכה.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	יש לוודא שאפשר לפתוח את התקציב בחשבון הענן ולנסות שוב. אם הבעיה נמשכת, יש לשתף את הפרטים עם התמיכה.
+Open a cloud budget	פתיחת תקציב ענן
+No budgets found	לא נמצאו תקציבים
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	יש להעלות את התקציב מ-Jolly Budget ולהתחבר עם אותו חשבון Google בכל מכשיר.
+Check cloud folder	בדיקת תיקיית הענן
+Move cloud budget	העברת תקציב ענן
+Find existing budget	חיפוש תקציב קיים
+Sign in again	התחברות מחדש
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	תיקיית iCloud המשותפת של Jolly Budget אינה זמינה. יש להפעיל את iCloud Drive ב-Mac הזה ולפתוח את Jolly Budget ב-iPhone או ב-iPad עם אותו חשבון Apple.
+Enter the phone’s local IPv4 address.	יש להזין את כתובת ה-IPv4 המקומית של הטלפון.
+Enter the eight-character passcode shown on the phone.	יש להזין את קוד הגישה בן שמונת התווים שמוצג בטלפון.
+Wi-Fi pairing expired.	תוקף צימוד ה-Wi-Fi פג.
+Could not open the user guide.	לא ניתן לפתוח את המדריך למשתמש.
+Previous topic	הנושא הקודם
+Saving…	שמירה…
+Rename budget	שינוי שם התקציב
+My budget	התקציב שלי
+This budget is read-only.	התקציב הזה לקריאה בלבד.
+The cloud upload is still pending.	ההעלאה לענן עדיין ממתינה.
+The synced budget changed. This transaction is outside the current filter.	התקציב המסונכרן השתנה. העסקה הזאת מחוץ למסנן הנוכחי.
+Enter at least two splits that add up to the transaction amount.	יש להזין לפחות שני חלקים שסכומם שווה לסכום העסקה.
+Frequency unavailable	התדירות אינה זמינה
+Getting location…	איתור המיקום…
+Find nearby	חיפוש בסביבה
+No saved payees are nearby.	אין צדדים שמורים בסביבה.
+No saved payee locations for this budget.	אין מיקומי צדדים שמורים לתקציב הזה.
+Location saved for {0} on this device.	המיקום של {0} נשמר במכשיר הזה.
+Could not complete the location action. You can still choose or enter a payee.	לא ניתן להשלים את פעולת המיקום. עדיין אפשר לבחור או להזין צד לעסקה.
+Remove from ZIP copy	הסרה מעותק ה-ZIP
+Remove transaction from the exported copy?	להסיר את העסקה מהעותק שיוצא?
+iCloud Drive is not available.	iCloud Drive אינו זמין.
+A different budget with the same name already exists in /jolly-budget.	כבר קיים תקציב אחר באותו שם ב-‎/jolly-budget.
+category.MasterCategory/__PreYNABDebtMaster__	חוב לפני שהתחלת לתכנן תקציב
+Turquoise	טורקיז
+Indigo	אינדיגו
+Graphite	גרפיט
+Sign in to {0}…	התחברות ל־{0}…
+Stop syncing…	הפסקת הסנכרון…
+Stop syncing this budget	הפסקת הסנכרון של התקציב הזה
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	עותק יישמר בתיקייה שבחרת וייפתח. העותק ב־{0} יישאר שם, אבל לא יקבל עוד שינויים מהמחשב הזה.
+Changes made on other devices since the last sync aren’t included.	שינויים שנעשו במכשירים אחרים מאז הסנכרון האחרון אינם כלולים.
+Signed in to {0}.	בוצעה התחברות ל־{0}.
+This budget is now only on this computer, in {0}.	התקציב הזה נמצא עכשיו רק במחשב הזה, ב־{0}.
+Choose folder…	בחירת תיקייה…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	יש לבחור תיקייה ש־Dropbox או iCloud Drive לא מסנכרנים.

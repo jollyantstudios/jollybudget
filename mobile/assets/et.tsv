@@ -1,0 +1,231 @@
+A budget write is already in progress.	Eelarvesse juba kirjutatakse.
+A location update is already in progress.	Asukohta juba uuendatakse.
+A queued transaction has no matching account.	Järjekorras oleval tehingul pole vastavat kontot.
+Action	Toiming
+Add budget	Lisa eelarve
+Add transaction in this category	Lisa sellesse kategooriasse tehing
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Pärast Dropboxis loa andmist tule siia tagasi ja kleebi Dropboxi näidatud kood.
+Allow location access in your device settings to find nearby payees.	Lähedal asuvate saajate leidmiseks luba seadme seadetes juurdepääs asukohale.
+Amount to move	Liigutatav summa
+App lock	Rakenduse lukk
+Authorization code	Loakood
+Authorization link copied	Loa link on kopeeritud
+Authorize Dropbox	Anna Dropboxile luba
+Back up now	Varunda kohe
+Budget archive is larger than 64 MB.	Eelarve arhiiv on suurem kui 64 MB.
+Camera unavailable. Allow camera access to scan the pairing code.	Kaamera pole saadaval. Sidumiskoodi skannimiseks luba juurdepääs kaamerale.
+Carry in this category	Kanna selles kategoorias edasi
+Check number (optional)	Tšeki number (valikuline)
+Check the desktop register	Kontrolli registrit arvutis
+Checking Dropbox…	Dropboxi kontrollimine…
+Choose a Jolly Budget recovery file.	Vali Jolly Budgeti taastefail.
+Choose budget month	Vali eelarve kuu
+Choose payee	Vali saaja
+Choose the phone’s Wi-Fi address	Vali telefoni Wi-Fi aadress
+Choose {0}	Vali: {0}
+Clear search and filters	Tühjenda otsing ja filtrid
+Clear sent batch	Tühjenda saadetud partii
+Cloud budget file is too large.	Pilve-eelarve fail on liiga suur.
+Cloud package contains ambiguous file names.	Pilvepaketis on mitmetähenduslikke failinimesid.
+Cloud package is nested too deeply.	Pilvepaketis on liiga palju kaustatasemeid.
+Cloud recovery copy saved.	Taastekoopia on pilve salvestatud.
+Cloud sync for this budget	Selle eelarve sünkroonimine pilvega
+Connect this phone to Wi-Fi first.	Ühenda see telefon kõigepealt Wi-Fi-ga.
+Connected to Dropbox	Dropboxiga ühendatud
+Copy authorization link	Kopeeri loa link
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Kopeeri eelarve arvutirakendusest Dropboxi, oota, kuni Dropbox sünkroonib, ja kontrolli, et mõlemad seadmed kasutavad sama Dropboxi kontot.
+Could not confirm the cloud edit. Sync before trying again.	Pilves tehtud muudatust ei õnnestunud kinnitada. Enne uuesti proovimist sünkrooni.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Arvutis oleva Jolly Budgetiga ei õnnestunud ühendust luua. Kontrolli Wi-Fi-t ja skanni uus kood.
+Could not export the edited budget ZIP.	Muudetud eelarve ZIP-faili ei õnnestunud eksportida.
+Could not import the cloud budget.	Pilve-eelarvet ei õnnestunud importida.
+Could not link your Dropbox account.	Sinu Dropboxi kontot ei õnnestunud siduda.
+Could not listen on Wi-Fi port {0}.	Wi-Fi pordil {0} ei saa kuulata.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Dropboxi ei õnnestunud avada. Kopeeri loa link ja ava see brauseris.
+Could not open the budget from Dropbox.	Eelarvet ei õnnestunud Dropboxist avada.
+Could not open the cloud backup folder.	Pilve varukoopiate kausta ei õnnestunud avada.
+Could not read saved locations.	Salvestatud asukohti ei õnnestunud lugeda.
+Could not read the app lock setting.	Rakenduse luku seadet ei õnnestunud lugeda.
+Could not refresh the budget from Dropbox.	Eelarvet ei õnnestunud Dropboxist värskendada.
+Could not register this device. Try again.	Seda seadet ei õnnestunud registreerida. Proovi uuesti.
+Could not register this phone with the Dropbox budget.	Seda telefoni ei õnnestunud Dropboxi eelarves registreerida.
+Could not remove the saved location.	Salvestatud asukohta ei õnnestunud eemaldada.
+Could not save the app lock setting.	Rakenduse luku seadet ei õnnestunud salvestada.
+Could not save the appearance preference.	Välimuse eelistust ei õnnestunud salvestada.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Taastekoopiat ei õnnestunud pilve salvestada. Proovi seadetes valikut Varunda kohe.
+Could not save the cloud sync preference.	Pilvega sünkroonimise eelistust ei õnnestunud salvestada.
+Could not save the language preference.	Keele-eelistust ei õnnestunud salvestada.
+Could not save the transaction queue.	Tehingute järjekorda ei õnnestunud salvestada.
+Could not send the queued transactions to Dropbox.	Järjekorras olevaid tehinguid ei õnnestunud Dropboxi saata.
+Deduct from Available to Budget	Lahuta eelarvestamiseks vabast summast
+Desktop budget received.	Eelarve on arvutist kätte saadud.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Arvuti keeldus Wi-Fi sünkroonimisest. Kontrolli, et avatud on sama eelarve, ja skanni uus kood.
+Desktop did not confirm the transaction queue.	Arvuti ei kinnitanud tehingute järjekorda.
+Desktop did not request the transaction queue.	Arvuti ei küsinud tehingute järjekorda.
+Desktop disconnected before receiving the response.	Arvuti katkestas ühenduse enne vastuse saamist.
+Desktop upload timed out.	Arvutist üleslaadimine aegus.
+Device authentication could not finish ({0}). Try again.	Seadme autentimist ei õnnestunud lõpetada ({0}). Proovi uuesti.
+Device authentication was canceled.	Seadme autentimine katkestati.
+Discard	Loobu muudatustest
+Discard budget changes?	Kas loobuda eelarve muudatustest?
+Discard transaction changes?	Kas loobuda tehingu muudatustest?
+Disconnect Dropbox for this session	Katkesta selleks seansiks ühendus Dropboxiga
+Download a budget from Dropbox. Phone edits stay in the local queue.	Laadi eelarve Dropboxist alla. Telefonis tehtud muudatused jäävad kohalikku järjekorda.
+Dropbox app key	Dropboxi rakenduse võti
+Dropbox authorization is temporarily unavailable.	Dropboxi loa andmine pole ajutiselt saadaval.
+Dropbox budget downloaded.	Dropboxi eelarve on alla laaditud.
+Dropbox budget synced.	Dropboxi eelarve on sünkroonitud.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox ei võtnud loakoodi vastu. Alusta loa andmist uuesti.
+Dropbox did not return a file revision.	Dropbox ei tagastanud faili versiooni.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox ei naasnud Jolly Budgetisse. Luba brauseril avada linke rakendustes või kasuta käsitsi sisestatavat loakoodi.
+Edit budget ZIP	Muuda eelarve ZIP-faili
+Edit queued transaction	Muuda järjekorras olevat tehingut
+Edit synced budget	Muuda sünkroonitud eelarvet
+Edit transactions in ZIP	Muuda ZIP-faili tehinguid
+Edited budget ZIP exported.	Muudetud eelarve ZIP on eksporditud.
+Enter a month in YYYY-MM format	Sisesta kuu kujul AAAA-KK
+Enter a unique budget name.	Sisesta kordumatu eelarve nimi.
+Enter a valid amount, including zero	Sisesta kehtiv summa, sobib ka null
+Enter due transactions and export ZIP	Sisesta tähtajalised tehingud ja ekspordi ZIP
+Enter scheduled transactions in ZIP	Sisesta plaanitud tehingud ZIP-faili
+Expected a multipart YNAB 4 upload.	Oodati mitmeosalist YNAB 4 üleslaadimist.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Lõpeta loa andmine Dropboxis ja naase Jolly Budgetisse.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Lõpeta enne Dropboxist värskendamist Wi-Fi kaudu saadetud partii ülevaatamine.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Lõpeta enne pilvest värskendamist Wi-Fi kaudu saadetud partii ülevaatamine.
+Forget	Unusta
+Forget this location	Unusta see asukoht
+Forget this location for {0}?	Kas unustada saaja {0} see asukoht?
+From category	Kategooriast
+From the last desktop snapshot. Manage schedules in the desktop application.	Arvuti viimasest hetktõmmisest. Halda plaanitud tehinguid arvutirakenduses.
+Google Drive budget synced.	Google Drive’i eelarve on sünkroonitud.
+Google Drive contains duplicate budget file names.	Google Drive’is on korduvaid eelarvefailide nimesid.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Kui ükski saadetud tehing kohale ei jõudnud, pane need uuesti järjekorda. Kui kõik jõudsid kohale ja viimane hetktõmmis neid juba näitab, tühjenda saadetud partii. Muul juhul jäta see ootele.
+Import a budget from this provider to pull its changes.	Muudatuste toomiseks impordi eelarve sellelt pakkujalt.
+Import budget ZIP	Impordi eelarve ZIP-failist
+Import from Dropbox	Impordi Dropboxist
+Import from Google Drive	Impordi Google Drive’ist
+Import from iCloud Drive	Impordi iCloud Drive’ist
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	Vali arvutis Jolly Budgetis Fail → Seo telefoniga Wi-Fi kaudu.
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	Ava YNAB 4-s enne sünkroonimist „{0}“. Vana arvutirakendus küsib järjekorras olevaid tehinguid enne oma hetktõmmise üleslaadimist.
+Invalid budget amount.	Vigane eelarve summa.
+Invalid cursor.	Vigane kursor.
+Invalid saved budget identifier.	Vigane salvestatud eelarve tunnus.
+Invalid transaction date.	Vigane tehingu kuupäev.
+Keep editing	Jätka muutmist
+Last Dropbox download	Viimane allalaadimine Dropboxist
+Last Wi-Fi sync	Viimane Wi-Fi sünkroonimine
+Left to allocate	Veel jaotada
+Light Sidebar	Hele külgriba
+Link Account	Seo konto
+Link your Dropbox account again.	Seo oma Dropboxi konto uuesti.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Seo oma Dropboxi konto uuesti. Muudatuste saatmiseks on vaja Dropboxi kirjutamise luba.
+Linked budget	Seotud eelarve
+Manage locations saved on this device	Halda sellesse seadmesse salvestatud asukohti
+Month (YYYY-MM)	Kuu (AAAA-KK)
+My Drive has more than one jolly-budget folder. Keep one and try again.	Minu kettal on rohkem kui üks kaust jolly-budget. Jäta alles üks ja proovi uuesti.
+Nearby payees	Lähedal asuvad saajad
+Needs desktop approval	Vajab arvutis heakskiitu
+New total budgeted	Uus eelarvestatud summa kokku
+Newest first	Uuemad enne
+Next year	Järgmine aasta
+No YNAB budgets were found in Dropbox /jolly-budget.	Asukohast Dropbox /jolly-budget ei leitud ühtegi YNAB-i eelarvet.
+No YNAB budgets were found in Google Drive /jolly-budget.	Asukohast Google Drive /jolly-budget ei leitud ühtegi YNAB-i eelarvet.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	Asukohast iCloud Drive /jolly-budget ei leitud ühtegi YNAB-i eelarvet.
+No locations saved on this device.	Sellesse seadmesse pole asukohti salvestatud.
+No payee	Saajat pole
+No scheduled transactions in the latest snapshot.	Viimases hetktõmmises pole plaanitud tehinguid.
+No transactions	Tehinguid pole
+Oldest first	Vanemad enne
+Open Dropbox again	Ava Dropbox uuesti
+Over-allocated	Jaotatud liiga palju
+Overspending treatment	Ülekulu käsitlemine
+Pairing session ended.	Sidumise seanss on lõppenud.
+Paste authorization code	Kleebi loakood
+Previous year	Eelmine aasta
+Pull changes	Too muudatused
+Push changes	Saada muudatused
+Push saves a recovery copy of your budget and queued transactions.	Saatmisel salvestatakse eelarvest ja järjekorras olevatest tehingutest taastekoopia.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Pane oma eelarve .ynab4 kaust asukohta iCloud Drive › Jolly Budget › jolly-budget, oota, kuni see on üles laaditud, ja proovi uuesti.
+Queue again	Pane uuesti järjekorda
+Queued	Järjekorras
+Receiving desktop budget…	Eelarve vastuvõtmine arvutist…
+Refresh from Dropbox	Värskenda Dropboxist
+Register again	Registreeri uuesti
+Remove	Eemalda
+Remove queued transaction?	Kas eemaldada järjekorras olev tehing?
+Remove this transaction from the synced budget?	Kas eemaldada see tehing sünkroonitud eelarvest?
+Removing a transfer also removes its linked entry.	Ülekande eemaldamisel eemaldatakse ka sellega seotud kirje.
+Rename active budget	Nimeta aktiivne eelarve ümber
+Restore cloud recovery file	Taasta pilve taastefail
+Review sent transactions	Vaata saadetud tehingud üle
+Review sent transactions before starting another Wi-Fi sync.	Vaata enne uut Wi-Fi sünkroonimist saadetud tehingud üle.
+Save line	Salvesta rida
+Save payee location	Salvesta saaja asukoht
+Saved budget is missing.	Salvestatud eelarve puudub.
+Saved payee locations	Salvestatud saajate asukohad
+Scheduled transaction	Plaanitud tehing
+Search or enter a payee	Otsi või sisesta saaja
+Select a Dropbox budget	Vali Dropboxi eelarve
+Select a Google Drive budget	Vali Google Drive’i eelarve
+Select an iCloud Drive budget	Vali iCloud Drive’i eelarve
+Send queued transactions?	Kas saata järjekorras olevad tehingud?
+Sent	Saadetud
+Set up a screen lock in your device settings first.	Seadista kõigepealt seadme seadetes ekraanilukk.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Mõne teise seadme muudatusi alles laaditakse üles. Need imporditakse järgmisel värskendamisel.
+Split line	Jaotuse rida
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Alusta sidumist, et näha telefoni IP-aadressi ja pääsukoodi. Sisesta need arvutis Jolly Budgetisse või YNAB 4-sse.
+Starting…	Käivitamine…
+Sync Dropbox now	Sünkrooni Dropbox kohe
+Sync Google Drive now	Sünkrooni Google Drive kohe
+Sync failed. Your last saved budget is still available.	Sünkroonimine ebaõnnestus. Viimati salvestatud eelarve on endiselt olemas.
+Sync iCloud Drive now	Sünkrooni iCloud Drive kohe
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	See Dropboxi eelarve pole enam saadaval. Loendi värskendamiseks ava Impordi Dropboxist.
+The Dropbox file is too large.	Dropboxi fail on liiga suur.
+The Wi-Fi transaction queue is too large.	Wi-Fi tehingute järjekord on liiga suur.
+The active saved budget is missing.	Aktiivne salvestatud eelarve puudub.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Pilve-eelarve on vanem või poolik. Oota, kuni sünkroonimine lõpeb.
+The cloud budget kept changing while it downloaded. Try again.	Pilve-eelarve muutus allalaadimise ajal pidevalt. Proovi uuesti.
+The desktop snapshot exceeds 64 MB.	Arvuti hetktõmmis on suurem kui 64 MB.
+The desktop upload has an invalid boundary.	Arvuti üleslaadimisel on vigane eraldaja.
+The desktop upload was incomplete.	Arvuti üleslaadimine jäi poolikuks.
+The edited ZIP is too large to export on mobile.	Muudetud ZIP on telefonis eksportimiseks liiga suur.
+The exported copy will include all occurrences due through {0}.	Eksporditud koopia sisaldab kõiki kordusi kuni {0}.
+The incoming budget is missing an account or category used by a queued transaction.	Saabuvas eelarves puudub konto või kategooria, mida järjekorras olev tehing kasutab.
+The linked Dropbox folder is missing.	Seotud Dropboxi kaust puudub.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Seotud Dropboxi kaust puudub. Ava Salvestatud eelarved ja vali asenduse leidmiseks Impordi Dropboxist. Sinu salvestatud eelarve ja ootel tehingud on endiselt selles seadmes.
+The recovery file is too large.	Taastefail on liiga suur.
+The saved budget could not be opened.	Salvestatud eelarvet ei õnnestunud avada.
+The source category cannot cover {0}.	Lähtekategooria ei saa katta summat {0}.
+The synced budget changed. Reopen the editor and try again.	Sünkroonitud eelarve muutus. Ava redaktor uuesti ja proovi veel kord.
+The upload did not contain syncFile.ynab4.	Üleslaadimine ei sisaldanud faili syncFile.ynab4.
+Theme	Teema
+This Dropbox budget contains unresolved changes.	Selles Dropboxi eelarves on lahendamata muudatusi.
+This category has no overspending.	Selles kategoorias pole ülekulu.
+This is a different cloud budget folder.	See on teine pilve-eelarve kaust.
+This phone is registered with the budget again.	See telefon on eelarves uuesti registreeritud.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	See hetktõmmis näib kuuluvat teisele eelarvele. Vaheta enne sünkroonimist telefonis eelarvet.
+To category	Kategooriasse
+Transaction export requested by desktop.	Arvuti küsis tehingute eksporti.
+Transfer from {0}	Ülekanne kontolt {0}
+Transfer to {0}	Ülekanne kontole {0}
+Try automatic authorization	Proovi automaatset loa andmist
+Turn on location services to find nearby payees.	Lähedal asuvate saajate leidmiseks lülita asukohateenused sisse.
+Unexpected cloud storage URL.	Ootamatu pilvesalvestuse URL.
+Unknown upload mode.	Tundmatu üleslaadimisrežiim.
+Unlock Jolly Budget	Ava Jolly Budgeti lukk
+Unlock the phone with your device PIN or password, then try again.	Ava telefon PIN-koodi või parooliga ja proovi uuesti.
+Use a manual authorization code	Kasuta käsitsi sisestatavat loakoodi
+Use last month’s allocation	Kasuta eelmise kuu eraldist
+Use last month’s net spending	Kasuta eelmise kuu netokulu
+Use previous month’s setting	Kasuta eelmise kuu seadet
+Use your device screen lock or biometrics to reopen Jolly Budget.	Jolly Budgeti uuesti avamiseks kasuta seadme ekraanilukku või biomeetriat.
+Use “{0}”	Kasuta „{0}“
+Verify your identity to enable app lock	Rakenduse luku sisselülitamiseks kinnita oma isik
+Verify your identity to turn off app lock	Rakenduse luku väljalülitamiseks kinnita oma isik
+Wi-Fi connection interrupted.	Wi-Fi ühendus katkes.
+iCloud Drive budget synced.	iCloud Drive’i eelarve on sünkroonitud.
+iCloud Drive did not return a revision.	iCloud Drive ei tagastanud versiooni.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive pole saadaval. Logi iCloudi sisse ja lülita Seadetes Jolly Budgeti jaoks iCloud Drive sisse.
+{0} (active)	{0} (aktiivne)
+{0} carries into next month	{0} kandub järgmisse kuusse
+{0} flag	Lipp: {0}
+{0} queued · {1} awaiting desktop snapshot	Järjekorras: {0} · ootab arvuti hetktõmmist: {1}

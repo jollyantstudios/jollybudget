@@ -1,0 +1,780 @@
+File	Fail
+Appearance	Penampilan
+Budget	Bajet
+Reports	Laporan
+All Accounts	Semua Akaun
+Budget Accounts	Akaun Bajet
+Off-Budget Accounts	Akaun Luar Bajet
+Closed Accounts	Akaun Ditutup
+Open Budget…	Buka Bajet…
+Open Budget	Buka Bajet
+Import transactions…	Import transaksi…
+Export budget ZIP…	Eksport ZIP bajet…
+Budget Properties…	Sifat Bajet…
+Budget Properties	Sifat Bajet
+Reload	Muat semula
+Blue	Biru
+Forest	Hijau hutan
+Plum	Ungu plum
+Custom accent…	Warna aksen tersuai…
+Currency	Mata wang
+Language	Bahasa
+Save Changes	Simpan Perubahan
+Cancel	Batal
+Ready.	Sedia.
+Budget formats saved.	Format bajet disimpan.
+Search currencies	Cari mata wang
+Import transactions	Import transaksi
+Choose statement…	Pilih penyata…
+Skip this guide next time	Jangan tunjukkan panduan ini lagi
+Download a statement from your bank or credit card provider.	Muat turun penyata daripada bank atau pengeluar kad kredit anda.
+Recommended when your bank offers either format.	Disyorkan jika bank anda menawarkan mana-mana format ini.
+Choose an account and check the date format in the import preview.	Pilih akaun dan semak format tarikh dalam pratonton import.
+Edit Transactions	Edit Transaksi
+Import	Import
+Hide reconciled	Sembunyikan yang diselaraskan
+All Dates	Semua Tarikh
+This Month	Bulan Ini
+Last Month	Bulan Lepas
+This Year	Tahun Ini
+Show	Tunjukkan
+Show all	Tunjukkan semua
+Account	Akaun
+Date	Tarikh
+Payee	Penerima
+Category	Kategori
+Memo	Memo
+Outflow	Wang keluar
+Inflow	Wang masuk
+Done	Selesai
+Check number	Nombor cek
+Add a new transaction	Tambah transaksi baharu
+Make a transfer	Buat pindahan
+Scheduled Transactions	Transaksi Berjadual
+Cleared Balance	Baki Disahkan
+Uncleared Transactions	Transaksi Belum Disahkan
+Working Balance	Baki Semasa
+Reconcile Account	Selaraskan Akaun
+Spending By Category	Perbelanjaan Mengikut Kategori
+Spending By Payee	Perbelanjaan Mengikut Penerima
+Spending Trends	Trend Perbelanjaan
+Income v. Expense	Pendapatan dan Perbelanjaan
+Net Worth	Nilai Bersih
+Debts	Hutang
+Assets	Aset
+Month	Bulan
+Export	Eksport
+Timeframe:	Tempoh:
+Categories:	Kategori:
+Payees:	Penerima:
+Accounts:	Akaun:
+All Categories	Semua Kategori
+All Payees	Semua Penerima
+Budgeted	Dibajetkan
+Outflows	Wang Keluar
+Balance	Baki
+Categories	Kategori
+Available to Budget	Tersedia untuk Dibajetkan
+Overbudgeted	Terlebih Dibajetkan
+Move money	Pindahkan wang
+Move Money…	Pindahkan Wang…
+Save	Simpan
+Search	Cari
+Add	Tambah
+Approve Transaction	Luluskan Transaksi
+Calculator	Kalkulator
+Close	Tutup
+Close Account…	Tutup Akaun…
+Close account	Tutup akaun
+Create Account	Cipta Akaun
+Custom accent	Warna aksen tersuai
+Dates are written as	Tarikh ditulis sebagai
+Delete Scheduled Transaction	Padam Transaksi Berjadual
+Edit Transaction…	Edit Transaksi…
+Enter a six-digit hex color.	Masukkan warna heks enam digit.
+Export edited ZIP	Eksport ZIP yang diedit
+Import Preview	Pratonton Import
+Mark as Cleared	Tandakan sebagai Disahkan
+Mark as Uncleared	Tandakan sebagai Belum Disahkan
+Memos:	Memo:
+Name	Nama
+Reconcile	Selaraskan
+Reopen Account	Buka Semula Akaun
+Take overspending from next month	Tolak lebihan belanja daripada bulan depan
+Type	Jenis
+Use amount	Guna amaun
+Uncategorized	Tiada kategori
+Choose category	Pilih kategori
+Search payees	Cari penerima
+Choose saved payee	Pilih penerima tersimpan
+Choose date	Pilih tarikh
+Previous month	Bulan sebelumnya
+Next month	Bulan seterusnya
+Calculate amount	Kira amaun
+Amount	Amaun
+Signed amount	Amaun bertanda
+Split memo	Memo pecahan
+Remove split line	Buang baris pecahan
+Add split line	Tambah baris pecahan
+No flag	Tiada bendera
+Red	Merah
+Orange	Jingga
+Yellow	Kuning
+Green	Hijau
+Purple	Ungu
+Show reconciled	Tunjukkan yang diselaraskan
+Last Year	Tahun Lepas
+Custom	Tersuai
+Open all	Buka semua
+Close all	Tutup semua
+Income	Pendapatan
+Expenses	Perbelanjaan
+Total	Jumlah
+Choose destination	Pilih destinasi
+Move	Pindahkan
+Enter a positive amount.	Masukkan amaun positif.
+Enter a valid amount.	Masukkan amaun yang sah.
+Enter a valid date.	Masukkan tarikh yang sah.
+Cannot divide by zero.	Tidak boleh dibahagi dengan sifar.
+Enter a second amount.	Masukkan amaun kedua.
+Result is out of range.	Hasil di luar julat.
+Enter a nonnegative amount.	Masukkan amaun yang bukan negatif.
+Transaction saved.	Transaksi disimpan.
+January	Januari
+February	Februari
+March	Mac
+April	April
+May	Mei
+June	Jun
+July	Julai
+August	Ogos
+September	September
+October	Oktober
+November	November
+December	Disember
+Jan	Jan
+Feb	Feb
+Mar	Mac
+Apr	Apr
+Jun	Jun
+Jul	Jul
+Aug	Ogo
+Sep	Sep
+Oct	Okt
+Nov	Nov
+Dec	Dis
+Latest 3 Months	3 Bulan Terkini
+Timeframe	Tempoh
+From:	Dari:
+Through:	Hingga:
+{0} to {1}	{0} hingga {1}
+Spending	Perbelanjaan
+All Other Categories	Semua Kategori Lain
+All Other Payees	Semua Penerima Lain
+Total Spending	Jumlah Perbelanjaan
+Select All	Pilih Semua
+Select None	Nyahpilih Semua
+{0} of {1} Categories	{0} daripada {1} Kategori
+{0} of {1} Payees	{0} daripada {1} Penerima
+Not Budgeted in {0}	Belum Dibajetkan pada {0}
+Overspent in {0}	Terlebih Belanja pada {0}
+Income for {0}	Pendapatan untuk {0}
+Budgeted in {0}	Dibajetkan pada {0}
+From {0} · {1}	Dari {0} · {1}
+Total Income	Jumlah Pendapatan
+Total Expenses	Jumlah Perbelanjaan
+Net Income	Pendapatan Bersih
+Save this report as a CSV file	Simpan laporan ini sebagai fail CSV
+Mo	Is
+Tu	Se
+We	Ra
+Th	Kh
+Fr	Ju
+Sa	Sa
+Su	Ah
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	Pindahan: {0}
+month.January	Januari
+month.February	Februari
+month.March	Mac
+month.April	April
+month.May	Mei
+month.June	Jun
+month.July	Julai
+month.August	Ogos
+month.September	September
+month.October	Oktober
+month.November	November
+month.December	Disember
+month.Jan	Jan
+month.Feb	Feb
+month.Mar	Mac
+month.Apr	Apr
+month.Jun	Jun
+month.Jul	Jul
+month.Aug	Ogo
+month.Sep	Sep
+month.Oct	Okt
+month.Nov	Nov
+month.Dec	Dis
+month.May.short	Mei
+Add a Category	Tambah Kategori
+Added {0}.	{0} ditambah.
+Income for this month	Pendapatan untuk bulan ini
+Income for next month	Pendapatan untuk bulan depan
+This needs a category	Ini memerlukan kategori
+ Split (Multiple Categories)…	 Pecahan (Berbilang Kategori)…
+Category…	Kategori…
+(none)	(tiada)
+Transfer	Pindahan
+into:	ke dalam:
+(remembered)	(diingati)
+Negative for outflow, positive for inflow	Negatif untuk wang keluar, positif untuk wang masuk
+Add a Master Category	Tambah Kategori Utama
+Add a master category	Tambah kategori utama
+Carry overspending forward (red arrow)	Bawa lebihan belanja ke hadapan (anak panah merah)
+Clear search	Kosongkan carian
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Masukkan baki dan tarikh daripada penyata anda. Transaksi yang disahkan pada atau sebelum tarikh itu ditandakan sebagai diselaraskan, dan sebarang perbezaan dimasukkan sebagai pelarasan.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Import transaksi daripada fail bank (OFX, QFX, QIF atau CSV)
+Export budget ZIP	Eksport ZIP bajet
+Import Transactions	Import Transaksi
+Import successful	Import berjaya
+Import transactions from a bank file	Import transaksi daripada fail bank
+Open a YNAB 4 budget (.ynab4)	Buka bajet YNAB 4 (.ynab4)
+Export report	Eksport laporan
+Schedule a new transaction	Jadualkan transaksi baharu
+Schedule a transfer	Jadualkan pindahan
+Search {0}	Cari {0}
+Search All Accounts	Cari Semua Akaun
+Frequency	Kekerapan
+Once	Sekali
+Daily	Harian
+Weekly	Mingguan
+Every other week	Dua minggu sekali
+Twice a month	Dua kali sebulan
+Every 4 weeks	Setiap 4 minggu
+Monthly	Bulanan
+Every other month	Dua bulan sekali
+Every 3 months	Setiap 3 bulan
+Every 4 months	Setiap 4 bulan
+Twice a year	Dua kali setahun
+Yearly	Tahunan
+Every other year	Dua tahun sekali
+Frequency…	Kekerapan…
+All Income Sources	Semua Sumber Pendapatan
+category.MasterCategory/__Hidden__	Kategori Tersembunyi
+category.A4	Sumbangan
+category.A5	Persepuluhan
+category.A6	Amal
+category.A7	Bil Bulanan
+category.A8	Sewa/Pinjaman Rumah
+category.A9	Telefon
+category.A10	Internet
+category.A11	TV Kabel
+category.A12	Elektrik
+category.A13	Air
+category.A14	Gas Asli/Propana/Minyak
+category.A15	Belanja Harian
+category.A16	Barangan Runcit
+category.A17	Bahan Api
+category.A18	Wang Saku
+category.A19	Restoran
+category.A20	Perubatan
+category.A21	Pakaian
+category.A22	Barangan Rumah
+category.A23	Dana Hari Susah
+category.A24	Dana Kecemasan
+category.A25	Pembaikan Kereta
+category.A26	Penyelenggaraan Rumah
+category.A27	Insurans Kereta
+category.A28	Insurans Hayat
+category.A29	Insurans Kesihatan
+category.A30	Hari Jadi
+category.A31	Krismas
+category.A32	Matlamat Simpanan
+category.A33	Penggantian Kereta
+category.A34	Percutian
+category.A35	Hutang
+category.A36	Ansuran Kereta
+category.A37	Ansuran Pinjaman Pelajar
+category.A38	Ansuran Pinjaman Peribadi
+Checking	Akaun Semasa
+Savings	Simpanan
+Credit Card	Kad Kredit
+Cash	Tunai
+Line of Credit	Talian Kredit
+PayPal	PayPal
+Merchant Account	Akaun Peniaga
+Investment Account	Akaun Pelaburan
+Mortgage	Pinjaman Rumah
+Other Asset	Aset Lain
+Other Liability	Liabiliti Lain
+Budget account	Akaun bajet
+Arabic	Arab
+Open from Google Drive…	Buka dari Google Drive…
+Open iCloud Drive budget…	Buka bajet iCloud Drive…
+Sync now	Segerakkan sekarang
+Cloud accounts	Akaun awan
+Sign out of	Log keluar daripada
+synced	disegerakkan
+syncing…	menyegerakkan…
+read-only	baca sahaja
+Budget updated from	Bajet dikemas kini daripada
+OK	OK
+Upload to	Muat naik ke
+Move to	Pindahkan ke
+Pair with mobile over Wi-Fi…	Gandingkan dengan telefon melalui Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	Pada telefon anda, buka Penyegerakan Wi-Fi dan imbas kod ini.
+OR	ATAU
+Rose	Merah jambu
+Gold	Emas
+Use system language	Guna bahasa sistem
+Formats	Format
+Saved in the budget, so every device shows amounts and dates this way.	Disimpan dalam bajet, jadi setiap peranti memaparkan amaun dan tarikh dengan cara yang sama.
+Numbers	Nombor
+Dates	Tarikh
+How amounts and dates will look.	Rupa amaun dan tarikh.
+This computer	Komputer ini
+Only changes how Jolly Budget looks here.	Hanya mengubah rupa Jolly Budget di sini.
+Time	Masa
+Sync	Penyegerakan
+Keep this budget up to date on your other devices.	Pastikan bajet ini terkini pada peranti anda yang lain.
+Synced with	Disegerakkan dengan
+Syncing now…	Sedang menyegerakkan…
+Last synced at	Kali terakhir disegerakkan pada
+Waiting for the first sync.	Menunggu penyegerakan pertama.
+In your Dropbox folder	Dalam folder Dropbox anda
+The Dropbox desktop app keeps it in sync.	Aplikasi desktop Dropbox memastikan ia disegerakkan.
+In iCloud Drive	Dalam iCloud Drive
+macOS keeps it in sync.	macOS memastikan ia disegerakkan.
+Only on this computer	Hanya pada komputer ini
+Upload it to sync with your phone and other computers.	Muat naik untuk menyegerakkan dengan telefon dan komputer lain.
+Using the Dropbox desktop app?	Menggunakan aplikasi desktop Dropbox?
+Copy to your Dropbox folder	Salin ke folder Dropbox anda
+Nothing has changed.	Tiada apa-apa yang berubah.
+Quick Budget	Bajet Pantas
+Amount budgeted last month	Amaun dibajetkan bulan lepas
+Outflows last month	Wang keluar bulan lepas
+Average outflows for last year	Purata wang keluar tahun lepas
+Total scheduled outflows this month	Jumlah wang keluar berjadual bulan ini
+Updated {0} empty allocations.	{0} peruntukan kosong dikemas kini.
+Average outflows for last {0} months	Purata wang keluar {0} bulan lepas
+Average outflows for last year (only {0} months available)	Purata wang keluar tahun lepas (hanya {0} bulan tersedia)
+Balance to {0}	Baki kepada {0}
+Load Another Version	Muatkan Versi Lain
+There are no backups available yet	Belum ada sandaran tersedia
+Make a Fresh Start…	Mula Semula…
+Load the version saved on {0}?	Muatkan versi yang disimpan pada {0}?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Bajet sedia ada disandarkan dahulu supaya anda boleh memuatkannya semula daripada menu ini. Peranti lain akan memuatkan versi pilihan anda apabila membuka bajet kali berikutnya.
+Load This Version	Muatkan Versi Ini
+Make a fresh start with your budget	Mula semula dengan bajet anda
+Delete everything before:	Padam semuanya sebelum:
+ALL DATES	SEMUA TARIKH
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Akaun, transaksi berjadual dan kategori bajet anda akan disimpan, manakala semua transaksi dan data bajet akan dipadam. Dengan ini anda boleh mula membuat bajet dari hari ini tanpa mengulangi semua persediaan. Salinan bajet semasa akan disimpan sekiranya anda memerlukannya nanti.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Baki akaun hanya mengira transaksi yang anda simpan. Selepas itu, selaraskan setiap akaun untuk menetapkan bakinya.
+Make a Fresh Start	Mula Semula
+Loaded the version saved on {0}.	Versi yang disimpan pada {0} telah dimuatkan.
+Erased all transactions and budget data prior to {0}.	Semua transaksi dan data bajet sebelum {0} telah dipadam.
+Erased all transactions and budget data.	Semua transaksi dan data bajet telah dipadam.
+A copy was saved as "{0}".	Satu salinan disimpan sebagai "{0}".
+Move to Group	Pindahkan ke Kumpulan
+Category moved.	Kategori dipindahkan.
+Category group moved.	Kumpulan kategori dipindahkan.
+Account moved.	Akaun dipindahkan.
+Transfer updated.	Pindahan dikemas kini.
+{0} transactions	{0} transaksi
+Move Up	Alih ke Atas
+Move Down	Alih ke Bawah
+Light	Cerah
+Dark	Gelap
+High Contrast	Kontras Tinggi
+Active budget	Bajet aktif
+Activity	Aktiviti
+Add Account	Tambah Akaun
+All transactions	Semua transaksi
+Amount needed: {0}	Amaun diperlukan: {0}
+Browse for a budget snapshot	Cari petikan bajet
+Budget name	Nama bajet
+Changes synced.	Perubahan disegerakkan.
+Cleared	Disahkan
+Could not enter scheduled transactions: {0}	Tidak dapat memasukkan transaksi berjadual: {0}
+Could not open or save that budget.	Tidak dapat membuka atau menyimpan bajet itu.
+Could not select a budget archive.	Tidak dapat memilih arkib bajet.
+Cover Overspending	Tampung Lebihan Belanja
+Create a new budget	Cipta bajet baharu
+Delete	Padam
+Download	Muat turun
+Dropbox Sync	Penyegerakan Dropbox
+Edit	Edit
+Edit Scheduled Transfer	Edit Pindahan Berjadual
+Edit budget	Edit bajet
+End pairing	Tamatkan gandingan
+Enter a budget name.	Masukkan nama bajet.
+Enter a name for your first account.	Masukkan nama untuk akaun pertama anda.
+Enter due transactions	Masukkan transaksi yang perlu dibuat
+Entered scheduled transactions ({0}). They’re waiting for approval.	Transaksi berjadual dimasukkan ({0}). Ia menunggu kelulusan.
+Expected a YNAB 4 budget snapshot.	Petikan bajet YNAB 4 dijangka.
+First account name	Nama akaun pertama
+Flag	Bendera
+Go	Pergi
+Hidden Categories	Kategori Tersembunyi
+Hide Category	Sembunyikan Kategori
+IP address	Alamat IP
+Needs approval	Perlu kelulusan
+New Budget…	Bajet Baharu…
+New transaction	Transaksi baharu
+No matches	Tiada padanan
+No matching transactions	Tiada transaksi yang sepadan
+No transactions this month	Tiada transaksi bulan ini
+No transfer	Tiada pindahan
+None due	Tiada yang perlu dibuat
+Note	Nota
+On-Budget Accounts	Akaun Bajet
+Open Recent	Buka Terkini
+Open a budget on this device	Buka bajet pada peranti ini
+Open from Dropbox	Buka dari Dropbox
+Open from Google Drive	Buka dari Google Drive
+Open from iCloud Drive	Buka dari iCloud Drive
+Opened {0}.	{0} dibuka.
+Pair manually	Gandingkan secara manual
+Passcode	Kod laluan
+Pending sync	Menunggu penyegerakan
+Reconciled	Diselaraskan
+Restore a budget from ZIP	Pulihkan bajet daripada ZIP
+Restore budget ZIP…	Pulihkan ZIP bajet…
+Saved budgets	Bajet tersimpan
+Scan desktop QR code	Imbas kod QR komputer
+Search transactions	Cari transaksi
+Set allocation	Tetapkan peruntukan
+Set up your budget	Sediakan bajet anda
+Settings	Tetapan
+Split	Pecahan
+Start pairing	Mula menggandingkan
+Sync with a computer over Wi-Fi	Segerakkan dengan komputer melalui Wi-Fi
+System default	Lalai sistem
+The budget file is larger than 64 MB.	Fail bajet lebih besar daripada 64 MB.
+Transaction	Transaksi
+Transactions	Transaksi
+Transfer to	Pindahkan ke
+Try again	Cuba lagi
+Uncleared	Belum disahkan
+Unhide Category	Tunjukkan Semula Kategori
+Upload	Muat naik
+Waiting for desktop…	Menunggu komputer…
+Wi-Fi Sync	Penyegerakan Wi-Fi
+Amount to cover {0}	Amaun untuk menampung {0}
+Budget refreshed from Dropbox.	Bajet dimuat semula daripada Dropbox.
+Budget refreshed from iCloud Drive.	Bajet dimuat semula daripada iCloud Drive.
+Budget refreshed.	Bajet dimuat semula.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Folder tetapan komputer ini tidak ditemui, jadi log masuk awan tidak dapat disimpan.
+Choose a payee to rename it or combine others into it.	Pilih penerima untuk menamakannya semula atau menggabungkan penerima lain dengannya.
+Choose where to restore the budget	Pilih tempat untuk memulihkan bajet
+Close all master categories	Tutup semua kategori utama
+Cloud budgets	Bajet awan
+Cloud sync failed: {0}	Penyegerakan awan gagal: {0}
+Combine payees	Gabungkan penerima
+Copy to Dropbox with a new name	Salin ke Dropbox dengan nama baharu
+Could not set up this computer’s budget identity.	Tidak dapat menyediakan identiti bajet komputer ini.
+Cover Overspending…	Tampung Lebihan Belanja…
+Deleted {0}.	{0} dipadam.
+Downloading the budget from {0}…	Memuat turun bajet daripada {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Log masuk Dropbox memerlukan kunci aplikasi Dropbox yang mempunyai akses fail. Tetapkan OB_DROPBOX_APP_KEY sebelum memulakan Jolly Budget.
+Edit Account	Edit Akaun
+Edit Account…	Edit Akaun…
+End Wi-Fi pairing before opening another budget.	Tamatkan gandingan Wi-Fi sebelum membuka bajet lain.
+Enter details manually	Masukkan butiran secara manual
+Export budget and register	Eksport bajet dan daftar
+Export budget and register (CSV, QIF)…	Eksport bajet dan daftar (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Selesaikan log masuk ke Dropbox dalam pelayar web anda.
+Finish signing in to Google Drive in your web browser.	Selesaikan log masuk ke Google Drive dalam pelayar web anda.
+Looking for budgets in {0}…	Mencari bajet dalam {0}…
+Master category	Kategori utama
+Mobile budget synced.	Bajet telefon disegerakkan.
+Month note saved.	Nota bulan disimpan.
+New Budget	Bajet Baharu
+No category can cover the shortfall in this view.	Tiada kategori dalam paparan ini yang dapat menampung kekurangan.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Pada telefon anda, buka Penyegerakan Wi-Fi dan pilih Mula menggandingkan.
+Only a category no transaction uses can be deleted.	Hanya kategori yang tidak digunakan oleh mana-mana transaksi boleh dipadam.
+Only an empty master category can be deleted.	Hanya kategori utama yang kosong boleh dipadam.
+Open Dropbox budget…	Buka bajet Dropbox…
+Open all master categories	Buka semua kategori utama
+Payee Settings	Tetapan Penerima
+Phone IP address	Alamat IP telefon
+Phone passcode	Kod laluan telefon
+Rename	Namakan semula
+Rename, Note or Delete…	Namakan Semula, Tambah Nota atau Padam…
+Renamed to {0}.	Dinamakan semula kepada {0}.
+Restore budget ZIP	Pulihkan ZIP bajet
+Scan QR code	Imbas kod QR
+Sign in to {0} from the File menu to sync this budget.	Log masuk ke {0} dari menu Fail untuk menyegerakkan bajet ini.
+Signed out of {0}.	Telah log keluar daripada {0}.
+Syncing…	Menyegerakkan…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Bajet kini berada dalam {0} {1}. Jolly Budget telah membuka salinan awan dan memastikan ia disegerakkan. Teruskan menggunakan salinan ini; yang asal pada komputer ini tidak lagi dikemas kini.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Bajet akan dimuat naik ke {0} {1} dan disegerakkan di situ, bukan di {2}. Salinan dalam {2} dikekalkan tetapi tidak lagi menerima perubahan komputer ini. Pindahkan juga peranti anda yang lain ke salinan baharu, jika tidak kedua-duanya akan berbeza.
+Undo	Buat asal
+Uploading the budget to {0}…	Memuat naik bajet ke {0}…
+Apply	Guna
+Swap with Payees	Tukar dengan Penerima
++ Line	+ Baris
+Close {0}?	Tutup {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Akaun ini akan dipindahkan ke Akaun Ditutup. Transaksinya kekal dalam bajet.
+Imported and matched with a transaction you entered: approve it to accept the match	Diimport dan dipadankan dengan transaksi yang anda masukkan: luluskan untuk menerima padanan
+Entered automatically: approve it to accept it	Dimasukkan secara automatik: luluskan untuk menerimanya
+Open from Yandex Disk	Buka dari Yandex Disk
+Open from Yandex Disk…	Buka dari Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	Selesaikan log masuk ke Yandex Disk dalam pelayar web anda.
+Sync Yandex Disk now	Segerakkan Yandex Disk sekarang
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Tiada bajet YNAB ditemui dalam Yandex Disk /jolly-budget.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Letakkan folder .ynab4 bajet anda dalam Yandex Disk /jolly-budget, tunggu sehingga selesai dimuat naik dan cuba lagi.
+Save a Version	Simpan Versi
+Version saved.	Versi disimpan.
+Open as a copy	Buka sebagai salinan
+Open from Dropbox account…	Buka dari akaun Dropbox…
+Open from local Dropbox folder…	Buka dari folder Dropbox setempat…
+(No Category)	(Tiada Kategori)
+1 transaction	1 transaksi
+Add a New Rename Rule	Tambah Peraturan Nama Semula Baharu
+Approve	Luluskan
+Autocomplete (all payees):	Autolengkap (semua penerima):
+Automatically categorize this payee as:	Kategorikan penerima ini secara automatik sebagai:
+Categorize As	Kategorikan Sebagai
+Category changed.	Kategori ditukar.
+Changed the category of {0} transactions.	Kategori {0} transaksi telah ditukar.
+Click to rename	Klik untuk menamakan semula
+Combine {0} into {1}? Their transactions will be renamed.	Gabungkan {0} ke dalam {1}? Transaksinya akan dinamakan semula.
+Combined {0} payees.	{0} penerima digabungkan.
+Contains	Mengandungi
+Ends with	Berakhir dengan
+For one transaction dated in the future.	Untuk satu transaksi bertarikh pada masa hadapan.
+Imported transactions can't be renamed to a transfer.	Transaksi yang diimport tidak boleh dinamakan semula sebagai pindahan.
+Imported transactions named like this get this payee from now on.	Mulai sekarang, transaksi import dengan nama seperti ini akan menggunakan penerima ini.
+Is	Ialah
+List and Autocomplete this payee	Senaraikan dan Autolengkapkan penerima ini
+Make recurring…	Jadikan berulang…
+Match	Padankan
+Matched. Approve it to accept the match.	Telah dipadankan. Luluskan untuk menerima padanan.
+Matches: {0}	Padanan: {0}
+Move to account	Pindahkan ke akaun
+Move to scheduler…	Pindahkan ke jadual…
+Moved 1 transaction.	1 transaksi dipindahkan.
+Moved to Scheduled Transactions.	Dipindahkan ke Transaksi Berjadual.
+Moved {0} transactions.	{0} transaksi dipindahkan.
+No other payee matches these rules.	Tiada penerima lain yang sepadan dengan peraturan ini.
+Nothing to change.	Tiada apa-apa untuk diubah.
+Nothing was moved.	Tiada apa-apa yang dipindahkan.
+Only the rule is added; no payee changes name.	Hanya peraturan ditambah; tiada penerima bertukar nama.
+Payee saved.	Penerima disimpan.
+Payee settings…	Tetapan penerima…
+Payees renamed: {0}	Penerima dinamakan semula: {0}
+Reject (Delete)	Tolak (Padam)
+Remove this rule	Buang peraturan ini
+Rename Existing Payees	Namakan Semula Penerima Sedia Ada
+Rename Like Payees	Namakan Semula Penerima Serupa
+Rename imported transactions to {0} if payee:	Namakan semula transaksi import kepada {0} jika penerima:
+Rename like payees…	Namakan semula penerima serupa…
+Rename payees that	Namakan semula penerima yang
+Rename rules saved.	Peraturan nama semula disimpan.
+Starts with	Bermula dengan
+That payee no longer exists.	Penerima itu tidak lagi wujud.
+Their old names become rename rules.	Nama lama mereka menjadi peraturan nama semula.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Tandakan satu transaksi import dan satu yang dimasukkan sendiri, dalam akaun yang sama dan dengan amaun yang sama.
+Transfer payees can't be combined.	Penerima pindahan tidak boleh digabungkan.
+Transfers don't get a category automatically.	Pindahan tidak mendapat kategori secara automatik.
+Unmatch	Nyahpadan
+Unmatched.	Padanan dibatalkan.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Apabila dimatikan, penerima ini tidak dicadangkan semasa anda menaip. Transaksinya tidak berubah.
+Rename them to	Namakan semula kepada
+(used in {0})	(digunakan dalam {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} dikekalkan di tempatnya (telah diselaraskan, atau pindahan yang tidak boleh dialih ke situ).
+{0} payees will become one:	{0} penerima akan menjadi satu:
+Back	Kembali
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Semak status penyegerakan dalam aplikasi desktop penyedia storan dan jadikan keseluruhan bajet tersedia di luar talian. Butiran: {0}
+Close guide	Tutup panduan
+Cloud sync	Penyegerakan awan
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Penyegerakan awan tidak dapat dimulakan. Semak folder tetapan aplikasi dan log masuk semula melalui Akaun awan.
+Details	Butiran
+Dismiss	Ketepikan
+Edit balance	Edit baki
+Is {0} your starting balance?	Adakah {0} baki permulaan anda?
+Keep zero balance	Kekalkan baki sifar
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Pastikan anda log masuk ke akaun yang betul dan pakej .ynab4 yang lengkap berada dalam folder jolly-budget akaun itu.
+Personal/Family	Peribadi/Keluarga
+Small Business	Perniagaan Kecil
+Start walkthrough	Mulakan lawatan
+Starting categories	Kategori permulaan
+Step {0} of {1}	Langkah {0} daripada {1}
+Take a short tour of categories, accounts, and planning your first month.	Ikuti lawatan ringkas tentang kategori, akaun dan perancangan bulan pertama anda.
+The app settings folder is unavailable.	Folder tetapan aplikasi tidak tersedia.
+You can keep this balance or go back and enter another amount.	Anda boleh mengekalkan baki ini atau kembali dan memasukkan amaun lain.
+Your new budget is ready	Bajet baharu anda sudah sedia
+Date of Current Balance:	Tarikh Baki Semasa:
+You can always change this later	Anda boleh menukarnya kemudian
+Select an Account Type…	Pilih Jenis Akaun…
+This account should affect my budget	Akaun ini patut menjejaskan bajet saya
+This account should not affect my budget	Akaun ini tidak patut menjejaskan bajet saya
+Edit category	Edit kategori
+Hide this category	Sembunyikan kategori ini
+Delete this category	Padam kategori ini
+Delete Note	Padam Nota
+Click to add a note here	Klik untuk menambah nota di sini
+Edit Payees	Edit Penerima
+Budget Categories	Kategori Bajet
+What date do you want to reconcile against?	Berdasarkan tarikh apa anda mahu membuat penyelarasan?
+What is your account balance on that date?	Berapakah baki akaun anda pada tarikh itu?
+Fill in all empty budget cells with:	Isi semua sel bajet kosong dengan:
+Remove Flag	Buang Bendera
+Create a New Account	Cipta Akaun Baharu
+Budget Account	Akaun Bajet
+Off-Budget	Luar Bajet
+Add Category	Tambah Kategori
+Memorized Payees	Penerima yang Diingati
+Budget values used last month	Nilai bajet yang digunakan bulan lepas
+Average outflows for the last {0} months	Purata wang keluar bagi {0} bulan lepas
+Average outflows for the last year	Purata wang keluar bagi tahun lepas
+Name:	Nama:
+Current Balance:	Baki Semasa:
+Type:	Jenis:
+Go to Accounts	Pergi ke Akaun
+Go to Budget	Pergi ke Bajet
+Go to Reports	Pergi ke Laporan
+Go to Payee Settings	Pergi ke Tetapan Penerima
+Help	Bantuan
+User Guide (English)	Panduan Pengguna (bahasa Inggeris)
+Getting Started	Bermula
+About {0}	Perihal {0}
+Quit {0}	Keluar daripada {0}
+Hide {0}	Sembunyikan {0}
+Hide Others	Sembunyikan Yang Lain
+Services	Perkhidmatan
+Window	Tetingkap
+Minimize	Minimumkan
+Zoom	Zum
+Meet your budget	Kenali bajet anda
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Dibajetkan ialah wang yang anda peruntukkan. Wang Keluar ialah wang yang anda belanjakan. Baki ialah wang yang tinggal.
+Choose your categories	Pilih kategori anda
+Expand a group to see its categories. Use + to add a group or category.	Kembangkan kumpulan untuk melihat kategorinya. Guna + untuk menambah kumpulan atau kategori.
+Add your first account	Tambah akaun pertama anda
+Add an on-budget account with its current balance and date to continue.	Tambah akaun bajet dengan baki semasa dan tarikhnya untuk meneruskan.
+Check the starting balance	Semak baki permulaan
+Check the account’s starting balance in its register.	Semak baki permulaan akaun dalam daftarnya.
+Give Every Dollar a Job	Beri tugas kepada setiap ringgit
+Assign money in the Budgeted column, starting with what you need before payday.	Peruntukkan wang dalam lajur Dibajetkan, bermula dengan keperluan anda sebelum hari gaji.
+Save for a Rainy Day	Simpan untuk hari susah
+Set aside a little each month for future bills. Unspent amounts carry forward.	Ketepikan sedikit setiap bulan untuk bil akan datang. Amaun yang tidak dibelanjakan dibawa ke hadapan.
+Roll with the Punches	Sesuaikan diri dengan perubahan
+Open an overspent category’s balance and use Cover Overspending to move money.	Buka baki kategori yang terlebih belanja dan guna Tampung Lebihan Belanja untuk memindahkan wang.
+Live on Last Month’s Income	Hidup dengan pendapatan bulan lepas
+After covering this month’s bills, set aside what you can for next month.	Selepas menampung bil bulan ini, ketepikan sebanyak mungkin untuk bulan depan.
+Next	Seterusnya
+Account saved.	Akaun disimpan.
+Category saved.	Kategori disimpan.
+Scheduled transaction saved.	Transaksi berjadual disimpan.
+Scheduled transaction deleted.	Transaksi berjadual dipadam.
+Transaction added.	Transaksi ditambah.
+Transactions approved: {0}	Transaksi diluluskan: {0}
+Transactions updated: {0}	Transaksi dikemas kini: {0}
+Transactions deleted: {0}	Transaksi dipadam: {0}
+Transactions restored: {0}	Transaksi dipulihkan: {0}
+Account closed.	Akaun ditutup.
+Account reopened.	Akaun dibuka semula.
+Category hidden.	Kategori disembunyikan.
+Category restored.	Kategori dipulihkan.
+Budgeted {0} in {1}.	{0} dibajetkan pada {1}.
+Covered {0} from another category.	{0} ditampung daripada kategori lain.
+Moved {0} between categories.	{0} dipindahkan antara kategori.
+Overspending will come out of next month’s Available to Budget.	Lebihan belanja akan ditolak daripada amaun Tersedia untuk Dibajetkan bulan depan.
+Overspending will carry forward in this category.	Lebihan belanja akan dibawa ke hadapan dalam kategori ini.
+Exported to {0}.	Dieksport ke {0}.
+Could not export: {0}	Tidak dapat mengeksport: {0}
+Could not import: {0}	Tidak dapat mengimport: {0}
+Could not read {0}.	Tidak dapat membaca {0}.
+No transactions to import in {0}.	Tiada transaksi untuk diimport dalam {0}.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget tidak dapat membaca tarikh dalam fail ini. Guna MM/DD/YYYY, DD/MM/YYYY atau YYYY/MM/DD.
+Open a budget before importing a bank file.	Buka bajet sebelum mengimport fail bank.
+Transactions to import: {0}	Transaksi untuk diimport: {0}
+Choose an account…	Pilih akaun…
+Reconciled transactions: {0}. Reconciled up to {1}.	Transaksi diselaraskan: {0}. Diselaraskan sehingga {1}.
+A balance adjustment was added for the difference.	Pelarasan baki telah ditambah untuk perbezaan itu.
+Could not restore the budget ZIP: {0}	Tidak dapat memulihkan ZIP bajet: {0}
+Could not create the budget: {0}	Tidak dapat mencipta bajet: {0}
+Pick an account.	Pilih akaun.
+Pick the account to transfer to.	Pilih akaun destinasi pindahan.
+Choose how often it repeats.	Pilih kekerapan ulangan.
+Enter an outflow or an inflow.	Masukkan wang keluar atau wang masuk.
+Enter the amount to transfer as an outflow.	Masukkan amaun pindahan sebagai wang keluar.
+Enter a signed amount on each split line.	Masukkan amaun bertanda pada setiap baris pecahan.
+Split amounts must add up to {0}.	Jumlah amaun pecahan mestilah {0}.
+The date should look like {0}.	Tarikh perlu kelihatan seperti {0}.
+Give the account a name.	Berikan nama kepada akaun.
+This transaction has changed. Open it again to edit it.	Transaksi ini telah berubah. Buka semula untuk mengeditnya.
+Cleared: click to mark uncleared	Disahkan: klik untuk menandakannya belum disahkan
+Uncleared: click to mark cleared	Belum disahkan: klik untuk menandakannya disahkan
+Edit Scheduled Transaction	Edit Transaksi Berjadual
+Save and add another	Simpan dan tambah lagi
+To account…	Ke akaun…
+From account…	Dari akaun…
+Bank:	Bank:
+Yours:	Anda:
+No spending in this timeframe	Tiada perbelanjaan dalam tempoh ini
+Could not save: {0}	Tidak dapat menyimpan: {0}
+Saved to {0}.	Disimpan ke {0}.
+Could not open cloud budgets	Tidak dapat membuka bajet awan
+Could not download the budget	Tidak dapat memuat turun bajet
+Could not upload the budget	Tidak dapat memuat naik bajet
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Penyedia tidak membenarkan sambungan ini. Log masuk semula dan luluskan akses dalam pelayar anda.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Penyedia menolak akses. Pastikan anda mempunyai kebenaran untuk membaca dan menulis bajet, atau log masuk dengan akaun yang memilikinya.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Bajet dengan nama ini sudah ada di awan. Buka salinan sedia ada, atau beri nama lain kepada bajet setempat sebelum memuat naik.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Fail yang diperlukan tidak ditemui. Pastikan pakej .ynab4 yang lengkap tersedia di awan dan tidak dialih atau dipadam.
+The provider has run out of storage. Free space in your cloud account, then try again.	Storan penyedia telah penuh. Kosongkan ruang dalam akaun awan anda, kemudian cuba lagi.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Penyedia tidak tersedia buat sementara waktu atau mengehadkan permintaan. Tunggu sebentar, kemudian cuba lagi.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget tidak dapat menghubungi penyedia. Semak sambungan internet anda, kemudian cuba lagi.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Bajet awan berubah semasa Jolly Budget sedang berfungsi. Biarkan peranti lain selesai menyegerakkan, kemudian cuba lagi.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Pelayar tidak kembali ke Jolly Budget. Tutup tetingkap log masuk lain dan cuba lagi. Jika penyedia melaporkan ralat ubah hala, kongsi butirannya dengan sokongan.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget tidak dapat menulis pada komputer ini. Semak ruang cakera dan pastikan anda boleh menulis ke folder bajet atau tetapan aplikasi.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Operasi awan terhenti secara tidak dijangka. Cuba lagi. Jika terhenti lagi, kongsi butirannya dengan sokongan.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Pastikan anda boleh membuka bajet dalam akaun awan anda, kemudian cuba lagi. Jika masalah berterusan, kongsi butirannya dengan sokongan.
+Open a cloud budget	Buka bajet awan
+No budgets found	Tiada bajet ditemui
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Muat naik bajet daripada Jolly Budget dan log masuk dengan akaun Google yang sama pada setiap peranti.
+Check cloud folder	Semak folder awan
+Move cloud budget	Pindahkan bajet awan
+Find existing budget	Cari bajet sedia ada
+Sign in again	Log masuk semula
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Folder iCloud Jolly Budget yang dikongsi tidak tersedia. Hidupkan iCloud Drive pada Mac ini dan buka Jolly Budget pada iPhone atau iPad anda dengan Akaun Apple yang sama.
+Enter the phone’s local IPv4 address.	Masukkan alamat IPv4 setempat telefon.
+Enter the eight-character passcode shown on the phone.	Masukkan kod laluan lapan aksara yang dipaparkan pada telefon.
+Wi-Fi pairing expired.	Gandingan Wi-Fi telah tamat tempoh.
+Could not open the user guide.	Tidak dapat membuka panduan pengguna.
+Previous topic	Topik sebelumnya
+Saving…	Menyimpan…
+Rename budget	Namakan semula bajet
+My budget	Bajet saya
+This budget is read-only.	Bajet ini untuk bacaan sahaja.
+The cloud upload is still pending.	Muat naik awan masih menunggu.
+The synced budget changed. This transaction is outside the current filter.	Bajet yang disegerakkan telah berubah. Transaksi ini di luar penapis semasa.
+Enter at least two splits that add up to the transaction amount.	Masukkan sekurang-kurangnya dua pecahan yang jumlahnya sama dengan amaun transaksi.
+Frequency unavailable	Kekerapan tidak tersedia
+Getting location…	Mendapatkan lokasi…
+Find nearby	Cari berdekatan
+No saved payees are nearby.	Tiada penerima tersimpan yang berdekatan.
+No saved payee locations for this budget.	Tiada lokasi penerima disimpan untuk bajet ini.
+Location saved for {0} on this device.	Lokasi untuk {0} disimpan pada peranti ini.
+Could not complete the location action. You can still choose or enter a payee.	Tindakan lokasi tidak dapat diselesaikan. Anda masih boleh memilih atau memasukkan penerima.
+Remove from ZIP copy	Buang daripada salinan ZIP
+Remove transaction from the exported copy?	Buang transaksi daripada salinan yang dieksport?
+iCloud Drive is not available.	iCloud Drive tidak tersedia.
+A different budget with the same name already exists in /jolly-budget.	Bajet lain dengan nama yang sama sudah wujud dalam /jolly-budget.
+category.MasterCategory/__PreYNABDebtMaster__	Hutang Sebelum Bajet
+Turquoise	Firus
+Indigo	Nila
+Graphite	Grafit
+Sign in to {0}…	Log masuk ke {0}…
+Stop syncing…	Hentikan penyegerakan…
+Stop syncing this budget	Hentikan penyegerakan bajet ini
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Salinan akan disimpan dalam folder pilihan anda dan dibuka. Salinan dalam {0} kekal di situ, tetapi tidak lagi menerima perubahan daripada komputer ini.
+Changes made on other devices since the last sync aren’t included.	Perubahan yang dibuat pada peranti lain sejak penyegerakan terakhir tidak disertakan.
+Signed in to {0}.	Telah log masuk ke {0}.
+This budget is now only on this computer, in {0}.	Bajet ini kini hanya ada pada komputer ini, di {0}.
+Choose folder…	Pilih folder…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Pilih folder yang tidak disegerakkan oleh Dropbox atau iCloud Drive.

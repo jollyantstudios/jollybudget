@@ -1,0 +1,195 @@
+Action	Hành động
+Add transaction in this category	Thêm giao dịch trong danh mục này
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Sau khi ủy quyền trong Dropbox, quay lại đây và dán mã Dropbox hiển thị.
+Amount to move	Số tiền chuyển giao
+Approve	Phê duyệt
+Authorization code	Mã ủy quyền
+Authorization link copied	Liên kết ủy quyền sao chép
+Authorize Dropbox	Cho phép truy cập vào Dropbox
+Back up now	Sao lưu ngay
+Carry in this category	Tiếp tục chi tiêu quá mức trong danh mục này
+Check the desktop register	Kiểm tra sổ đăng ký giao dịch trong ứng dụng desktop
+Checking Dropbox…	Kiểm tra thay đổi trong Dropbox…
+Choose budget month	Chọn tháng ngân sách
+Choose payee	Chọn người nhận tiền
+Choose the phone’s Wi-Fi address	Chọn địa chỉ Wi-Fi của điện thoại
+Choose {0}	Chọn: {0}
+Clear search and filters	Cài đặt lại tìm kiếm và tất cả các bộ lọc
+Clear sent batch	Xóa hồ sơ các giao dịch đã gửi
+Cloud recovery copy saved.	Phiên bản phục hồi đám mây được lưu lại.
+Connect this phone to Wi-Fi first.	Đầu tiên kết nối điện thoại này với Wi-Fi.
+Connected to Dropbox	Kết nối với Dropbox
+Copy authorization link	Tải lại liên kết ủy quyền vào clipboard
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Sao chép ngân sách của bạn vào Dropbox từ ứng dụng máy tính để bàn, chờ cho Dropbox đồng bộ hóa, và kiểm tra rằng cả hai thiết bị sử dụng cùng một tài khoản Dropbox.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Không thể kết nối với Jolly Budget trên máy tính của bạn. Kiểm tra Wi-Fi và quét mã mới.
+Could not export the edited budget ZIP.	Không thể xuất khẩu ZIP ngân sách được chỉnh sửa.
+Could not import the cloud budget.	Không thể nhập ngân sách đám mây.
+Could not link your Dropbox account.	Không thể liên kết tài khoản Dropbox của bạn.
+Could not listen on Wi-Fi port {0}.	Không thể nghe qua cổng Wi-Fi {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Không thể mở Dropbox được. Sao chép liên kết ủy quyền và mở nó trong trình duyệt của bạn.
+Could not open the budget from Dropbox.	Không thể mở ngân sách từ Dropbox.
+Could not read saved locations.	Không thể đọc được các vị trí được lưu lại.
+Could not read the app lock setting.	Không thể đọc cài đặt khóa ứng dụng.
+Could not refresh the budget from Dropbox.	Không thể làm mới ngân sách từ Dropbox.
+Could not register this phone with the Dropbox budget.	Không thể đăng ký điện thoại này với ngân sách Dropbox.
+Could not remove the saved location.	Không thể xóa vị trí được lưu.
+Could not save the app lock setting.	Không thể lưu cài đặt khóa ứng dụng.
+Could not save the appearance preference.	Không thể giữ được sự thích sắc đẹp.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Không thể lưu bản sao khôi phục lên đám mây. Thử chọn “Sao lưu ngay” trong “Cài đặt”.
+Could not save the cloud sync preference.	Không thể lưu ưu tiên đồng bộ hóa đám mây.
+Could not save the language preference.	Tôi không thể giữ lại sở thích ngôn ngữ.
+Could not save the transaction queue.	Không thể lưu xếp hàng giao dịch.
+Could not send the queued transactions to Dropbox.	Không thể gửi các giao dịch xếp hàng đến Dropbox.
+Deduct from Available to Budget	Giảm từ số tiền có sẵn để lập ngân sách
+Desktop budget received.	Ngân sách máy tính để bàn đã được nhận.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Máy tính để bàn không đồng bộ Wi-Fi. Kiểm tra xem ngân sách tương tự mở và quét mã mới.
+Desktop did not confirm the transaction queue.	Desktop không xác nhận hàng giao dịch.
+Desktop did not request the transaction queue.	Desktop không yêu cầu xếp hàng giao dịch.
+Desktop disconnected before receiving the response.	Máy tính để bàn bị ngắt kết nối trước khi nhận được phản hồi.
+Desktop upload timed out.	Máy tính mất quá nhiều thời gian để tải lên ngân sách.
+Device authentication could not finish ({0}). Try again.	Việc xác thực thiết bị không thể hoàn thành ({0}). Cố lại đi.
+Device authentication was canceled.	Việc xác thực thiết bị đã bị hủy bỏ.
+Disconnect Dropbox for this session	Tháo gỡ Dropbox cho phiên này
+Download a budget from Dropbox. Phone edits stay in the local queue.	Tải xuống ngân sách từ Dropbox. Việc chỉnh sửa điện thoại vẫn nằm trong xếp hàng.
+Dropbox app key	Thìa ứng dụng Dropbox
+Dropbox budget downloaded.	Ngân sách Dropbox đã được tải xuống.
+Dropbox budget synced.	Ngân sách Dropbox đồng bộ.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox không chấp nhận mã ủy quyền. Bắt đầu lại.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox không quay lại Jolly Budget. Cho phép trình duyệt của bạn mở liên kết trong các ứng dụng, hoặc sử dụng mã ủy quyền thủ công.
+Edit budget ZIP	chỉnh sửa ngân sách ZIP
+Edit transactions in ZIP	chỉnh sửa giao dịch trong ZIP
+Edited budget ZIP exported.	ZIP ngân sách được chỉnh sửa xuất khẩu.
+Enter a month in YYYY-MM format	Nhập một tháng theo định dạng YYYY-MM
+Enter a valid amount, including zero	Nhập một số tiền hợp lệ, bao gồm không
+Enter due transactions and export ZIP	Lập các giao dịch nợ và xuất khẩu ZIP
+Enter scheduled transactions in ZIP	Cụt các giao dịch theo lịch trình trong ZIP
+Expected a multipart YNAB 4 upload.	Việc tải lên từ YNAB 4 phải sử dụng định dạng đa phần.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Kết thúc ủy quyền trong Dropbox, sau đó quay lại Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Kết thúc xem xét các lô Wi-Fi gửi trước khi làm mới từ Dropbox.
+Forget	Xóa vị trí lưu
+Forget this location	Xóa vị trí lưu này
+Forget this location for {0}?	Xóa vị trí lưu của {0}?
+From category	Danh mục nguồn
+From the last desktop snapshot. Manage schedules in the desktop application.	Dữ liệu từ bản chụp nhanh gần nhất trên máy tính. Quản lý các giao dịch đã lên lịch trong ứng dụng máy tính.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Nếu không có giao dịch nào đã gửi đến nơi, hãy đưa chúng trở lại hàng đợi. Nếu tất cả đã đến nơi và xuất hiện trong bản sao ngân sách mới nhất, hãy xóa danh sách giao dịch đã gửi. Nếu không, hãy giữ chúng ở trạng thái chờ.
+Import from Dropbox	Nhập khẩu từ Dropbox
+Import from Google Drive	Import từ Google Drive
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	Trong YNAB 4, mở {0} trước khi đồng bộ hóa. Khách hàng desktop cũ yêu cầu các giao dịch xếp hàng của bạn trước khi tải lên snapshot của nó.
+Last Dropbox download	Tải lại gần đây nhất từ Dropbox
+Last Wi-Fi sync	Đồng bộ Wi-Fi cuối cùng
+Left to allocate	Số tiền còn lại để phân bổ
+Link Account	Kết nối tài khoản Dropbox của bạn
+Link your Dropbox account again.	Kết nối lại tài khoản Dropbox của bạn.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Kết nối lại tài khoản Dropbox của bạn. Gửi thay đổi cần quyền để viết cho Dropbox.
+Manage locations saved on this device	Quản lý các vị trí được lưu trên thiết bị này
+Month (YYYY-MM)	Tháng (YYYY-MM)
+Needs desktop approval	Chờ phê duyệt trong ứng dụng máy tính để bàn
+New total budgeted	Tổng ngân sách mới
+Newest first	Mới nhất trước
+Next year	Năm sau
+No YNAB budgets were found in Dropbox /jolly-budget.	Không có ngân sách YNAB được tìm thấy trong Dropbox /jolly-budget.
+No locations saved on this device.	Không có vị trí được lưu trên thiết bị này.
+No payee	Không ai được chọn
+No scheduled transactions in the latest snapshot.	Không có giao dịch được lên lịch trong ảnh chụp gần đây nhất.
+No transactions	Không có giao dịch
+Oldest first	Cũ nhất trước
+Open Dropbox again	Mở lại Dropbox
+Over-allocated	Được phân bổ nhiều hơn mức có sẵn
+Overspending treatment	Xử lý khoản chi vượt mức
+Pairing session ended.	Trò chơi kết hợp đã kết thúc.
+Paste authorization code	Nhập mã ủy quyền
+Previous year	Năm trước
+Queue again	Thêm vào hàng đồng bộ lại
+Queued	Đang chờ gửi
+Receiving desktop budget…	Nhận ngân sách từ máy tính…
+Refresh from Dropbox	Nhận những thay đổi mới nhất từ Dropbox
+Register again	Đăng lại điện thoại này.
+Remove	Xóa
+Remove queued transaction?	Xóa giao dịch này khỏi xếp hàng đồng bộ?
+Removing a transfer also removes its linked entry.	Việc loại bỏ một chuyển nhượng cũng loại bỏ mục liên kết của nó.
+Rename active budget	Tên đổi ngân sách hoạt động
+Restore cloud recovery file	Khôi phục tệp khôi phục đám mây
+Review sent transactions	Xem xét các giao dịch gửi
+Review sent transactions before starting another Wi-Fi sync.	Xem lại giao dịch gửi trước khi bắt đầu đồng bộ Wi-Fi khác.
+Save line	Cứu dòng chia
+Save payee location	Giữ vị trí của người nhận tiền này
+Scheduled transaction	Giao dịch theo kế hoạch
+Search or enter a payee	Tìm kiếm hoặc nhập người nhận tiền
+Select a Dropbox budget	Chọn ngân sách Dropbox
+Send queued transactions?	Gửi giao dịch xếp hàng?
+Sent	Đã gửi
+Set up a screen lock in your device settings first.	Đặt khóa màn hình trong cài đặt thiết bị của bạn trước.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Một số thay đổi từ các thiết bị khác vẫn đang tải lên. Chúng sẽ được nhập khẩu vào lần tiếp theo.
+Split line	Dòng chia tách
+Sync Dropbox now	Đồng bộ Dropbox ngay bây giờ
+Sync Google Drive now	Đồng bộ hóa Google Drive ngay bây giờ
+Sync failed. Your last saved budget is still available.	Đồng bộ đã thất bại. Ngân sách cuối cùng của bạn vẫn còn sẵn sàng.
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Ngân sách Dropbox đó không còn có. Mở Import từ Dropbox để làm mới danh sách.
+The Wi-Fi transaction queue is too large.	Đường xếp giao dịch Wi-Fi quá lớn.
+The desktop snapshot exceeds 64 MB.	Hình ảnh desktop vượt quá 64 MB.
+The desktop upload has an invalid boundary.	Việc tải lên từ máy tính có một ranh giới đa phần không hợp lệ.
+The desktop upload was incomplete.	Việc tải lên trên máy tính không hoàn chỉnh.
+The exported copy will include all occurrences due through {0}.	Bản sao xuất khẩu sẽ bao gồm tất cả các sự kiện phải xảy ra cho đến {0}.
+The linked Dropbox folder is missing.	Dữ liệu liên kết không thể tìm thấy trong Dropbox.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Thư mục Dropbox liên kết bị mất tích. Mở ngân sách lưu và chọn Import from Dropbox để chọn thay thế. Ngân sách tiết kiệm và các giao dịch đang chờ đợi của bạn vẫn còn trên thiết bị này.
+The saved budget could not be opened.	Không thể mở ngân sách đã lưu.
+The upload did not contain syncFile.ynab4.	Việc tải lên không chứa syncFile.ynab4.
+This phone is registered with the budget again.	Điện thoại này đã được đăng ký với ngân sách lần nữa.
+To category	Danh mục đích
+Transaction export requested by desktop.	Xuất khẩu giao dịch được yêu cầu bởi máy tính để bàn.
+Transfer from {0}	Chuyển tiền từ {0}
+Transfer to {0}	Chuyển tiền đến {0}
+Try automatic authorization	Thử tự động ủy quyền
+Unlock Jolly Budget	Mở khóa ứng dụng Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	Mở khóa điện thoại bằng mã số thiết bị hoặc mật khẩu của bạn, sau đó thử lại.
+Use a manual authorization code	Sử dụng mã ủy quyền thủ công
+Use previous month’s setting	Sử dụng cài đặt tháng trước
+Use “{0}”	Sử dụng {0}
+Verify your identity to enable app lock	Kiểm tra danh tính của bạn để kích hoạt khóa ứng dụng
+Verify your identity to turn off app lock	Kiểm tra danh tính để tắt khóa ứng dụng
+Wi-Fi connection interrupted.	Kết nối wifi bị gián đoạn.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive không có sẵn. Nhập vào iCloud và bật iCloud Drive cho Jolly Budget trong Settings.
+{0} (active)	{0} (sức hoạt động)
+{0} flag	Cờ: {0}
+Discard	Hủy bỏ
+Keep editing	Tiếp tục chỉnh sửa
+Discard budget changes?	Hủy bỏ thay đổi ngân sách?
+Discard transaction changes?	Hủy bỏ thay đổi giao dịch?
+{0} carries into next month	{0} được chuyển sang tháng sau
+A budget write is already in progress.	Ngân sách đang được lưu.
+A location update is already in progress.	Vị trí đang được cập nhật.
+A queued transaction has no matching account.	Một giao dịch đang chờ gửi không có tài khoản tương ứng.
+Allow location access in your device settings to find nearby payees.	Cho phép truy cập vị trí trong cài đặt thiết bị để tìm đối tác ở gần.
+Budget archive is larger than 64 MB.	Tệp lưu trữ ngân sách lớn hơn 64 MB.
+Choose a Jolly Budget recovery file.	Chọn một tệp khôi phục của Jolly Budget.
+Cloud budget file is too large.	Tệp ngân sách trên đám mây quá lớn.
+Cloud package contains ambiguous file names.	Gói trên đám mây chứa tên tệp không rõ ràng.
+Cloud package is nested too deeply.	Gói trên đám mây có quá nhiều thư mục lồng nhau.
+Could not open the cloud backup folder.	Không thể mở thư mục sao lưu trên đám mây.
+Could not register this device. Try again.	Không thể đăng ký thiết bị này. Hãy thử lại.
+Dropbox authorization is temporarily unavailable.	Ủy quyền Dropbox tạm thời không khả dụng.
+Dropbox did not return a file revision.	Dropbox không trả về phiên bản tệp.
+Enter a unique budget name.	Nhập tên ngân sách không trùng lặp.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Hãy xem xong lô Wi-Fi đã gửi trước khi làm mới từ bộ nhớ đám mây.
+Google Drive contains duplicate budget file names.	Google Drive có các tệp ngân sách trùng tên.
+Invalid budget amount.	Số tiền ngân sách không hợp lệ.
+Invalid cursor.	Con trỏ không hợp lệ.
+Invalid saved budget identifier.	Mã định danh ngân sách đã lưu không hợp lệ.
+Invalid transaction date.	Ngày giao dịch không hợp lệ.
+My Drive has more than one jolly-budget folder. Keep one and try again.	Drive của tôi có nhiều hơn một thư mục jolly-budget. Hãy giữ lại một thư mục rồi thử lại.
+Saved budget is missing.	Không tìm thấy ngân sách đã lưu.
+The Dropbox file is too large.	Tệp Dropbox quá lớn.
+The active saved budget is missing.	Không tìm thấy ngân sách đã lưu đang dùng.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Ngân sách trên đám mây cũ hơn hoặc chưa đầy đủ. Hãy đợi đồng bộ xong.
+The cloud budget kept changing while it downloaded. Try again.	Ngân sách trên đám mây liên tục thay đổi trong khi tải xuống. Hãy thử lại.
+The edited ZIP is too large to export on mobile.	Tệp ZIP đã chỉnh sửa quá lớn để xuất trên thiết bị di động.
+The incoming budget is missing an account or category used by a queued transaction.	Ngân sách nhận được thiếu một tài khoản hoặc danh mục mà một giao dịch đang chờ gửi sử dụng.
+The recovery file is too large.	Tệp khôi phục quá lớn.
+This Dropbox budget contains unresolved changes.	Ngân sách Dropbox này có các thay đổi chưa được giải quyết.
+This is a different cloud budget folder.	Đây là một thư mục ngân sách đám mây khác.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Bản chụp này có vẻ thuộc về một ngân sách khác. Hãy chuyển ngân sách trên điện thoại trước khi đồng bộ.
+Turn on location services to find nearby payees.	Bật dịch vụ định vị để tìm đối tác ở gần.
+Unexpected cloud storage URL.	URL bộ nhớ đám mây không mong đợi.
+Unknown upload mode.	Chế độ tải lên không xác định.
+iCloud Drive did not return a revision.	iCloud Drive không trả về phiên bản.
+Theme	Giao diện

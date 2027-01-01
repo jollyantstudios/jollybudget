@@ -1,0 +1,231 @@
+A budget write is already in progress.	Penulisan bajet sedang dijalankan.
+A location update is already in progress.	Kemas kini lokasi sedang dijalankan.
+A queued transaction has no matching account.	Transaksi dalam giliran tidak mempunyai akaun yang sepadan.
+Action	Tindakan
+Add budget	Tambah bajet
+Add transaction in this category	Tambah transaksi dalam kategori ini
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Selepas memberi kebenaran dalam Dropbox, kembali ke sini dan tampal kod yang dipaparkan oleh Dropbox.
+Allow location access in your device settings to find nearby payees.	Benarkan akses lokasi dalam tetapan peranti anda untuk mencari penerima berdekatan.
+Amount to move	Amaun untuk dipindahkan
+App lock	Kunci aplikasi
+Authorization code	Kod kebenaran
+Authorization link copied	Pautan kebenaran disalin
+Authorize Dropbox	Benarkan Dropbox
+Back up now	Sandarkan sekarang
+Budget archive is larger than 64 MB.	Arkib bajet lebih besar daripada 64 MB.
+Camera unavailable. Allow camera access to scan the pairing code.	Kamera tidak tersedia. Benarkan akses kamera untuk mengimbas kod gandingan.
+Carry in this category	Bawa ke hadapan dalam kategori ini
+Check number (optional)	Nombor cek (pilihan)
+Check the desktop register	Semak daftar pada komputer
+Checking Dropbox…	Menyemak Dropbox…
+Choose a Jolly Budget recovery file.	Pilih fail pemulihan Jolly Budget.
+Choose budget month	Pilih bulan bajet
+Choose payee	Pilih penerima
+Choose the phone’s Wi-Fi address	Pilih alamat Wi-Fi telefon
+Choose {0}	Pilih {0}
+Clear search and filters	Kosongkan carian dan penapis
+Clear sent batch	Kosongkan kelompok yang dihantar
+Cloud budget file is too large.	Fail bajet awan terlalu besar.
+Cloud package contains ambiguous file names.	Pakej awan mengandungi nama fail yang mengelirukan.
+Cloud package is nested too deeply.	Pakej awan mempunyai terlalu banyak lapisan folder.
+Cloud recovery copy saved.	Salinan pemulihan awan disimpan.
+Cloud sync for this budget	Penyegerakan awan untuk bajet ini
+Connect this phone to Wi-Fi first.	Sambungkan telefon ini ke Wi-Fi dahulu.
+Connected to Dropbox	Disambungkan ke Dropbox
+Copy authorization link	Salin pautan kebenaran
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Salin bajet anda ke Dropbox daripada aplikasi desktop, tunggu Dropbox menyegerakkan dan pastikan kedua-dua peranti menggunakan akaun Dropbox yang sama.
+Could not confirm the cloud edit. Sync before trying again.	Tidak dapat mengesahkan suntingan awan. Segerakkan sebelum mencuba lagi.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Tidak dapat menyambung ke Jolly Budget pada komputer anda. Semak Wi-Fi dan imbas kod baharu.
+Could not export the edited budget ZIP.	Tidak dapat mengeksport ZIP bajet yang diedit.
+Could not import the cloud budget.	Tidak dapat mengimport bajet awan.
+Could not link your Dropbox account.	Tidak dapat memautkan akaun Dropbox anda.
+Could not listen on Wi-Fi port {0}.	Tidak dapat mendengar pada port Wi-Fi {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Tidak dapat membuka Dropbox. Salin pautan kebenaran dan buka dalam pelayar anda.
+Could not open the budget from Dropbox.	Tidak dapat membuka bajet daripada Dropbox.
+Could not open the cloud backup folder.	Tidak dapat membuka folder sandaran awan.
+Could not read saved locations.	Tidak dapat membaca lokasi yang disimpan.
+Could not read the app lock setting.	Tidak dapat membaca tetapan kunci aplikasi.
+Could not refresh the budget from Dropbox.	Tidak dapat memuat semula bajet daripada Dropbox.
+Could not register this device. Try again.	Tidak dapat mendaftarkan peranti ini. Cuba lagi.
+Could not register this phone with the Dropbox budget.	Tidak dapat mendaftarkan telefon ini dengan bajet Dropbox.
+Could not remove the saved location.	Tidak dapat membuang lokasi yang disimpan.
+Could not save the app lock setting.	Tidak dapat menyimpan tetapan kunci aplikasi.
+Could not save the appearance preference.	Tidak dapat menyimpan pilihan penampilan.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Tidak dapat menyimpan salinan pemulihan awan. Cuba Sandarkan sekarang dalam Tetapan.
+Could not save the cloud sync preference.	Tidak dapat menyimpan pilihan penyegerakan awan.
+Could not save the language preference.	Tidak dapat menyimpan pilihan bahasa.
+Could not save the transaction queue.	Tidak dapat menyimpan giliran transaksi.
+Could not send the queued transactions to Dropbox.	Tidak dapat menghantar transaksi dalam giliran ke Dropbox.
+Deduct from Available to Budget	Tolak daripada Tersedia untuk Dibajetkan
+Desktop budget received.	Bajet komputer diterima.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Komputer menolak penyegerakan Wi-Fi. Pastikan bajet yang sama dibuka dan imbas kod baharu.
+Desktop did not confirm the transaction queue.	Komputer tidak mengesahkan giliran transaksi.
+Desktop did not request the transaction queue.	Komputer tidak meminta giliran transaksi.
+Desktop disconnected before receiving the response.	Sambungan komputer terputus sebelum menerima respons.
+Desktop upload timed out.	Muat naik komputer tamat masa.
+Device authentication could not finish ({0}). Try again.	Pengesahan peranti tidak dapat diselesaikan ({0}). Cuba lagi.
+Device authentication was canceled.	Pengesahan peranti dibatalkan.
+Discard	Buang
+Discard budget changes?	Buang perubahan bajet?
+Discard transaction changes?	Buang perubahan transaksi?
+Disconnect Dropbox for this session	Putuskan sambungan Dropbox untuk sesi ini
+Download a budget from Dropbox. Phone edits stay in the local queue.	Muat turun bajet daripada Dropbox. Suntingan telefon kekal dalam giliran setempat.
+Dropbox app key	Kunci aplikasi Dropbox
+Dropbox authorization is temporarily unavailable.	Kebenaran Dropbox tidak tersedia buat sementara waktu.
+Dropbox budget downloaded.	Bajet Dropbox dimuat turun.
+Dropbox budget synced.	Bajet Dropbox disegerakkan.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox tidak menerima kod kebenaran. Mulakan kebenaran sekali lagi.
+Dropbox did not return a file revision.	Dropbox tidak mengembalikan semakan fail.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox tidak kembali ke Jolly Budget. Benarkan pelayar anda membuka pautan dalam aplikasi, atau guna kod kebenaran manual.
+Edit budget ZIP	Edit ZIP bajet
+Edit queued transaction	Edit transaksi dalam giliran
+Edit synced budget	Edit bajet yang disegerakkan
+Edit transactions in ZIP	Edit transaksi dalam ZIP
+Edited budget ZIP exported.	ZIP bajet yang diedit telah dieksport.
+Enter a month in YYYY-MM format	Masukkan bulan dalam format TTTT-BB
+Enter a unique budget name.	Masukkan nama bajet yang unik.
+Enter a valid amount, including zero	Masukkan amaun yang sah, termasuk sifar
+Enter due transactions and export ZIP	Masukkan transaksi yang perlu dibuat dan eksport ZIP
+Enter scheduled transactions in ZIP	Masukkan transaksi berjadual dalam ZIP
+Expected a multipart YNAB 4 upload.	Muat naik berbilang bahagian YNAB 4 dijangka.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Selesaikan kebenaran dalam Dropbox, kemudian kembali ke Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Selesaikan semakan kelompok Wi-Fi yang dihantar sebelum memuat semula daripada Dropbox.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Selesaikan semakan kelompok Wi-Fi yang dihantar sebelum memuat semula daripada storan awan.
+Forget	Lupakan
+Forget this location	Lupakan lokasi ini
+Forget this location for {0}?	Lupakan lokasi ini untuk {0}?
+From category	Dari kategori
+From the last desktop snapshot. Manage schedules in the desktop application.	Daripada petikan komputer terakhir. Urus jadual dalam aplikasi desktop.
+Google Drive budget synced.	Bajet Google Drive disegerakkan.
+Google Drive contains duplicate budget file names.	Google Drive mengandungi nama fail bajet yang berulang.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Jika tiada transaksi yang dihantar telah sampai, masukkan semula ke dalam giliran. Jika semuanya telah sampai dan petikan terkini sudah menunjukkannya, kosongkan kelompok yang dihantar. Jika tidak, biarkan ia menunggu.
+Import a budget from this provider to pull its changes.	Import bajet daripada penyedia ini untuk menarik perubahannya.
+Import budget ZIP	Import ZIP bajet
+Import from Dropbox	Import daripada Dropbox
+Import from Google Drive	Import daripada Google Drive
+Import from iCloud Drive	Import daripada iCloud Drive
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	Dalam Jolly Budget pada komputer anda, pilih Fail → Gandingkan dengan telefon melalui Wi-Fi.
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	Dalam YNAB 4, buka “{0}” sebelum menyegerakkan. Aplikasi desktop lama meminta transaksi dalam giliran anda sebelum memuat naik petikannya.
+Invalid budget amount.	Amaun bajet tidak sah.
+Invalid cursor.	Kursor tidak sah.
+Invalid saved budget identifier.	Pengecam bajet tersimpan tidak sah.
+Invalid transaction date.	Tarikh transaksi tidak sah.
+Keep editing	Teruskan mengedit
+Last Dropbox download	Muat turun Dropbox terakhir
+Last Wi-Fi sync	Penyegerakan Wi-Fi terakhir
+Left to allocate	Baki untuk diperuntukkan
+Light Sidebar	Bar Sisi Cerah
+Link Account	Pautkan Akaun
+Link your Dropbox account again.	Pautkan akaun Dropbox anda semula.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Pautkan akaun Dropbox anda semula. Menghantar perubahan memerlukan kebenaran menulis ke Dropbox.
+Linked budget	Bajet terpaut
+Manage locations saved on this device	Urus lokasi yang disimpan pada peranti ini
+Month (YYYY-MM)	Bulan (TTTT-BB)
+My Drive has more than one jolly-budget folder. Keep one and try again.	Drive Saya mempunyai lebih daripada satu folder jolly-budget. Simpan satu dan cuba lagi.
+Nearby payees	Penerima berdekatan
+Needs desktop approval	Perlu kelulusan pada komputer
+New total budgeted	Jumlah dibajetkan baharu
+Newest first	Terbaharu dahulu
+Next year	Tahun seterusnya
+No YNAB budgets were found in Dropbox /jolly-budget.	Tiada bajet YNAB ditemui dalam Dropbox /jolly-budget.
+No YNAB budgets were found in Google Drive /jolly-budget.	Tiada bajet YNAB ditemui dalam Google Drive /jolly-budget.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	Tiada bajet YNAB ditemui dalam iCloud Drive /jolly-budget.
+No locations saved on this device.	Tiada lokasi disimpan pada peranti ini.
+No payee	Tiada penerima
+No scheduled transactions in the latest snapshot.	Tiada transaksi berjadual dalam petikan terkini.
+No transactions	Tiada transaksi
+Oldest first	Terlama dahulu
+Open Dropbox again	Buka Dropbox semula
+Over-allocated	Terlebih diperuntukkan
+Overspending treatment	Pengendalian lebihan belanja
+Pairing session ended.	Sesi gandingan tamat.
+Paste authorization code	Tampal kod kebenaran
+Previous year	Tahun sebelumnya
+Pull changes	Tarik perubahan
+Push changes	Hantar perubahan
+Push saves a recovery copy of your budget and queued transactions.	Penghantaran menyimpan salinan pemulihan bajet dan transaksi dalam giliran anda.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Letakkan folder .ynab4 bajet anda dalam iCloud Drive › Jolly Budget › jolly-budget, tunggu sehingga selesai dimuat naik dan cuba lagi.
+Queue again	Masukkan semula ke giliran
+Queued	Dalam giliran
+Receiving desktop budget…	Menerima bajet daripada komputer…
+Refresh from Dropbox	Muat semula daripada Dropbox
+Register again	Daftar semula
+Remove	Buang
+Remove queued transaction?	Buang transaksi dalam giliran?
+Remove this transaction from the synced budget?	Buang transaksi ini daripada bajet yang disegerakkan?
+Removing a transfer also removes its linked entry.	Membuang pindahan turut membuang entri terpautnya.
+Rename active budget	Namakan semula bajet aktif
+Restore cloud recovery file	Pulihkan fail pemulihan awan
+Review sent transactions	Semak transaksi yang dihantar
+Review sent transactions before starting another Wi-Fi sync.	Semak transaksi yang dihantar sebelum memulakan penyegerakan Wi-Fi yang lain.
+Save line	Simpan baris
+Save payee location	Simpan lokasi penerima
+Saved budget is missing.	Bajet tersimpan tiada.
+Saved payee locations	Lokasi penerima yang disimpan
+Scheduled transaction	Transaksi berjadual
+Search or enter a payee	Cari atau masukkan penerima
+Select a Dropbox budget	Pilih bajet Dropbox
+Select a Google Drive budget	Pilih bajet Google Drive
+Select an iCloud Drive budget	Pilih bajet iCloud Drive
+Send queued transactions?	Hantar transaksi dalam giliran?
+Sent	Dihantar
+Set up a screen lock in your device settings first.	Sediakan kunci skrin dalam tetapan peranti anda dahulu.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Sesetengah perubahan daripada peranti lain masih dimuat naik. Ia akan diimport pada muat semula seterusnya.
+Split line	Baris pecahan
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Mulakan gandingan untuk memaparkan alamat IP dan kod laluan telefon. Masukkannya dalam Jolly Budget atau YNAB 4 pada komputer anda.
+Starting…	Memulakan…
+Sync Dropbox now	Segerakkan Dropbox sekarang
+Sync Google Drive now	Segerakkan Google Drive sekarang
+Sync failed. Your last saved budget is still available.	Penyegerakan gagal. Bajet terakhir yang disimpan masih tersedia.
+Sync iCloud Drive now	Segerakkan iCloud Drive sekarang
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Bajet Dropbox itu tidak lagi tersedia. Buka Import daripada Dropbox untuk memuat semula senarai.
+The Dropbox file is too large.	Fail Dropbox terlalu besar.
+The Wi-Fi transaction queue is too large.	Giliran transaksi Wi-Fi terlalu besar.
+The active saved budget is missing.	Bajet tersimpan yang aktif tiada.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Bajet awan lebih lama atau tidak lengkap. Tunggu sehingga selesai disegerakkan.
+The cloud budget kept changing while it downloaded. Try again.	Bajet awan terus berubah semasa dimuat turun. Cuba lagi.
+The desktop snapshot exceeds 64 MB.	Petikan komputer melebihi 64 MB.
+The desktop upload has an invalid boundary.	Muat naik komputer mempunyai sempadan yang tidak sah.
+The desktop upload was incomplete.	Muat naik komputer tidak lengkap.
+The edited ZIP is too large to export on mobile.	ZIP yang diedit terlalu besar untuk dieksport pada telefon.
+The exported copy will include all occurrences due through {0}.	Salinan yang dieksport akan merangkumi semua ulangan sehingga {0}.
+The incoming budget is missing an account or category used by a queued transaction.	Bajet yang diterima tidak mempunyai akaun atau kategori yang digunakan oleh transaksi dalam giliran.
+The linked Dropbox folder is missing.	Folder Dropbox terpaut tiada.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Folder Dropbox terpaut tiada. Buka Bajet tersimpan dan pilih Import daripada Dropbox untuk memilih pengganti. Bajet tersimpan dan transaksi yang menunggu masih ada pada peranti ini.
+The recovery file is too large.	Fail pemulihan terlalu besar.
+The saved budget could not be opened.	Bajet tersimpan tidak dapat dibuka.
+The source category cannot cover {0}.	Kategori sumber tidak dapat menampung {0}.
+The synced budget changed. Reopen the editor and try again.	Bajet yang disegerakkan telah berubah. Buka semula editor dan cuba lagi.
+The upload did not contain syncFile.ynab4.	Muat naik tidak mengandungi syncFile.ynab4.
+Theme	Tema
+This Dropbox budget contains unresolved changes.	Bajet Dropbox ini mengandungi perubahan yang belum diselesaikan.
+This category has no overspending.	Kategori ini tiada lebihan belanja.
+This is a different cloud budget folder.	Ini folder bajet awan yang lain.
+This phone is registered with the budget again.	Telefon ini telah didaftarkan semula dengan bajet.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Petikan ini nampaknya milik bajet lain. Tukar bajet pada telefon sebelum menyegerakkan.
+To category	Ke kategori
+Transaction export requested by desktop.	Komputer meminta eksport transaksi.
+Transfer from {0}	Pindahan dari {0}
+Transfer to {0}	Pindahan ke {0}
+Try automatic authorization	Cuba kebenaran automatik
+Turn on location services to find nearby payees.	Hidupkan perkhidmatan lokasi untuk mencari penerima berdekatan.
+Unexpected cloud storage URL.	URL storan awan yang tidak dijangka.
+Unknown upload mode.	Mod muat naik tidak diketahui.
+Unlock Jolly Budget	Buka kunci Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	Buka kunci telefon dengan PIN atau kata laluan peranti anda, kemudian cuba lagi.
+Use a manual authorization code	Guna kod kebenaran manual
+Use last month’s allocation	Guna peruntukan bulan lepas
+Use last month’s net spending	Guna perbelanjaan bersih bulan lepas
+Use previous month’s setting	Guna tetapan bulan sebelumnya
+Use your device screen lock or biometrics to reopen Jolly Budget.	Guna kunci skrin atau biometrik peranti anda untuk membuka semula Jolly Budget.
+Use “{0}”	Guna “{0}”
+Verify your identity to enable app lock	Sahkan identiti anda untuk menghidupkan kunci aplikasi
+Verify your identity to turn off app lock	Sahkan identiti anda untuk mematikan kunci aplikasi
+Wi-Fi connection interrupted.	Sambungan Wi-Fi terganggu.
+iCloud Drive budget synced.	Bajet iCloud Drive disegerakkan.
+iCloud Drive did not return a revision.	iCloud Drive tidak mengembalikan semakan.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive tidak tersedia. Log masuk ke iCloud dan hidupkan iCloud Drive untuk Jolly Budget dalam Tetapan.
+{0} (active)	{0} (aktif)
+{0} carries into next month	{0} dibawa ke bulan depan
+{0} flag	Bendera {0}
+{0} queued · {1} awaiting desktop snapshot	{0} dalam giliran · {1} menunggu petikan komputer

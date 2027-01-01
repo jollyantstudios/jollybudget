@@ -1,0 +1,225 @@
+Add budget	Budget toevoegen
+App lock	Appvergrendeling
+Camera unavailable. Allow camera access to scan the pairing code.	Camera niet beschikbaar. Geef toegang tot de camera om de koppelcode te scannen.
+Check number (optional)	Chequenummer (optioneel)
+Could not confirm the cloud edit. Sync before trying again.	Kon de wijziging in de cloud niet bevestigen. Synchroniseer voordat je het opnieuw probeert.
+Edit queued transaction	Transactie in wachtrij bewerken
+Edit synced budget	Gesynchroniseerd budget bewerken
+Import budget ZIP	Budget importeren uit ZIP
+Import from iCloud Drive	Importeren uit iCloud Drive
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	Kies in Jolly Budget op je computer Bestand → Telefoon koppelen via wifi.
+Light Sidebar	Lichte zijbalk
+Nearby payees	Begunstigden in de buurt
+No YNAB budgets were found in Google Drive /jolly-budget.	Geen YNAB-budgetten gevonden in /jolly-budget op Google Drive.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	Geen YNAB-budgetten gevonden in /jolly-budget op iCloud Drive.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Plaats de .ynab4-map van je budget in iCloud Drive › Jolly Budget › jolly-budget. Wacht tot het uploaden is voltooid en probeer het opnieuw.
+Remove this transaction from the synced budget?	Deze transactie uit het gesynchroniseerde budget verwijderen?
+Saved payee locations	Opgeslagen locaties van begunstigden
+Select a Google Drive budget	Een budget uit Google Drive selecteren
+Select an iCloud Drive budget	Een budget uit iCloud Drive selecteren
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Start met koppelen om het IP-adres en de toegangscode van je telefoon te tonen. Voer die in Jolly Budget of YNAB 4 op je computer in.
+Starting…	Bezig met starten…
+Sync iCloud Drive now	Nu synchroniseren met iCloud Drive
+The source category cannot cover {0}.	De broncategorie kan {0} niet dekken.
+The synced budget changed. Reopen the editor and try again.	Het gesynchroniseerde budget is gewijzigd. Open het bewerkscherm opnieuw en probeer het nogmaals.
+This category has no overspending.	Deze categorie heeft geen overschrijding.
+Use last month’s allocation	Toewijzing van vorige maand gebruiken
+Use last month’s net spending	Netto-uitgaven van vorige maand gebruiken
+iCloud Drive budget synced.	Budget op iCloud Drive gesynchroniseerd.
+{0} queued · {1} awaiting desktop snapshot	In wachtrij: {0} · wacht op budgetkopie van computer: {1}
+Action	Actie
+Add transaction in this category	Voeg transactie toe in deze categorie
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Nadat u in Dropbox hebt geautoriseerd, keert u hier terug en plakt u de code die Dropbox weergeeft.
+Amount to move	Betrag van het geld dat moet worden overgedragen
+Approve	Goedkeuren
+Authorization code	Toestemmingscode
+Authorization link copied	Vergunningskakel gekopieerd
+Authorize Dropbox	Geef toegang tot Dropbox
+Back up now	Nu een back-up maken
+Carry in this category	Voorschot voor overbesteding in deze categorie
+Check the desktop register	Controleer het transactieregister in de desktop-app
+Checking Dropbox…	Ik kijk of er veranderingen zijn in Dropbox…
+Choose budget month	Kies budgetmaand
+Choose payee	Kies de ontvanger
+Choose the phone’s Wi-Fi address	Kies het Wi-Fi-adres van de telefoon
+Choose {0}	Kies: {0}
+Clear search and filters	Reset het zoeken en alle filters
+Clear sent batch	Verwijder het register van de reeds verzonden transacties
+Cloud recovery copy saved.	Cloud recovery kopie opgeslagen.
+Connect this phone to Wi-Fi first.	Verbind deze telefoon eerst aan Wi-Fi.
+Connected to Dropbox	Verbonden met Dropbox
+Copy authorization link	Kopieer de toestemmingskakel naar het clipboard
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Kopieer je budget van de desktop-app naar Dropbox, wacht tot Dropbox synchroniseert en controleer of beide apparaten hetzelfde Dropbox-account gebruiken.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Ik kon niet aansluiten op Jolly Budget op je computer. Controleer de Wi-Fi en scan een nieuwe code.
+Could not export the edited budget ZIP.	Kon de gecorrigeerde begroting ZIP niet exporteren.
+Could not import the cloud budget.	Ik kon het cloudbudget niet importeren.
+Could not link your Dropbox account.	Ik kon je Dropbox-account niet koppelen.
+Could not listen on Wi-Fi port {0}.	Ik kon niet luisteren op Wi-Fi-poort {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Ik kon Dropbox niet openen. Kopieer de toestemmingskakel en open deze in je browser.
+Could not open the budget from Dropbox.	Ik kon het budget niet openen van Dropbox.
+Could not read saved locations.	Ik kon de opgeslagen locaties niet lezen.
+Could not read the app lock setting.	Ik kon de app-slot niet lezen.
+Could not refresh the budget from Dropbox.	Ik kon het budget niet bijwerken van Dropbox.
+Could not register this phone with the Dropbox budget.	Ik kon deze telefoon niet registreren bij het Dropbox budget.
+Could not remove the saved location.	Ik kon de opgeslagen locatie niet verwijderen.
+Could not save the app lock setting.	Ik kon de app-slot-instelling niet opslaan.
+Could not save the appearance preference.	Ik kon de uiterlijke voorkeur niet behouden.
+Could not save the cloud recovery copy. Try Back up now in Settings.	De herstelkopie kon niet worden opgeslagen in de cloud. Probeer ‘Nu een back-up maken’ onder ‘Instellingen’.
+Could not save the cloud sync preference.	Ik kon de cloud sync preferentie niet opslaan.
+Could not save the language preference.	De taalvoorkeur kon niet worden bewaard.
+Could not save the transaction queue.	Ik kon de transactie- wachtrij niet opslaan.
+Could not send the queued transactions to Dropbox.	Ik kon de transacties niet naar Dropbox sturen.
+Deduct from Available to Budget	Aftrek van het voor de begroting beschikbare bedrag
+Desktop budget received.	Desktop budget ontvangen.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Desktop Wi-Fi sync is afgewezen. Controleer of hetzelfde budget open is en scan een nieuwe code.
+Desktop did not confirm the transaction queue.	Desktop heeft de transactiekoute niet bevestigd.
+Desktop did not request the transaction queue.	Desktop heeft de transactie wachtrij niet gevraagd.
+Desktop disconnected before receiving the response.	Desktop ontkoppeld voordat het antwoord is ontvangen.
+Desktop upload timed out.	De computer heeft te lang geduurd om het budget op te laden.
+Device authentication could not finish ({0}). Try again.	De authenticatie van het apparaat kon niet worden afgerond ({0}). Probeer het nog eens.
+Device authentication was canceled.	De authenticatie van het apparaat is geannuleerd.
+Disconnect Dropbox for this session	Sluit Dropbox voor deze sessie af
+Download a budget from Dropbox. Phone edits stay in the local queue.	Download een budget van Dropbox. Telefoonbewerkingen blijven in de lokale wachtrij.
+Dropbox app key	Dropbox app sleutel
+Dropbox budget downloaded.	Dropbox budget gedownload.
+Dropbox budget synced.	Dropbox budget gesynchroniseerd.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox accepteerde de autorisatiecode niet. Begin opnieuw met toestemming.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox is niet terug naar Jolly Budget. Laat je browser links in apps openen of gebruik een handmatige autorisatiecode.
+Edit budget ZIP	Bewerken van budget ZIP
+Edit transactions in ZIP	Bewerk transacties in ZIP
+Edited budget ZIP exported.	Gecorrigeerde begroting ZIP geëxporteerd.
+Enter a month in YYYY-MM format	Voer een maand in in YYYY-MM formaat
+Enter a valid amount, including zero	Voer een geldig bedrag in, inclusief nul
+Enter due transactions and export ZIP	Invoeren van verschuldigde transacties en uitvoeren van ZIP
+Enter scheduled transactions in ZIP	Scheduleerde transacties in ZIP invoeren
+Expected a multipart YNAB 4 upload.	De upload van YNAB 4 moet het multipart-formaat gebruiken.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Maak de autorisatie in Dropbox af en ga dan terug naar Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Maak het verzonden Wi-Fi-batch af voordat je je opknappt van Dropbox.
+Forget	Het verwijderen van opgeslagen plaatsen
+Forget this location	Verwijder deze opgeslagen locatie
+Forget this location for {0}?	De opgeslagen locatie voor {0} verwijderen?
+From category	Broncategorie
+From the last desktop snapshot. Manage schedules in the desktop application.	Uit de laatste momentopname van de desktopapp. Beheer geplande transacties in de desktopapp.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Als geen van de verzonden transacties is aangekomen, zet je ze opnieuw in de wachtrij. Als ze allemaal zijn aangekomen en in de nieuwste budgetkopie staan, wis je de lijst met verzonden transacties. Laat ze anders in behandeling.
+Import from Dropbox	Import van Dropbox
+Import from Google Drive	Import van Google Drive
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	In YNAB 4 wordt {0} geopend voor synchronisatie. De oude desktopclient vraagt om uw wachtrijtransacties voordat hij zijn snapshot uploadt.
+Last Dropbox download	Laatste download van Dropbox
+Last Wi-Fi sync	Laatste Wi-Fi-sync
+Left to allocate	Betrag dat nog moet worden toegewezen
+Link Account	Link je Dropbox-account
+Link your Dropbox account again.	Verbind je Dropbox-account weer.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Verbind je Dropbox-account weer. Het verzenden van wijzigingen vereist toestemming om naar Dropbox te schrijven.
+Manage locations saved on this device	Beheer de op dit apparaat opgeslagen locaties
+Month (YYYY-MM)	Maand (YYYY-MM)
+Needs desktop approval	Wachtend op goedkeuring in de desktop-app
+New total budgeted	Nieuwe totale begroting
+Newest first	Nieuwste eerst
+Next year	Volgend jaar
+No YNAB budgets were found in Dropbox /jolly-budget.	In Dropbox/jolly-budget zijn geen YNAB-begrotingen gevonden.
+No locations saved on this device.	Geen locaties opgeslagen op dit apparaat.
+No payee	Geen ontvanger is geselecteerd
+No scheduled transactions in the latest snapshot.	Geen geplande transacties in de laatste snapshot.
+No transactions	Geen transacties
+Oldest first	Oudste eerst
+Open Dropbox again	Open Dropbox opnieuw
+Over-allocated	Meer toegekend dan beschikbaar
+Overspending treatment	Omgaan met overschrijding
+Pairing session ended.	De paringsessie is afgelopen.
+Paste authorization code	Pas de autorisatiecode in
+Previous year	Vorig jaar
+Queue again	Voeg opnieuw toe aan de synchronisatie- wachtrij
+Queued	In wachtrij
+Receiving desktop budget…	Het ontvangen van het budget van de computer…
+Refresh from Dropbox	Ontvang de laatste wijzigingen van Dropbox
+Register again	Registreer deze telefoon opnieuw.
+Remove	Verwijderen
+Remove queued transaction?	Verwijder deze transactie uit de synchronisatie wachtrij?
+Removing a transfer also removes its linked entry.	Het verwijderen van een overdracht verwijdert ook de gekoppelde vermelding.
+Rename active budget	Aanspreken van het actieve budget
+Restore cloud recovery file	Herstel van cloud-herstelbestand
+Review sent transactions	Overzicht van verzonden transacties
+Review sent transactions before starting another Wi-Fi sync.	Review verzonden transacties voor het starten van een andere Wi-Fi synchronisatie.
+Save line	Bewaar de gespleten lijn
+Save payee location	Bewaar de locatie van deze begunstigde
+Scheduled transaction	Scheduleerde transactie
+Search or enter a payee	Zoek of invoer een begunstigde
+Select a Dropbox budget	Selecteer een Dropbox budget
+Send queued transactions?	Stuur transacties in de wachtrij?
+Sent	Verzonden
+Set up a screen lock in your device settings first.	Zet eerst een schermblok in je apparaatinstellingen op.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Sommige wijzigingen van andere apparaten worden nog steeds geüpload. Ze zullen bij de volgende verfrissing worden ingevoerd.
+Split line	Splitsregel
+Sync Dropbox now	Synchroniseren Dropbox nu
+Sync Google Drive now	Synchroniseren van Google Drive nu
+Sync failed. Your last saved budget is still available.	Sync is mislukt. Je laatste bespaarde budget is nog beschikbaar.
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Dat Dropbox budget is niet meer beschikbaar. Open Import van Dropbox om de lijst te verschaffen.
+The Wi-Fi transaction queue is too large.	De Wi-Fi transactie wachtrij is te groot.
+The desktop snapshot exceeds 64 MB.	De desktop snapshot is groter dan 64 MB.
+The desktop upload has an invalid boundary.	De upload van de computer heeft een ongeldige grens.
+The desktop upload was incomplete.	De desktop-upload was onvolledig.
+The exported copy will include all occurrences due through {0}.	De uitgevoerde kopie bevat alle gebeurtenissen die moeten plaatsvinden tot en met {0}.
+The linked Dropbox folder is missing.	De gekoppelde map kon niet worden gevonden in Dropbox.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	De gekoppelde Dropbox map is ontbreken. Open opgeslagen budgetten en kies Import van Dropbox om een vervanging te selecteren. Je bespaarde budget en transacties zitten nog steeds op dit apparaat.
+The saved budget could not be opened.	Het opgeslagen budget kon niet worden geopend.
+The upload did not contain syncFile.ynab4.	De upload bevatte geen syncFile.ynab4.
+This phone is registered with the budget again.	Deze telefoon is weer geregistreerd bij het budget.
+To category	Doelcategorie
+Transaction export requested by desktop.	Export van transacties op verzoek van desktop.
+Transfer from {0}	Overboeking vanaf {0}
+Transfer to {0}	Overboeking naar {0}
+Try automatic authorization	Probeer automatische autorisatie.
+Unlock Jolly Budget	Ontsluit de Jolly Budget-app
+Unlock the phone with your device PIN or password, then try again.	Maak de telefoon los met de PIN of het wachtwoord van het apparaat en probeer dan opnieuw.
+Use a manual authorization code	Gebruik een handmatige autorisatiecode
+Use previous month’s setting	Gebruik de instellingen voor vorige maanden
+Use “{0}”	Gebruik {0}
+Verify your identity to enable app lock	Bevestig uw identiteit om app-sloten in te schakelen
+Verify your identity to turn off app lock	Bevestig uw identiteit om het app-sloten uit te schakelen
+Wi-Fi connection interrupted.	Wi-Fi verbinding onderbroken.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive is niet beschikbaar. Meld je aan bij iCloud en activeer iCloud Drive voor Jolly Budget in Instellingen.
+{0} (active)	{0} (activ)
+{0} flag	Markering: {0}
+Discard	Verwerpen
+Keep editing	Doorgaan met bewerken
+Discard budget changes?	Wijzigingen in het budget verwerpen?
+Discard transaction changes?	Wijzigingen in de transactie verwerpen?
+{0} carries into next month	{0} wordt overgedragen naar volgende maand
+A budget write is already in progress.	Het budget wordt al opgeslagen.
+A location update is already in progress.	De locatie wordt al bijgewerkt.
+A queued transaction has no matching account.	Een transactie in de wachtrij heeft geen bijbehorende rekening.
+Allow location access in your device settings to find nearby payees.	Sta locatietoegang toe in de instellingen van je apparaat om begunstigden in de buurt te vinden.
+Budget archive is larger than 64 MB.	Het budgetarchief is groter dan 64 MB.
+Choose a Jolly Budget recovery file.	Kies een Jolly Budget-herstelbestand.
+Cloud budget file is too large.	Het cloudbudgetbestand is te groot.
+Cloud package contains ambiguous file names.	Het cloudpakket bevat dubbelzinnige bestandsnamen.
+Cloud package is nested too deeply.	Het cloudpakket is te diep genest.
+Could not open the cloud backup folder.	De cloudback-upmap kon niet worden geopend.
+Could not register this device. Try again.	Dit apparaat kon niet worden geregistreerd. Probeer het opnieuw.
+Dropbox authorization is temporarily unavailable.	Dropbox-autorisatie is tijdelijk niet beschikbaar.
+Dropbox did not return a file revision.	Dropbox heeft geen bestandsrevisie teruggegeven.
+Enter a unique budget name.	Voer een unieke budgetnaam in.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Rond de controle van de verzonden wifi-batch af voordat je vernieuwt vanuit de cloudopslag.
+Google Drive contains duplicate budget file names.	Google Drive bevat dubbele budgetbestandsnamen.
+Invalid budget amount.	Ongeldig budgetbedrag.
+Invalid cursor.	Ongeldige cursor.
+Invalid saved budget identifier.	Ongeldige id van opgeslagen budget.
+Invalid transaction date.	Ongeldige transactiedatum.
+My Drive has more than one jolly-budget folder. Keep one and try again.	Mijn Drive bevat meer dan één jolly-budget-map. Houd er één over en probeer het opnieuw.
+Saved budget is missing.	Het opgeslagen budget ontbreekt.
+The Dropbox file is too large.	Het Dropbox-bestand is te groot.
+The active saved budget is missing.	Het actieve opgeslagen budget ontbreekt.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Het cloudbudget is ouder of onvolledig. Wacht tot de synchronisatie klaar is.
+The cloud budget kept changing while it downloaded. Try again.	Het cloudbudget bleef veranderen tijdens het downloaden. Probeer het opnieuw.
+The edited ZIP is too large to export on mobile.	De bewerkte ZIP is te groot om op mobiel te exporteren.
+The incoming budget is missing an account or category used by a queued transaction.	In het ontvangen budget ontbreekt een rekening of categorie die een transactie in de wachtrij gebruikt.
+The recovery file is too large.	Het herstelbestand is te groot.
+This Dropbox budget contains unresolved changes.	Dit Dropbox-budget bevat onopgeloste wijzigingen.
+This is a different cloud budget folder.	Dit is een andere cloudbudgetmap.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Deze momentopname lijkt bij een ander budget te horen. Wissel op de telefoon van budget voordat je synchroniseert.
+Turn on location services to find nearby payees.	Zet locatievoorzieningen aan om begunstigden in de buurt te vinden.
+Unexpected cloud storage URL.	Onverwachte URL voor cloudopslag.
+Unknown upload mode.	Onbekende uploadmodus.
+iCloud Drive did not return a revision.	iCloud Drive heeft geen revisie teruggegeven.
+Theme	Thema
+Google Drive budget synced.	Budget op Google Drive gesynchroniseerd.

@@ -1,0 +1,780 @@
+File	Berkas
+Appearance	Tampilan
+Budget	Anggaran
+Reports	Laporan
+All Accounts	Semua Rekening
+Budget Accounts	Rekening Anggaran
+Off-Budget Accounts	Rekening di Luar Anggaran
+Closed Accounts	Rekening Ditutup
+Open Budget…	Buka anggaran…
+Open Budget	Buka anggaran
+Import transactions…	Impor transaksi…
+Export budget ZIP…	Ekspor anggaran sebagai ZIP…
+Budget Properties…	Pengaturan anggaran…
+Budget Properties	Pengaturan anggaran
+Reload	Muat ulang
+Blue	Biru
+Forest	Hijau hutan
+Plum	Ungu plum
+Custom accent…	Warna aksen kustom…
+Currency	Mata uang
+Language	Bahasa
+Save Changes	Simpan Perubahan
+Cancel	Batal
+Ready.	Siap.
+Budget formats saved.	Format anggaran telah disimpan.
+Search currencies	Cari mata uang
+Import transactions	Impor transaksi
+Choose statement…	Pilih rekening koran…
+Skip this guide next time	Lewati panduan ini lain kali
+Download a statement from your bank or credit card provider.	Unduh rekening koran dari bank atau penerbit kartu kredit Anda.
+Recommended when your bank offers either format.	Disarankan jika bank Anda menyediakan salah satu format ini.
+Choose an account and check the date format in the import preview.	Pilih rekening dan periksa format tanggal di pratinjau impor.
+Edit Transactions	Edit Transaksi
+Import	Impor
+Hide reconciled	Sembunyikan transaksi yang sudah direkonsiliasi
+All Dates	Semua Tanggal
+This Month	Bulan Ini
+Last Month	Bulan Lalu
+This Year	Tahun Ini
+Show	Tampilkan
+Show all	Tampilkan semua
+Account	Rekening
+Date	Tanggal
+Payee	Pihak Transaksi
+Category	Kategori
+Memo	Catatan
+Outflow	Dana Keluar
+Inflow	Dana Masuk
+Done	Selesai
+Check number	Nomor cek
+Add a new transaction	Tambah transaksi
+Make a transfer	Lakukan transfer
+Scheduled Transactions	Transaksi Terjadwal
+Cleared Balance	Saldo Terkonfirmasi
+Uncleared Transactions	Transaksi Belum Terkonfirmasi
+Working Balance	Saldo Saat Ini
+Reconcile Account	Rekonsiliasi Rekening
+Spending By Category	Pengeluaran per Kategori
+Spending By Payee	Pengeluaran per Pihak Transaksi
+Spending Trends	Tren Pengeluaran
+Income v. Expense	Pendapatan dan Pengeluaran
+Net Worth	Kekayaan Bersih
+Debts	Utang
+Assets	Aset
+Month	Bulan
+Export	Ekspor
+Timeframe:	Rentang waktu:
+Categories:	Kategori:
+Payees:	Pihak transaksi:
+Accounts:	Rekening:
+All Categories	Semua Kategori
+All Payees	Semua Pihak Transaksi
+Budgeted	Dianggarkan
+Outflows	Dana Keluar
+Balance	Saldo
+Categories	Kategori
+Available to Budget	Tersedia untuk Dianggarkan
+Overbudgeted	Melebihi Anggaran
+Move money	Pindahkan dana
+Move Money…	Pindahkan dana…
+Save	Simpan
+Search	Cari
+Add	Tambah
+Approve Transaction	Setujui Transaksi
+Calculator	Kalkulator
+Close	Tutup
+Close Account…	Tutup rekening…
+Close account	Tutup rekening
+Create Account	Buat Rekening
+Custom accent	Warna aksen kustom
+Dates are written as	Urutan tanggal
+Delete Scheduled Transaction	Hapus Transaksi Terjadwal
+Edit Transaction…	Edit Transaksi…
+Enter a six-digit hex color.	Masukkan kode warna heksadesimal enam digit.
+Export edited ZIP	Ekspor ZIP yang telah diedit
+Import Preview	Pratinjau Impor
+Mark as Cleared	Tandai sebagai terkonfirmasi
+Mark as Uncleared	Tandai sebagai belum terkonfirmasi
+Memos:	Catatan:
+Name	Nama
+Reconcile	Rekonsiliasi
+Reopen Account	Buka Kembali Rekening
+Take overspending from next month	Potong kelebihan pengeluaran dari anggaran bulan depan
+Type	Jenis
+Use amount	Gunakan jumlah ini
+Uncategorized	Tanpa kategori
+Choose category	Pilih kategori
+Search payees	Cari pihak transaksi
+Choose saved payee	Pilih pihak transaksi tersimpan
+Choose date	Pilih tanggal
+Previous month	Bulan sebelumnya
+Next month	Bulan berikutnya
+Calculate amount	Hitung jumlah
+Amount	Jumlah
+Signed amount	Jumlah bertanda
+Split memo	Catatan pembagian
+Remove split line	Hapus baris pembagian
+Add split line	Tambah baris pembagian
+No flag	Tanpa penanda
+Red	Merah
+Orange	Jingga
+Yellow	Kuning
+Green	Hijau
+Purple	Ungu
+Show reconciled	Tampilkan transaksi yang sudah direkonsiliasi
+Last Year	Tahun Lalu
+Custom	Kustom
+Open all	Perluas semua
+Close all	Ciutkan semua
+Income	Pendapatan
+Expenses	Pengeluaran
+Total	Total
+Choose destination	Pilih tujuan
+Move	Pindahkan
+Enter a positive amount.	Masukkan jumlah positif.
+Enter a valid amount.	Masukkan jumlah yang valid.
+Enter a valid date.	Masukkan tanggal yang valid.
+Cannot divide by zero.	Tidak dapat membagi dengan nol.
+Enter a second amount.	Masukkan jumlah kedua.
+Result is out of range.	Hasil di luar rentang yang diizinkan.
+Enter a nonnegative amount.	Masukkan jumlah yang lebih besar dari atau sama dengan nol.
+Transaction saved.	Transaksi disimpan.
+January	Januari
+February	Februari
+March	Maret
+April	April
+May	Mei
+June	Juni
+July	Juli
+August	Agustus
+September	September
+October	Oktober
+November	November
+December	Desember
+Jan	Jan
+Feb	Feb
+Mar	Mar
+Apr	Apr
+Jun	Jun
+Jul	Jul
+Aug	Agu
+Sep	Sep
+Oct	Okt
+Nov	Nov
+Dec	Des
+Latest 3 Months	3 Bulan Terakhir
+Timeframe	Rentang waktu
+From:	Dari:
+Through:	Sampai:
+{0} to {1}	{0} sampai {1}
+Spending	Pengeluaran
+All Other Categories	Semua Kategori Lain
+All Other Payees	Semua Pihak Transaksi Lain
+Total Spending	Total Pengeluaran
+Select All	Pilih Semua
+Select None	Batalkan Semua Pilihan
+{0} of {1} Categories	{0} dari {1} kategori
+{0} of {1} Payees	{0} dari {1} pihak transaksi
+Not Budgeted in {0}	Belum dianggarkan pada {0}
+Overspent in {0}	Kelebihan pengeluaran pada {0}
+Income for {0}	Pendapatan untuk {0}
+Budgeted in {0}	Dianggarkan pada {0}
+From {0} · {1}	Dari {0} · {1}
+Total Income	Total Pendapatan
+Total Expenses	Total Pengeluaran
+Net Income	Pendapatan Bersih
+Save this report as a CSV file	Simpan laporan ini sebagai berkas CSV
+Mo	Sen
+Tu	Sel
+We	Rab
+Th	Kam
+Fr	Jum
+Sa	Sab
+Su	Min
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	Transfer: {0}
+month.January	Januari
+month.February	Februari
+month.March	Maret
+month.April	April
+month.May	Mei
+month.June	Juni
+month.July	Juli
+month.August	Agustus
+month.September	September
+month.October	Oktober
+month.November	November
+month.December	Desember
+month.Jan	Jan
+month.Feb	Feb
+month.Mar	Mar
+month.Apr	Apr
+month.Jun	Jun
+month.Jul	Jul
+month.Aug	Agu
+month.Sep	Sep
+month.Oct	Okt
+month.Nov	Nov
+month.Dec	Des
+month.May.short	Mei
+Add a Category	Tambah Kategori
+Added {0}.	{0} ditambahkan.
+Income for this month	Pendapatan untuk bulan ini
+Income for next month	Pendapatan untuk bulan depan
+This needs a category	Transaksi ini memerlukan kategori
+ Split (Multiple Categories)…	 Pembagian (beberapa kategori)…
+Category…	Kategori…
+(none)	(tidak ada)
+Transfer	Transfer
+into:	ke:
+(remembered)	(tersimpan)
+Negative for outflow, positive for inflow	Negatif untuk dana keluar, positif untuk dana masuk
+Add a Master Category	Tambah Grup Kategori
+Add a master category	Tambah grup kategori
+Carry overspending forward (red arrow)	Bawa kelebihan pengeluaran ke bulan depan (panah merah)
+Clear search	Hapus pencarian
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Masukkan saldo dan tanggal pada rekening koran. Transaksi terkonfirmasi sampai tanggal tersebut ditandai sudah direkonsiliasi, dan selisih dicatat sebagai penyesuaian.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Impor transaksi dari berkas bank (OFX, QFX, QIF, atau CSV)
+Export budget ZIP	Ekspor anggaran sebagai ZIP
+Import Transactions	Impor Transaksi
+Import successful	Impor berhasil
+Import transactions from a bank file	Impor transaksi dari berkas bank
+Open a YNAB 4 budget (.ynab4)	Buka anggaran YNAB 4 (.ynab4)
+Export report	Ekspor laporan
+Schedule a new transaction	Jadwalkan transaksi baru
+Schedule a transfer	Jadwalkan transfer
+Search {0}	Cari di {0}
+Search All Accounts	Cari di Semua Rekening
+Frequency	Frekuensi
+Once	Sekali
+Daily	Setiap hari
+Weekly	Setiap minggu
+Every other week	Setiap dua minggu
+Twice a month	Dua kali sebulan
+Every 4 weeks	Setiap empat minggu
+Monthly	Setiap bulan
+Every other month	Setiap dua bulan
+Every 3 months	Setiap tiga bulan
+Every 4 months	Setiap empat bulan
+Twice a year	Dua kali setahun
+Yearly	Setiap tahun
+Every other year	Setiap dua tahun
+Frequency…	Frekuensi…
+All Income Sources	Semua Sumber Pendapatan
+category.MasterCategory/__Hidden__	Kategori Tersembunyi
+category.A4	Donasi
+category.A5	Persepuluhan
+category.A6	Sumbangan Amal
+category.A7	Tagihan Bulanan
+category.A8	Sewa atau Cicilan Rumah
+category.A9	Telepon
+category.A10	Internet
+category.A11	TV Kabel
+category.A12	Listrik
+category.A13	Air
+category.A14	Gas Alam, Propana, atau Minyak
+category.A15	Pengeluaran Harian
+category.A16	Belanja Bahan Makanan
+category.A17	Bahan Bakar
+category.A18	Uang Saku
+category.A19	Restoran
+category.A20	Biaya Medis
+category.A21	Pakaian
+category.A22	Perlengkapan Rumah Tangga
+category.A23	Cadangan untuk Pengeluaran Tak Terduga
+category.A24	Dana Darurat
+category.A25	Perbaikan Mobil
+category.A26	Perawatan Rumah
+category.A27	Asuransi Mobil
+category.A28	Asuransi Jiwa
+category.A29	Asuransi Kesehatan
+category.A30	Ulang Tahun
+category.A31	Natal
+category.A32	Target Tabungan
+category.A33	Penggantian Mobil
+category.A34	Liburan
+category.A35	Utang
+category.A36	Cicilan Mobil
+category.A37	Cicilan Pinjaman Pendidikan
+category.A38	Cicilan Pinjaman Pribadi
+Checking	Rekening Giro
+Savings	Rekening Tabungan
+Credit Card	Kartu Kredit
+Cash	Tunai
+Line of Credit	Fasilitas Kredit
+PayPal	PayPal
+Merchant Account	Rekening Pedagang
+Investment Account	Rekening Investasi
+Mortgage	Kredit Pemilikan Rumah
+Other Asset	Aset Lain
+Other Liability	Kewajiban Lain
+Budget account	Rekening dalam anggaran
+Arabic	Bahasa Arab
+Open from Google Drive…	Buka dari Google Drive…
+Open iCloud Drive budget…	Buka anggaran iCloud Drive…
+Sync now	Sinkronkan sekarang
+Cloud accounts	Akun cloud
+Sign out of	Keluar dari
+synced	disinkronkan
+syncing…	menyinkronkan…
+read-only	hanya baca
+Budget updated from	Anggaran diperbarui dari
+OK	OK
+Upload to	Unggah ke
+Move to	Pindahkan ke
+Pair with mobile over Wi-Fi…	Pasangkan ponsel melalui Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	Di ponsel, buka Sinkronisasi Wi-Fi dan pindai kode ini.
+OR	ATAU
+Rose	Merah muda
+Gold	Emas
+Use system language	Gunakan bahasa sistem
+Formats	Format
+Saved in the budget, so every device shows amounts and dates this way.	Disimpan di anggaran, jadi semua perangkat menampilkan jumlah dan tanggal seperti ini.
+Numbers	Angka
+Dates	Tanggal
+How amounts and dates will look.	Tampilan jumlah dan tanggal.
+This computer	Komputer ini
+Only changes how Jolly Budget looks here.	Hanya mengubah tampila Jolly Budget di sini.
+Time	Waktu
+Sync	Sinkronisasi
+Keep this budget up to date on your other devices.	Jaga anggaran ini tetap terbaru di perangkat lain.
+Synced with	Disinkronkan dengan
+Syncing now…	Menyinkronkan…
+Last synced at	Terakhir disinkronkan pukul
+Waiting for the first sync.	Menunggu sinkronisasi pertama.
+In your Dropbox folder	Di folder Dropbox Anda
+The Dropbox desktop app keeps it in sync.	Aplikasi desktop Dropbox menjaganya tetap sinkron.
+In iCloud Drive	Di iCloud Drive
+macOS keeps it in sync.	macOS menjaganya tetap sinkron.
+Only on this computer	Hanya di komputer ini
+Upload it to sync with your phone and other computers.	Unggah untuk menyinkronkan dengan ponsel dan komputer lain.
+Using the Dropbox desktop app?	Memakai aplikasi desktop Dropbox?
+Copy to your Dropbox folder	Salin ke folder Dropbox
+Nothing has changed.	Tidak ada yang berubah.
+Quick Budget	Anggaran Cepat
+Amount budgeted last month	Jumlah yang dianggarkan bulan lalu
+Outflows last month	Pengeluaran bulan lalu
+Average outflows for last year	Rata-rata pengeluaran tahun lalu
+Total scheduled outflows this month	Total pengeluaran terjadwal bulan ini
+Updated {0} empty allocations.	{0} alokasi kosong diperbarui.
+Average outflows for last {0} months	Rata-rata pengeluaran {0} bulan terakhir
+Average outflows for last year (only {0} months available)	Rata-rata pengeluaran tahun lalu (hanya {0} bulan tersedia)
+Balance to {0}	Saldo menjadi {0}
+Load Another Version	Muat versi lain
+There are no backups available yet	Belum ada cadangan
+Make a Fresh Start…	Mulai dari awal…
+Load the version saved on {0}?	Muat versi yang disimpan pada {0}?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Anggaran saat ini dicadangkan terlebih dahulu, jadi Anda bisa memuatnya lagi dari menu ini. Perangkat lain memuat versi pilihan Anda saat berikutnya membuka anggaran.
+Load This Version	Muat versi ini
+Make a fresh start with your budget	Mulai dari awal dengan anggaran Anda
+Delete everything before:	Hapus semua sebelum:
+ALL DATES	SEMUA TANGGAL
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Akun, transaksi terjadwal, dan kategori anggaran Anda akan disimpan, sedangkan semua transaksi dan data anggaran akan dihapus. Dengan begitu Anda bisa mulai menganggarkan dari hari ini tanpa mengulang semua pengaturan. Salinan anggaran saat ini akan disimpan jika nanti diperlukan.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Saldo akun hanya akan menghitung transaksi yang dipertahankan. Rekonsiliasi setiap akun setelahnya untuk menetapkan saldonya.
+Make a Fresh Start	Mulai dari awal
+Loaded the version saved on {0}.	Versi yang disimpan pada {0} telah dimuat.
+Erased all transactions and budget data prior to {0}.	Semua transaksi dan data anggaran sebelum {0} telah dihapus.
+Erased all transactions and budget data.	Semua transaksi dan data anggaran telah dihapus.
+A copy was saved as "{0}".	Salinan disimpan sebagai "{0}".
+Move to Group	Pindahkan ke grup
+Category moved.	Kategori dipindahkan.
+Category group moved.	Grup kategori dipindahkan.
+Account moved.	Akun dipindahkan.
+Transfer updated.	Transfer diperbarui.
+{0} transactions	{0} transaksi
+Move Up	Naikkan
+Move Down	Turunkan
+Light	Terang
+Dark	Gelap
+High Contrast	Kontras Tinggi
+Active budget	Anggaran aktif
+Activity	Aktivitas
+Add Account	Tambahkan akun
+All transactions	Semua transaksi
+Amount needed: {0}	Jumlah yang diperlukan: {0}
+Browse for a budget snapshot	Cari salinan anggaran yang tersimpan
+Budget name	Nama anggaran
+Changes synced.	Perubahan telah disinkronkan.
+Cleared	Sudah dibukukan
+Could not enter scheduled transactions: {0}	Tidak dapat mencatat transaksi terjadwal: {0}
+Could not open or save that budget.	Anggaran tersebut tidak dapat dibuka atau disimpan.
+Could not select a budget archive.	Arsip anggaran tidak dapat dipilih.
+Cover Overspending	Tutupi kelebihan pengeluaran
+Create a new budget	Buat anggaran baru
+Delete	Hapus
+Download	Unduh
+Dropbox Sync	Sinkronisasi Dropbox
+Edit	Edit
+Edit Scheduled Transfer	Edit transfer terjadwal
+Edit budget	Edit anggaran
+End pairing	Akhiri pemasangan
+Enter a budget name.	Masukkan nama anggaran.
+Enter a name for your first account.	Masukkan nama akun pertama Anda.
+Enter due transactions	Catat transaksi yang jatuh tempo
+Entered scheduled transactions ({0}). They’re waiting for approval.	Transaksi terjadwal telah dicatat ({0}) dan menunggu persetujuan.
+Expected a YNAB 4 budget snapshot.	Diperlukan salinan anggaran YNAB 4 yang tersimpan.
+First account name	Nama akun pertama
+Flag	Penanda
+Go	Buka
+Hidden Categories	Kategori tersembunyi
+Hide Category	Sembunyikan kategori
+IP address	Alamat IP
+Needs approval	Menunggu persetujuan
+New Budget…	Anggaran baru…
+New transaction	Transaksi baru
+No matches	Tidak ada hasil yang cocok
+No matching transactions	Tidak ada transaksi yang cocok
+No transactions this month	Tidak ada transaksi bulan ini
+No transfer	Tanpa transfer
+None due	Tidak ada transaksi yang jatuh tempo
+Note	Catatan
+On-Budget Accounts	Akun dalam anggaran
+Open Recent	Buka anggaran terbaru
+Open a budget on this device	Buka anggaran di perangkat ini
+Open from Dropbox	Buka dari Dropbox
+Open from Google Drive	Buka dari Google Drive
+Open from iCloud Drive	Buka dari iCloud Drive
+Opened {0}.	Anggaran “{0}” dibuka.
+Pair manually	Pasangkan secara manual
+Passcode	Kode akses
+Pending sync	Menunggu sinkronisasi
+Reconciled	Sudah direkonsiliasi
+Restore a budget from ZIP	Pulihkan anggaran dari berkas ZIP
+Restore budget ZIP…	Pulihkan anggaran dari ZIP…
+Saved budgets	Anggaran tersimpan
+Scan desktop QR code	Pindai kode QR di komputer
+Search transactions	Cari transaksi
+Set allocation	Tetapkan alokasi
+Set up your budget	Siapkan anggaran Anda
+Settings	Pengaturan
+Split	Bagi
+Start pairing	Mulai pemasangan
+Sync with a computer over Wi-Fi	Sinkronkan dengan komputer melalui Wi-Fi
+System default	Bawaan sistem
+The budget file is larger than 64 MB.	Ukuran berkas anggaran melebihi 64 MB.
+Transaction	Transaksi
+Transactions	Transaksi
+Transfer to	Transfer ke
+Try again	Coba lagi
+Uncleared	Belum dibukukan
+Unhide Category	Tampilkan kembali kategori
+Upload	Unggah
+Waiting for desktop…	Menunggu komputer terhubung…
+Wi-Fi Sync	Sinkronisasi Wi-Fi
+Amount to cover {0}	Jumlah yang perlu ditutup: {0}
+Budget refreshed from Dropbox.	Anggaran diperbarui dari Dropbox.
+Budget refreshed from iCloud Drive.	Anggaran diperbarui dari iCloud Drive.
+Budget refreshed.	Anggaran diperbarui.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Folder pengaturan komputer ini tidak ditemukan, jadi info masuk cloud tidak dapat disimpan.
+Choose a payee to rename it or combine others into it.	Pilih pihak transaksi untuk mengganti namanya atau menggabungkan pihak lain ke dalamnya.
+Choose where to restore the budget	Pilih tempat untuk memulihkan anggaran
+Close all master categories	Ciutkan semua grup kategori
+Cloud budgets	Anggaran cloud
+Cloud sync failed: {0}	Sinkronisasi cloud gagal: {0}
+Combine payees	Gabungkan pihak transaksi
+Copy to Dropbox with a new name	Salin ke Dropbox dengan nama baru
+Could not set up this computer’s budget identity.	Identitas anggaran komputer ini tidak dapat disiapkan.
+Cover Overspending…	Tutupi kelebihan pengeluaran…
+Deleted {0}.	{0} dihapus.
+Downloading the budget from {0}…	Mengunduh anggaran dari {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Masuk ke Dropbox memerlukan kunci aplikasi dari aplikasi Dropbox yang memiliki akses file. Atur OB_DROPBOX_APP_KEY sebelum memulai Jolly Budget.
+Edit Account	Edit Rekening
+Edit Account…	Edit Rekening…
+End Wi-Fi pairing before opening another budget.	Akhiri pemasangan Wi-Fi sebelum membuka anggaran lain.
+Enter details manually	Masukkan detail secara manual
+Export budget and register	Ekspor anggaran dan register
+Export budget and register (CSV, QIF)…	Ekspor anggaran dan register (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Selesaikan proses masuk ke Dropbox di browser web Anda.
+Finish signing in to Google Drive in your web browser.	Selesaikan proses masuk ke Google Drive di browser web Anda.
+Looking for budgets in {0}…	Mencari anggaran di {0}…
+Master category	Grup kategori
+Mobile budget synced.	Anggaran seluler disinkronkan.
+Month note saved.	Catatan bulan disimpan.
+New Budget	Anggaran Baru
+No category can cover the shortfall in this view.	Di tampilan ini, tidak ada kategori yang dapat menutupi kekurangannya.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Di ponsel Anda, buka Sinkronisasi Wi-Fi dan pilih Mulai pemasangan.
+Only a category no transaction uses can be deleted.	Hanya kategori yang tidak dipakai transaksi apa pun yang dapat dihapus.
+Only an empty master category can be deleted.	Hanya grup kategori yang kosong yang dapat dihapus.
+Open Dropbox budget…	Buka anggaran Dropbox…
+Open all master categories	Luaskan semua grup kategori
+Payee Settings	Pengaturan Pihak Transaksi
+Phone IP address	Alamat IP ponsel
+Phone passcode	Kode akses ponsel
+Rename	Ganti nama
+Rename, Note or Delete…	Ganti nama, catatan, atau hapus…
+Renamed to {0}.	Nama diganti menjadi {0}.
+Restore budget ZIP	Pulihkan anggaran dari ZIP
+Scan QR code	Pindai kode QR
+Sign in to {0} from the File menu to sync this budget.	Masuk ke {0} dari menu Berkas untuk menyinkronkan anggaran ini.
+Signed out of {0}.	Keluar dari {0}.
+Syncing…	Menyinkronkan…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Anggaran sekarang ada di {0} {1}. Jolly Budget telah membuka salinan cloud dan menjaganya tetap sinkron. Tetap gunakan salinan ini; salinan asli di komputer ini tidak lagi diperbarui.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Anggaran akan diunggah ke {0} {1} dan disinkronkan di sana, bukan di {2}. Salinan di {2} tetap ada, tetapi tidak lagi menerima perubahan dari komputer ini. Pindahkan juga perangkat Anda yang lain ke salinan baru, atau keduanya akan semakin berbeda.
+Undo	Urungkan
+Uploading the budget to {0}…	Mengunggah anggaran ke {0}…
+Apply	Terapkan
+Swap with Payees	Tukar dengan pihak transaksi
++ Line	+ baris
+Close {0}?	Tutup {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Akun akan dipindahkan ke Akun Ditutup. Transaksinya tetap ada di anggaran.
+Imported and matched with a transaction you entered: approve it to accept the match	Diimpor dan dicocokkan dengan transaksi yang Anda masukkan: setujui untuk menerima pencocokan
+Entered automatically: approve it to accept it	Dimasukkan otomatis: setujui untuk menerimanya
+Open from Yandex Disk	Buka dari Yandex Disk
+Open from Yandex Disk…	Buka dari Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	Selesaikan proses masuk ke Yandex Disk di browser web Anda.
+Sync Yandex Disk now	Sinkronkan dengan Yandex Disk sekarang
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Tidak ada anggaran YNAB di Yandex Disk /jolly-budget.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Letakkan folder .ynab4 anggaran Anda di Yandex Disk /jolly-budget, tunggu hingga selesai diunggah, lalu coba lagi.
+Save a Version	Simpan versi
+Version saved.	Versi tersimpan.
+Open as a copy	Buka sebagai salinan
+Open from Dropbox account…	Buka dari akun Dropbox…
+Open from local Dropbox folder…	Buka dari folder Dropbox lokal…
+(No Category)	(Tanpa Kategori)
+1 transaction	1 transaksi
+Add a New Rename Rule	Tambahkan aturan ganti nama
+Approve	Setujui
+Autocomplete (all payees):	Isi otomatis (semua pihak transaksi):
+Automatically categorize this payee as:	Kategorikan pihak transaksi ini secara otomatis sebagai:
+Categorize As	Kategorikan sebagai
+Category changed.	Kategori diubah.
+Changed the category of {0} transactions.	Kategori {0} transaksi diubah.
+Click to rename	Klik untuk mengganti nama
+Combine {0} into {1}? Their transactions will be renamed.	Gabungkan {0} ke {1}? Nama transaksinya akan diganti.
+Combined {0} payees.	{0} pihak transaksi digabungkan.
+Contains	Berisi
+Ends with	Diakhiri dengan
+For one transaction dated in the future.	Untuk satu transaksi bertanggal di masa depan.
+Imported transactions can't be renamed to a transfer.	Transaksi impor tidak dapat diganti namanya menjadi transfer.
+Imported transactions named like this get this payee from now on.	Mulai sekarang, transaksi impor dengan nama seperti ini mendapat pihak transaksi ini.
+Is	Sama dengan
+List and Autocomplete this payee	Tampilkan dan isi otomatis pihak transaksi ini
+Make recurring…	Jadikan berulang…
+Match	Cocokkan
+Matched. Approve it to accept the match.	Dicocokkan. Setujui untuk menerima pencocokan.
+Matches: {0}	Cocok: {0}
+Move to account	Pindahkan ke rekening
+Move to scheduler…	Pindahkan ke terjadwal…
+Moved 1 transaction.	1 transaksi dipindahkan.
+Moved to Scheduled Transactions.	Dipindahkan ke Transaksi Terjadwal.
+Moved {0} transactions.	{0} transaksi dipindahkan.
+No other payee matches these rules.	Tidak ada pihak transaksi lain yang cocok dengan aturan ini.
+Nothing to change.	Tidak ada yang perlu diubah.
+Nothing was moved.	Tidak ada yang dipindahkan.
+Only the rule is added; no payee changes name.	Hanya aturan yang ditambahkan; tidak ada pihak transaksi yang berganti nama.
+Payee saved.	Pihak transaksi disimpan.
+Payee settings…	Pengaturan pihak transaksi…
+Payees renamed: {0}	Pihak transaksi yang diganti namanya: {0}
+Reject (Delete)	Tolak (hapus)
+Remove this rule	Hapus aturan ini
+Rename Existing Payees	Ganti nama pihak transaksi yang ada
+Rename Like Payees	Ganti nama pihak transaksi serupa
+Rename imported transactions to {0} if payee:	Ganti nama transaksi impor menjadi {0} jika pihak transaksi:
+Rename like payees…	Ganti nama pihak transaksi serupa…
+Rename payees that	Ganti nama pihak transaksi yang
+Rename rules saved.	Aturan ganti nama disimpan.
+Starts with	Diawali dengan
+That payee no longer exists.	Pihak transaksi itu sudah tidak ada.
+Their old names become rename rules.	Nama lama mereka menjadi aturan ganti nama.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Centang satu transaksi impor dan satu yang dimasukkan manual, di rekening yang sama dan dengan jumlah yang sama.
+Transfer payees can't be combined.	Pihak transaksi transfer tidak dapat digabungkan.
+Transfers don't get a category automatically.	Transfer tidak mendapat kategori secara otomatis.
+Unmatch	Batalkan pencocokan
+Unmatched.	Pencocokan dibatalkan.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Jika nonaktif, pihak transaksi ini tidak disarankan saat Anda mengetik. Transaksinya tetap seperti semula.
+Rename them to	Ganti namanya menjadi
+(used in {0})	(dipakai di {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} tetap di tempatnya (sudah direkonsiliasi, atau transfer yang tidak bisa dipindahkan ke sana).
+{0} payees will become one:	{0} pihak transaksi akan menjadi satu:
+Back	Kembali
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Periksa status sinkronisasi di aplikasi desktop penyedia penyimpanan dan jadikan seluruh anggaran tersedia secara offline. Detail: {0}
+Close guide	Tutup panduan
+Cloud sync	Sinkronisasi cloud
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Sinkronisasi cloud tidak dapat dimulai. Periksa folder pengaturan aplikasi dan masuk lagi dari Akun cloud.
+Details	Detail
+Dismiss	Tutup
+Edit balance	Ubah saldo
+Is {0} your starting balance?	Apakah {0} saldo awal Anda?
+Keep zero balance	Tetap saldo nol
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Pastikan Anda masuk ke akun yang benar dan seluruh paket .ynab4 ada di folder jolly-budget-nya.
+Personal/Family	Pribadi/Keluarga
+Small Business	Usaha Kecil
+Start walkthrough	Mulai panduan
+Starting categories	Kategori awal
+Step {0} of {1}	Langkah {0} dari {1}
+Take a short tour of categories, accounts, and planning your first month.	Ikuti tur singkat tentang kategori, rekening, dan perencanaan bulan pertama Anda.
+The app settings folder is unavailable.	Folder pengaturan aplikasi tidak tersedia.
+You can keep this balance or go back and enter another amount.	Anda bisa mempertahankan saldo ini atau kembali dan memasukkan jumlah lain.
+Your new budget is ready	Anggaran baru Anda sudah siap
+Date of Current Balance:	Tanggal saldo saat ini:
+You can always change this later	Anda selalu dapat mengubahnya nanti
+Select an Account Type…	Pilih jenis rekening…
+This account should affect my budget	Rekening ini memengaruhi anggaran saya
+This account should not affect my budget	Rekening ini tidak memengaruhi anggaran saya
+Edit category	Edit kategori
+Hide this category	Sembunyikan kategori ini
+Delete this category	Hapus kategori ini
+Delete Note	Hapus catatan
+Click to add a note here	Klik untuk menambahkan catatan di sini
+Edit Payees	Edit pihak transaksi
+Budget Categories	Kategori anggaran
+What date do you want to reconcile against?	Tanggal berapa yang ingin Anda gunakan untuk rekonsiliasi?
+What is your account balance on that date?	Berapa saldo rekening Anda pada tanggal itu?
+Fill in all empty budget cells with:	Isi semua sel anggaran kosong dengan:
+Remove Flag	Hapus penanda
+Create a New Account	Tambah Rekening Baru
+Budget Account	Rekening dalam anggaran
+Off-Budget	Rekening di luar anggaran
+Add Category	Tambah Kategori
+Memorized Payees	Pihak transaksi tersimpan
+Budget values used last month	Jumlah yang dianggarkan bulan lalu
+Average outflows for the last {0} months	Rata-rata pengeluaran {0} bulan terakhir
+Average outflows for the last year	Rata-rata pengeluaran tahun lalu
+Name:	Nama:
+Current Balance:	Saldo saat ini:
+Type:	Jenis:
+Go to Accounts	Buka Rekening
+Go to Budget	Buka Anggaran
+Go to Reports	Buka Laporan
+Go to Payee Settings	Buka Pengaturan Pihak Transaksi
+Help	Bantuan
+User Guide (English)	Panduan Pengguna (bahasa Inggris)
+Getting Started	Memulai
+About {0}	Tentang {0}
+Quit {0}	Keluar dari {0}
+Hide {0}	Sembunyikan {0}
+Hide Others	Sembunyikan yang Lain
+Services	Layanan
+Window	Jendela
+Minimize	Minimalkan
+Zoom	Zoom
+Meet your budget	Kenali anggaran Anda
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Dianggarkan adalah uang yang Anda alokasikan. Dana Keluar adalah yang Anda belanjakan. Saldo adalah sisanya.
+Choose your categories	Pilih kategori Anda
+Expand a group to see its categories. Use + to add a group or category.	Bentangkan grup untuk melihat kategorinya. Gunakan + untuk menambah grup atau kategori.
+Add your first account	Tambahkan rekening pertama Anda
+Add an on-budget account with its current balance and date to continue.	Untuk melanjutkan, tambahkan rekening anggaran beserta saldo saat ini dan tanggalnya.
+Check the starting balance	Periksa saldo awal
+Check the account’s starting balance in its register.	Periksa saldo awal rekening di registernya.
+Give Every Dollar a Job	Beri setiap rupiah tugas
+Assign money in the Budgeted column, starting with what you need before payday.	Alokasikan uang di kolom Dianggarkan, mulai dari kebutuhan Anda sebelum hari gajian.
+Save for a Rainy Day	Menabung untuk masa sulit
+Set aside a little each month for future bills. Unspent amounts carry forward.	Sisihkan sedikit setiap bulan untuk tagihan mendatang. Uang yang tidak terpakai dibawa ke bulan berikutnya.
+Roll with the Punches	Sesuaikan diri dengan kejutan
+Open an overspent category’s balance and use Cover Overspending to move money.	Buka saldo kategori yang kelebihan pengeluaran dan gunakan Tutupi kelebihan pengeluaran untuk memindahkan uang.
+Live on Last Month’s Income	Hidup dari pemasukan bulan lalu
+After covering this month’s bills, set aside what you can for next month.	Setelah tagihan bulan ini tertutup, sisihkan semampu Anda untuk bulan depan.
+Next	Berikutnya
+Account saved.	Rekening disimpan.
+Category saved.	Kategori disimpan.
+Scheduled transaction saved.	Transaksi terjadwal disimpan.
+Scheduled transaction deleted.	Transaksi terjadwal dihapus.
+Transaction added.	Transaksi ditambahkan.
+Transactions approved: {0}	Transaksi disetujui: {0}
+Transactions updated: {0}	Transaksi diperbarui: {0}
+Transactions deleted: {0}	Transaksi dihapus: {0}
+Transactions restored: {0}	Transaksi dipulihkan: {0}
+Account closed.	Rekening ditutup.
+Account reopened.	Rekening dibuka kembali.
+Category hidden.	Kategori disembunyikan.
+Category restored.	Kategori dipulihkan.
+Budgeted {0} in {1}.	{0} dianggarkan untuk {1}.
+Covered {0} from another category.	{0} ditutup dari kategori lain.
+Moved {0} between categories.	{0} dipindahkan antar kategori.
+Overspending will come out of next month’s Available to Budget.	Kelebihan pengeluaran akan dikurangi dari jumlah yang tersedia untuk dianggarkan bulan depan.
+Overspending will carry forward in this category.	Kelebihan pengeluaran akan dibawa ke bulan berikutnya di kategori ini.
+Exported to {0}.	Diekspor ke {0}.
+Could not export: {0}	Tidak dapat mengekspor: {0}
+Could not import: {0}	Tidak dapat mengimpor: {0}
+Could not read {0}.	Tidak dapat membaca {0}.
+No transactions to import in {0}.	Tidak ada transaksi untuk diimpor di {0}.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget tidak dapat membaca tanggal di file ini. Gunakan MM/DD/YYYY, DD/MM/YYYY, atau YYYY/MM/DD.
+Open a budget before importing a bank file.	Buka anggaran sebelum mengimpor file bank.
+Transactions to import: {0}	Transaksi yang akan diimpor: {0}
+Choose an account…	Pilih rekening…
+Reconciled transactions: {0}. Reconciled up to {1}.	Transaksi direkonsiliasi: {0}. Direkonsiliasi hingga {1}.
+A balance adjustment was added for the difference.	Penyesuaian saldo ditambahkan untuk selisihnya.
+Could not restore the budget ZIP: {0}	Tidak dapat memulihkan ZIP anggaran: {0}
+Could not create the budget: {0}	Tidak dapat membuat anggaran: {0}
+Pick an account.	Pilih rekening.
+Pick the account to transfer to.	Pilih rekening tujuan transfer.
+Choose how often it repeats.	Pilih seberapa sering berulang.
+Enter an outflow or an inflow.	Masukkan dana keluar atau dana masuk.
+Enter the amount to transfer as an outflow.	Masukkan jumlah transfer sebagai dana keluar.
+Enter a signed amount on each split line.	Masukkan jumlah bertanda di setiap baris pembagian.
+Split amounts must add up to {0}.	Jumlah pembagian harus berjumlah {0}.
+The date should look like {0}.	Tanggal harus terlihat seperti {0}.
+Give the account a name.	Beri nama rekening ini.
+This transaction has changed. Open it again to edit it.	Transaksi ini telah berubah. Buka kembali untuk mengeditnya.
+Cleared: click to mark uncleared	Terkonfirmasi: klik untuk menandai belum dikonfirmasi
+Uncleared: click to mark cleared	Belum dikonfirmasi: klik untuk menandai terkonfirmasi
+Edit Scheduled Transaction	Edit Transaksi Terjadwal
+Save and add another	Simpan dan tambah lagi
+To account…	Ke rekening…
+From account…	Dari rekening…
+Bank:	Bank:
+Yours:	Anda:
+No spending in this timeframe	Tidak ada pengeluaran dalam periode ini
+Could not save: {0}	Tidak dapat menyimpan: {0}
+Saved to {0}.	Disimpan ke {0}.
+Could not open cloud budgets	Tidak dapat membuka anggaran cloud
+Could not download the budget	Tidak dapat mengunduh anggaran
+Could not upload the budget	Tidak dapat mengunggah anggaran
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Penyedia tidak mengizinkan koneksi ini. Masuk lagi dan setujui akses di browser Anda.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Penyedia menolak akses. Pastikan Anda berizin membaca dan menulis anggaran, atau masuk dengan akun pemiliknya.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Anggaran dengan nama ini sudah ada di cloud. Buka salinan yang ada, atau beri nama lain pada anggaran lokal sebelum mengunggah.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	File yang diperlukan tidak ditemukan. Pastikan paket .ynab4 lengkap tersedia di cloud dan tidak dipindahkan atau dihapus.
+The provider has run out of storage. Free space in your cloud account, then try again.	Penyimpanan penyedia penuh. Kosongkan ruang di akun cloud Anda, lalu coba lagi.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Penyedia sedang tidak tersedia atau membatasi permintaan. Tunggu sebentar, lalu coba lagi.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget tidak dapat menjangkau penyedia. Periksa koneksi internet Anda, lalu coba lagi.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Anggaran cloud berubah saat Jolly Budget bekerja. Biarkan perangkat lain selesai menyinkronkan, lalu coba lagi.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Browser tidak kembali ke Jolly Budget. Tutup jendela masuk lainnya dan coba lagi. Jika penyedia melaporkan kesalahan pengalihan, bagikan detailnya kepada dukungan.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget tidak dapat menulis ke komputer ini. Periksa ruang disk dan apakah Anda dapat menulis ke folder anggaran atau pengaturan aplikasi.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Operasi cloud berhenti tak terduga. Coba lagi. Jika terjadi lagi, bagikan detailnya kepada dukungan.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Pastikan Anda dapat membuka anggaran di akun cloud Anda, lalu coba lagi. Jika masalah berlanjut, bagikan detailnya kepada dukungan.
+Open a cloud budget	Buka anggaran cloud
+No budgets found	Tidak ada anggaran ditemukan
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Unggah anggaran dari Jolly Budget dan masuk dengan akun Google yang sama di setiap perangkat.
+Check cloud folder	Periksa folder cloud
+Move cloud budget	Pindahkan anggaran cloud
+Find existing budget	Cari anggaran yang ada
+Sign in again	Masuk lagi
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Folder iCloud bersama Jolly Budget tidak tersedia. Aktifkan iCloud Drive di Mac ini dan buka Jolly Budget di iPhone atau iPad Anda dengan Akun Apple yang sama.
+Enter the phone’s local IPv4 address.	Masukkan alamat IPv4 lokal ponsel.
+Enter the eight-character passcode shown on the phone.	Masukkan kode akses delapan karakter yang ditampilkan di ponsel.
+Wi-Fi pairing expired.	Pemasangan Wi-Fi kedaluwarsa.
+Could not open the user guide.	Tidak dapat membuka panduan pengguna.
+Previous topic	Topik sebelumnya
+Saving…	Menyimpan…
+Rename budget	Ganti nama anggaran
+My budget	Anggaran saya
+This budget is read-only.	Anggaran ini hanya dapat dibaca.
+The cloud upload is still pending.	Unggahan ke cloud masih tertunda.
+The synced budget changed. This transaction is outside the current filter.	Anggaran yang disinkronkan berubah. Transaksi ini berada di luar filter saat ini.
+Enter at least two splits that add up to the transaction amount.	Masukkan setidaknya dua bagian yang jumlahnya sama dengan jumlah transaksi.
+Frequency unavailable	Frekuensi tidak tersedia
+Getting location…	Mendapatkan lokasi…
+Find nearby	Cari di sekitar
+No saved payees are nearby.	Tidak ada pihak transaksi tersimpan di sekitar.
+No saved payee locations for this budget.	Tidak ada lokasi pihak transaksi tersimpan untuk anggaran ini.
+Location saved for {0} on this device.	Lokasi untuk {0} disimpan di perangkat ini.
+Could not complete the location action. You can still choose or enter a payee.	Tindakan lokasi tidak dapat diselesaikan. Anda tetap dapat memilih atau memasukkan pihak transaksi.
+Remove from ZIP copy	Hapus dari salinan ZIP
+Remove transaction from the exported copy?	Hapus transaksi dari salinan yang diekspor?
+iCloud Drive is not available.	iCloud Drive tidak tersedia.
+A different budget with the same name already exists in /jolly-budget.	Anggaran lain dengan nama yang sama sudah ada di /jolly-budget.
+category.MasterCategory/__PreYNABDebtMaster__	Utang sebelum Anda mulai menganggaran
+Turquoise	Pirus
+Indigo	Nila
+Graphite	Grafit
+Sign in to {0}…	Masuk ke {0}…
+Stop syncing…	Berhenti menyinkronkan…
+Stop syncing this budget	Berhenti menyinkronkan anggaran ini
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Salinan akan disimpan di folder yang Anda pilih, lalu dibuka. Salinan di {0} tetap ada, tetapi tidak lagi menerima perubahan dari komputer ini.
+Changes made on other devices since the last sync aren’t included.	Perubahan yang dibuat di perangkat lain sejak sinkronisasi terakhir tidak disertakan.
+Signed in to {0}.	Sudah masuk ke {0}.
+This budget is now only on this computer, in {0}.	Anggaran ini sekarang hanya ada di komputer ini, di {0}.
+Choose folder…	Pilih folder…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Pilih folder yang tidak disinkronkan oleh Dropbox atau iCloud Drive.

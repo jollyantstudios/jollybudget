@@ -1,0 +1,780 @@
+File	Failas
+Appearance	Išvaizda
+Budget	Biudžetas
+Reports	Ataskaitos
+All Accounts	Visos sąskaitos
+Budget Accounts	Biudžeto sąskaitos
+Off-Budget Accounts	Sąskaitos už biudžeto ribų
+Closed Accounts	Uždarytos sąskaitos
+Open Budget…	Atidaryti biudžetą…
+Open Budget	Atidaryti biudžetą
+Import transactions…	Importuoti operacijas…
+Export budget ZIP…	Eksportuoti biudžetą ZIP formatu…
+Budget Properties…	Biudžeto ypatybės…
+Budget Properties	Biudžeto ypatybės
+Reload	Įkelti iš naujo
+Blue	Mėlyna
+Forest	Miško žalia
+Plum	Slyvų
+Custom accent…	Pasirinktinė akcento spalva…
+Currency	Valiuta
+Language	Kalba
+Save Changes	Įrašyti pakeitimus
+Cancel	Atšaukti
+Ready.	Paruošta.
+Budget formats saved.	Biudžeto formatai įrašyti.
+Search currencies	Ieškoti valiutų
+Import transactions	Importuoti operacijas
+Choose statement…	Pasirinkti išrašą…
+Skip this guide next time	Kitą kartą nerodyti šio vadovo
+Download a statement from your bank or credit card provider.	Atsisiųskite išrašą iš savo banko arba kredito kortelės teikėjo.
+Recommended when your bank offers either format.	Rekomenduojama, jei jūsų bankas siūlo kurį nors iš šių formatų.
+Choose an account and check the date format in the import preview.	Pasirinkite sąskaitą ir importo peržiūroje patikrinkite datos formatą.
+Edit Transactions	Redaguoti operacijas
+Import	Importuoti
+Hide reconciled	Slėpti sutikrintas
+All Dates	Visos datos
+This Month	Šis mėnuo
+Last Month	Praėjęs mėnuo
+This Year	Šie metai
+Show	Rodyti
+Show all	Rodyti viską
+Account	Sąskaita
+Date	Data
+Payee	Gavėjas
+Category	Kategorija
+Memo	Pastaba
+Outflow	Išlaidos
+Inflow	Įplaukos
+Done	Atlikta
+Check number	Čekio numeris
+Add a new transaction	Pridėti naują operaciją
+Make a transfer	Atlikti pervedimą
+Scheduled Transactions	Suplanuotos operacijos
+Cleared Balance	Patvirtintas likutis
+Uncleared Transactions	Nepatvirtintos operacijos
+Working Balance	Dabartinis likutis
+Reconcile Account	Sutikrinti sąskaitą
+Spending By Category	Išlaidos pagal kategorijas
+Spending By Payee	Išlaidos pagal gavėjus
+Spending Trends	Išlaidų tendencijos
+Income v. Expense	Pajamos ir išlaidos
+Net Worth	Grynoji vertė
+Debts	Skolos
+Assets	Turtas
+Month	Mėnuo
+Export	Eksportuoti
+Timeframe:	Laikotarpis:
+Categories:	Kategorijos:
+Payees:	Gavėjai:
+Accounts:	Sąskaitos:
+All Categories	Visos kategorijos
+All Payees	Visi gavėjai
+Budgeted	Paskirta
+Outflows	Išlaidos
+Balance	Likutis
+Categories	Kategorijos
+Available to Budget	Galima paskirti
+Overbudgeted	Paskirta per daug
+Move money	Perkelti pinigus
+Move Money…	Perkelti pinigus…
+Save	Įrašyti
+Search	Ieškoti
+Add	Pridėti
+Approve Transaction	Patvirtinti operaciją
+Calculator	Skaičiuotuvas
+Close	Uždaryti
+Close Account…	Uždaryti sąskaitą…
+Close account	Uždaryti sąskaitą
+Create Account	Sukurti sąskaitą
+Custom accent	Pasirinktinė akcento spalva
+Dates are written as	Datos rašomos kaip
+Delete Scheduled Transaction	Ištrinti suplanuotą operaciją
+Edit Transaction…	Redaguoti operaciją…
+Enter a six-digit hex color.	Įveskite šešių skaitmenų šešioliktainę spalvą.
+Export edited ZIP	Eksportuoti pakeistą ZIP
+Import Preview	Importo peržiūra
+Mark as Cleared	Žymėti kaip patvirtintą
+Mark as Uncleared	Žymėti kaip nepatvirtintą
+Memos:	Pastabos:
+Name	Pavadinimas
+Reconcile	Sutikrinti
+Reopen Account	Vėl atidaryti sąskaitą
+Take overspending from next month	Atimti pereikvojimą iš kito mėnesio
+Type	Tipas
+Use amount	Naudoti sumą
+Uncategorized	Be kategorijos
+Choose category	Pasirinkti kategoriją
+Search payees	Ieškoti gavėjų
+Choose saved payee	Pasirinkti įrašytą gavėją
+Choose date	Pasirinkti datą
+Previous month	Ankstesnis mėnuo
+Next month	Kitas mėnuo
+Calculate amount	Apskaičiuoti sumą
+Amount	Suma
+Signed amount	Suma su ženklu
+Split memo	Skaidymo pastaba
+Remove split line	Šalinti skaidymo eilutę
+Add split line	Pridėti skaidymo eilutę
+No flag	Be vėliavėlės
+Red	Raudona
+Orange	Oranžinė
+Yellow	Geltona
+Green	Žalia
+Purple	Violetinė
+Show reconciled	Rodyti sutikrintas
+Last Year	Praėję metai
+Custom	Pasirinktinai
+Open all	Išskleisti viską
+Close all	Suskleisti viską
+Income	Pajamos
+Expenses	Išlaidos
+Total	Iš viso
+Choose destination	Pasirinkti paskirties vietą
+Move	Perkelti
+Enter a positive amount.	Įveskite teigiamą sumą.
+Enter a valid amount.	Įveskite tinkamą sumą.
+Enter a valid date.	Įveskite tinkamą datą.
+Cannot divide by zero.	Dalyti iš nulio negalima.
+Enter a second amount.	Įveskite antrą sumą.
+Result is out of range.	Rezultatas viršija leistinas ribas.
+Enter a nonnegative amount.	Įveskite neneigiamą sumą.
+Transaction saved.	Operacija įrašyta.
+January	sausis
+February	vasaris
+March	kovas
+April	balandis
+May	gegužė
+June	birželis
+July	liepa
+August	rugpjūtis
+September	rugsėjis
+October	spalis
+November	lapkritis
+December	gruodis
+Jan	saus.
+Feb	vas.
+Mar	kov.
+Apr	bal.
+Jun	birž.
+Jul	liep.
+Aug	rugp.
+Sep	rugs.
+Oct	spal.
+Nov	lapkr.
+Dec	gruod.
+Latest 3 Months	Paskutiniai 3 mėnesiai
+Timeframe	Laikotarpis
+From:	Nuo:
+Through:	Iki:
+{0} to {1}	{0} – {1}
+Spending	Išlaidos
+All Other Categories	Visos kitos kategorijos
+All Other Payees	Visi kiti gavėjai
+Total Spending	Visos išlaidos
+Select All	Pasirinkti viską
+Select None	Nieko nepasirinkti
+{0} of {1} Categories	Kategorijos: {0} iš {1}
+{0} of {1} Payees	Gavėjai: {0} iš {1}
+Not Budgeted in {0}	Nepaskirta ({0})
+Overspent in {0}	Pereikvota ({0})
+Income for {0}	Pajamos ({0})
+Budgeted in {0}	Paskirta ({0})
+From {0} · {1}	Iš {0} · {1}
+Total Income	Visos pajamos
+Total Expenses	Visos išlaidos
+Net Income	Grynosios pajamos
+Save this report as a CSV file	Įrašyti šią ataskaitą kaip CSV failą
+Mo	Pr
+Tu	An
+We	Tr
+Th	Kt
+Fr	Pn
+Sa	Št
+Su	Sk
+Month year	{1} m. {0}
+Short month year	{0} {1}
+Transfer : {0}	Pervedimas: {0}
+month.January	sausis
+month.February	vasaris
+month.March	kovas
+month.April	balandis
+month.May	gegužė
+month.June	birželis
+month.July	liepa
+month.August	rugpjūtis
+month.September	rugsėjis
+month.October	spalis
+month.November	lapkritis
+month.December	gruodis
+month.Jan	saus.
+month.Feb	vas.
+month.Mar	kov.
+month.Apr	bal.
+month.Jun	birž.
+month.Jul	liep.
+month.Aug	rugp.
+month.Sep	rugs.
+month.Oct	spal.
+month.Nov	lapkr.
+month.Dec	gruod.
+month.May.short	geg.
+Add a Category	Pridėti kategoriją
+Added {0}.	Pridėta: {0}.
+Income for this month	Pajamos šiam mėnesiui
+Income for next month	Pajamos kitam mėnesiui
+This needs a category	Reikia kategorijos
+ Split (Multiple Categories)…	 Suskaidyta (kelios kategorijos)…
+Category…	Kategorija…
+(none)	(nėra)
+Transfer	Pervedimas
+into:	į:
+(remembered)	(įsiminta)
+Negative for outflow, positive for inflow	Neigiama – išlaidoms, teigiama – įplaukoms
+Add a Master Category	Pridėti pagrindinę kategoriją
+Add a master category	Pridėti pagrindinę kategoriją
+Carry overspending forward (red arrow)	Perkelti pereikvojimą toliau (raudona rodyklė)
+Clear search	Išvalyti paiešką
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Įveskite išrašo likutį ir datą. Iki šios datos imtinai patvirtintos operacijos pažymimos kaip sutikrintos, o skirtumas įvedamas kaip koregavimas.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Importuoti operacijas iš banko failo (OFX, QFX, QIF arba CSV)
+Export budget ZIP	Eksportuoti biudžetą ZIP formatu
+Import Transactions	Importuoti operacijas
+Import successful	Importuota sėkmingai
+Import transactions from a bank file	Importuoti operacijas iš banko failo
+Open a YNAB 4 budget (.ynab4)	Atidaryti YNAB 4 biudžetą (.ynab4)
+Export report	Eksportuoti ataskaitą
+Schedule a new transaction	Suplanuoti naują operaciją
+Schedule a transfer	Suplanuoti pervedimą
+Search {0}	Ieškoti: {0}
+Search All Accounts	Ieškoti visose sąskaitose
+Frequency	Dažnumas
+Once	Vieną kartą
+Daily	Kasdien
+Weekly	Kas savaitę
+Every other week	Kas antrą savaitę
+Twice a month	Du kartus per mėnesį
+Every 4 weeks	Kas 4 savaites
+Monthly	Kas mėnesį
+Every other month	Kas antrą mėnesį
+Every 3 months	Kas 3 mėnesius
+Every 4 months	Kas 4 mėnesius
+Twice a year	Du kartus per metus
+Yearly	Kasmet
+Every other year	Kas antrus metus
+Frequency…	Dažnumas…
+All Income Sources	Visi pajamų šaltiniai
+category.MasterCategory/__Hidden__	Paslėptos kategorijos
+category.A4	Aukos
+category.A5	Dešimtinė
+category.A6	Labdara
+category.A7	Mėnesinės sąskaitos
+category.A8	Nuoma/Būsto paskola
+category.A9	Telefonas
+category.A10	Internetas
+category.A11	Kabelinė televizija
+category.A12	Elektra
+category.A13	Vanduo
+category.A14	Dujos/Propanas/Skystasis kuras
+category.A15	Kasdienės išlaidos
+category.A16	Maisto produktai
+category.A17	Degalai
+category.A18	Kišenpinigiai
+category.A19	Restoranai
+category.A20	Sveikata
+category.A21	Drabužiai
+category.A22	Namų ūkio prekės
+category.A23	Juodos dienos fondai
+category.A24	Nenumatytų atvejų fondas
+category.A25	Automobilio remontas
+category.A26	Būsto priežiūra
+category.A27	Automobilio draudimas
+category.A28	Gyvybės draudimas
+category.A29	Sveikatos draudimas
+category.A30	Gimtadieniai
+category.A31	Kalėdos
+category.A32	Taupymo tikslai
+category.A33	Naujas automobilis
+category.A34	Atostogos
+category.A35	Skolos
+category.A36	Automobilio įmoka
+category.A37	Studijų paskolos įmoka
+category.A38	Asmeninės paskolos įmoka
+Checking	Einamoji sąskaita
+Savings	Taupomoji sąskaita
+Credit Card	Kredito kortelė
+Cash	Grynieji
+Line of Credit	Kredito linija
+PayPal	PayPal
+Merchant Account	Prekybininko sąskaita
+Investment Account	Investicinė sąskaita
+Mortgage	Būsto paskola
+Other Asset	Kitas turtas
+Other Liability	Kitas įsipareigojimas
+Budget account	Biudžeto sąskaita
+Arabic	arabų
+Open from Google Drive…	Atidaryti iš „Google Drive“…
+Open iCloud Drive budget…	Atidaryti „iCloud Drive“ biudžetą…
+Sync now	Sinchronizuoti dabar
+Cloud accounts	Debesies paskyros
+Sign out of	Atsijungti nuo
+synced	sinchronizuota
+syncing…	sinchronizuojama…
+read-only	tik skaityti
+Budget updated from	Biudžetas atnaujintas iš
+OK	Gerai
+Upload to	Įkelti į
+Move to	Perkelti į
+Pair with mobile over Wi-Fi…	Susieti su telefonu per „Wi-Fi“…
+On your phone, open Wi-Fi Sync and scan this code.	Telefone atidarykite „Wi-Fi“ sinchronizavimą ir nuskaitykite šį kodą.
+OR	ARBA
+Rose	Rožinė
+Gold	Auksinė
+Use system language	Naudoti sistemos kalbą
+Formats	Formatai
+Saved in the budget, so every device shows amounts and dates this way.	Įrašoma biudžete, todėl visi įrenginiai sumas ir datas rodo vienodai.
+Numbers	Skaičiai
+Dates	Datos
+How amounts and dates will look.	Kaip atrodys sumos ir datos.
+This computer	Šis kompiuteris
+Only changes how Jolly Budget looks here.	Pakeičia tik tai, kaip „Jolly Budget“ atrodo čia.
+Time	Laikas
+Sync	Sinchronizavimas
+Keep this budget up to date on your other devices.	Atnaujinkite šį biudžetą ir kituose savo įrenginiuose.
+Synced with	Sinchronizuota su
+Syncing now…	Sinchronizuojama…
+Last synced at	Paskutinį kartą sinchronizuota
+Waiting for the first sync.	Laukiama pirmojo sinchronizavimo.
+In your Dropbox folder	Jūsų „Dropbox“ aplanke
+The Dropbox desktop app keeps it in sync.	Jį sinchronizuoja „Dropbox“ kompiuterio programa.
+In iCloud Drive	„iCloud Drive“
+macOS keeps it in sync.	Jį sinchronizuoja „macOS“.
+Only on this computer	Tik šiame kompiuteryje
+Upload it to sync with your phone and other computers.	Įkelkite jį, kad sinchronizuotumėte su telefonu ir kitais kompiuteriais.
+Using the Dropbox desktop app?	Naudojate „Dropbox“ kompiuterio programą?
+Copy to your Dropbox folder	Kopijuoti į „Dropbox“ aplanką
+Nothing has changed.	Niekas nepasikeitė.
+Quick Budget	Greitas biudžetas
+Amount budgeted last month	Praėjusį mėnesį paskirta suma
+Outflows last month	Praėjusio mėnesio išlaidos
+Average outflows for last year	Vidutinės praėjusių metų išlaidos
+Total scheduled outflows this month	Visos šio mėnesio suplanuotos išlaidos
+Updated {0} empty allocations.	Užpildyta tuščių langelių: {0}.
+Average outflows for last {0} months	Vidutinės pastarųjų mėnesių išlaidos ({0})
+Average outflows for last year (only {0} months available)	Vidutinės praėjusių metų išlaidos (yra tik mėnesių: {0})
+Balance to {0}	Likutis iki {0}
+Load Another Version	Įkelti kitą versiją
+There are no backups available yet	Atsarginių kopijų dar nėra
+Make a Fresh Start…	Pradėti iš naujo…
+Load the version saved on {0}?	Įkelti {0} įrašytą versiją?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Pirmiausia padaroma dabartinio biudžeto atsarginė kopija, kad galėtumėte vėl jį įkelti iš šio meniu. Kiti įrenginiai pasirinktą versiją įkels kitą kartą atidarę biudžetą.
+Load This Version	Įkelti šią versiją
+Make a fresh start with your budget	Pradėti biudžetą iš naujo
+Delete everything before:	Ištrinti viską iki:
+ALL DATES	VISOS DATOS
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Sąskaitos, suplanuotos operacijos ir biudžeto kategorijos bus išsaugotos, o visos operacijos ir biudžeto duomenys – ištrinti. Taip galėsite pradėti nuo šiandien, nieko iš naujo nenustatydami. Dabartinio biudžeto kopija bus įrašyta, jei vėliau jos prireiktų.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Sąskaitų likučiai apims tik paliktas operacijas. Po to sutikrinkite kiekvieną sąskaitą, kad nustatytumėte jos likutį.
+Make a Fresh Start	Pradėti iš naujo
+Loaded the version saved on {0}.	Įkelta {0} įrašyta versija.
+Erased all transactions and budget data prior to {0}.	Ištrintos visos operacijos ir biudžeto duomenys iki {0}.
+Erased all transactions and budget data.	Ištrintos visos operacijos ir biudžeto duomenys.
+A copy was saved as "{0}".	Kopija įrašyta kaip „{0}“.
+Move to Group	Perkelti į grupę
+Category moved.	Kategorija perkelta.
+Category group moved.	Kategorijų grupė perkelta.
+Account moved.	Sąskaita perkelta.
+Transfer updated.	Pervedimas atnaujintas.
+{0} transactions	Operacijos: {0}
+Move Up	Perkelti aukštyn
+Move Down	Perkelti žemyn
+Light	Šviesi
+Dark	Tamsi
+High Contrast	Didelio kontrasto
+Active budget	Aktyvus biudžetas
+Activity	Veikla
+Add Account	Pridėti sąskaitą
+All transactions	Visos operacijos
+Amount needed: {0}	Reikalinga suma: {0}
+Browse for a budget snapshot	Ieškoti biudžeto momentinės kopijos
+Budget name	Biudžeto pavadinimas
+Changes synced.	Pakeitimai sinchronizuoti.
+Cleared	Patvirtinta
+Could not enter scheduled transactions: {0}	Nepavyko įvesti suplanuotų operacijų: {0}
+Could not open or save that budget.	Nepavyko atidaryti arba įrašyti šio biudžeto.
+Could not select a budget archive.	Nepavyko pasirinkti biudžeto archyvo.
+Cover Overspending	Padengti pereikvojimą
+Create a new budget	Sukurti naują biudžetą
+Delete	Ištrinti
+Download	Atsisiųsti
+Dropbox Sync	„Dropbox“ sinchronizavimas
+Edit	Redaguoti
+Edit Scheduled Transfer	Redaguoti suplanuotą pervedimą
+Edit budget	Redaguoti biudžetą
+End pairing	Baigti susiejimą
+Enter a budget name.	Įveskite biudžeto pavadinimą.
+Enter a name for your first account.	Įveskite pirmosios sąskaitos pavadinimą.
+Enter due transactions	Įvesti operacijas, kurių laikas atėjo
+Entered scheduled transactions ({0}). They’re waiting for approval.	Suplanuotos operacijos įvestos ({0}). Jos laukia patvirtinimo.
+Expected a YNAB 4 budget snapshot.	Tikėtasi YNAB 4 biudžeto momentinės kopijos.
+First account name	Pirmosios sąskaitos pavadinimas
+Flag	Vėliavėlė
+Go	Eiti
+Hidden Categories	Paslėptos kategorijos
+Hide Category	Slėpti kategoriją
+IP address	IP adresas
+Needs approval	Reikia patvirtinti
+New Budget…	Naujas biudžetas…
+New transaction	Nauja operacija
+No matches	Nieko nerasta
+No matching transactions	Atitinkančių operacijų nėra
+No transactions this month	Šį mėnesį operacijų nėra
+No transfer	Be pervedimo
+None due	Laukiančių nėra
+Note	Užrašas
+On-Budget Accounts	Biudžeto sąskaitos
+Open Recent	Atidaryti paskutinius
+Open a budget on this device	Atidaryti šiame įrenginyje esantį biudžetą
+Open from Dropbox	Atidaryti iš „Dropbox“
+Open from Google Drive	Atidaryti iš „Google Drive“
+Open from iCloud Drive	Atidaryti iš „iCloud Drive“
+Opened {0}.	Atidaryta: {0}.
+Pair manually	Susieti rankiniu būdu
+Passcode	Prieigos kodas
+Pending sync	Laukia sinchronizavimo
+Reconciled	Sutikrinta
+Restore a budget from ZIP	Atkurti biudžetą iš ZIP
+Restore budget ZIP…	Atkurti biudžetą iš ZIP…
+Saved budgets	Įrašyti biudžetai
+Scan desktop QR code	Nuskaityti QR kodą kompiuteryje
+Search transactions	Ieškoti operacijų
+Set allocation	Nustatyti skirtą sumą
+Set up your budget	Susikurkite biudžetą
+Settings	Nustatymai
+Split	Skaidyti
+Start pairing	Pradėti susiejimą
+Sync with a computer over Wi-Fi	Sinchronizuoti su kompiuteriu per „Wi-Fi“
+System default	Sistemos numatytasis
+The budget file is larger than 64 MB.	Biudžeto failas didesnis nei 64 MB.
+Transaction	Operacija
+Transactions	Operacijos
+Transfer to	Pervesti į
+Try again	Bandyti dar kartą
+Uncleared	Nepatvirtinta
+Unhide Category	Rodyti kategoriją
+Upload	Įkelti
+Waiting for desktop…	Laukiama kompiuterio…
+Wi-Fi Sync	„Wi-Fi“ sinchronizavimas
+Amount to cover {0}	Suma, skirta padengti: {0}
+Budget refreshed from Dropbox.	Biudžetas atnaujintas iš „Dropbox“.
+Budget refreshed from iCloud Drive.	Biudžetas atnaujintas iš „iCloud Drive“.
+Budget refreshed.	Biudžetas atnaujintas.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Nepavyko rasti šio kompiuterio nustatymų aplanko, todėl debesies prisijungimų įrašyti negalima.
+Choose a payee to rename it or combine others into it.	Pasirinkite gavėją, kurį norite pervadinti arba su kuriuo sujungti kitus.
+Choose where to restore the budget	Pasirinkite, kur atkurti biudžetą
+Close all master categories	Suskleisti visas pagrindines kategorijas
+Cloud budgets	Debesies biudžetai
+Cloud sync failed: {0}	Debesies sinchronizavimas nepavyko: {0}
+Combine payees	Sujungti gavėjus
+Copy to Dropbox with a new name	Kopijuoti į „Dropbox“ nauju pavadinimu
+Could not set up this computer’s budget identity.	Nepavyko nustatyti šio kompiuterio tapatybės biudžete.
+Cover Overspending…	Padengti pereikvojimą…
+Deleted {0}.	Ištrinta: {0}.
+Downloading the budget from {0}…	Atsisiunčiamas biudžetas iš {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Norint prisijungti prie „Dropbox“, reikia „Dropbox“ programos su prieiga prie failų rakto. Prieš paleisdami „Jolly Budget“ nustatykite OB_DROPBOX_APP_KEY.
+Edit Account	Redaguoti sąskaitą
+Edit Account…	Redaguoti sąskaitą…
+End Wi-Fi pairing before opening another budget.	Prieš atidarydami kitą biudžetą, užbaikite „Wi-Fi“ susiejimą.
+Enter details manually	Įvesti duomenis rankiniu būdu
+Export budget and register	Eksportuoti biudžetą ir registrą
+Export budget and register (CSV, QIF)…	Eksportuoti biudžetą ir registrą (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Užbaikite prisijungimą prie „Dropbox“ naršyklėje.
+Finish signing in to Google Drive in your web browser.	Užbaikite prisijungimą prie „Google Drive“ naršyklėje.
+Looking for budgets in {0}…	Ieškoma biudžetų: {0}…
+Master category	Pagrindinė kategorija
+Mobile budget synced.	Telefono biudžetas sinchronizuotas.
+Month note saved.	Mėnesio užrašas įrašytas.
+New Budget	Naujas biudžetas
+No category can cover the shortfall in this view.	Jokia šio rodinio kategorija negali padengti trūkumo.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Telefone atidarykite „Wi-Fi“ sinchronizavimą ir pasirinkite „Pradėti susiejimą“.
+Only a category no transaction uses can be deleted.	Ištrinti galima tik kategoriją, kurios nenaudoja jokia operacija.
+Only an empty master category can be deleted.	Ištrinti galima tik tuščią pagrindinę kategoriją.
+Open Dropbox budget…	Atidaryti „Dropbox“ biudžetą…
+Open all master categories	Išskleisti visas pagrindines kategorijas
+Payee Settings	Gavėjų nustatymai
+Phone IP address	Telefono IP adresas
+Phone passcode	Telefono prieigos kodas
+Rename	Pervadinti
+Rename, Note or Delete…	Pervadinti, pridėti užrašą arba ištrinti…
+Renamed to {0}.	Pervadinta į {0}.
+Restore budget ZIP	Atkurti biudžetą iš ZIP
+Scan QR code	Nuskaityti QR kodą
+Sign in to {0} from the File menu to sync this budget.	Norėdami sinchronizuoti šį biudžetą, meniu „Failas“ prisijunkite prie {0}.
+Signed out of {0}.	Atsijungta nuo {0}.
+Syncing…	Sinchronizuojama…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Biudžetas dabar yra {0} {1}. „Jolly Budget“ atidarė debesies kopiją ir ją sinchronizuoja. Toliau naudokite šią kopiją; originalas šiame kompiuteryje nebeatnaujinamas.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Biudžetas bus įkeltas į {0} {1} ir sinchronizuojamas ten, o ne {2}. Kopija {2} lieka, bet nebegaus šio kompiuterio pakeitimų. Į naują kopiją perkelkite ir kitus įrenginius, kitaip abi kopijos ims skirtis.
+Undo	Anuliuoti
+Uploading the budget to {0}…	Biudžetas įkeliamas į {0}…
+Apply	Taikyti
+Swap with Payees	Sukeisti su gavėjais
++ Line	+ Eilutė
+Close {0}?	Uždaryti {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Sąskaita bus perkelta į uždarytas sąskaitas. Jos operacijos lieka biudžete.
+Imported and matched with a transaction you entered: approve it to accept the match	Importuota ir sugretinta su jūsų įvesta operacija: patvirtinkite, kad priimtumėte
+Entered automatically: approve it to accept it	Įvesta automatiškai: patvirtinkite, kad priimtumėte
+Open from Yandex Disk	Atidaryti iš „Yandex Disk“
+Open from Yandex Disk…	Atidaryti iš „Yandex Disk“…
+Finish signing in to Yandex Disk in your web browser.	Užbaikite prisijungimą prie „Yandex Disk“ naršyklėje.
+Sync Yandex Disk now	Sinchronizuoti „Yandex Disk“ dabar
+No YNAB budgets were found in Yandex Disk /jolly-budget.	YNAB biudžetų Yandex Disk /jolly-budget nerasta.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Įdėkite biudžeto .ynab4 aplanką į Yandex Disk /jolly-budget, palaukite, kol jis bus įkeltas, ir bandykite dar kartą.
+Save a Version	Įrašyti versiją
+Version saved.	Versija įrašyta.
+Open as a copy	Atidaryti kaip kopiją
+Open from Dropbox account…	Atidaryti iš „Dropbox“ paskyros…
+Open from local Dropbox folder…	Atidaryti iš vietinio „Dropbox“ aplanko…
+(No Category)	(Be kategorijos)
+1 transaction	1 operacija
+Add a New Rename Rule	Pridėti naują pervadinimo taisyklę
+Approve	Patvirtinti
+Autocomplete (all payees):	Automatinis užbaigimas (visi gavėjai):
+Automatically categorize this payee as:	Šiam gavėjui automatiškai priskirti kategoriją:
+Categorize As	Priskirti kategoriją
+Category changed.	Kategorija pakeista.
+Changed the category of {0} transactions.	Operacijos, kurių kategorija pakeista: {0}.
+Click to rename	Spustelėkite, kad pervadintumėte
+Combine {0} into {1}? Their transactions will be renamed.	Sujungti {0} su {1}? Jų operacijos bus pervadintos.
+Combined {0} payees.	Sujungti gavėjai: {0}.
+Contains	Yra tekstas
+Ends with	Baigiasi
+For one transaction dated in the future.	Vienai operacijai su būsima data.
+Imported transactions can't be renamed to a transfer.	Importuotų operacijų negalima pervadinti į pervedimą.
+Imported transactions named like this get this payee from now on.	Nuo šiol taip pavadintos importuotos operacijos gaus šį gavėją.
+Is	Yra
+List and Autocomplete this payee	Rodyti ir siūlyti šį gavėją
+Make recurring…	Padaryti pasikartojančia…
+Match	Sugretinti
+Matched. Approve it to accept the match.	Sugretinta. Patvirtinkite operaciją, kad priimtumėte.
+Matches: {0}	Atitikmenys: {0}
+Move to account	Perkelti į sąskaitą
+Move to scheduler…	Perkelti į suplanuotas…
+Moved 1 transaction.	Perkelta 1 operacija.
+Moved to Scheduled Transactions.	Perkelta į suplanuotas operacijas.
+Moved {0} transactions.	Perkeltos operacijos: {0}.
+No other payee matches these rules.	Joks kitas gavėjas neatitinka šių taisyklių.
+Nothing to change.	Nėra ko keisti.
+Nothing was moved.	Niekas neperkelta.
+Only the rule is added; no payee changes name.	Pridedama tik taisyklė; gavėjų pavadinimai nesikeičia.
+Payee saved.	Gavėjas įrašytas.
+Payee settings…	Gavėjų nustatymai…
+Payees renamed: {0}	Pervadinti gavėjai: {0}
+Reject (Delete)	Atmesti (ištrinti)
+Remove this rule	Šalinti šią taisyklę
+Rename Existing Payees	Pervadinti esamus gavėjus
+Rename Like Payees	Pervadinti panašius gavėjus
+Rename imported transactions to {0} if payee:	Pervadinti importuotas operacijas į {0}, jei gavėjas:
+Rename like payees…	Pervadinti panašius gavėjus…
+Rename payees that	Pervadinti gavėjus, kurių pavadinimas
+Rename rules saved.	Pervadinimo taisyklės įrašytos.
+Starts with	Prasideda
+That payee no longer exists.	Šio gavėjo nebėra.
+Their old names become rename rules.	Seni jų pavadinimai tampa pervadinimo taisyklėmis.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Pažymėkite vieną importuotą ir vieną ranka įvestą operaciją toje pačioje sąskaitoje ir ta pačia suma.
+Transfer payees can't be combined.	Pervedimų gavėjų sujungti negalima.
+Transfers don't get a category automatically.	Pervedimams kategorija automatiškai nepriskiriama.
+Unmatch	Atsieti
+Unmatched.	Atsieta.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Kai išjungta, gavėjas nesiūlomas rašant. Jo operacijos lieka nepakitusios.
+Rename them to	Pervadinti į
+(used in {0})	(naudojama {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} liko vietoje (sutikrintos arba pervedimai, kurių ten perkelti negalima).
+{0} payees will become one:	Šie gavėjai ({0}) taps vienu:
+Back	Atgal
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Saugyklos teikėjo kompiuterio programoje patikrinkite sinchronizavimo būseną ir padarykite visą biudžetą pasiekiamą neprisijungus. Išsami informacija: {0}
+Close guide	Uždaryti vadovą
+Cloud sync	Debesies sinchronizavimas
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Nepavyko pradėti debesies sinchronizavimo. Patikrinkite programos nustatymų aplanką ir vėl prisijunkite per „Debesies paskyros“.
+Details	Išsami informacija
+Dismiss	Atmesti
+Edit balance	Redaguoti likutį
+Is {0} your starting balance?	Ar {0} yra jūsų pradinis likutis?
+Keep zero balance	Palikti nulinį likutį
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Patikrinkite, ar prisijungėte prie tinkamos paskyros ir ar visas .ynab4 paketas yra jos aplanke jolly-budget.
+Personal/Family	Asmeninis/Šeimos
+Small Business	Mažas verslas
+Start walkthrough	Pradėti apžvalgą
+Starting categories	Pradinės kategorijos
+Step {0} of {1}	{0} žingsnis iš {1}
+Take a short tour of categories, accounts, and planning your first month.	Trumpai susipažinkite su kategorijomis, sąskaitomis ir pirmojo mėnesio planavimu.
+The app settings folder is unavailable.	Programos nustatymų aplankas nepasiekiamas.
+You can keep this balance or go back and enter another amount.	Galite palikti šį likutį arba grįžti ir įvesti kitą sumą.
+Your new budget is ready	Jūsų naujas biudžetas paruoštas
+Date of Current Balance:	Dabartinio likučio data:
+You can always change this later	Vėliau tai galėsite pakeisti
+Select an Account Type…	Pasirinkite sąskaitos tipą…
+This account should affect my budget	Ši sąskaita turi veikti mano biudžetą
+This account should not affect my budget	Ši sąskaita neturi veikti mano biudžeto
+Edit category	Redaguoti kategoriją
+Hide this category	Slėpti šią kategoriją
+Delete this category	Ištrinti šią kategoriją
+Delete Note	Ištrinti užrašą
+Click to add a note here	Spustelėkite, kad čia pridėtumėte užrašą
+Edit Payees	Redaguoti gavėjus
+Budget Categories	Biudžeto kategorijos
+What date do you want to reconcile against?	Pagal kurią datą norite sutikrinti?
+What is your account balance on that date?	Koks sąskaitos likutis tą dieną?
+Fill in all empty budget cells with:	Užpildyti visus tuščius biudžeto langelius:
+Remove Flag	Šalinti vėliavėlę
+Create a New Account	Sukurti naują sąskaitą
+Budget Account	Biudžeto sąskaita
+Off-Budget	Už biudžeto ribų
+Add Category	Pridėti kategoriją
+Memorized Payees	Įsiminti gavėjai
+Budget values used last month	Praėjusio mėnesio biudžeto sumos
+Average outflows for the last {0} months	Vidutinės pastarųjų mėnesių išlaidos ({0})
+Average outflows for the last year	Vidutinės praėjusių metų išlaidos
+Name:	Pavadinimas:
+Current Balance:	Dabartinis likutis:
+Type:	Tipas:
+Go to Accounts	Eiti į sąskaitas
+Go to Budget	Eiti į biudžetą
+Go to Reports	Eiti į ataskaitas
+Go to Payee Settings	Eiti į gavėjų nustatymus
+Help	Pagalba
+User Guide (English)	Naudotojo vadovas (anglų k.)
+Getting Started	Pirmieji žingsniai
+About {0}	Apie „{0}“
+Quit {0}	Baigti „{0}“
+Hide {0}	Slėpti „{0}“
+Hide Others	Slėpti kitas
+Services	Paslaugos
+Window	Langas
+Minimize	Sumažinti
+Zoom	Keisti mastelį
+Meet your budget	Susipažinkite su savo biudžetu
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	„Paskirta“ – kiek skiriate. „Išlaidos“ – kiek išleidžiate. „Likutis“ – kiek lieka.
+Choose your categories	Pasirinkite kategorijas
+Expand a group to see its categories. Use + to add a group or category.	Išskleiskite grupę, kad pamatytumėte jos kategorijas. Mygtuku + pridėkite grupę arba kategoriją.
+Add your first account	Pridėkite pirmąją sąskaitą
+Add an on-budget account with its current balance and date to continue.	Norėdami tęsti, pridėkite biudžeto sąskaitą su dabartiniu likučiu ir data.
+Check the starting balance	Patikrinkite pradinį likutį
+Check the account’s starting balance in its register.	Patikrinkite pradinį sąskaitos likutį jos registre.
+Give Every Dollar a Job	Kiekvienam eurui duokite darbą
+Assign money in the Budgeted column, starting with what you need before payday.	Skirkite pinigus stulpelyje „Paskirta“, pradėdami nuo to, ko reikia iki algos.
+Save for a Rainy Day	Taupykite juodai dienai
+Set aside a little each month for future bills. Unspent amounts carry forward.	Kas mėnesį atidėkite šiek tiek būsimoms sąskaitoms. Neišleistos sumos perkeliamos toliau.
+Roll with the Punches	Prisitaikykite prie netikėtumų
+Open an overspent category’s balance and use Cover Overspending to move money.	Atidarykite pereikvotos kategorijos likutį ir pasirinkite „Padengti pereikvojimą“, kad perkeltumėte pinigus.
+Live on Last Month’s Income	Gyvenkite iš praėjusio mėnesio pajamų
+After covering this month’s bills, set aside what you can for next month.	Padengę šio mėnesio sąskaitas, atidėkite kiek galite kitam mėnesiui.
+Next	Toliau
+Account saved.	Sąskaita įrašyta.
+Category saved.	Kategorija įrašyta.
+Scheduled transaction saved.	Suplanuota operacija įrašyta.
+Scheduled transaction deleted.	Suplanuota operacija ištrinta.
+Transaction added.	Operacija pridėta.
+Transactions approved: {0}	Patvirtintos operacijos: {0}
+Transactions updated: {0}	Atnaujintos operacijos: {0}
+Transactions deleted: {0}	Ištrintos operacijos: {0}
+Transactions restored: {0}	Atkurtos operacijos: {0}
+Account closed.	Sąskaita uždaryta.
+Account reopened.	Sąskaita vėl atidaryta.
+Category hidden.	Kategorija paslėpta.
+Category restored.	Kategorija atkurta.
+Budgeted {0} in {1}.	Paskirta {0} ({1}).
+Covered {0} from another category.	Iš kitos kategorijos padengta {0}.
+Moved {0} between categories.	Tarp kategorijų perkelta {0}.
+Overspending will come out of next month’s Available to Budget.	Pereikvojimas bus atimtas iš kitą mėnesį galimos paskirti sumos.
+Overspending will carry forward in this category.	Pereikvojimas bus perkeliamas toliau šioje kategorijoje.
+Exported to {0}.	Eksportuota į {0}.
+Could not export: {0}	Nepavyko eksportuoti: {0}
+Could not import: {0}	Nepavyko importuoti: {0}
+Could not read {0}.	Nepavyko nuskaityti {0}.
+No transactions to import in {0}.	Faile {0} nėra importuotinų operacijų.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	„Jolly Budget“ negali nuskaityti šio failo datų. Naudokite MM/DD/YYYY, DD/MM/YYYY arba YYYY/MM/DD.
+Open a budget before importing a bank file.	Prieš importuodami banko failą, atidarykite biudžetą.
+Transactions to import: {0}	Importuotinos operacijos: {0}
+Choose an account…	Pasirinkite sąskaitą…
+Reconciled transactions: {0}. Reconciled up to {1}.	Sutikrintos operacijos: {0}. Sutikrinta iki {1}.
+A balance adjustment was added for the difference.	Skirtumui pridėtas likučio koregavimas.
+Could not restore the budget ZIP: {0}	Nepavyko atkurti biudžeto iš ZIP: {0}
+Could not create the budget: {0}	Nepavyko sukurti biudžeto: {0}
+Pick an account.	Pasirinkite sąskaitą.
+Pick the account to transfer to.	Pasirinkite sąskaitą, į kurią pervedate.
+Choose how often it repeats.	Pasirinkite, kaip dažnai kartojasi.
+Enter an outflow or an inflow.	Įveskite išlaidas arba įplaukas.
+Enter the amount to transfer as an outflow.	Pervedamą sumą įveskite kaip išlaidas.
+Enter a signed amount on each split line.	Kiekvienoje skaidymo eilutėje įveskite sumą su ženklu.
+Split amounts must add up to {0}.	Suskaidytos sumos kartu turi sudaryti {0}.
+The date should look like {0}.	Data turi atrodyti taip: {0}.
+Give the account a name.	Suteikite sąskaitai pavadinimą.
+This transaction has changed. Open it again to edit it.	Ši operacija pasikeitė. Norėdami redaguoti, atidarykite ją iš naujo.
+Cleared: click to mark uncleared	Patvirtinta: spustelėkite, kad pažymėtumėte kaip nepatvirtintą
+Uncleared: click to mark cleared	Nepatvirtinta: spustelėkite, kad pažymėtumėte kaip patvirtintą
+Edit Scheduled Transaction	Redaguoti suplanuotą operaciją
+Save and add another	Įrašyti ir pridėti kitą
+To account…	Į sąskaitą…
+From account…	Iš sąskaitos…
+Bank:	Bankas:
+Yours:	Jūsų:
+No spending in this timeframe	Šiuo laikotarpiu išlaidų nėra
+Could not save: {0}	Nepavyko įrašyti: {0}
+Saved to {0}.	Įrašyta į {0}.
+Could not open cloud budgets	Nepavyko atidaryti debesies biudžetų
+Could not download the budget	Nepavyko atsisiųsti biudžeto
+Could not upload the budget	Nepavyko įkelti biudžeto
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Teikėjas nesuteikė leidimo šiam ryšiui. Prisijunkite iš naujo ir naršyklėje patvirtinkite prieigą.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Teikėjas atmetė prieigą. Patikrinkite, ar turite leidimą skaityti ir rašyti biudžetą, arba prisijunkite su paskyra, kuriai jis priklauso.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Debesyje jau yra biudžetas tokiu pavadinimu. Atidarykite esamą kopiją arba prieš įkeldami pervadinkite vietinį biudžetą.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Nepavyko rasti reikiamo failo. Patikrinkite, ar visas .ynab4 paketas yra debesyje ir nebuvo perkeltas ar ištrintas.
+The provider has run out of storage. Free space in your cloud account, then try again.	Teikėjo saugykloje nebeliko vietos. Atlaisvinkite vietos debesies paskyroje ir bandykite dar kartą.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Teikėjas laikinai nepasiekiamas arba riboja užklausas. Šiek tiek palaukite ir bandykite dar kartą.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	„Jolly Budget“ nepavyko susisiekti su teikėju. Patikrinkite interneto ryšį ir bandykite dar kartą.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Kol „Jolly Budget“ dirbo, debesies biudžetas pasikeitė. Palaukite, kol kiti įrenginiai baigs sinchronizuoti, ir bandykite dar kartą.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Naršyklė negrįžo į „Jolly Budget“. Uždarykite kitus prisijungimo langus ir bandykite dar kartą. Jei teikėjas praneša apie peradresavimo klaidą, išsamią informaciją perduokite palaikymo komandai.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	„Jolly Budget“ negalėjo rašyti šiame kompiuteryje. Patikrinkite laisvą vietą diske ir ar galite rašyti į biudžeto arba nustatymų aplanką.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Debesies veiksmas netikėtai sustojo. Bandykite dar kartą. Jei tai pasikartos, išsamią informaciją perduokite palaikymo komandai.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Patikrinkite, ar galite atidaryti biudžetą debesies paskyroje, ir bandykite dar kartą. Jei problema išlieka, išsamią informaciją perduokite palaikymo komandai.
+Open a cloud budget	Atidaryti debesies biudžetą
+No budgets found	Biudžetų nerasta
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Įkelkite biudžetą iš „Jolly Budget“ ir kiekviename įrenginyje prisijunkite su ta pačia „Google“ paskyra.
+Check cloud folder	Patikrinti debesies aplanką
+Move cloud budget	Perkelti debesies biudžetą
+Find existing budget	Rasti esamą biudžetą
+Sign in again	Prisijungti iš naujo
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Bendrinamas „Jolly Budget“ aplankas „iCloud“ nepasiekiamas. Šiame „Mac“ įjunkite „iCloud Drive“ ir atidarykite „Jolly Budget“ savo „iPhone“ arba „iPad“ su ta pačia „Apple“ paskyra.
+Enter the phone’s local IPv4 address.	Įveskite vietinį telefono IPv4 adresą.
+Enter the eight-character passcode shown on the phone.	Įveskite telefone rodomą aštuonių simbolių prieigos kodą.
+Wi-Fi pairing expired.	„Wi-Fi“ susiejimo laikas baigėsi.
+Could not open the user guide.	Nepavyko atidaryti naudotojo vadovo.
+Previous topic	Ankstesnė tema
+Saving…	Įrašoma…
+Rename budget	Pervadinti biudžetą
+My budget	Mano biudžetas
+This budget is read-only.	Šis biudžetas skirtas tik skaityti.
+The cloud upload is still pending.	Įkėlimas į debesį dar laukia.
+The synced budget changed. This transaction is outside the current filter.	Sinchronizuotas biudžetas pasikeitė. Ši operacija neatitinka dabartinio filtro.
+Enter at least two splits that add up to the transaction amount.	Įveskite bent dvi eilutes, kurių suma lygi operacijos sumai.
+Frequency unavailable	Dažnumas nepasiekiamas
+Getting location…	Nustatoma vieta…
+Find nearby	Rasti netoliese
+No saved payees are nearby.	Netoliese nėra įrašytų gavėjų.
+No saved payee locations for this budget.	Šiam biudžetui gavėjų vietų neįrašyta.
+Location saved for {0} on this device.	{0} vieta įrašyta šiame įrenginyje.
+Could not complete the location action. You can still choose or enter a payee.	Nepavyko atlikti veiksmo su vieta. Vis tiek galite pasirinkti arba įvesti gavėją.
+Remove from ZIP copy	Šalinti iš ZIP kopijos
+Remove transaction from the exported copy?	Pašalinti operaciją iš eksportuotos kopijos?
+iCloud Drive is not available.	„iCloud Drive“ nepasiekiama.
+A different budget with the same name already exists in /jolly-budget.	Aplanke /jolly-budget jau yra kitas biudžetas tokiu pačiu pavadinimu.
+category.MasterCategory/__PreYNABDebtMaster__	Skolos iki biudžeto
+Turquoise	Turkio
+Indigo	Indigo
+Graphite	Grafito
+Sign in to {0}…	Prisijungti prie {0}…
+Stop syncing…	Stabdyti sinchronizavimą…
+Stop syncing this budget	Stabdyti šio biudžeto sinchronizavimą
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Jūsų pasirinktame aplanke bus įrašyta ir atidaryta kopija. „{0}“ esanti kopija liks, bet nebegaus šio kompiuterio pakeitimų.
+Changes made on other devices since the last sync aren’t included.	Po paskutinio sinchronizavimo kituose įrenginiuose atlikti pakeitimai neįtraukti.
+Signed in to {0}.	Prisijungta prie {0}.
+This budget is now only on this computer, in {0}.	Šis biudžetas dabar yra tik šiame kompiuteryje: {0}.
+Choose folder…	Pasirinkti aplanką…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Pasirinkite aplanką, kurio nesinchronizuoja „Dropbox“ ar „iCloud Drive“.

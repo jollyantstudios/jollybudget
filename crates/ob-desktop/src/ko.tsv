@@ -1,0 +1,780 @@
+File	파일
+Appearance	모양
+Budget	예산
+Reports	보고서
+All Accounts	모든 계좌
+Budget Accounts	예산 계좌
+Off-Budget Accounts	예산 외 계좌
+Closed Accounts	해지된 계좌
+Open Budget…	예산 열기…
+Open Budget	예산 열기
+Import transactions…	거래 가져오기…
+Export budget ZIP…	예산을 ZIP으로 내보내기…
+Budget Properties…	예산 설정…
+Budget Properties	예산 설정
+Reload	새로 고침
+Blue	파란색
+Forest	짙은 녹색
+Plum	자두색
+Custom accent…	강조색 지정…
+Currency	통화
+Language	언어
+Save Changes	변경 사항 저장
+Cancel	취소
+Ready.	준비되었습니다.
+Budget formats saved.	예산 형식을 저장했습니다.
+Search currencies	통화 검색
+Import transactions	거래 가져오기
+Choose statement…	거래 명세서 선택…
+Skip this guide next time	다음부터 이 안내 건너뛰기
+Download a statement from your bank or credit card provider.	은행이나 카드 발급사에서 거래 명세서를 다운로드하세요.
+Recommended when your bank offers either format.	금융기관에서 둘 중 한 형식을 제공하면 해당 형식을 사용하세요.
+Choose an account and check the date format in the import preview.	계좌를 선택하고 가져오기 미리 보기에서 날짜 형식을 확인하세요.
+Edit Transactions	거래 편집
+Import	가져오기
+Hide reconciled	대사 완료 거래 숨기기
+All Dates	모든 날짜
+This Month	이번 달
+Last Month	지난달
+This Year	올해
+Show	표시
+Show all	모두 표시
+Account	계좌
+Date	날짜
+Payee	거래처
+Category	카테고리
+Memo	메모
+Outflow	출금
+Inflow	입금
+Done	완료
+Check number	수표 번호
+Add a new transaction	거래 추가
+Make a transfer	이체하기
+Scheduled Transactions	예약 거래
+Cleared Balance	확인된 잔액
+Uncleared Transactions	미확인 거래
+Working Balance	현재 잔액
+Reconcile Account	계좌 대사
+Spending By Category	카테고리별 지출
+Spending By Payee	거래처별 지출
+Spending Trends	지출 추이
+Income v. Expense	수입과 지출
+Net Worth	순자산
+Debts	부채
+Assets	자산
+Month	월
+Export	내보내기
+Timeframe:	기간:
+Categories:	카테고리:
+Payees:	거래처:
+Accounts:	계좌:
+All Categories	모든 카테고리
+All Payees	모든 거래처
+Budgeted	배정 금액
+Outflows	출금
+Balance	잔액
+Categories	카테고리
+Available to Budget	예산 배정 가능 금액
+Overbudgeted	예산 초과
+Move money	예산 금액 이동
+Move Money…	예산 금액 이동…
+Save	저장
+Search	검색
+Add	추가
+Approve Transaction	거래 승인
+Calculator	계산기
+Close	닫기
+Close Account…	계좌 해지…
+Close account	계좌 해지
+Create Account	계좌 만들기
+Custom accent	강조색 지정
+Dates are written as	날짜 표시 순서
+Delete Scheduled Transaction	예약 거래 삭제
+Edit Transaction…	거래 편집…
+Enter a six-digit hex color.	6자리 16진수 색상 코드를 입력하세요.
+Export edited ZIP	편집한 ZIP 내보내기
+Import Preview	가져오기 미리 보기
+Mark as Cleared	확인된 거래로 표시
+Mark as Uncleared	미확인 거래로 표시
+Memos:	메모:
+Name	이름
+Reconcile	대사
+Reopen Account	계좌 다시 열기
+Take overspending from next month	초과 지출을 다음 달 예산에서 차감
+Type	유형
+Use amount	금액 사용
+Uncategorized	미분류
+Choose category	카테고리 선택
+Search payees	거래처 검색
+Choose saved payee	저장된 거래처 선택
+Choose date	날짜 선택
+Previous month	이전 달
+Next month	다음 달
+Calculate amount	금액 계산
+Amount	금액
+Signed amount	부호 있는 금액
+Split memo	분할 메모
+Remove split line	분할 항목 제거
+Add split line	분할 항목 추가
+No flag	플래그 없음
+Red	빨간색
+Orange	주황색
+Yellow	노란색
+Green	녹색
+Purple	보라색
+Show reconciled	대사 완료 거래 표시
+Last Year	작년
+Custom	사용자 지정
+Open all	모두 펼치기
+Close all	모두 접기
+Income	수입
+Expenses	지출
+Total	합계
+Choose destination	이동 대상 선택
+Move	이동
+Enter a positive amount.	양수 금액을 입력하세요.
+Enter a valid amount.	유효한 금액을 입력하세요.
+Enter a valid date.	유효한 날짜를 입력하세요.
+Cannot divide by zero.	0으로 나눌 수 없습니다.
+Enter a second amount.	두 번째 금액을 입력하세요.
+Result is out of range.	결과가 허용 범위를 벗어났습니다.
+Enter a nonnegative amount.	0 이상의 금액을 입력하세요.
+Transaction saved.	거래를 저장했습니다.
+January	1월
+February	2월
+March	3월
+April	4월
+May	5월
+June	6월
+July	7월
+August	8월
+September	9월
+October	10월
+November	11월
+December	12월
+Jan	1월
+Feb	2월
+Mar	3월
+Apr	4월
+Jun	6월
+Jul	7월
+Aug	8월
+Sep	9월
+Oct	10월
+Nov	11월
+Dec	12월
+Latest 3 Months	최근 3개월
+Timeframe	기간
+From:	시작:
+Through:	종료:
+{0} to {1}	{0}부터 {1}까지
+Spending	지출
+All Other Categories	그 밖의 모든 카테고리
+All Other Payees	그 밖의 모든 거래처
+Total Spending	총지출
+Select All	모두 선택
+Select None	선택 모두 해제
+{0} of {1} Categories	카테고리 {1}개 중 {0}개
+{0} of {1} Payees	거래처 {1}개 중 {0}개
+Not Budgeted in {0}	{0} 미배정 금액
+Overspent in {0}	{0} 초과 지출
+Income for {0}	{0} 수입
+Budgeted in {0}	{0} 배정 금액
+From {0} · {1}	출처: {0} · {1}
+Total Income	총수입
+Total Expenses	총지출
+Net Income	순수입
+Save this report as a CSV file	이 보고서를 CSV 파일로 저장
+Mo	월
+Tu	화
+We	수
+Th	목
+Fr	금
+Sa	토
+Su	일
+Month year	{1}년 {0}
+Short month year	{1} {0}
+Transfer : {0}	이체: {0}
+month.January	1월
+month.February	2월
+month.March	3월
+month.April	4월
+month.May	5월
+month.June	6월
+month.July	7월
+month.August	8월
+month.September	9월
+month.October	10월
+month.November	11월
+month.December	12월
+month.Jan	1월
+month.Feb	2월
+month.Mar	3월
+month.Apr	4월
+month.Jun	6월
+month.Jul	7월
+month.Aug	8월
+month.Sep	9월
+month.Oct	10월
+month.Nov	11월
+month.Dec	12월
+month.May.short	5월
+Add a Category	카테고리 추가
+Added {0}.	{0} 추가 완료.
+Income for this month	이번 달 수입
+Income for next month	다음 달 수입
+This needs a category	이 거래의 카테고리를 선택하세요
+ Split (Multiple Categories)…	 분할 거래(여러 카테고리)…
+Category…	카테고리…
+(none)	(없음)
+Transfer	이체
+into:	대상:
+(remembered)	(저장됨)
+Negative for outflow, positive for inflow	출금은 음수, 입금은 양수
+Add a Master Category	카테고리 그룹 추가
+Add a master category	카테고리 그룹 추가
+Carry overspending forward (red arrow)	초과 지출을 다음 달로 이월(빨간 화살표)
+Clear search	검색 지우기
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	거래 명세서의 잔액과 날짜를 입력하세요. 해당 날짜까지 확인된 거래가 대사 완료로 표시되며, 차액은 조정으로 기록됩니다.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	은행 파일에서 거래 가져오기(OFX, QFX, QIF 또는 CSV)
+Export budget ZIP	예산을 ZIP으로 내보내기
+Import Transactions	거래 가져오기
+Import successful	가져오기를 완료했습니다
+Import transactions from a bank file	은행 파일에서 거래 가져오기
+Open a YNAB 4 budget (.ynab4)	YNAB 4 예산(.ynab4) 열기
+Export report	보고서 내보내기
+Schedule a new transaction	새 거래 예약
+Schedule a transfer	이체 예약
+Search {0}	{0}에서 검색
+Search All Accounts	모든 계좌에서 검색
+Frequency	빈도
+Once	한 번
+Daily	매일
+Weekly	매주
+Every other week	2주마다
+Twice a month	월 2회
+Every 4 weeks	4주마다
+Monthly	매월
+Every other month	2개월마다
+Every 3 months	3개월마다
+Every 4 months	4개월마다
+Twice a year	연 2회
+Yearly	매년
+Every other year	2년마다
+Frequency…	빈도…
+All Income Sources	모든 수입원
+category.MasterCategory/__Hidden__	숨겨진 카테고리
+category.A4	기부
+category.A5	십일조
+category.A6	자선 기부
+category.A7	월별 청구서
+category.A8	월세 또는 주택담보대출
+category.A9	전화 요금
+category.A10	인터넷 요금
+category.A11	케이블 TV
+category.A12	전기 요금
+category.A13	수도 요금
+category.A14	천연가스·프로판·난방유
+category.A15	일상 지출
+category.A16	식료품
+category.A17	연료비
+category.A18	용돈
+category.A19	외식
+category.A20	의료비
+category.A21	의류
+category.A22	생활용품
+category.A23	예상치 못한 지출 대비금
+category.A24	비상금
+category.A25	차량 수리
+category.A26	주택 유지 보수
+category.A27	자동차 보험
+category.A28	생명 보험
+category.A29	건강 보험
+category.A30	생일
+category.A31	크리스마스
+category.A32	저축 목표
+category.A33	차량 교체
+category.A34	휴가
+category.A35	부채
+category.A36	자동차 대출 상환
+category.A37	학자금 대출 상환
+category.A38	개인 대출 상환
+Checking	입출금 계좌
+Savings	저축 계좌
+Credit Card	신용카드
+Cash	현금
+Line of Credit	한도 대출
+PayPal	PayPal
+Merchant Account	가맹점 계좌
+Investment Account	투자 계좌
+Mortgage	주택담보대출
+Other Asset	기타 자산
+Other Liability	기타 부채
+Budget account	예산 계좌
+Arabic	아랍어
+Open from Google Drive…	Google 드라이브에서 열기…
+Open iCloud Drive budget…	iCloud Drive 예산 열기…
+Sync now	지금 동기화
+Cloud accounts	클라우드 계정
+Sign out of	로그아웃:
+synced	동기화됨
+syncing…	동기화 중…
+read-only	읽기 전용
+Budget updated from	예산을 업데이트함:
+OK	확인
+Upload to	업로드:
+Move to	이동:
+Pair with mobile over Wi-Fi…	Wi-Fi로 휴대전화 연결…
+On your phone, open Wi-Fi Sync and scan this code.	휴대전화에서 Wi-Fi 동기화를 열고 이 코드를 스캔하세요.
+OR	또는
+Rose	장밋빛
+Gold	금색
+Use system language	시스템 언어 사용
+Formats	형식
+Saved in the budget, so every device shows amounts and dates this way.	예산에 저장되어 모든 기기에서 금액과 날짜가 이렇게 표시됩니다.
+Numbers	숫자
+Dates	날짜
+How amounts and dates will look.	금액과 날짜가 이렇게 표시됩니다.
+This computer	이 컴퓨터
+Only changes how Jolly Budget looks here.	이 컴퓨터에서 Jolly Budget이 보이는 방식만 바뀝니다.
+Time	시간
+Sync	동기화
+Keep this budget up to date on your other devices.	다른 기기에서도 이 예산을 최신 상태로 유지합니다.
+Synced with	동기화 대상:
+Syncing now…	동기화 중…
+Last synced at	마지막 동기화:
+Waiting for the first sync.	첫 동기화를 기다리는 중입니다.
+In your Dropbox folder	Dropbox 폴더에 있음
+The Dropbox desktop app keeps it in sync.	Dropbox 데스크톱 앱이 동기화합니다.
+In iCloud Drive	iCloud Drive에 있음
+macOS keeps it in sync.	macOS가 동기화합니다.
+Only on this computer	이 컴퓨터에만 있음
+Upload it to sync with your phone and other computers.	업로드하면 휴대폰 및 다른 컴퓨터와 동기화됩니다.
+Using the Dropbox desktop app?	Dropbox 데스크톱 앱을 사용하나요?
+Copy to your Dropbox folder	Dropbox 폴더에 복사
+Nothing has changed.	변경된 내용이 없습니다.
+Quick Budget	빠른 예산
+Amount budgeted last month	지난달 예산 금액
+Outflows last month	지난달 지출
+Average outflows for last year	지난 1년 평균 지출
+Total scheduled outflows this month	이번 달 예약 지출 합계
+Updated {0} empty allocations.	빈 할당 {0}개를 업데이트했습니다.
+Average outflows for last {0} months	최근 {0}개월 평균 지출
+Average outflows for last year (only {0} months available)	지난 1년 평균 지출 ({0}개월 데이터만 있음)
+Balance to {0}	잔액을 {0}(으)로
+Load Another Version	다른 버전 불러오기
+There are no backups available yet	아직 백업이 없습니다
+Make a Fresh Start…	새로 시작하기…
+Load the version saved on {0}?	{0}에 저장된 버전을 불러올까요?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	현재 예산을 먼저 백업하므로 이 메뉴에서 다시 불러올 수 있습니다. 다른 기기는 다음에 예산을 열 때 선택한 버전을 불러옵니다.
+Load This Version	이 버전 불러오기
+Make a fresh start with your budget	예산 새로 시작하기
+Delete everything before:	이 날짜 이전 모두 삭제:
+ALL DATES	모든 날짜
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	계좌, 예약 거래, 예산 카테고리는 유지되고 모든 거래와 예산 데이터는 삭제됩니다. 설정을 다시 하지 않고 오늘부터 예산을 시작할 수 있습니다. 나중에 필요할 경우를 위해 현재 예산의 사본이 저장됩니다.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	계좌 잔액은 남긴 거래만 계산합니다. 이후 각 계좌를 대사하여 잔액을 설정하세요.
+Make a Fresh Start	새로 시작하기
+Loaded the version saved on {0}.	{0}에 저장된 버전을 불러왔습니다.
+Erased all transactions and budget data prior to {0}.	{0} 이전의 모든 거래와 예산 데이터를 지웠습니다.
+Erased all transactions and budget data.	모든 거래와 예산 데이터를 지웠습니다.
+A copy was saved as "{0}".	사본을 "{0}"(으)로 저장했습니다.
+Move to Group	그룹으로 이동
+Category moved.	카테고리를 이동했습니다.
+Category group moved.	카테고리 그룹을 이동했습니다.
+Account moved.	계좌를 이동했습니다.
+Transfer updated.	이체를 업데이트했습니다.
+{0} transactions	거래 {0}건
+Move Up	위로 이동
+Move Down	아래로 이동
+Light	라이트
+Dark	다크
+High Contrast	고대비
+Opened {0}.	‘{0}’ 예산을 열었습니다.
+Entered scheduled transactions ({0}). They’re waiting for approval.	예약 거래 {0}건을 등록했습니다. 승인 대기 중입니다.
+Could not enter scheduled transactions: {0}	예약 거래를 등록하지 못했습니다: {0}
+Active budget	사용 중인 예산
+Activity	활동
+Add Account	계좌 추가
+All transactions	모든 거래
+Amount needed: {0}	필요 금액: {0}
+Browse for a budget snapshot	저장된 예산 사본 찾기
+Budget name	예산 이름
+Changes synced.	변경사항이 동기화되었습니다.
+Cleared	결제 완료
+Could not open or save that budget.	예산을 열거나 저장하지 못했습니다.
+Could not select a budget archive.	예산 압축 파일을 선택하지 못했습니다.
+Cover Overspending	초과 지출 충당
+Create a new budget	새 예산 만들기
+Delete	삭제
+Download	다운로드
+Dropbox Sync	Dropbox 동기화
+Edit	편집
+Edit Scheduled Transfer	예약 이체 편집
+Edit budget	예산 편집
+End pairing	페어링 종료
+Enter a budget name.	예산 이름을 입력하세요.
+Enter a name for your first account.	첫 계좌 이름을 입력하세요.
+Enter due transactions	예정일이 된 거래 등록
+Expected a YNAB 4 budget snapshot.	저장된 YNAB 4 예산 사본이 필요합니다.
+First account name	첫 계좌 이름
+Flag	플래그
+Go	이동
+Hidden Categories	숨긴 카테고리
+Hide Category	카테고리 숨기기
+IP address	IP 주소
+Needs approval	승인 대기 중
+New Budget…	새 예산…
+New transaction	새 거래
+No matches	일치하는 항목 없음
+No matching transactions	일치하는 거래 없음
+No transactions this month	이번 달 거래 없음
+No transfer	이체 없음
+None due	예정일이 된 거래 없음
+Note	메모
+On-Budget Accounts	예산 계좌
+Open Recent	최근 예산 열기
+Open a budget on this device	이 기기에 있는 예산 열기
+Open from Dropbox	Dropbox에서 열기
+Open from Google Drive	Google Drive에서 열기
+Open from iCloud Drive	iCloud Drive에서 열기
+Pair manually	수동으로 페어링
+Passcode	접속 코드
+Pending sync	동기화 대기 중
+Reconciled	대사 완료
+Restore a budget from ZIP	ZIP 파일에서 예산 복원
+Restore budget ZIP…	ZIP 파일에서 예산 복원…
+Saved budgets	저장된 예산
+Scan desktop QR code	컴퓨터의 QR 코드 스캔
+Search transactions	거래 검색
+Set allocation	배정 금액 설정
+Set up your budget	예산 설정
+Settings	설정
+Split	분할
+Start pairing	페어링 시작
+Sync with a computer over Wi-Fi	Wi-Fi로 컴퓨터와 동기화
+System default	시스템 기본값
+The budget file is larger than 64 MB.	예산 파일이 64MB를 초과합니다.
+Transaction	거래
+Transactions	거래
+Transfer to	이체 대상
+Try again	다시 시도
+Uncleared	결제 미완료
+Unhide Category	카테고리 다시 표시
+Upload	업로드
+Waiting for desktop…	데스크톱 연결 대기 중…
+Wi-Fi Sync	Wi-Fi 동기화
+Amount to cover {0}	충당할 금액: {0}
+Budget refreshed from Dropbox.	Dropbox에서 예산을 새로 고쳤습니다.
+Budget refreshed from iCloud Drive.	iCloud Drive에서 예산을 새로 고쳤습니다.
+Budget refreshed.	예산을 새로 고쳤습니다.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	이 컴퓨터의 설정 폴더를 찾을 수 없어 클라우드 로그인 정보를 저장할 수 없습니다.
+Choose a payee to rename it or combine others into it.	이름을 바꾸거나 다른 거래처를 합칠 거래처를 선택하세요.
+Choose where to restore the budget	예산을 복원할 위치 선택
+Close all master categories	모든 카테고리 그룹 접기
+Cloud budgets	클라우드 예산
+Cloud sync failed: {0}	클라우드 동기화 실패: {0}
+Combine payees	거래처 합치기
+Copy to Dropbox with a new name	새 이름으로 Dropbox에 복사
+Could not set up this computer’s budget identity.	이 컴퓨터의 예산 ID를 설정할 수 없습니다.
+Cover Overspending…	초과 지출 충당…
+Deleted {0}.	{0}을(를) 삭제했습니다.
+Downloading the budget from {0}…	{0}에서 예산을 다운로드하는 중…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Dropbox에 로그인하려면 파일 접근 권한이 있는 Dropbox 앱의 앱 키가 필요합니다. Jolly Budget을 시작하기 전에 OB_DROPBOX_APP_KEY를 설정하세요.
+Edit Account	계좌 편집
+Edit Account…	계좌 편집…
+End Wi-Fi pairing before opening another budget.	다른 예산을 열기 전에 Wi-Fi 페어링을 끝내세요.
+Enter details manually	직접 정보 입력
+Export budget and register	예산 및 거래 기록 내보내기
+Export budget and register (CSV, QIF)…	예산 및 거래 기록 내보내기(CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	웹 브라우저에서 Dropbox 로그인을 완료하세요.
+Finish signing in to Google Drive in your web browser.	웹 브라우저에서 Google Drive 로그인을 완료하세요.
+Looking for budgets in {0}…	{0}에서 예산을 찾는 중…
+Master category	카테고리 그룹
+Mobile budget synced.	모바일 예산을 동기화했습니다.
+Month note saved.	월 메모를 저장했습니다.
+New Budget	새 예산
+No category can cover the shortfall in this view.	이 보기에는 부족분을 충당할 수 있는 카테고리가 없습니다.
+On your phone, open Wi-Fi Sync and choose Start pairing.	휴대전화에서 Wi-Fi 동기화를 열고 페어링 시작을 선택하세요.
+Only a category no transaction uses can be deleted.	어떤 거래에도 사용되지 않는 카테고리만 삭제할 수 있습니다.
+Only an empty master category can be deleted.	비어 있는 카테고리 그룹만 삭제할 수 있습니다.
+Open Dropbox budget…	Dropbox 예산 열기…
+Open all master categories	모든 카테고리 그룹 펼치기
+Payee Settings	거래처 설정
+Phone IP address	휴대전화 IP 주소
+Phone passcode	휴대전화 접속 코드
+Rename	이름 바꾸기
+Rename, Note or Delete…	이름 바꾸기, 메모 또는 삭제…
+Renamed to {0}.	이름을 {0}(으)로 바꿨습니다.
+Restore budget ZIP	ZIP에서 예산 복원
+Scan QR code	QR 코드 스캔
+Sign in to {0} from the File menu to sync this budget.	이 예산을 동기화하려면 파일 메뉴에서 {0}에 로그인하세요.
+Signed out of {0}.	{0}에서 로그아웃했습니다.
+Syncing…	동기화 중…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	이제 예산이 {0} {1}에 있습니다. Jolly Budget이 클라우드 사본을 열었고 계속 동기화합니다. 앞으로 이 사본을 사용하세요. 이 컴퓨터의 원본은 더 이상 업데이트되지 않습니다.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	예산을 {0} {1}에 업로드하고 {2} 대신 그곳에서 동기화합니다. {2}의 사본은 남아 있지만 이 컴퓨터의 변경 사항을 더 이상 받지 않습니다. 다른 기기도 새 사본으로 옮기세요. 그러지 않으면 두 사본의 내용이 달라집니다.
+Undo	실행 취소
+Uploading the budget to {0}…	{0}에 예산을 업로드하는 중…
+Apply	적용
+Swap with Payees	거래처와 바꾸기
++ Line	+ 줄
+Close {0}?	{0} 계좌를 닫을까요?
+The account will move to Closed Accounts. Its transactions remain in the budget.	계좌가 닫힌 계좌로 이동합니다. 거래는 예산에 그대로 남습니다.
+Imported and matched with a transaction you entered: approve it to accept the match	가져온 거래가 직접 입력한 거래와 일치합니다. 일치를 받아들이려면 승인하세요
+Entered automatically: approve it to accept it	자동으로 입력되었습니다. 받아들이려면 승인하세요
+Open from Yandex Disk	Yandex Disk에서 열기
+Open from Yandex Disk…	Yandex Disk에서 열기…
+Finish signing in to Yandex Disk in your web browser.	웹 브라우저에서 Yandex Disk 로그인을 완료하세요.
+Sync Yandex Disk now	지금 Yandex Disk 동기화
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Yandex Disk /jolly-budget에서 YNAB 예산을 찾지 못했습니다.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	예산의 .ynab4 폴더를 Yandex Disk /jolly-budget에 넣고 업로드가 끝날 때까지 기다린 후 다시 시도하세요.
+Save a Version	버전 저장
+Version saved.	버전을 저장했습니다.
+Open as a copy	복사본으로 열기
+Open from Dropbox account…	Dropbox 계정에서 열기…
+Open from local Dropbox folder…	로컬 Dropbox 폴더에서 열기…
+(No Category)	(카테고리 없음)
+1 transaction	거래 1건
+Add a New Rename Rule	새 이름 변경 규칙 추가
+Approve	승인
+Autocomplete (all payees):	자동 완성(모든 거래처):
+Automatically categorize this payee as:	이 거래처를 다음 카테고리로 자동 분류:
+Categorize As	카테고리 지정
+Category changed.	카테고리를 변경했습니다.
+Changed the category of {0} transactions.	거래 {0}건의 카테고리를 변경했습니다.
+Click to rename	클릭하여 이름 바꾸기
+Combine {0} into {1}? Their transactions will be renamed.	{0}을(를) {1}에 합칠까요? 해당 거래의 이름이 바뀝니다.
+Combined {0} payees.	거래처 {0}개를 합쳤습니다.
+Contains	포함
+Ends with	끝남
+For one transaction dated in the future.	미래 날짜의 거래 한 건에 사용할 수 있습니다.
+Imported transactions can't be renamed to a transfer.	가져온 거래의 이름을 이체로 바꿀 수 없습니다.
+Imported transactions named like this get this payee from now on.	앞으로 이런 이름의 가져온 거래는 이 거래처가 됩니다.
+Is	일치
+List and Autocomplete this payee	이 거래처 목록 표시 및 자동 완성
+Make recurring…	반복 거래로 만들기…
+Match	연결
+Matched. Approve it to accept the match.	연결했습니다. 연결을 받아들이려면 거래를 승인하세요.
+Matches: {0}	일치 항목: {0}
+Move to account	계좌로 이동
+Move to scheduler…	예약 거래로 이동…
+Moved 1 transaction.	거래 1건을 이동했습니다.
+Moved to Scheduled Transactions.	예약 거래로 이동했습니다.
+Moved {0} transactions.	거래 {0}건을 이동했습니다.
+No other payee matches these rules.	이 규칙에 맞는 다른 거래처가 없습니다.
+Nothing to change.	변경할 내용이 없습니다.
+Nothing was moved.	이동한 항목이 없습니다.
+Only the rule is added; no payee changes name.	규칙만 추가되며 이름이 바뀌는 거래처는 없습니다.
+Payee saved.	거래처를 저장했습니다.
+Payee settings…	거래처 설정…
+Payees renamed: {0}	이름이 바뀐 거래처: {0}
+Reject (Delete)	거부(삭제)
+Remove this rule	이 규칙 제거
+Rename Existing Payees	기존 거래처 이름 바꾸기
+Rename Like Payees	비슷한 거래처 이름 바꾸기
+Rename imported transactions to {0} if payee:	거래처가 다음과 같으면 가져온 거래의 이름을 {0}(으)로 변경:
+Rename like payees…	비슷한 거래처 이름 바꾸기…
+Rename payees that	다음 조건의 거래처 이름 바꾸기
+Rename rules saved.	이름 변경 규칙을 저장했습니다.
+Starts with	시작함
+That payee no longer exists.	이 거래처는 더 이상 없습니다.
+Their old names become rename rules.	이전 이름은 이름 변경 규칙이 됩니다.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	같은 계좌, 같은 금액의 가져온 거래 하나와 직접 입력한 거래 하나를 선택하세요.
+Transfer payees can't be combined.	이체 거래처는 합칠 수 없습니다.
+Transfers don't get a category automatically.	이체에는 카테고리가 자동으로 지정되지 않습니다.
+Unmatch	연결 해제
+Unmatched.	연결을 해제했습니다.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	끄면 입력할 때 이 거래처가 제안되지 않습니다. 거래는 그대로 유지됩니다.
+Rename them to	새 이름
+(used in {0})	({0}에서 사용)
+{0} left where they were (reconciled, or a transfer that can't move there).	{0}건은 그대로 두었습니다(확인 완료된 거래 또는 그곳으로 옮길 수 없는 이체).
+{0} payees will become one:	거래처 {0}개가 하나로 합쳐집니다:
+Back	뒤로
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	저장소 서비스의 데스크톱 앱에서 동기화 상태를 확인하고 예산 전체를 오프라인으로 사용할 수 있게 하세요. 세부 정보: {0}
+Close guide	가이드 닫기
+Cloud sync	클라우드 동기화
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	클라우드 동기화를 시작하지 못했습니다. 앱 설정 폴더를 확인하고 클라우드 계정에서 다시 로그인하세요.
+Details	세부 정보
+Dismiss	닫기
+Edit balance	잔액 수정
+Is {0} your starting balance?	시작 잔액이 {0}인가요?
+Keep zero balance	잔액 0으로 유지
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	올바른 계정에 로그인했는지, 그리고 .ynab4 패키지 전체가 해당 jolly-budget 폴더에 있는지 확인하세요.
+Personal/Family	개인/가족
+Small Business	소규모 사업
+Start walkthrough	둘러보기 시작
+Starting categories	시작 카테고리
+Step {0} of {1}	{1}단계 중 {0}단계
+Take a short tour of categories, accounts, and planning your first month.	카테고리, 계좌, 첫 달 계획 세우기를 간단히 둘러보세요.
+The app settings folder is unavailable.	앱 설정 폴더를 사용할 수 없습니다.
+You can keep this balance or go back and enter another amount.	이 잔액을 유지하거나 돌아가서 다른 금액을 입력할 수 있습니다.
+Your new budget is ready	새 예산이 준비되었습니다
+Date of Current Balance:	현재 잔액 날짜:
+You can always change this later	나중에 언제든지 변경할 수 있습니다
+Select an Account Type…	계좌 유형 선택…
+This account should affect my budget	이 계좌를 예산에 반영합니다
+This account should not affect my budget	이 계좌를 예산에 반영하지 않습니다
+Edit category	카테고리 편집
+Hide this category	이 카테고리 숨기기
+Delete this category	이 카테고리 삭제
+Delete Note	메모 삭제
+Click to add a note here	클릭하여 여기에 메모 추가
+Edit Payees	거래처 편집
+Budget Categories	예산 카테고리
+What date do you want to reconcile against?	어느 날짜를 기준으로 대사하시겠습니까?
+What is your account balance on that date?	해당 날짜의 계좌 잔액은 얼마입니까?
+Fill in all empty budget cells with:	비어 있는 모든 예산 칸을 다음으로 채우기:
+Remove Flag	플래그 제거
+Create a New Account	새 계좌 추가
+Budget Account	예산 계좌
+Off-Budget	예산 외 계좌
+Add Category	카테고리 추가
+Memorized Payees	저장된 거래처
+Budget values used last month	지난달 예산 금액
+Average outflows for the last {0} months	최근 {0}개월 평균 지출
+Average outflows for the last year	지난 1년 평균 지출
+Name:	이름:
+Current Balance:	현재 잔액:
+Type:	유형:
+Go to Accounts	계좌로 이동
+Go to Budget	예산으로 이동
+Go to Reports	보고서로 이동
+Go to Payee Settings	거래처 설정으로 이동
+Help	도움말
+User Guide (English)	사용 설명서(영어)
+Getting Started	시작하기
+About {0}	{0}에 관하여
+Quit {0}	{0} 종료
+Hide {0}	{0} 가리기
+Hide Others	기타 가리기
+Services	서비스
+Window	윈도우
+Minimize	최소화
+Zoom	확대/축소
+Meet your budget	예산 살펴보기
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	‘배정 금액’은 배정한 돈, ‘출금’은 쓴 돈, ‘잔액’은 남은 돈입니다.
+Choose your categories	카테고리 선택하기
+Expand a group to see its categories. Use + to add a group or category.	그룹을 펼치면 카테고리가 보입니다. +를 눌러 그룹이나 카테고리를 추가하세요.
+Add your first account	첫 계좌 추가하기
+Add an on-budget account with its current balance and date to continue.	계속하려면 현재 잔액과 날짜를 넣어 예산 계좌를 추가하세요.
+Check the starting balance	시작 잔액 확인하기
+Check the account’s starting balance in its register.	계좌 내역에서 시작 잔액을 확인하세요.
+Give Every Dollar a Job	모든 돈에 할 일을 주세요
+Assign money in the Budgeted column, starting with what you need before payday.	‘배정 금액’ 열에서 돈을 배정하세요. 다음 월급날 전에 필요한 항목부터 시작하세요.
+Save for a Rainy Day	어려울 때를 대비해 모으세요
+Set aside a little each month for future bills. Unspent amounts carry forward.	앞으로 낼 청구서를 위해 매달 조금씩 떼어 두세요. 쓰지 않은 금액은 다음 달로 넘어갑니다.
+Roll with the Punches	예상 밖의 일에 맞춰 조정하세요
+Open an overspent category’s balance and use Cover Overspending to move money.	초과 지출한 카테고리의 잔액을 열고 ‘초과 지출 충당’으로 돈을 옮기세요.
+Live on Last Month’s Income	지난달 수입으로 생활하세요
+After covering this month’s bills, set aside what you can for next month.	이번 달 청구서를 해결한 뒤 다음 달을 위해 가능한 만큼 떼어 두세요.
+Next	다음
+Account saved.	계좌를 저장했습니다.
+Category saved.	카테고리를 저장했습니다.
+Scheduled transaction saved.	예약 거래를 저장했습니다.
+Scheduled transaction deleted.	예약 거래를 삭제했습니다.
+Transaction added.	거래를 추가했습니다.
+Transactions approved: {0}	승인한 거래: {0}건
+Transactions updated: {0}	업데이트한 거래: {0}건
+Transactions deleted: {0}	삭제한 거래: {0}건
+Transactions restored: {0}	복원한 거래: {0}건
+Account closed.	계좌를 닫았습니다.
+Account reopened.	계좌를 다시 열었습니다.
+Category hidden.	카테고리를 숨겼습니다.
+Category restored.	카테고리를 복원했습니다.
+Budgeted {0} in {1}.	{1}에 {0}을(를) 배정했습니다.
+Covered {0} from another category.	다른 카테고리에서 {0}을(를) 충당했습니다.
+Moved {0} between categories.	카테고리 간에 {0}을(를) 옮겼습니다.
+Overspending will come out of next month’s Available to Budget.	초과 지출은 다음 달 예산 배정 가능 금액에서 차감됩니다.
+Overspending will carry forward in this category.	초과 지출은 이 카테고리에서 다음 달로 이월됩니다.
+Exported to {0}.	{0}(으)로 내보냈습니다.
+Could not export: {0}	내보낼 수 없습니다: {0}
+Could not import: {0}	가져올 수 없습니다: {0}
+Could not read {0}.	{0}을(를) 읽을 수 없습니다.
+No transactions to import in {0}.	{0}에 가져올 거래가 없습니다.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	이 파일의 날짜를 읽을 수 없습니다. MM/DD/YYYY, DD/MM/YYYY 또는 YYYY/MM/DD를 사용하세요.
+Open a budget before importing a bank file.	은행 파일을 가져오기 전에 예산을 여세요.
+Transactions to import: {0}	가져올 거래: {0}건
+Choose an account…	계좌 선택…
+Reconciled transactions: {0}. Reconciled up to {1}.	대사한 거래: {0}건. {1}까지 대사했습니다.
+A balance adjustment was added for the difference.	차액에 대한 잔액 조정을 추가했습니다.
+Could not restore the budget ZIP: {0}	예산 ZIP을 복원할 수 없습니다: {0}
+Could not create the budget: {0}	예산을 만들 수 없습니다: {0}
+Pick an account.	계좌를 선택하세요.
+Pick the account to transfer to.	이체받을 계좌를 선택하세요.
+Choose how often it repeats.	반복 주기를 선택하세요.
+Enter an outflow or an inflow.	출금 또는 입금을 입력하세요.
+Enter the amount to transfer as an outflow.	이체할 금액을 출금으로 입력하세요.
+Enter a signed amount on each split line.	분할 행마다 부호가 있는 금액을 입력하세요.
+Split amounts must add up to {0}.	분할 금액의 합계는 {0}이어야 합니다.
+The date should look like {0}.	날짜는 {0} 형식이어야 합니다.
+Give the account a name.	계좌 이름을 입력하세요.
+This transaction has changed. Open it again to edit it.	이 거래가 변경되었습니다. 편집하려면 다시 여세요.
+Cleared: click to mark uncleared	확인됨: 클릭하면 미확인으로 표시합니다
+Uncleared: click to mark cleared	미확인: 클릭하면 확인됨으로 표시합니다
+Edit Scheduled Transaction	예약 거래 편집
+Save and add another	저장하고 하나 더 추가
+To account…	받는 계좌…
+From account…	보내는 계좌…
+Bank:	은행:
+Yours:	직접 입력:
+No spending in this timeframe	이 기간에는 지출이 없습니다
+Could not save: {0}	저장할 수 없습니다: {0}
+Saved to {0}.	{0}에 저장했습니다.
+Could not open cloud budgets	클라우드 예산을 열 수 없습니다
+Could not download the budget	예산을 다운로드할 수 없습니다
+Could not upload the budget	예산을 업로드할 수 없습니다
+The provider did not authorize this connection. Sign in again and approve access in your browser.	제공업체가 이 연결을 승인하지 않았습니다. 다시 로그인하고 브라우저에서 접근을 승인하세요.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	제공업체가 접근을 거부했습니다. 예산을 읽고 쓸 권한이 있는지 확인하거나 예산을 소유한 계정으로 로그인하세요.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	같은 이름의 예산이 이미 클라우드에 있습니다. 기존 사본을 열거나 업로드하기 전에 로컬 예산의 이름을 바꾸세요.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	필요한 파일을 찾을 수 없습니다. 전체 .ynab4 패키지가 클라우드에 있고 이동되거나 삭제되지 않았는지 확인하세요.
+The provider has run out of storage. Free space in your cloud account, then try again.	제공업체의 저장 공간이 부족합니다. 클라우드 계정에서 공간을 확보한 후 다시 시도하세요.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	제공업체를 일시적으로 사용할 수 없거나 요청이 제한되고 있습니다. 잠시 기다린 후 다시 시도하세요.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	제공업체에 연결할 수 없습니다. 인터넷 연결을 확인한 후 다시 시도하세요.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	작업하는 동안 클라우드 예산이 변경되었습니다. 다른 기기의 동기화가 끝난 후 다시 시도하세요.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	브라우저가 Jolly Budget으로 돌아오지 않았습니다. 다른 로그인 창을 닫고 다시 시도하세요. 리디렉션 오류가 표시되면 세부 정보를 지원팀에 보내 주세요.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	이 컴퓨터에 쓸 수 없습니다. 디스크 공간과 예산 또는 설정 폴더에 쓸 수 있는지 확인하세요.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	클라우드 작업이 예기치 않게 중단되었습니다. 다시 시도하세요. 또 중단되면 세부 정보를 지원팀에 보내 주세요.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	클라우드 계정에서 예산을 열 수 있는지 확인한 후 다시 시도하세요. 문제가 계속되면 세부 정보를 지원팀에 보내 주세요.
+Open a cloud budget	클라우드 예산 열기
+No budgets found	예산을 찾을 수 없음
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Jolly Budget에서 예산을 업로드하고 모든 기기에서 같은 Google 계정으로 로그인하세요.
+Check cloud folder	클라우드 폴더 확인
+Move cloud budget	클라우드 예산 이동
+Find existing budget	기존 예산 찾기
+Sign in again	다시 로그인
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	공유된 Jolly Budget iCloud 폴더를 사용할 수 없습니다. 이 Mac에서 iCloud Drive를 켜고 같은 Apple 계정을 사용하는 iPhone 또는 iPad에서 Jolly Budget을 여세요.
+Enter the phone’s local IPv4 address.	휴대폰의 로컬 IPv4 주소를 입력하세요.
+Enter the eight-character passcode shown on the phone.	휴대폰에 표시된 8자리 접속 코드를 입력하세요.
+Wi-Fi pairing expired.	Wi-Fi 페어링이 만료되었습니다.
+Could not open the user guide.	사용 설명서를 열 수 없습니다.
+Previous topic	이전 주제
+Saving…	저장 중…
+Rename budget	예산 이름 변경
+My budget	내 예산
+This budget is read-only.	이 예산은 읽기 전용입니다.
+The cloud upload is still pending.	클라우드 업로드가 아직 대기 중입니다.
+The synced budget changed. This transaction is outside the current filter.	동기화된 예산이 변경되었습니다. 이 거래는 현재 필터에 포함되지 않습니다.
+Enter at least two splits that add up to the transaction amount.	합계가 거래 금액과 같은 분할을 두 개 이상 입력하세요.
+Frequency unavailable	반복 주기를 알 수 없음
+Getting location…	위치 확인 중…
+Find nearby	주변 찾기
+No saved payees are nearby.	주변에 저장된 거래처가 없습니다.
+No saved payee locations for this budget.	이 예산에 저장된 거래처 위치가 없습니다.
+Location saved for {0} on this device.	{0}의 위치를 이 기기에 저장했습니다.
+Could not complete the location action. You can still choose or enter a payee.	위치 작업을 완료할 수 없습니다. 거래처는 계속 선택하거나 입력할 수 있습니다.
+Remove from ZIP copy	ZIP 사본에서 제거
+Remove transaction from the exported copy?	내보낸 사본에서 거래를 제거할까요?
+iCloud Drive is not available.	iCloud Drive를 사용할 수 없습니다.
+A different budget with the same name already exists in /jolly-budget.	/jolly-budget에 이름이 같은 다른 예산이 이미 있습니다.
+category.MasterCategory/__PreYNABDebtMaster__	예산결산을 시작하기 전의 빚
+Turquoise	청록
+Indigo	남색
+Graphite	흑연
+Sign in to {0}…	{0}에 로그인…
+Stop syncing…	동기화 중지…
+Stop syncing this budget	이 예산의 동기화 중지
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	선택한 폴더에 사본을 저장하고 그 사본을 엽니다. {0}에 있는 사본은 그대로 남지만 이 컴퓨터의 변경 사항은 더 이상 반영되지 않습니다.
+Changes made on other devices since the last sync aren’t included.	마지막 동기화 이후 다른 기기에서 변경한 내용은 포함되지 않습니다.
+Signed in to {0}.	{0}에 로그인했습니다.
+This budget is now only on this computer, in {0}.	이 예산은 이제 이 컴퓨터에만 있습니다: {0}
+Choose folder…	폴더 선택…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Dropbox나 iCloud Drive가 동기화하지 않는 폴더를 선택하세요.

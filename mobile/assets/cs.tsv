@@ -1,0 +1,225 @@
+Add budget	Přidat rozpočet
+App lock	Zámek aplikace
+Camera unavailable. Allow camera access to scan the pairing code.	Fotoaparát není dostupný. Povolte k němu přístup, abyste mohli naskenovat párovací kód.
+Check number (optional)	Číslo šeku (volitelné)
+Could not confirm the cloud edit. Sync before trying again.	Změnu v cloudu se nepodařilo potvrdit. Před dalším pokusem proveďte synchronizaci.
+Edit queued transaction	Upravit transakci ve frontě
+Edit synced budget	Upravit synchronizovaný rozpočet
+Import budget ZIP	Importovat rozpočet ze ZIP
+Import from iCloud Drive	Importovat z iCloud Drivu
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	V Jolly Budget na počítači vyberte Soubor → Spárovat s telefonem přes Wi-Fi.
+Light Sidebar	Světlý postranní panel
+Nearby payees	Příjemci v okolí
+No YNAB budgets were found in Google Drive /jolly-budget.	Ve složce /jolly-budget na Disku Google nebyly nalezeny žádné rozpočty YNAB.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	Ve složce /jolly-budget na iCloud Drivu nebyly nalezeny žádné rozpočty YNAB.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Umístěte složku .ynab4 svého rozpočtu do iCloud Drive › Jolly Budget › jolly-budget, počkejte na dokončení nahrávání a zkuste to znovu.
+Remove this transaction from the synced budget?	Odebrat tuto transakci ze synchronizovaného rozpočtu?
+Saved payee locations	Uložená místa příjemců
+Select a Google Drive budget	Vybrat rozpočet z Disku Google
+Select an iCloud Drive budget	Vybrat rozpočet z iCloud Drivu
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Zahajte párování a zobrazí se IP adresa a přístupový kód telefonu. Zadejte je do Jolly Budget nebo YNAB 4 na počítači.
+Starting…	Spouštění…
+Sync iCloud Drive now	Synchronizovat s iCloud Drivem nyní
+The source category cannot cover {0}.	Ve zdrojové kategorii není dost prostředků na pokrytí částky {0}.
+The synced budget changed. Reopen the editor and try again.	Synchronizovaný rozpočet se změnil. Znovu otevřete editor a zkuste to znovu.
+This category has no overspending.	V této kategorii nejsou překročené výdaje.
+Use last month’s allocation	Použít příděl z minulého měsíce
+Use last month’s net spending	Použít čisté výdaje minulého měsíce
+iCloud Drive budget synced.	Rozpočet na iCloud Drivu je synchronizován.
+{0} queued · {1} awaiting desktop snapshot	Ve frontě: {0} · čeká na kopii rozpočtu z počítače: {1}
+Action	Akce
+Add transaction in this category	Přidání transakce do této kategorie
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Po povolení v Dropbox se vrátíte sem a vložíte kód, který se zobrazí v Dropbox.
+Amount to move	Výše peněz, které mají být převedeny
+Approve	Schválit
+Authorization code	Kód povolení
+Authorization link copied	Kopírovaný odkaz na povolení
+Authorize Dropbox	Připlatit přístup k Dropboxovi
+Back up now	Zálohovat nyní
+Carry in this category	Přeprava nadměrných výdajů v této kategorii
+Check the desktop register	Zkontrolujte registraci transakcí v aplikaci desktop
+Checking Dropbox…	Zkontroluji změny v Dropbox…
+Choose budget month	Vyberte měsíc rozpočtu
+Choose payee	Vyberte příjemce
+Choose the phone’s Wi-Fi address	Vyberte adresu Wi-Fi telefonu
+Choose {0}	Vyberte: {0}
+Clear search and filters	Nastavte hledání a všechny filtry
+Clear sent batch	Odstranit záznamy o již zaslaných transakcích
+Cloud recovery copy saved.	Kopie obnovy v cloudu uložená.
+Connect this phone to Wi-Fi first.	První připojte tento telefon k Wi-Fi.
+Connected to Dropbox	Připojená k Dropbox
+Copy authorization link	Kopírujte odkaz na schůzku
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Kopírujte svůj rozpočet do Dropbox z aplikace, počkejte na synchronizaci Dropbox a zkontrolujte, zda oba zařízení používají stejný účet Dropbox.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Nedokázal se připojit k Jolly Budget na vašem počítači. Zkontrolujte Wi-Fi a skenujte nový kód.
+Could not export the edited budget ZIP.	Nedokázal exportovat upravený rozpočtový ZIP.
+Could not import the cloud budget.	Nemohl jsem importovat cloudový rozpočet.
+Could not link your Dropbox account.	Nedokázal spojit váš účet Dropbox.
+Could not listen on Wi-Fi port {0}.	Nemohl jsem poslouchat na Wi-Fi portu {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Nedokázal jsem otevřít Dropbox. Kopírovat odkaz na povolení a otevřít ho ve svém prohlížeči.
+Could not open the budget from Dropbox.	Nedokázal jsem otevřít rozpočet z Dropbox.
+Could not read saved locations.	Nemohl jsem číst uložené místa.
+Could not read the app lock setting.	Nedokázal jsem přečíst nastavení aplikace.
+Could not refresh the budget from Dropbox.	Nedokázal jsem obnovit rozpočet z Dropbox.
+Could not register this phone with the Dropbox budget.	Nemohl jsem zapsat tento telefon do rozpočtu Dropbox.
+Could not remove the saved location.	Nedokázal odstranit uloženou polohu.
+Could not save the app lock setting.	Nedokázal zachránit nastavení aplikace.
+Could not save the appearance preference.	Nemohl jsem ušetřit přednost vzhledů.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Kopii pro obnovení se nepodařilo uložit do cloudu. V části „Nastavení“ zkuste zvolit „Zálohovat nyní“.
+Could not save the cloud sync preference.	Nedokázal ušetřit synchronizaci v cloudu.
+Could not save the language preference.	Nemohl jsem ušetřit jazykové preference.
+Could not save the transaction queue.	Nedokázal ušetřit řadu transakcí.
+Could not send the queued transactions to Dropbox.	Nedokázal poslat do Dropbox řádkové transakce.
+Deduct from Available to Budget	Odčítání z částky k dispozici pro rozpočtování
+Desktop budget received.	Dostal jsem rozpočet na stůl.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Desktop odmítl synchronizovat Wi-Fi. Zkontrolujte, zda je stejný rozpočet otevřený a skenujte nový kód.
+Desktop did not confirm the transaction queue.	Desktop nepotvrdil řadu transakcí.
+Desktop did not request the transaction queue.	Desktop nevyžádal o řadu transakcí.
+Desktop disconnected before receiving the response.	Stůl byl odpojen před přijetím odpovědi.
+Desktop upload timed out.	Počítač trval příliš dlouho, než nahrál rozpočet.
+Device authentication could not finish ({0}). Try again.	Ověření zařízení nemohlo být dokončeno ({0}). Zkus to ještě jednou.
+Device authentication was canceled.	Autentika zařízení byla zrušena.
+Disconnect Dropbox for this session	Odpojte Dropbox pro tuto schůzku
+Download a budget from Dropbox. Phone edits stay in the local queue.	Stáhněte si rozpočet z Dropbox. Telefonní úpravy zůstávají v místní frontě.
+Dropbox app key	Klíč aplikace Dropbox
+Dropbox budget downloaded.	Budžet Dropbox byl stáhnut.
+Dropbox budget synced.	Rozpočet Dropbox synchronizovaný.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox nepřijal kód oprávnění. Zase začněte povolení.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox se nevrátil na Jolly Budget. Dovolte prohlížeči otevřít odkazy v aplikacích nebo použít manuální kód oprávnění.
+Edit budget ZIP	Změna rozpočtu ZIP
+Edit transactions in ZIP	Upravovat transakce v ZIP
+Edited budget ZIP exported.	Zpracovaný rozpočet ZIP vyvezen.
+Enter a month in YYYY-MM format	Uveďte měsíc ve formátu YYYY-MM
+Enter a valid amount, including zero	Uveďte platnou částku včetně nuly
+Enter due transactions and export ZIP	Zapsat splatné transakce a exportovat ZIP
+Enter scheduled transactions in ZIP	Údaje v položce ZIP
+Expected a multipart YNAB 4 upload.	Vložení z YNAB 4 musí používat vícečásti formát.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Dokonč ověření v Dropboxu a pak se vrať na Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Dokonč přezkoumání vyslané balíčky Wi-Fi před obnovou z Dropbox.
+Forget	Zmazat uložené místo
+Forget this location	Vymažte uložené místo
+Forget this location for {0}?	Vymazat uložené místo pro {0}?
+From category	Z kategorie
+From the last desktop snapshot. Manage schedules in the desktop application.	Z posledního snímku z počítače. Naplánované transakce spravujte v aplikaci pro počítač.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Pokud nedorazila žádná odeslaná transakce, zařaďte je znovu do fronty. Pokud dorazily všechny a jsou v nejnovější kopii rozpočtu, vymažte záznam o odeslání. Jinak je ponechte jako čekající.
+Import from Dropbox	Import z Dropbox
+Import from Google Drive	Importovat z Google Drive
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	V YNAB 4 otevřete {0} před synchronizací. Starý desktopový klient požádá o vaše transakce v řadě, než nahráte svůj okamžik.
+Last Dropbox download	Nejnovější stažení z Dropbox
+Last Wi-Fi sync	Poslední synchronizace Wi-Fi
+Left to allocate	Zbývající částka k přidělení
+Link Account	Spojte svůj účet Dropbox
+Link your Dropbox account again.	Znovu připojte svůj účet Dropbox.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Znovu připojte svůj účet Dropbox. Posílání změn vyžaduje povolení k psaní do Dropbox.
+Manage locations saved on this device	Správovat umístění uložené na tomto zařízení
+Month (YYYY-MM)	Měsíc (YYYY-MM)
+Needs desktop approval	Čeká na schválení v desktopové aplikaci
+New total budgeted	Nový celkový rozpočet
+Newest first	Od nejnovějších
+Next year	Následující rok
+No YNAB budgets were found in Dropbox /jolly-budget.	V Dropbox /jolly-budget nebyly nalezeny žádné rozpočty YNAB.
+No locations saved on this device.	Na tomto zařízení nejsou uloženy žádné lokality.
+No payee	Žádný vybraný příjemce
+No scheduled transactions in the latest snapshot.	Žádné naplánované transakce v posledním okamžiku.
+No transactions	Žádné transakce
+Oldest first	Od nejstarších
+Open Dropbox again	Opět otevřete Dropbox
+Over-allocated	Přidělený více než dostupný
+Overspending treatment	Jak naložit s překročením
+Pairing session ended.	Sedenie párování skončila.
+Paste authorization code	Vložte kód povolení
+Previous year	Předchozí rok
+Queue again	Přidejte do synchronizační řady znovu
+Queued	Ve frontě
+Receiving desktop budget…	Přijímám rozpočet z počítače…
+Refresh from Dropbox	Získejte nejnovější změny z Dropbox
+Register again	Zapsejte ten telefon znovu.
+Remove	Odstranit
+Remove queued transaction?	Odstranit tuhle transakci z synchronizační fronty?
+Removing a transfer also removes its linked entry.	Odstraňování převodu také odstraňuje jeho propojený záznam.
+Rename active budget	Přejmenování aktivního rozpočtu
+Restore cloud recovery file	Vylepšit databáze obnovení cloudů
+Review sent transactions	Přezkoumání zaslaných transakcí
+Review sent transactions before starting another Wi-Fi sync.	Přezkoumáme zaslané transakce před zahájením další synchronizace Wi-Fi.
+Save line	Uložte rozdělenou linii
+Save payee location	Uložte místo tohoto příjemce.
+Scheduled transaction	Zároveň
+Search or enter a payee	Vyhledávání nebo zadávání příjemce
+Select a Dropbox budget	Vyberte rozpočet Dropbox
+Send queued transactions?	Poslat transakce ve frontě?
+Sent	Odesláno
+Set up a screen lock in your device settings first.	Nejprve nastavujte zámek obrazovky v nastavení zařízení.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Některé změny z jiných zařízení se stále nahrávají. Budou dováženy při příštím osvědčení.
+Split line	Řádek rozdělení
+Sync Dropbox now	Synchronizujte Dropbox nyní
+Sync Google Drive now	Synchronizujte Google Drive
+Sync failed. Your last saved budget is still available.	Synchronizace selhala. Váš poslední ušetřený rozpočet je stále k dispozici.
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Ten rozpočet Dropbox už není k dispozici. Otevřete Import z Dropbox, abyste seznamy obnovili.
+The Wi-Fi transaction queue is too large.	Wi-Fi transakční řada je příliš velká.
+The desktop snapshot exceeds 64 MB.	Střetový snímek na stůl přesahuje 64 MB.
+The desktop upload has an invalid boundary.	Vložení z počítače má neplatnou hranici více částí.
+The desktop upload was incomplete.	Vložení na stůl bylo neúplné.
+The exported copy will include all occurrences due through {0}.	V exportované kopii budou zahrnuty všechny události splatné do roku {0}.
+The linked Dropbox folder is missing.	Odpojená složka nebyla nalezená v Dropbox.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Související složka Dropbox chybí. Otevřete Budgets Saved a vyberte Import z Dropbox, abyste vybrali náhradu. Váš ušetřený rozpočet a čekající transakce jsou stále na tomto zařízení.
+The saved budget could not be opened.	Uložený rozpočet se nepodařilo otevřít.
+The upload did not contain syncFile.ynab4.	Naložení neobsahovalo syncFile.ynab4.
+This phone is registered with the budget again.	Tento telefon je opět registrován v rozpočtu.
+To category	Do kategorie
+Transaction export requested by desktop.	Export transakcí požadovaný na počítači.
+Transfer from {0}	Převod z účtu {0}
+Transfer to {0}	Převod na účet {0}
+Try automatic authorization	Zkuste automatické povolení
+Unlock Jolly Budget	Odemkněte aplikaci Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	Odemkněte telefon PINem nebo heslem zařízení a zkuste to znovu.
+Use a manual authorization code	Použijte manuální kód oprávnění
+Use previous month’s setting	Použijte nastavení předchozího měsíce
+Use “{0}”	Použití {0}
+Verify your identity to enable app lock	Ověřte svou totožnost, abyste aktivovali aplikační zámek
+Verify your identity to turn off app lock	Ověřte svou totožnost a vypněte aplikační zámek
+Wi-Fi connection interrupted.	Wi-Fi připojení přerušeno.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive není k dispozici. Přihlaste se do iCloud a zapněte iCloud Drive na Jolly Budget v nastavení.
+{0} (active)	{0} (aktivní)
+{0} flag	Příznak: {0}
+Discard	Zahodit
+Keep editing	Pokračovat v úpravách
+Discard budget changes?	Zahodit změny rozpočtu?
+Discard transaction changes?	Zahodit změny transakce?
+{0} carries into next month	{0} se přenáší do dalšího měsíce
+A budget write is already in progress.	Rozpočet se už ukládá.
+A location update is already in progress.	Poloha se už aktualizuje.
+A queued transaction has no matching account.	Transakce ve frontě nemá odpovídající účet.
+Allow location access in your device settings to find nearby payees.	Chcete-li najít příjemce v okolí, povolte v nastavení zařízení přístup k poloze.
+Budget archive is larger than 64 MB.	Archiv rozpočtu je větší než 64 MB.
+Choose a Jolly Budget recovery file.	Vyberte soubor pro obnovení z Jolly Budget.
+Cloud budget file is too large.	Soubor cloudového rozpočtu je příliš velký.
+Cloud package contains ambiguous file names.	Cloudový balíček obsahuje nejednoznačné názvy souborů.
+Cloud package is nested too deeply.	Cloudový balíček má příliš mnoho vnořených složek.
+Could not open the cloud backup folder.	Složku cloudových záloh nelze otevřít.
+Could not register this device. Try again.	Toto zařízení nelze zaregistrovat. Zkuste to znovu.
+Dropbox authorization is temporarily unavailable.	Autorizace Dropboxu je dočasně nedostupná.
+Dropbox did not return a file revision.	Dropbox nevrátil revizi souboru.
+Enter a unique budget name.	Zadejte jedinečný název rozpočtu.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Před obnovením z cloudového úložiště dokončete kontrolu dávky odeslané přes Wi-Fi.
+Google Drive contains duplicate budget file names.	Disk Google obsahuje duplicitní názvy souborů rozpočtu.
+Invalid budget amount.	Neplatná částka rozpočtu.
+Invalid cursor.	Neplatný kurzor.
+Invalid saved budget identifier.	Neplatný identifikátor uloženého rozpočtu.
+Invalid transaction date.	Neplatné datum transakce.
+My Drive has more than one jolly-budget folder. Keep one and try again.	Můj disk obsahuje více než jednu složku jolly-budget. Ponechte jednu a zkuste to znovu.
+Saved budget is missing.	Uložený rozpočet chybí.
+The Dropbox file is too large.	Soubor v Dropboxu je příliš velký.
+The active saved budget is missing.	Aktivní uložený rozpočet chybí.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Cloudový rozpočet je starší nebo neúplný. Počkejte na dokončení synchronizace.
+The cloud budget kept changing while it downloaded. Try again.	Cloudový rozpočet se během stahování měnil. Zkuste to znovu.
+The edited ZIP is too large to export on mobile.	Upravený ZIP je příliš velký na export v telefonu.
+The incoming budget is missing an account or category used by a queued transaction.	V příchozím rozpočtu chybí účet nebo kategorie, kterou používá transakce ve frontě.
+The recovery file is too large.	Soubor pro obnovení je příliš velký.
+This Dropbox budget contains unresolved changes.	Tento rozpočet v Dropboxu obsahuje nevyřešené změny.
+This is a different cloud budget folder.	Toto je jiná složka cloudového rozpočtu.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Tento snímek zřejmě patří k jinému rozpočtu. Před synchronizací přepněte rozpočet v telefonu.
+Turn on location services to find nearby payees.	Chcete-li najít příjemce v okolí, zapněte polohové služby.
+Unexpected cloud storage URL.	Neočekávaná adresa URL cloudového úložiště.
+Unknown upload mode.	Neznámý režim nahrávání.
+iCloud Drive did not return a revision.	iCloud Drive nevrátil revizi.
+Theme	Motiv
+Google Drive budget synced.	Rozpočet na Google Drive je synchronizován.

@@ -1,0 +1,97 @@
+[package]
+name = "ob-desktop"
+description = "Jolly Budget, a desktop budgeting app that reads and writes YNAB 4 budgets."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "jolly-budget-desktop"
+path = "src/main.rs"
+
+[dependencies]
+ob-model.workspace = true
+ob-format.workspace = true
+ob-engine.workspace = true
+ob-app.workspace = true
+ob-cloud.workspace = true
+ob-mobile = { path = "../ob-mobile", features = ["wifi-client"] }
+uuid.workspace = true
+anyhow.workspace = true
+serde_json.workspace = true
+eframe = { version = "0.38", default-features = false, features = ["accesskit", "clipboard", "default_fonts", "glow", "persistence", "system_fonts", "wayland", "x11"] }
+egui_extras = "0.38"
+unicode-bidi = "0.3"
+rfd = "0.18"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+qrcode = { version = "0.15", default-features = false, features = ["std"] }
+tiny_http = "0.12"
+sys-locale = "0.3.2"
+
+zip.workspace = true
+url = "2"
+webbrowser = "1"
+sha2 = "0.11"
+
+[build-dependencies]
+# Puts the icon and version into jolly-budget-desktop.exe (Windows builds only; see build.rs).
+winresource = "0.1"
+cc = "1"
+
+[target.'cfg(any(target_os = "macos", target_os = "windows"))'.dependencies]
+muda = { version = "0.22", default-features = false }
+raw-window-handle = "0.6"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSProcessInfo", "NSString"] }
+
+# Linux packages: `cargo deb -p ob-desktop` and `cargo generate-rpm -p crates/ob-desktop`, after
+# `cargo build --release -p ob-desktop`. The fonts' licence (OFL.txt) ships with the licences.
+[package.metadata.deb]
+name = "jolly-budget"
+maintainer = "Jolly Ant team"
+copyright = "2026 Jolly Ant team and Jolly Budget contributors"
+extended-description = "A desktop budgeting app that reads and writes YNAB 4 budgets, including budgets synced through Dropbox, Google Drive and iCloud Drive."
+section = "misc"
+priority = "optional"
+# $auto finds the libraries linked at build time; the window system and OpenGL libraries are
+# loaded at run time, so they are listed by hand.
+depends = "$auto, libgl1, libegl1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6"
+assets = [
+    ["target/release/jolly-budget-desktop", "usr/bin/", "755"],
+    ["target/release/jb-cli", "usr/bin/", "755"],
+    ["../../target/jolly-budget-help.zip", "usr/share/jolly-budget/", "644"],
+    ["../../packaging/linux/jolly-budget.desktop", "usr/share/applications/", "644"],
+    ["../../packaging/linux/jolly-budget-512.png", "usr/share/icons/hicolor/512x512/apps/jolly-budget.png", "644"],
+    ["../../packaging/linux/jolly-budget-256.png", "usr/share/icons/hicolor/256x256/apps/jolly-budget.png", "644"],
+    ["../../packaging/linux/jolly-budget-128.png", "usr/share/icons/hicolor/128x128/apps/jolly-budget.png", "644"],
+    ["../../packaging/linux/jolly-budget-64.png", "usr/share/icons/hicolor/64x64/apps/jolly-budget.png", "644"],
+    ["../../packaging/linux/jolly-budget-48.png", "usr/share/icons/hicolor/48x48/apps/jolly-budget.png", "644"],
+    ["../../packaging/linux/jolly-budget-32.png", "usr/share/icons/hicolor/32x32/apps/jolly-budget.png", "644"],
+    ["../../packaging/linux/jolly-budget-16.png", "usr/share/icons/hicolor/16x16/apps/jolly-budget.png", "644"],
+    ["../../LICENSE-MIT", "usr/share/doc/jolly-budget/", "644"],
+    ["../../LICENSE-APACHE", "usr/share/doc/jolly-budget/", "644"],
+    ["assets/fonts/OFL.txt", "usr/share/doc/jolly-budget/", "644"],
+]
+
+[package.metadata.generate-rpm]
+name = "jolly-budget"
+summary = "Desktop budgeting app that reads and writes YNAB 4 budgets"
+assets = [
+    { source = "target/release/jolly-budget-desktop", dest = "/usr/bin/jolly-budget-desktop", mode = "755" },
+    { source = "target/release/jb-cli", dest = "/usr/bin/jb-cli", mode = "755" },
+    { source = "../../target/jolly-budget-help.zip", dest = "/usr/share/jolly-budget/jolly-budget-help.zip", mode = "644" },
+    { source = "../../packaging/linux/jolly-budget.desktop", dest = "/usr/share/applications/jolly-budget.desktop", mode = "644" },
+    { source = "../../packaging/linux/jolly-budget-512.png", dest = "/usr/share/icons/hicolor/512x512/apps/jolly-budget.png", mode = "644" },
+    { source = "../../packaging/linux/jolly-budget-256.png", dest = "/usr/share/icons/hicolor/256x256/apps/jolly-budget.png", mode = "644" },
+    { source = "../../packaging/linux/jolly-budget-128.png", dest = "/usr/share/icons/hicolor/128x128/apps/jolly-budget.png", mode = "644" },
+    { source = "../../packaging/linux/jolly-budget-64.png", dest = "/usr/share/icons/hicolor/64x64/apps/jolly-budget.png", mode = "644" },
+    { source = "../../packaging/linux/jolly-budget-48.png", dest = "/usr/share/icons/hicolor/48x48/apps/jolly-budget.png", mode = "644" },
+    { source = "../../packaging/linux/jolly-budget-32.png", dest = "/usr/share/icons/hicolor/32x32/apps/jolly-budget.png", mode = "644" },
+    { source = "../../packaging/linux/jolly-budget-16.png", dest = "/usr/share/icons/hicolor/16x16/apps/jolly-budget.png", mode = "644" },
+    { source = "../../LICENSE-MIT", dest = "/usr/share/licenses/jolly-budget/LICENSE-MIT", mode = "644", doc = true },
+    { source = "../../LICENSE-APACHE", dest = "/usr/share/licenses/jolly-budget/LICENSE-APACHE", mode = "644", doc = true },
+    { source = "assets/fonts/OFL.txt", dest = "/usr/share/licenses/jolly-budget/OFL.txt", mode = "644", doc = true },
+]
+auto-req = "auto"

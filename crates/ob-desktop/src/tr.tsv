@@ -1,0 +1,780 @@
+File	Dosya
+Appearance	Görünüm
+Budget	Bütçe
+Reports	Raporlar
+All Accounts	Tüm Hesaplar
+Budget Accounts	Bütçe Hesapları
+Off-Budget Accounts	Bütçe Dışı Hesaplar
+Closed Accounts	Kapatılan Hesaplar
+Open Budget…	Bütçe aç…
+Open Budget	Bütçe aç
+Import transactions…	İşlemleri içe aktar…
+Export budget ZIP…	Bütçeyi ZIP olarak dışa aktar…
+Budget Properties…	Bütçe Ayarları…
+Budget Properties	Bütçe Ayarları
+Reload	Yeniden yükle
+Blue	Mavi
+Forest	Orman yeşili
+Plum	Erik moru
+Custom accent…	Özel vurgu rengi…
+Currency	Para birimi
+Language	Dil
+Save Changes	Değişiklikleri Kaydet
+Cancel	İptal
+Ready.	Hazır.
+Budget formats saved.	Bütçe biçimleri kaydedildi.
+Search currencies	Para birimi ara
+Import transactions	İşlemleri içe aktar
+Choose statement…	Hesap özeti seç…
+Skip this guide next time	Bu kılavuzu bir daha gösterme
+Download a statement from your bank or credit card provider.	Bankanızdan veya kredi kartı sağlayıcınızdan bir hesap özeti indirin.
+Recommended when your bank offers either format.	Bankanız bu biçimlerden birini sunuyorsa önerilir.
+Choose an account and check the date format in the import preview.	Bir hesap seçin ve içe aktarma önizlemesinde tarih biçimini kontrol edin.
+Edit Transactions	İşlemleri Düzenle
+Import	İçe aktar
+Hide reconciled	Mutabakatı yapılanları gizle
+All Dates	Tüm Tarihler
+This Month	Bu Ay
+Last Month	Geçen Ay
+This Year	Bu Yıl
+Show	Göster
+Show all	Tümünü göster
+Account	Hesap
+Date	Tarih
+Payee	İşlem tarafı
+Category	Kategori
+Memo	Not
+Outflow	Çıkış
+Inflow	Giriş
+Done	Tamam
+Check number	Çek numarası
+Add a new transaction	İşlem ekle
+Make a transfer	Para aktar
+Scheduled Transactions	Planlanmış İşlemler
+Cleared Balance	Onaylı Bakiye
+Uncleared Transactions	Onaylanmamış İşlemler
+Working Balance	Güncel Bakiye
+Reconcile Account	Hesap Mutabakatı Yap
+Spending By Category	Kategoriye Göre Harcamalar
+Spending By Payee	İşlem Tarafına Göre Harcamalar
+Spending Trends	Harcama Eğilimleri
+Income v. Expense	Gelir ve Giderler
+Net Worth	Net Varlık
+Debts	Borçlar
+Assets	Varlıklar
+Month	Ay
+Export	Dışa aktar
+Timeframe:	Dönem:
+Categories:	Kategoriler:
+Payees:	İşlem tarafları:
+Accounts:	Hesaplar:
+All Categories	Tüm Kategoriler
+All Payees	Tüm İşlem Tarafları
+Budgeted	Ayrılan tutar
+Outflows	Çıkışlar
+Balance	Bakiye
+Categories	Kategoriler
+Available to Budget	Bütçeye Ayrılabilir
+Overbudgeted	Bütçe Aşıldı
+Move money	Para taşı
+Move Money…	Para taşı…
+Save	Kaydet
+Search	Ara
+Add	Ekle
+Approve Transaction	İşlemi Onayla
+Calculator	Hesap makinesi
+Close	Kapat
+Close Account…	Hesabı kapat…
+Close account	Hesabı kapat
+Create Account	Hesap Oluştur
+Custom accent	Özel vurgu rengi
+Dates are written as	Tarih sırası
+Delete Scheduled Transaction	Planlanmış İşlemi Sil
+Edit Transaction…	İşlemi Düzenle…
+Enter a six-digit hex color.	Altı haneli bir onaltılık renk kodu girin.
+Export edited ZIP	Düzenlenmiş ZIP dosyasını dışa aktar
+Import Preview	İçe Aktarma Önizlemesi
+Mark as Cleared	Onaylandı olarak işaretle
+Mark as Uncleared	Onay işaretini kaldır
+Memos:	Notlar:
+Name	Ad
+Reconcile	Mutabakat yap
+Reopen Account	Hesabı Yeniden Aç
+Take overspending from next month	Fazla harcamayı gelecek ayın bütçesinden düş
+Type	Tür
+Use amount	Tutarı kullan
+Uncategorized	Kategorisiz
+Choose category	Kategori seç
+Search payees	İşlem tarafı ara
+Choose saved payee	Kayıtlı işlem tarafını seç
+Choose date	Tarih seç
+Previous month	Önceki ay
+Next month	Sonraki ay
+Calculate amount	Tutarı hesapla
+Amount	Tutar
+Signed amount	İşaretli tutar
+Split memo	Bölme notu
+Remove split line	Bölme satırını kaldır
+Add split line	Bölme satırı ekle
+No flag	Bayrak yok
+Red	Kırmızı
+Orange	Turuncu
+Yellow	Sarı
+Green	Yeşil
+Purple	Mor
+Show reconciled	Mutabakatı yapılanları göster
+Last Year	Geçen Yıl
+Custom	Özel
+Open all	Tümünü genişlet
+Close all	Tümünü daralt
+Income	Gelir
+Expenses	Giderler
+Total	Toplam
+Choose destination	Hedef seç
+Move	Taşı
+Enter a positive amount.	Pozitif bir tutar girin.
+Enter a valid amount.	Geçerli bir tutar girin.
+Enter a valid date.	Geçerli bir tarih girin.
+Cannot divide by zero.	Sıfıra bölünemez.
+Enter a second amount.	İkinci bir tutar girin.
+Result is out of range.	Sonuç izin verilen aralığın dışında.
+Enter a nonnegative amount.	Sıfır veya daha büyük bir tutar girin.
+Transaction saved.	İşlem kaydedildi.
+January	Ocak
+February	Şubat
+March	Mart
+April	Nisan
+May	Mayıs
+June	Haziran
+July	Temmuz
+August	Ağustos
+September	Eylül
+October	Ekim
+November	Kasım
+December	Aralık
+Jan	Oca
+Feb	Şub
+Mar	Mar
+Apr	Nis
+Jun	Haz
+Jul	Tem
+Aug	Ağu
+Sep	Eyl
+Oct	Eki
+Nov	Kas
+Dec	Ara
+Latest 3 Months	Son 3 Ay
+Timeframe	Dönem
+From:	Başlangıç:
+Through:	Bitiş:
+{0} to {1}	{0} – {1}
+Spending	Harcamalar
+All Other Categories	Diğer Tüm Kategoriler
+All Other Payees	Diğer Tüm İşlem Tarafları
+Total Spending	Toplam Harcama
+Select All	Tümünü Seç
+Select None	Tüm Seçimi Kaldır
+{0} of {1} Categories	{1} kategoriden {0} tanesi
+{0} of {1} Payees	{1} işlem tarafından {0} tanesi
+Not Budgeted in {0}	{0} döneminde ayrılmayan
+Overspent in {0}	{0} dönemindeki fazla harcama
+Income for {0}	{0} geliri
+Budgeted in {0}	{0} döneminde ayrılan
+From {0} · {1}	Kaynak: {0} · {1}
+Total Income	Toplam Gelir
+Total Expenses	Toplam Gider
+Net Income	Net Gelir
+Save this report as a CSV file	Bu raporu CSV dosyası olarak kaydet
+Mo	Pt
+Tu	Sa
+We	Ça
+Th	Pe
+Fr	Cu
+Sa	Ct
+Su	Pa
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	Aktarım: {0}
+month.January	Ocak
+month.February	Şubat
+month.March	Mart
+month.April	Nisan
+month.May	Mayıs
+month.June	Haziran
+month.July	Temmuz
+month.August	Ağustos
+month.September	Eylül
+month.October	Ekim
+month.November	Kasım
+month.December	Aralık
+month.Jan	Oca
+month.Feb	Şub
+month.Mar	Mar
+month.Apr	Nis
+month.Jun	Haz
+month.Jul	Tem
+month.Aug	Ağu
+month.Sep	Eyl
+month.Oct	Eki
+month.Nov	Kas
+month.Dec	Ara
+month.May.short	May
+Add a Category	Kategori Ekle
+Added {0}.	{0} eklendi.
+Income for this month	Bu ayın geliri
+Income for next month	Gelecek ayın geliri
+This needs a category	Bu işlem için kategori seçin
+ Split (Multiple Categories)…	 Bölünmüş işlem (birden çok kategori)…
+Category…	Kategori…
+(none)	(yok)
+Transfer	Aktarım
+into:	hedef:
+(remembered)	(hatırlanıyor)
+Negative for outflow, positive for inflow	Çıkış için negatif, giriş için pozitif
+Add a Master Category	Kategori Grubu Ekle
+Add a master category	Kategori grubu ekle
+Carry overspending forward (red arrow)	Fazla harcamayı sonraki aya aktar (kırmızı ok)
+Clear search	Aramayı temizle
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Hesap özetindeki bakiye ve tarihi girin. O tarihe kadar onaylanan işlemler mutabakatı yapılmış olarak işaretlenir ve fark düzeltme olarak kaydedilir.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Banka dosyasından işlem içe aktar (OFX, QFX, QIF veya CSV)
+Export budget ZIP	Bütçeyi ZIP olarak dışa aktar
+Import Transactions	İşlemleri İçe Aktar
+Import successful	İçe aktarma başarılı
+Import transactions from a bank file	Banka dosyasından işlem içe aktar
+Open a YNAB 4 budget (.ynab4)	YNAB 4 bütçesi (.ynab4) aç
+Export report	Raporu dışa aktar
+Schedule a new transaction	Yeni işlem planla
+Schedule a transfer	Aktarım planla
+Search {0}	{0} içinde ara
+Search All Accounts	Tüm Hesaplarda Ara
+Frequency	Sıklık
+Once	Bir kez
+Daily	Her gün
+Weekly	Her hafta
+Every other week	İki haftada bir
+Twice a month	Ayda iki kez
+Every 4 weeks	Dört haftada bir
+Monthly	Her ay
+Every other month	İki ayda bir
+Every 3 months	Üç ayda bir
+Every 4 months	Dört ayda bir
+Twice a year	Yılda iki kez
+Yearly	Her yıl
+Every other year	İki yılda bir
+Frequency…	Sıklık…
+All Income Sources	Tüm Gelir Kaynakları
+category.MasterCategory/__Hidden__	Gizli Kategoriler
+category.A4	Bağışlar
+category.A5	Ondalık bağış
+category.A6	Hayır bağışı
+category.A7	Aylık Faturalar
+category.A8	Kira veya konut kredisi
+category.A9	Telefon
+category.A10	İnternet
+category.A11	Kablolu TV
+category.A12	Elektrik
+category.A13	Su
+category.A14	Doğal gaz, propan veya fuel oil
+category.A15	Günlük Giderler
+category.A16	Market alışverişi
+category.A17	Yakıt
+category.A18	Kişisel harçlık
+category.A19	Restoranlar
+category.A20	Sağlık giderleri
+category.A21	Giyim
+category.A22	Ev ihtiyaçları
+category.A23	Beklenmedik Giderler İçin Birikim
+category.A24	Acil durum fonu
+category.A25	Araç onarımı
+category.A26	Ev bakımı
+category.A27	Araç sigortası
+category.A28	Hayat sigortası
+category.A29	Sağlık sigortası
+category.A30	Doğum günleri
+category.A31	Noel
+category.A32	Birikim Hedefleri
+category.A33	Araç yenileme
+category.A34	Tatil
+category.A35	Borçlar
+category.A36	Taşıt kredisi taksiti
+category.A37	Öğrenim kredisi taksiti
+category.A38	İhtiyaç kredisi taksiti
+Checking	Vadesiz hesap
+Savings	Tasarruf hesabı
+Credit Card	Kredi kartı
+Cash	Nakit
+Line of Credit	Kredi limiti
+PayPal	PayPal
+Merchant Account	Üye işyeri hesabı
+Investment Account	Yatırım hesabı
+Mortgage	Konut kredisi
+Other Asset	Diğer varlık
+Other Liability	Diğer borç
+Budget account	Bütçe hesabı
+Arabic	Arapça
+Open from Google Drive…	Google Drive’dan aç…
+Open iCloud Drive budget…	iCloud Drive bütçesini aç…
+Sync now	Şimdi eşzamanla
+Cloud accounts	Bulut hesapları
+Sign out of	Oturumu kapat:
+synced	eşzamanlandı
+syncing…	eşzamanlanıyor…
+read-only	salt okunur
+Budget updated from	Bütçe şuradan güncellendi:
+OK	Tamam
+Upload to	Şuraya yükle:
+Move to	Şuraya taşı:
+Pair with mobile over Wi-Fi…	Wi-Fi üzerinden telefonla eşleştir…
+On your phone, open Wi-Fi Sync and scan this code.	Telefonda Wi-Fi eşzamanlamayı açıp bu kodu tarayın.
+OR	VEYA
+Rose	Pembe
+Gold	Altın
+Use system language	Sistem dilini kullan
+Formats	Biçimler
+Saved in the budget, so every device shows amounts and dates this way.	Bütçeye kaydedilir; her cihaz tutarları ve tarihleri böyle gösterir.
+Numbers	Sayılar
+Dates	Tarihler
+How amounts and dates will look.	Tutarlar ve tarihler böyle görünecek.
+This computer	Bu bilgisayar
+Only changes how Jolly Budget looks here.	Yalnızca Jolly Budget’ın burada nasıl göründüğünü değiştirir.
+Time	Saat
+Sync	Eşzamanlama
+Keep this budget up to date on your other devices.	Bu bütçeyi diğer cihazlarınızda güncel tutun.
+Synced with	Eşzamanlandığı yer:
+Syncing now…	Eşzamanlanıyor…
+Last synced at	Son eşzamanlama:
+Waiting for the first sync.	İlk eşzamanlama bekleniyor.
+In your Dropbox folder	Dropbox klasörünüzde
+The Dropbox desktop app keeps it in sync.	Dropbox masaüstü uygulaması eşzamanlı tutar.
+In iCloud Drive	iCloud Drive’da
+macOS keeps it in sync.	macOS eşzamanlı tutar.
+Only on this computer	Yalnızca bu bilgisayarda
+Upload it to sync with your phone and other computers.	Telefonunuz ve diğer bilgisayarlarla eşzamanlamak için yükleyin.
+Using the Dropbox desktop app?	Dropbox masaüstü uygulamasını mı kullanıyorsunuz?
+Copy to your Dropbox folder	Dropbox klasörünüze kopyalayın
+Nothing has changed.	Hiçbir şey değişmedi.
+Quick Budget	Hızlı Bütçe
+Amount budgeted last month	Geçen ay bütçelenen tutar
+Outflows last month	Geçen ayın giderleri
+Average outflows for last year	Geçen yılın ortalama giderleri
+Total scheduled outflows this month	Bu ayki planlı giderlerin toplamı
+Updated {0} empty allocations.	{0} boş tahsis güncellendi.
+Average outflows for last {0} months	Son {0} ayın ortalama giderleri
+Average outflows for last year (only {0} months available)	Geçen yılın ortalama giderleri (yalnızca {0} ay mevcut)
+Balance to {0}	Bakiyeyi {0} yap
+Load Another Version	Başka bir sürüm yükle
+There are no backups available yet	Henüz yedek yok
+Make a Fresh Start…	Yeniden başla…
+Load the version saved on {0}?	{0} tarihinde kaydedilen sürüm yüklensin mi?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Bütçenin şu anki hali önce yedeklenir, böylece bu menüden yeniden yükleyebilirsiniz. Diğer cihazlar bütçeyi bir sonraki açışlarında seçtiğiniz sürümü yükler.
+Load This Version	Bu sürümü yükle
+Make a fresh start with your budget	Bütçenize yeniden başlayın
+Delete everything before:	Bu tarihten öncesini sil:
+ALL DATES	TÜM TARİHLER
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Hesaplarınız, planlı işlemleriniz ve bütçe kategorileriniz korunur; tüm işlemler ve bütçe verileri silinir. Böylece tüm kurulumu yeniden yapmadan bugünden itibaren bütçe yapabilirsiniz. Daha sonra gerekirse diye mevcut bütçenizin bir kopyası kaydedilir.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Hesap bakiyeleri yalnızca tuttuğunuz işlemleri sayar. Bakiyesini belirlemek için ardından her hesabı mutabık kılın.
+Make a Fresh Start	Yeniden başla
+Loaded the version saved on {0}.	{0} tarihinde kaydedilen sürüm yüklendi.
+Erased all transactions and budget data prior to {0}.	{0} tarihinden önceki tüm işlemler ve bütçe verileri silindi.
+Erased all transactions and budget data.	Tüm işlemler ve bütçe verileri silindi.
+A copy was saved as "{0}".	Kopya "{0}" olarak kaydedildi.
+Move to Group	Gruba taşı
+Category moved.	Kategori taşındı.
+Category group moved.	Kategori grubu taşındı.
+Account moved.	Hesap taşındı.
+Transfer updated.	Transfer güncellendi.
+{0} transactions	{0} işlem
+Move Up	Yukarı taşı
+Move Down	Aşağı taşı
+Light	Açık
+Dark	Koyu
+High Contrast	Yüksek Karşıtlık
+Active budget	Etkin bütçe
+Activity	Hareketler
+Add Account	Hesap ekle
+All transactions	Tüm işlemler
+Amount needed: {0}	Gereken tutar: {0}
+Browse for a budget snapshot	Kaydedilmiş bütçe kopyasını bul
+Budget name	Bütçe adı
+Changes synced.	Değişiklikler eşitlendi.
+Cleared	Kesinleşti
+Could not enter scheduled transactions: {0}	Planlanmış işlemler kaydedilemedi: {0}
+Could not open or save that budget.	Bu bütçe açılamadı veya kaydedilemedi.
+Could not select a budget archive.	Bütçe arşivi seçilemedi.
+Cover Overspending	Fazla harcamayı karşıla
+Create a new budget	Yeni bütçe oluştur
+Delete	Sil
+Download	İndir
+Dropbox Sync	Dropbox eşitleme
+Edit	Düzenle
+Edit Scheduled Transfer	Planlanmış aktarımı düzenle
+Edit budget	Bütçeyi düzenle
+End pairing	Eşleştirmeyi bitir
+Enter a budget name.	Bir bütçe adı girin.
+Enter a name for your first account.	İlk hesabınıza bir ad girin.
+Enter due transactions	Vadesi gelen işlemleri kaydet
+Entered scheduled transactions ({0}). They’re waiting for approval.	Planlanmış işlemler kaydedildi ({0}). Onay bekliyorlar.
+Expected a YNAB 4 budget snapshot.	Kaydedilmiş bir YNAB 4 bütçe kopyası gerekiyor.
+First account name	İlk hesap adı
+Flag	İşaret
+Go	Git
+Hidden Categories	Gizli kategoriler
+Hide Category	Kategoriyi gizle
+IP address	IP adresi
+Needs approval	Onay bekliyor
+New Budget…	Yeni bütçe…
+New transaction	Yeni işlem
+No matches	Eşleşme yok
+No matching transactions	Eşleşen işlem yok
+No transactions this month	Bu ay işlem yok
+No transfer	Aktarım yok
+None due	Vadesi gelen işlem yok
+Note	Not
+On-Budget Accounts	Bütçeye dahil hesaplar
+Open Recent	Son kullanılan bütçeleri aç
+Open a budget on this device	Bu cihazdaki bütçeyi aç
+Open from Dropbox	Dropbox’tan aç
+Open from Google Drive	Google Drive’dan aç
+Open from iCloud Drive	iCloud Drive’dan aç
+Opened {0}.	“{0}” bütçesi açıldı.
+Pair manually	Elle eşleştir
+Passcode	Erişim kodu
+Pending sync	Eşitleme bekliyor
+Reconciled	Mutabakat yapıldı
+Restore a budget from ZIP	Bütçeyi ZIP dosyasından geri yükle
+Restore budget ZIP…	Bütçeyi ZIP dosyasından geri yükle…
+Saved budgets	Kaydedilmiş bütçeler
+Scan desktop QR code	Bilgisayardaki QR kodunu tara
+Search transactions	İşlemlerde ara
+Set allocation	Ayrılan tutarı belirle
+Set up your budget	Bütçenizi ayarlayın
+Settings	Ayarlar
+Split	Böl
+Start pairing	Eşleştirmeyi başlat
+Sync with a computer over Wi-Fi	Bilgisayarla Wi-Fi üzerinden eşitle
+System default	Sistem varsayılanı
+The budget file is larger than 64 MB.	Bütçe dosyası 64 MB sınırını aşıyor.
+Transaction	İşlem
+Transactions	İşlemler
+Transfer to	Aktarım yapılacak hesap
+Try again	Tekrar dene
+Uncleared	Kesinleşmedi
+Unhide Category	Kategoriyi yeniden göster
+Upload	Yükle
+Waiting for desktop…	Bilgisayar bağlantısı bekleniyor…
+Wi-Fi Sync	Wi-Fi eşitleme
+Amount to cover {0}	Karşılanacak tutar: {0}
+Budget refreshed from Dropbox.	Bütçe Dropbox’tan yenilendi.
+Budget refreshed from iCloud Drive.	Bütçe iCloud Drive’dan yenilendi.
+Budget refreshed.	Bütçe yenilendi.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Bu bilgisayarın ayarlar klasörü bulunamadı, bu yüzden bulut oturumları kaydedilemiyor.
+Choose a payee to rename it or combine others into it.	Yeniden adlandırmak veya başkalarını onunla birleştirmek için bir işlem tarafı seçin.
+Choose where to restore the budget	Bütçenin nereye geri yükleneceğini seçin
+Close all master categories	Tüm kategori gruplarını daralt
+Cloud budgets	Bulut bütçeleri
+Cloud sync failed: {0}	Bulut eşitlemesi başarısız oldu: {0}
+Combine payees	İşlem taraflarını birleştir
+Copy to Dropbox with a new name	Yeni bir adla Dropbox’a kopyala
+Could not set up this computer’s budget identity.	Bu bilgisayarın bütçe kimliği ayarlanamadı.
+Cover Overspending…	Fazla harcamayı karşıla…
+Deleted {0}.	{0} silindi.
+Downloading the budget from {0}…	Bütçe {0} hizmetinden indiriliyor…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Dropbox’ta oturum açmak için dosya erişimi olan bir Dropbox uygulamasının uygulama anahtarı gerekir. Jolly Budget’ı başlatmadan önce OB_DROPBOX_APP_KEY değerini ayarlayın.
+Edit Account	Hesabı Düzenle
+Edit Account…	Hesabı Düzenle…
+End Wi-Fi pairing before opening another budget.	Başka bir bütçe açmadan önce Wi-Fi eşleştirmesini sonlandırın.
+Enter details manually	Bilgileri elle girin
+Export budget and register	Bütçeyi ve hesap defterini dışa aktar
+Export budget and register (CSV, QIF)…	Bütçeyi ve hesap defterini dışa aktar (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Dropbox oturum açma işlemini web tarayıcınızda tamamlayın.
+Finish signing in to Google Drive in your web browser.	Google Drive oturum açma işlemini web tarayıcınızda tamamlayın.
+Looking for budgets in {0}…	{0} içinde bütçeler aranıyor…
+Master category	Kategori grubu
+Mobile budget synced.	Mobil bütçe eşitlendi.
+Month note saved.	Ay notu kaydedildi.
+New Budget	Yeni Bütçe
+No category can cover the shortfall in this view.	Bu görünümde hiçbir kategori açığı karşılayamıyor.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Telefonunuzda Wi-Fi eşitleme’yi açın ve Eşleştirmeyi başlat’ı seçin.
+Only a category no transaction uses can be deleted.	Yalnızca hiçbir işlemin kullanmadığı bir kategori silinebilir.
+Only an empty master category can be deleted.	Yalnızca boş bir kategori grubu silinebilir.
+Open Dropbox budget…	Dropbox bütçesini aç…
+Open all master categories	Tüm kategori gruplarını genişlet
+Payee Settings	İşlem Tarafı Ayarları
+Phone IP address	Telefonun IP adresi
+Phone passcode	Telefonun erişim kodu
+Rename	Yeniden adlandır
+Rename, Note or Delete…	Yeniden adlandır, not ekle veya sil…
+Renamed to {0}.	Yeni ad: {0}.
+Restore budget ZIP	Bütçeyi ZIP dosyasından geri yükle
+Scan QR code	QR kodunu tara
+Sign in to {0} from the File menu to sync this budget.	Bu bütçeyi eşitlemek için Dosya menüsünden {0} hizmetinde oturum açın.
+Signed out of {0}.	{0} oturumu kapatıldı.
+Syncing…	Eşitleniyor…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Bütçe artık {0} {1} içinde. Jolly Budget bulut kopyasını açtı ve eşitlenmiş halde tutuyor. Bu kopyayı kullanmaya devam edin; bu bilgisayardaki asıl kopya artık güncellenmiyor.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Bütçe {0} {1} konumuna yüklenecek ve {2} yerine orada eşitlenecek. {2} içindeki kopya kalır ama artık bu bilgisayardaki değişiklikleri almaz. Diğer cihazlarınızı da yeni kopyaya taşıyın, yoksa iki kopya birbirinden ayrılır.
+Undo	Geri al
+Uploading the budget to {0}…	Bütçe {0} hizmetine yükleniyor…
+Apply	Uygula
+Swap with Payees	İşlem taraflarıyla değiştir
++ Line	+ satır
+Close {0}?	{0} kapatılsın mı?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Hesap Kapalı Hesaplar’a taşınır. İşlemleri bütçede kalır.
+Imported and matched with a transaction you entered: approve it to accept the match	İçe aktarıldı ve girdiğiniz bir işlemle eşleştirildi: eşleşmeyi kabul etmek için onaylayın
+Entered automatically: approve it to accept it	Otomatik girildi: kabul etmek için onaylayın
+Open from Yandex Disk	Yandex Disk’dan aç
+Open from Yandex Disk…	Yandex Disk’dan aç…
+Finish signing in to Yandex Disk in your web browser.	Yandex Disk oturum açma işlemini web tarayıcınızda tamamlayın.
+Sync Yandex Disk now	Yandex Disk ile şimdi eşitle
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Yandex Disk /jolly-budget içinde YNAB bütçesi bulunamadı.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Bütçenizin .ynab4 klasörünü Yandex Disk /jolly-budget içine koyun, yüklemenin bitmesini bekleyin ve tekrar deneyin.
+Save a Version	Sürümü kaydet
+Version saved.	Sürüm kaydedildi.
+Open as a copy	Kopya olarak aç
+Open from Dropbox account…	Dropbox hesabından aç…
+Open from local Dropbox folder…	Yerel Dropbox klasöründen aç…
+(No Category)	(Kategori yok)
+1 transaction	1 işlem
+Add a New Rename Rule	Yeniden adlandırma kuralı ekle
+Approve	Onayla
+Autocomplete (all payees):	Otomatik tamamlama (tüm işlem tarafları):
+Automatically categorize this payee as:	Bu işlem tarafını otomatik olarak şu kategoriye koy:
+Categorize As	Kategoriye koy
+Category changed.	Kategori değiştirildi.
+Changed the category of {0} transactions.	{0} işlemin kategorisi değiştirildi.
+Click to rename	Yeniden adlandırmak için tıklayın
+Combine {0} into {1}? Their transactions will be renamed.	{0}, {1} ile birleştirilsin mi? İşlemleri yeniden adlandırılacak.
+Combined {0} payees.	{0} işlem tarafı birleştirildi.
+Contains	İçerir
+Ends with	Şununla biter
+For one transaction dated in the future.	Gelecek tarihli tek bir işlem için.
+Imported transactions can't be renamed to a transfer.	İçe aktarılan işlemler aktarım olarak yeniden adlandırılamaz.
+Imported transactions named like this get this payee from now on.	Bundan sonra bu şekilde adlandırılan içe aktarılmış işlemler bu işlem tarafını alır.
+Is	Eşittir
+List and Autocomplete this payee	Bu işlem tarafını listele ve otomatik tamamla
+Make recurring…	Tekrarlayan yap…
+Match	Eşleştir
+Matched. Approve it to accept the match.	Eşleştirildi. Eşleştirmeyi kabul etmek için işlemi onaylayın.
+Matches: {0}	Eşleşenler: {0}
+Move to account	Hesaba taşı
+Move to scheduler…	Planlanmışlara taşı…
+Moved 1 transaction.	1 işlem taşındı.
+Moved to Scheduled Transactions.	Planlanmış İşlemlere taşındı.
+Moved {0} transactions.	{0} işlem taşındı.
+No other payee matches these rules.	Bu kurallara uyan başka işlem tarafı yok.
+Nothing to change.	Değiştirilecek bir şey yok.
+Nothing was moved.	Hiçbir şey taşınmadı.
+Only the rule is added; no payee changes name.	Yalnızca kural eklenir; hiçbir işlem tarafının adı değişmez.
+Payee saved.	İşlem tarafı kaydedildi.
+Payee settings…	İşlem tarafı ayarları…
+Payees renamed: {0}	Yeniden adlandırılan işlem tarafları: {0}
+Reject (Delete)	Reddet (sil)
+Remove this rule	Bu kuralı kaldır
+Rename Existing Payees	Mevcut işlem taraflarını yeniden adlandır
+Rename Like Payees	Benzer işlem taraflarını yeniden adlandır
+Rename imported transactions to {0} if payee:	İşlem tarafı şöyleyse içe aktarılan işlemleri {0} olarak yeniden adlandır:
+Rename like payees…	Benzer işlem taraflarını yeniden adlandır…
+Rename payees that	Şu işlem taraflarını yeniden adlandır:
+Rename rules saved.	Yeniden adlandırma kuralları kaydedildi.
+Starts with	Şununla başlar
+That payee no longer exists.	Bu işlem tarafı artık yok.
+Their old names become rename rules.	Eski adları yeniden adlandırma kuralı olur.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Aynı hesapta ve aynı tutarda, içe aktarılmış bir işlemle elle girilmiş bir işlemi işaretleyin.
+Transfer payees can't be combined.	Aktarım işlem tarafları birleştirilemez.
+Transfers don't get a category automatically.	Aktarımlar otomatik olarak kategori almaz.
+Unmatch	Eşleştirmeyi kaldır
+Unmatched.	Eşleştirme kaldırıldı.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Kapalıyken bu işlem tarafı siz yazarken önerilmez. İşlemleri olduğu gibi kalır.
+Rename them to	Yeni ad
+(used in {0})	({0} içinde kullanılıyor)
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} işlem yerinde kaldı (onaylanmış ya da oraya taşınamayan bir aktarım).
+{0} payees will become one:	{0} işlem tarafı bire inecek:
+Back	Geri
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Depolama hizmetinin masaüstü uygulamasında eşitleme durumunu kontrol edin ve bütçenin tamamını çevrimdışı kullanılabilir yapın. Ayrıntılar: {0}
+Close guide	Kılavuzu kapat
+Cloud sync	Bulut eşitleme
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Bulut eşitleme başlatılamadı. Uygulama ayarları klasörünü kontrol edin ve Bulut hesapları bölümünden yeniden oturum açın.
+Details	Ayrıntılar
+Dismiss	Kapat
+Edit balance	Bakiyeyi düzenle
+Is {0} your starting balance?	Başlangıç bakiyeniz {0} mi?
+Keep zero balance	Sıfır bakiyeyi koru
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Doğru hesapta oturum açtığınızdan ve .ynab4 paketinin tamamının kendi jolly-budget klasöründe olduğundan emin olun.
+Personal/Family	Kişisel/Aile
+Small Business	Küçük İşletme
+Start walkthrough	Tanıtım turunu başlat
+Starting categories	Başlangıç kategorileri
+Step {0} of {1}	Adım {0} / {1}
+Take a short tour of categories, accounts, and planning your first month.	Kategoriler, hesaplar ve ilk ayınızı planlama hakkında kısa bir tur.
+The app settings folder is unavailable.	Uygulama ayarları klasörü kullanılamıyor.
+You can keep this balance or go back and enter another amount.	Bu bakiyeyi koruyabilir ya da geri dönüp başka bir tutar girebilirsiniz.
+Your new budget is ready	Yeni bütçeniz hazır
+Date of Current Balance:	Güncel bakiyenin tarihi:
+You can always change this later	Bunu daha sonra istediğiniz zaman değiştirebilirsiniz
+Select an Account Type…	Hesap türü seçin…
+This account should affect my budget	Bu hesap bütçemi etkilesin
+This account should not affect my budget	Bu hesap bütçemi etkilemesin
+Edit category	Kategoriyi düzenle
+Hide this category	Bu kategoriyi gizle
+Delete this category	Bu kategoriyi sil
+Delete Note	Notu sil
+Click to add a note here	Buraya not eklemek için tıklayın
+Edit Payees	İşlem taraflarını düzenle
+Budget Categories	Bütçe kategorileri
+What date do you want to reconcile against?	Hangi tarihe göre mutabakat yapmak istiyorsunuz?
+What is your account balance on that date?	O tarihte hesap bakiyeniz nedir?
+Fill in all empty budget cells with:	Tüm boş bütçe hücrelerini şununla doldur:
+Remove Flag	Bayrağı kaldır
+Create a New Account	Yeni Hesap Ekle
+Budget Account	Bütçe hesabı
+Off-Budget	Bütçe dışı hesap
+Add Category	Kategori Ekle
+Memorized Payees	Kayıtlı işlem tarafları
+Budget values used last month	Geçen ay bütçelenen tutar
+Average outflows for the last {0} months	Son {0} ayın ortalama giderleri
+Average outflows for the last year	Geçen yılın ortalama giderleri
+Name:	Ad:
+Current Balance:	Güncel bakiye:
+Type:	Tür:
+Go to Accounts	Hesaplara git
+Go to Budget	Bütçeye git
+Go to Reports	Raporlara git
+Go to Payee Settings	İşlem Tarafı Ayarlarına git
+Help	Yardım
+User Guide (English)	Kullanım Kılavuzu (İngilizce)
+Getting Started	Başlarken
+About {0}	{0} Hakkında
+Quit {0}	{0} Uygulamasından Çık
+Hide {0}	{0} Uygulamasını Gizle
+Hide Others	Diğerlerini Gizle
+Services	Servisler
+Window	Pencere
+Minimize	Küçült
+Zoom	Büyüt
+Meet your budget	Bütçenizi tanıyın
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	“Ayrılan tutar” ayırdığınız paradır. “Çıkışlar” harcadığınızdır. “Bakiye” kalandır.
+Choose your categories	Kategorilerinizi seçin
+Expand a group to see its categories. Use + to add a group or category.	Kategorilerini görmek için bir grubu genişletin. Grup veya kategori eklemek için + düğmesini kullanın.
+Add your first account	İlk hesabınızı ekleyin
+Add an on-budget account with its current balance and date to continue.	Devam etmek için güncel bakiyesi ve tarihiyle bir bütçe hesabı ekleyin.
+Check the starting balance	Başlangıç bakiyesini kontrol edin
+Check the account’s starting balance in its register.	Hesabın başlangıç bakiyesini kendi kaydında kontrol edin.
+Give Every Dollar a Job	Her liraya bir görev verin
+Assign money in the Budgeted column, starting with what you need before payday.	“Ayrılan tutar” sütununda para ayırın; maaş gününden önce ihtiyacınız olanlarla başlayın.
+Save for a Rainy Day	Zor günler için biriktirin
+Set aside a little each month for future bills. Unspent amounts carry forward.	Gelecekteki faturalar için her ay biraz ayırın. Harcanmayan tutarlar sonraki aya geçer.
+Roll with the Punches	Değişikliklere uyum sağlayın
+Open an overspent category’s balance and use Cover Overspending to move money.	Fazla harcanan bir kategorinin bakiyesini açın ve para taşımak için “Fazla harcamayı karşıla”yı kullanın.
+Live on Last Month’s Income	Geçen ayın geliriyle yaşayın
+After covering this month’s bills, set aside what you can for next month.	Bu ayın faturalarını karşıladıktan sonra gelecek ay için ayırabildiğinizi ayırın.
+Next	İleri
+Account saved.	Hesap kaydedildi.
+Category saved.	Kategori kaydedildi.
+Scheduled transaction saved.	Planlanmış işlem kaydedildi.
+Scheduled transaction deleted.	Planlanmış işlem silindi.
+Transaction added.	İşlem eklendi.
+Transactions approved: {0}	Onaylanan işlemler: {0}
+Transactions updated: {0}	Güncellenen işlemler: {0}
+Transactions deleted: {0}	Silinen işlemler: {0}
+Transactions restored: {0}	Geri yüklenen işlemler: {0}
+Account closed.	Hesap kapatıldı.
+Account reopened.	Hesap yeniden açıldı.
+Category hidden.	Kategori gizlendi.
+Category restored.	Kategori geri getirildi.
+Budgeted {0} in {1}.	{1} için {0} ayrıldı.
+Covered {0} from another category.	{0} başka bir kategoriden karşılandı.
+Moved {0} between categories.	{0} kategoriler arasında taşındı.
+Overspending will come out of next month’s Available to Budget.	Fazla harcama, gelecek ay bütçeye ayrılabilir tutardan düşülecek.
+Overspending will carry forward in this category.	Fazla harcama bu kategoride sonraki aylara devredecek.
+Exported to {0}.	{0} konumuna aktarıldı.
+Could not export: {0}	Dışa aktarılamadı: {0}
+Could not import: {0}	İçe aktarılamadı: {0}
+Could not read {0}.	{0} okunamadı.
+No transactions to import in {0}.	{0} içinde aktarılacak işlem yok.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget bu dosyadaki tarihleri okuyamıyor. MM/DD/YYYY, DD/MM/YYYY veya YYYY/MM/DD kullanın.
+Open a budget before importing a bank file.	Banka dosyasını içe aktarmadan önce bir bütçe açın.
+Transactions to import: {0}	İçe aktarılacak işlemler: {0}
+Choose an account…	Bir hesap seçin…
+Reconciled transactions: {0}. Reconciled up to {1}.	Mutabakatı yapılan işlemler: {0}. {1} tarihine kadar mutabakat yapıldı.
+A balance adjustment was added for the difference.	Fark için bir bakiye düzeltmesi eklendi.
+Could not restore the budget ZIP: {0}	Bütçe ZIP dosyası geri yüklenemedi: {0}
+Could not create the budget: {0}	Bütçe oluşturulamadı: {0}
+Pick an account.	Bir hesap seçin.
+Pick the account to transfer to.	Aktarım yapılacak hesabı seçin.
+Choose how often it repeats.	Ne sıklıkta yineleneceğini seçin.
+Enter an outflow or an inflow.	Bir çıkış veya giriş girin.
+Enter the amount to transfer as an outflow.	Aktarılacak tutarı çıkış olarak girin.
+Enter a signed amount on each split line.	Her bölüm satırına işaretli bir tutar girin.
+Split amounts must add up to {0}.	Bölünen tutarların toplamı {0} olmalıdır.
+The date should look like {0}.	Tarih şöyle görünmelidir: {0}.
+Give the account a name.	Hesaba bir ad verin.
+This transaction has changed. Open it again to edit it.	Bu işlem değişti. Düzenlemek için yeniden açın.
+Cleared: click to mark uncleared	Onaylı: onaysız olarak işaretlemek için tıklayın
+Uncleared: click to mark cleared	Onaysız: onaylı olarak işaretlemek için tıklayın
+Edit Scheduled Transaction	Planlanmış İşlemi Düzenle
+Save and add another	Kaydet ve bir tane daha ekle
+To account…	Hedef hesap…
+From account…	Kaynak hesap…
+Bank:	Banka:
+Yours:	Sizin:
+No spending in this timeframe	Bu dönemde harcama yok
+Could not save: {0}	Kaydedilemedi: {0}
+Saved to {0}.	{0} konumuna kaydedildi.
+Could not open cloud budgets	Bulut bütçeleri açılamadı
+Could not download the budget	Bütçe indirilemedi
+Could not upload the budget	Bütçe yüklenemedi
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Sağlayıcı bu bağlantıya izin vermedi. Yeniden oturum açın ve tarayıcınızda erişimi onaylayın.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Sağlayıcı erişimi reddetti. Bütçeyi okuma ve yazma izniniz olduğunu kontrol edin veya bütçenin sahibi olan hesapla oturum açın.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Bulutta bu ada sahip bir bütçe zaten var. Var olan kopyayı açın veya yüklemeden önce yerel bütçeye başka bir ad verin.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Gerekli bir dosya bulunamadı. .ynab4 paketinin tamamının bulutta olduğunu, taşınmadığını veya silinmediğini kontrol edin.
+The provider has run out of storage. Free space in your cloud account, then try again.	Sağlayıcının depolama alanı doldu. Bulut hesabınızda yer açın ve yeniden deneyin.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Sağlayıcı geçici olarak kullanılamıyor veya istekleri sınırlıyor. Biraz bekleyip yeniden deneyin.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget sağlayıcıya ulaşamadı. İnternet bağlantınızı kontrol edip yeniden deneyin.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Jolly Budget çalışırken buluttaki bütçe değişti. Diğer cihazların eşzamanlamayı bitirmesini bekleyip yeniden deneyin.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Tarayıcı Jolly Budget’a dönmedi. Diğer oturum açma pencerelerini kapatıp yeniden deneyin. Sağlayıcı yönlendirme hatası bildirirse ayrıntıları destek ekibiyle paylaşın.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget bu bilgisayara yazamadı. Disk alanını ve bütçe ya da ayarlar klasörüne yazabildiğinizi kontrol edin.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Bulut işlemi beklenmedik şekilde durdu. Yeniden deneyin. Tekrar durursa ayrıntıları destek ekibiyle paylaşın.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Bütçeyi bulut hesabınızda açabildiğinizi kontrol edip yeniden deneyin. Sorun sürerse ayrıntıları destek ekibiyle paylaşın.
+Open a cloud budget	Bulut bütçesi aç
+No budgets found	Bütçe bulunamadı
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Bütçeyi Jolly Budget’tan yükleyin ve her cihazda aynı Google hesabıyla oturum açın.
+Check cloud folder	Bulut klasörünü kontrol et
+Move cloud budget	Bulut bütçesini taşı
+Find existing budget	Var olan bütçeyi bul
+Sign in again	Yeniden oturum aç
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Paylaşılan Jolly Budget iCloud klasörü kullanılamıyor. Bu Mac’te iCloud Drive’ı etkinleştirin ve aynı Apple Hesabı ile iPhone veya iPad’inizde Jolly Budget’ı açın.
+Enter the phone’s local IPv4 address.	Telefonun yerel IPv4 adresini girin.
+Enter the eight-character passcode shown on the phone.	Telefonda gösterilen sekiz karakterli erişim kodunu girin.
+Wi-Fi pairing expired.	Wi-Fi eşleştirmesinin süresi doldu.
+Could not open the user guide.	Kullanım kılavuzu açılamadı.
+Previous topic	Önceki konu
+Saving…	Kaydediliyor…
+Rename budget	Bütçeyi yeniden adlandır
+My budget	Bütçem
+This budget is read-only.	Bu bütçe salt okunur.
+The cloud upload is still pending.	Buluta yükleme hâlâ bekliyor.
+The synced budget changed. This transaction is outside the current filter.	Eşzamanlanan bütçe değişti. Bu işlem geçerli filtrenin dışında.
+Enter at least two splits that add up to the transaction amount.	Toplamı işlem tutarına eşit en az iki bölüm girin.
+Frequency unavailable	Sıklık kullanılamıyor
+Getting location…	Konum alınıyor…
+Find nearby	Yakında ara
+No saved payees are nearby.	Yakında kayıtlı işlem tarafı yok.
+No saved payee locations for this budget.	Bu bütçe için kayıtlı işlem tarafı konumu yok.
+Location saved for {0} on this device.	{0} konumu bu cihaza kaydedildi.
+Could not complete the location action. You can still choose or enter a payee.	Konum işlemi tamamlanamadı. Yine de bir işlem tarafı seçebilir veya girebilirsiniz.
+Remove from ZIP copy	ZIP kopyasından kaldır
+Remove transaction from the exported copy?	İşlem dışa aktarılan kopyadan kaldırılsın mı?
+iCloud Drive is not available.	iCloud Drive kullanılamıyor.
+A different budget with the same name already exists in /jolly-budget.	/jolly-budget içinde aynı ada sahip farklı bir bütçe zaten var.
+category.MasterCategory/__PreYNABDebtMaster__	Bütçeye başlamadan önceki borçlar
+Turquoise	Turkuaz
+Indigo	Çivit mavisi
+Graphite	Grafit
+Sign in to {0}…	{0} oturumu aç…
+Stop syncing…	Eşitlemeyi durdur…
+Stop syncing this budget	Bu bütçeyi eşitlemeyi durdur
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Seçtiğiniz klasöre bir kopya kaydedilir ve açılır. {0} içindeki kopya kalır, ancak artık bu bilgisayardaki değişiklikleri almaz.
+Changes made on other devices since the last sync aren’t included.	Son eşitlemeden sonra diğer cihazlarda yapılan değişiklikler dahil değildir.
+Signed in to {0}.	{0} oturumu açıldı.
+This budget is now only on this computer, in {0}.	Bu bütçe artık yalnızca bu bilgisayarda: {0}.
+Choose folder…	Klasör seç…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Dropbox veya iCloud Drive tarafından eşitlenmeyen bir klasör seçin.

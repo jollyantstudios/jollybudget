@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Jolly Budget
+GenericName=Budget
+Comment=Plan and track a budget that YNAB 4 can open
+Exec=jolly-budget-desktop %f
+Icon=jolly-budget
+Terminal=false
+Categories=Office;Finance;
+Keywords=budget;money;finance;YNAB;
+StartupWMClass=jolly-budget

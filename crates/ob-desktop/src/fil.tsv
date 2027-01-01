@@ -1,0 +1,780 @@
+File	File
+Appearance	Hitsura
+Budget	Badyet
+Reports	Mga Ulat
+All Accounts	Lahat ng Account
+Budget Accounts	Mga Account sa Badyet
+Off-Budget Accounts	Mga Account sa Labas ng Badyet
+Closed Accounts	Mga Saradong Account
+Open Budget…	Buksan ang Badyet…
+Open Budget	Buksan ang Badyet
+Import transactions…	Mag-import ng mga transaksyon…
+Export budget ZIP…	I-export ang badyet bilang ZIP…
+Budget Properties…	Mga Katangian ng Badyet…
+Budget Properties	Mga Katangian ng Badyet
+Reload	I-reload
+Blue	Asul
+Forest	Berdeng-gubat
+Plum	Plum
+Custom accent…	Sariling kulay ng accent…
+Currency	Pera
+Language	Wika
+Save Changes	I-save ang mga Pagbabago
+Cancel	Kanselahin
+Ready.	Handa na.
+Budget formats saved.	Na-save ang mga format ng badyet.
+Search currencies	Maghanap ng pera
+Import transactions	Mag-import ng mga transaksyon
+Choose statement…	Pumili ng statement…
+Skip this guide next time	Huwag nang ipakita ang gabay na ito sa susunod
+Download a statement from your bank or credit card provider.	Mag-download ng statement mula sa iyong bangko o provider ng credit card.
+Recommended when your bank offers either format.	Inirerekomenda kapag inaalok ng bangko mo ang alinman sa mga format na ito.
+Choose an account and check the date format in the import preview.	Pumili ng account at suriin ang format ng petsa sa preview ng import.
+Edit Transactions	I-edit ang mga Transaksyon
+Import	I-import
+Hide reconciled	Itago ang mga na-reconcile
+All Dates	Lahat ng Petsa
+This Month	Ngayong Buwan
+Last Month	Nakaraang Buwan
+This Year	Ngayong Taon
+Show	Ipakita
+Show all	Ipakita lahat
+Account	Account
+Date	Petsa
+Payee	Binayaran
+Category	Kategorya
+Memo	Memo
+Outflow	Labas
+Inflow	Pasok
+Done	Tapos na
+Check number	Numero ng tseke
+Add a new transaction	Magdagdag ng bagong transaksyon
+Make a transfer	Gumawa ng transfer
+Scheduled Transactions	Mga Naka-iskedyul na Transaksyon
+Cleared Balance	Cleared na Balanse
+Uncleared Transactions	Mga Hindi pa Cleared na Transaksyon
+Working Balance	Kasalukuyang Balanse
+Reconcile Account	I-reconcile ang Account
+Spending By Category	Gastos Ayon sa Kategorya
+Spending By Payee	Gastos Ayon sa Binayaran
+Spending Trends	Takbo ng Gastos
+Income v. Expense	Kita at Gastos
+Net Worth	Netong Halaga
+Debts	Mga Utang
+Assets	Mga Ari-arian
+Month	Buwan
+Export	I-export
+Timeframe:	Panahon:
+Categories:	Mga Kategorya:
+Payees:	Mga Binayaran:
+Accounts:	Mga Account:
+All Categories	Lahat ng Kategorya
+All Payees	Lahat ng Binayaran
+Budgeted	Nakabadyet
+Outflows	Lumabas
+Balance	Balanse
+Categories	Mga Kategorya
+Available to Budget	Puwedeng Ibadyet
+Overbudgeted	Sobra ang Nakabadyet
+Move money	Maglipat ng pera
+Move Money…	Maglipat ng Pera…
+Save	I-save
+Search	Maghanap
+Add	Idagdag
+Approve Transaction	Aprubahan ang Transaksyon
+Calculator	Calculator
+Close	Isara
+Close Account…	Isara ang Account…
+Close account	Isara ang account
+Create Account	Gumawa ng Account
+Custom accent	Sariling kulay ng accent
+Dates are written as	Isinusulat ang mga petsa bilang
+Delete Scheduled Transaction	I-delete ang Naka-iskedyul na Transaksyon
+Edit Transaction…	I-edit ang Transaksyon…
+Enter a six-digit hex color.	Maglagay ng hex na kulay na may anim na digit.
+Export edited ZIP	I-export ang na-edit na ZIP
+Import Preview	Preview ng Import
+Mark as Cleared	Markahan bilang Cleared
+Mark as Uncleared	Markahan bilang Hindi Cleared
+Memos:	Mga memo:
+Name	Pangalan
+Reconcile	I-reconcile
+Reopen Account	Buksan Muli ang Account
+Take overspending from next month	Ibawas ang sobrang gastos sa susunod na buwan
+Type	Uri
+Use amount	Gamitin ang halaga
+Uncategorized	Walang kategorya
+Choose category	Pumili ng kategorya
+Search payees	Maghanap ng binayaran
+Choose saved payee	Pumili ng naka-save na binayaran
+Choose date	Pumili ng petsa
+Previous month	Nakaraang buwan
+Next month	Susunod na buwan
+Calculate amount	Kalkulahin ang halaga
+Amount	Halaga
+Signed amount	Halagang may sign
+Split memo	Memo ng paghahati
+Remove split line	Alisin ang linya ng paghahati
+Add split line	Magdagdag ng linya ng paghahati
+No flag	Walang bandila
+Red	Pula
+Orange	Kahel
+Yellow	Dilaw
+Green	Berde
+Purple	Lila
+Show reconciled	Ipakita ang mga na-reconcile
+Last Year	Nakaraang Taon
+Custom	Sarili
+Open all	Buksan lahat
+Close all	Isara lahat
+Income	Kita
+Expenses	Mga Gastos
+Total	Kabuuan
+Choose destination	Pumili ng patutunguhan
+Move	Ilipat
+Enter a positive amount.	Maglagay ng positibong halaga.
+Enter a valid amount.	Maglagay ng wastong halaga.
+Enter a valid date.	Maglagay ng wastong petsa.
+Cannot divide by zero.	Hindi puwedeng hatiin sa zero.
+Enter a second amount.	Maglagay ng ikalawang halaga.
+Result is out of range.	Lampas sa saklaw ang resulta.
+Enter a nonnegative amount.	Maglagay ng halagang hindi negatibo.
+Transaction saved.	Na-save ang transaksyon.
+January	Enero
+February	Pebrero
+March	Marso
+April	Abril
+May	Mayo
+June	Hunyo
+July	Hulyo
+August	Agosto
+September	Setyembre
+October	Oktubre
+November	Nobyembre
+December	Disyembre
+Jan	Ene
+Feb	Peb
+Mar	Mar
+Apr	Abr
+Jun	Hun
+Jul	Hul
+Aug	Ago
+Sep	Set
+Oct	Okt
+Nov	Nob
+Dec	Dis
+Latest 3 Months	Huling 3 Buwan
+Timeframe	Panahon
+From:	Mula:
+Through:	Hanggang:
+{0} to {1}	{0} hanggang {1}
+Spending	Gastos
+All Other Categories	Lahat ng Iba pang Kategorya
+All Other Payees	Lahat ng Iba pang Binayaran
+Total Spending	Kabuuang Gastos
+Select All	Piliin Lahat
+Select None	Walang Piliin
+{0} of {1} Categories	{0} sa {1} Kategorya
+{0} of {1} Payees	{0} sa {1} Binayaran
+Not Budgeted in {0}	Hindi Naibadyet noong {0}
+Overspent in {0}	Sobrang Gastos noong {0}
+Income for {0}	Kita para sa {0}
+Budgeted in {0}	Nakabadyet sa {0}
+From {0} · {1}	Mula sa {0} · {1}
+Total Income	Kabuuang Kita
+Total Expenses	Kabuuang Gastos
+Net Income	Netong Kita
+Save this report as a CSV file	I-save ang ulat na ito bilang CSV file
+Mo	Lun
+Tu	Mar
+We	Miy
+Th	Huw
+Fr	Biy
+Sa	Sab
+Su	Lin
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	Transfer: {0}
+month.January	Enero
+month.February	Pebrero
+month.March	Marso
+month.April	Abril
+month.May	Mayo
+month.June	Hunyo
+month.July	Hulyo
+month.August	Agosto
+month.September	Setyembre
+month.October	Oktubre
+month.November	Nobyembre
+month.December	Disyembre
+month.Jan	Ene
+month.Feb	Peb
+month.Mar	Mar
+month.Apr	Abr
+month.Jun	Hun
+month.Jul	Hul
+month.Aug	Ago
+month.Sep	Set
+month.Oct	Okt
+month.Nov	Nob
+month.Dec	Dis
+month.May.short	May
+Add a Category	Magdagdag ng Kategorya
+Added {0}.	Naidagdag ang {0}.
+Income for this month	Kita para sa buwang ito
+Income for next month	Kita para sa susunod na buwan
+This needs a category	Kailangan nito ng kategorya
+ Split (Multiple Categories)…	 Hinati (Maraming Kategorya)…
+Category…	Kategorya…
+(none)	(wala)
+Transfer	Transfer
+into:	papunta sa:
+(remembered)	(natandaan)
+Negative for outflow, positive for inflow	Negatibo para sa labas, positibo para sa pasok
+Add a Master Category	Magdagdag ng Pangunahing Kategorya
+Add a master category	Magdagdag ng pangunahing kategorya
+Carry overspending forward (red arrow)	Dalhin ang sobrang gastos sa susunod (pulang arrow)
+Clear search	I-clear ang paghahanap
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Ilagay ang balanse at petsa mula sa iyong statement. Mamarkahang na-reconcile ang mga cleared na transaksyon hanggang sa petsang iyon, at ilalagay bilang adjustment ang anumang diperensya.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Mag-import ng mga transaksyon mula sa file ng bangko (OFX, QFX, QIF o CSV)
+Export budget ZIP	I-export ang badyet bilang ZIP
+Import Transactions	Mag-import ng mga Transaksyon
+Import successful	Matagumpay ang import
+Import transactions from a bank file	Mag-import ng mga transaksyon mula sa file ng bangko
+Open a YNAB 4 budget (.ynab4)	Magbukas ng badyet ng YNAB 4 (.ynab4)
+Export report	I-export ang ulat
+Schedule a new transaction	Mag-iskedyul ng bagong transaksyon
+Schedule a transfer	Mag-iskedyul ng transfer
+Search {0}	Hanapin sa {0}
+Search All Accounts	Hanapin sa Lahat ng Account
+Frequency	Dalas
+Once	Isang beses
+Daily	Araw-araw
+Weekly	Linggo-linggo
+Every other week	Tuwing ikalawang linggo
+Twice a month	Dalawang beses sa isang buwan
+Every 4 weeks	Tuwing 4 na linggo
+Monthly	Buwan-buwan
+Every other month	Tuwing ikalawang buwan
+Every 3 months	Tuwing 3 buwan
+Every 4 months	Tuwing 4 na buwan
+Twice a year	Dalawang beses sa isang taon
+Yearly	Taon-taon
+Every other year	Tuwing ikalawang taon
+Frequency…	Dalas…
+All Income Sources	Lahat ng Pinagmumulan ng Kita
+category.MasterCategory/__Hidden__	Mga Nakatagong Kategorya
+category.A4	Pagbibigay
+category.A5	Ikapu
+category.A6	Kawanggawa
+category.A7	Mga Buwanang Bayarin
+category.A8	Upa/Hulog sa Bahay
+category.A9	Telepono
+category.A10	Internet
+category.A11	Cable TV
+category.A12	Kuryente
+category.A13	Tubig
+category.A14	Gas/Propane/Langis
+category.A15	Mga Pang-araw-araw na Gastos
+category.A16	Groseri
+category.A17	Gasolina
+category.A18	Baon
+category.A19	Mga Restawran
+category.A20	Medikal
+category.A21	Damit
+category.A22	Mga Gamit sa Bahay
+category.A23	Pondo sa Oras ng Kagipitan
+category.A24	Pang-emergency na Pondo
+category.A25	Pagpapaayos ng Sasakyan
+category.A26	Maintenance ng Bahay
+category.A27	Insurance ng Sasakyan
+category.A28	Life Insurance
+category.A29	Health Insurance
+category.A30	Mga Kaarawan
+category.A31	Pasko
+category.A32	Mga Layunin sa Pag-iipon
+category.A33	Pamalit na Sasakyan
+category.A34	Bakasyon
+category.A35	Utang
+category.A36	Hulog sa Sasakyan
+category.A37	Hulog sa Student Loan
+category.A38	Hulog sa Personal Loan
+Checking	Checking
+Savings	Ipon
+Credit Card	Credit Card
+Cash	Cash
+Line of Credit	Linya ng Kredito
+PayPal	PayPal
+Merchant Account	Account ng Negosyante
+Investment Account	Account sa Pamumuhunan
+Mortgage	Sangla sa Bahay
+Other Asset	Iba pang Ari-arian
+Other Liability	Iba pang Pananagutan
+Budget account	Account sa badyet
+Arabic	Arabic
+Open from Google Drive…	Buksan mula sa Google Drive…
+Open iCloud Drive budget…	Buksan ang badyet sa iCloud Drive…
+Sync now	Mag-sync na
+Cloud accounts	Mga cloud account
+Sign out of	Mag-sign out sa
+synced	naka-sync
+syncing…	nagsi-sync…
+read-only	read-only
+Budget updated from	Na-update ang badyet mula sa
+OK	OK
+Upload to	I-upload sa
+Move to	Ilipat sa
+Pair with mobile over Wi-Fi…	Ipares sa telepono gamit ang Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	Sa telepono mo, buksan ang Wi-Fi Sync at i-scan ang code na ito.
+OR	O
+Rose	Rosas
+Gold	Ginto
+Use system language	Gamitin ang wika ng system
+Formats	Mga Format
+Saved in the budget, so every device shows amounts and dates this way.	Naka-save sa badyet, kaya pare-pareho ang pagpapakita ng halaga at petsa sa bawat device.
+Numbers	Mga Numero
+Dates	Mga Petsa
+How amounts and dates will look.	Magiging itsura ng mga halaga at petsa.
+This computer	Ang computer na ito
+Only changes how Jolly Budget looks here.	Itsura lang ng Jolly Budget dito ang binabago.
+Time	Oras
+Sync	Sync
+Keep this budget up to date on your other devices.	Panatilihing updated ang badyet na ito sa iba mo pang device.
+Synced with	Naka-sync sa
+Syncing now…	Nagsi-sync ngayon…
+Last synced at	Huling na-sync noong
+Waiting for the first sync.	Naghihintay sa unang sync.
+In your Dropbox folder	Sa iyong Dropbox folder
+The Dropbox desktop app keeps it in sync.	Ang Dropbox desktop app ang nagsi-sync nito.
+In iCloud Drive	Sa iCloud Drive
+macOS keeps it in sync.	Ang macOS ang nagsi-sync nito.
+Only on this computer	Sa computer lang na ito
+Upload it to sync with your phone and other computers.	I-upload ito para mag-sync sa telepono mo at iba pang computer.
+Using the Dropbox desktop app?	Ginagamit mo ba ang Dropbox desktop app?
+Copy to your Dropbox folder	Kopyahin sa iyong Dropbox folder
+Nothing has changed.	Walang nagbago.
+Quick Budget	Mabilisang Badyet
+Amount budgeted last month	Halagang naibadyet noong nakaraang buwan
+Outflows last month	Lumabas noong nakaraang buwan
+Average outflows for last year	Average na lumabas noong nakaraang taon
+Total scheduled outflows this month	Kabuuang naka-iskedyul na lalabas ngayong buwan
+Updated {0} empty allocations.	Na-update ang {0} blangkong alokasyon.
+Average outflows for last {0} months	Average na lumabas sa huling {0} buwan
+Average outflows for last year (only {0} months available)	Average na lumabas noong nakaraang taon ({0} buwan lang ang available)
+Balance to {0}	Balansehin sa {0}
+Load Another Version	Mag-load ng Ibang Bersyon
+There are no backups available yet	Wala pang available na backup
+Make a Fresh Start…	Magsimulang Muli…
+Load the version saved on {0}?	I-load ang bersyong na-save noong {0}?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Bina-back up muna ang kasalukuyang badyet para ma-load mo itong muli mula sa menu na ito. Ilo-load ng ibang device ang bersyong pinili mo sa susunod na buksan nila ang badyet.
+Load This Version	I-load ang Bersyong Ito
+Make a fresh start with your budget	Simulan muli ang iyong badyet
+Delete everything before:	I-delete ang lahat bago ang:
+ALL DATES	LAHAT NG PETSA
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Itatabi ang iyong mga account, naka-iskedyul na transaksyon at kategorya, at ide-delete ang lahat ng transaksyon at datos ng badyet. Makakapagsimula ka nang magbadyet mula ngayon nang hindi na inuulit ang pag-set up. Magse-save ng kopya ng kasalukuyan mong badyet sakaling kailanganin mo ito.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Ang mga transaksyong itinira mo lang ang bibilangin sa balanse ng mga account. Pagkatapos, i-reconcile ang bawat account para maitakda ang balanse nito.
+Make a Fresh Start	Magsimulang Muli
+Loaded the version saved on {0}.	Na-load ang bersyong na-save noong {0}.
+Erased all transactions and budget data prior to {0}.	Nabura ang lahat ng transaksyon at datos ng badyet bago ang {0}.
+Erased all transactions and budget data.	Nabura ang lahat ng transaksyon at datos ng badyet.
+A copy was saved as "{0}".	Nag-save ng kopya bilang "{0}".
+Move to Group	Ilipat sa Grupo
+Category moved.	Nailipat ang kategorya.
+Category group moved.	Nailipat ang grupo ng kategorya.
+Account moved.	Nailipat ang account.
+Transfer updated.	Na-update ang transfer.
+{0} transactions	{0} transaksyon
+Move Up	Itaas
+Move Down	Ibaba
+Light	Maliwanag
+Dark	Madilim
+High Contrast	Mataas na Contrast
+Active budget	Aktibong badyet
+Activity	Aktibidad
+Add Account	Magdagdag ng Account
+All transactions	Lahat ng transaksyon
+Amount needed: {0}	Halagang kailangan: {0}
+Browse for a budget snapshot	Maghanap ng snapshot ng badyet
+Budget name	Pangalan ng badyet
+Changes synced.	Na-sync ang mga pagbabago.
+Cleared	Cleared
+Could not enter scheduled transactions: {0}	Hindi mailagay ang mga naka-iskedyul na transaksyon: {0}
+Could not open or save that budget.	Hindi mabuksan o ma-save ang badyet na iyon.
+Could not select a budget archive.	Hindi mapili ang archive ng badyet.
+Cover Overspending	Takpan ang Sobrang Gastos
+Create a new budget	Gumawa ng bagong badyet
+Delete	I-delete
+Download	I-download
+Dropbox Sync	Dropbox Sync
+Edit	I-edit
+Edit Scheduled Transfer	I-edit ang Naka-iskedyul na Transfer
+Edit budget	I-edit ang badyet
+End pairing	Tapusin ang pagpapares
+Enter a budget name.	Maglagay ng pangalan ng badyet.
+Enter a name for your first account.	Maglagay ng pangalan para sa una mong account.
+Enter due transactions	Ilagay ang mga takdang transaksyon
+Entered scheduled transactions ({0}). They’re waiting for approval.	Nailagay ang mga naka-iskedyul na transaksyon ({0}). Naghihintay ang mga ito ng pag-apruba.
+Expected a YNAB 4 budget snapshot.	Inaasahan ang snapshot ng badyet ng YNAB 4.
+First account name	Pangalan ng unang account
+Flag	Bandila
+Go	Pumunta
+Hidden Categories	Mga Nakatagong Kategorya
+Hide Category	Itago ang Kategorya
+IP address	IP address
+Needs approval	Kailangang aprubahan
+New Budget…	Bagong Badyet…
+New transaction	Bagong transaksyon
+No matches	Walang tugma
+No matching transactions	Walang tumutugmang transaksyon
+No transactions this month	Walang transaksyon ngayong buwan
+No transfer	Walang transfer
+None due	Walang takda
+Note	Tala
+On-Budget Accounts	Mga Account sa Badyet
+Open Recent	Buksan ang Kamakailan
+Open a budget on this device	Magbukas ng badyet sa device na ito
+Open from Dropbox	Buksan mula sa Dropbox
+Open from Google Drive	Buksan mula sa Google Drive
+Open from iCloud Drive	Buksan mula sa iCloud Drive
+Opened {0}.	Nabuksan ang {0}.
+Pair manually	Ipares nang manu-mano
+Passcode	Passcode
+Pending sync	Naghihintay ma-sync
+Reconciled	Na-reconcile
+Restore a budget from ZIP	I-restore ang badyet mula sa ZIP
+Restore budget ZIP…	I-restore ang badyet mula sa ZIP…
+Saved budgets	Mga naka-save na badyet
+Scan desktop QR code	I-scan ang QR code sa computer
+Search transactions	Maghanap ng mga transaksyon
+Set allocation	Itakda ang alokasyon
+Set up your budget	I-set up ang iyong badyet
+Settings	Mga Setting
+Split	Hatiin
+Start pairing	Simulan ang pagpapares
+Sync with a computer over Wi-Fi	Mag-sync sa computer gamit ang Wi-Fi
+System default	Default ng system
+The budget file is larger than 64 MB.	Mas malaki sa 64 MB ang file ng badyet.
+Transaction	Transaksyon
+Transactions	Mga Transaksyon
+Transfer to	I-transfer sa
+Try again	Subukan muli
+Uncleared	Hindi Cleared
+Unhide Category	Ipakitang Muli ang Kategorya
+Upload	I-upload
+Waiting for desktop…	Naghihintay sa computer…
+Wi-Fi Sync	Wi-Fi Sync
+Amount to cover {0}	Halagang pantakip sa {0}
+Budget refreshed from Dropbox.	Na-refresh ang badyet mula sa Dropbox.
+Budget refreshed from iCloud Drive.	Na-refresh ang badyet mula sa iCloud Drive.
+Budget refreshed.	Na-refresh ang badyet.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Hindi mahanap ang folder ng settings ng computer na ito, kaya hindi mase-save ang mga cloud sign-in.
+Choose a payee to rename it or combine others into it.	Pumili ng binayaran para palitan ang pangalan nito o pagsamahin ang iba rito.
+Choose where to restore the budget	Piliin kung saan ire-restore ang badyet
+Close all master categories	Isara ang lahat ng pangunahing kategorya
+Cloud budgets	Mga cloud na badyet
+Cloud sync failed: {0}	Hindi nagtagumpay ang cloud sync: {0}
+Combine payees	Pagsamahin ang mga binayaran
+Copy to Dropbox with a new name	Kopyahin sa Dropbox na may bagong pangalan
+Could not set up this computer’s budget identity.	Hindi ma-set up ang pagkakakilanlan ng computer na ito sa badyet.
+Cover Overspending…	Takpan ang Sobrang Gastos…
+Deleted {0}.	Na-delete ang {0}.
+Downloading the budget from {0}…	Dina-download ang badyet mula sa {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Kailangan sa pag-sign in sa Dropbox ang app key ng isang Dropbox app na may access sa mga file. Itakda ang OB_DROPBOX_APP_KEY bago simulan ang Jolly Budget.
+Edit Account	I-edit ang Account
+Edit Account…	I-edit ang Account…
+End Wi-Fi pairing before opening another budget.	Tapusin ang pagpapares sa Wi-Fi bago magbukas ng ibang badyet.
+Enter details manually	Ilagay ang mga detalye nang manu-mano
+Export budget and register	I-export ang badyet at rehistro
+Export budget and register (CSV, QIF)…	I-export ang badyet at rehistro (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Tapusin ang pag-sign in sa Dropbox sa iyong web browser.
+Finish signing in to Google Drive in your web browser.	Tapusin ang pag-sign in sa Google Drive sa iyong web browser.
+Looking for budgets in {0}…	Naghahanap ng mga badyet sa {0}…
+Master category	Pangunahing kategorya
+Mobile budget synced.	Na-sync ang badyet sa telepono.
+Month note saved.	Na-save ang tala ng buwan.
+New Budget	Bagong Badyet
+No category can cover the shortfall in this view.	Walang kategorya sa view na ito na makakatakip sa kulang.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Sa telepono mo, buksan ang Wi-Fi Sync at piliin ang Simulan ang pagpapares.
+Only a category no transaction uses can be deleted.	Kategoryang hindi ginagamit ng anumang transaksyon lang ang puwedeng i-delete.
+Only an empty master category can be deleted.	Walang lamang pangunahing kategorya lang ang puwedeng i-delete.
+Open Dropbox budget…	Buksan ang badyet sa Dropbox…
+Open all master categories	Buksan ang lahat ng pangunahing kategorya
+Payee Settings	Mga Setting ng Binayaran
+Phone IP address	IP address ng telepono
+Phone passcode	Passcode ng telepono
+Rename	Palitan ang pangalan
+Rename, Note or Delete…	Palitan ang Pangalan, Lagyan ng Tala o I-delete…
+Renamed to {0}.	Bagong pangalan: {0}.
+Restore budget ZIP	I-restore ang badyet mula sa ZIP
+Scan QR code	I-scan ang QR code
+Sign in to {0} from the File menu to sync this budget.	Mag-sign in sa {0} mula sa menu na File para ma-sync ang badyet na ito.
+Signed out of {0}.	Naka-sign out na sa {0}.
+Syncing…	Nagsi-sync…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Nasa {0} {1} na ang badyet. Binuksan ng Jolly Budget ang kopya sa cloud at pinananatili itong naka-sync. Ito na ang patuloy mong gamitin; hindi na ina-update ang orihinal sa computer na ito.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Ia-upload nito ang badyet sa {0} {1} at doon na ito isi-sync sa halip na sa {2}. Mananatili ang kopya sa {2}, pero hindi na nito matatanggap ang mga pagbabago ng computer na ito. Ilipat din ang iba mong device sa bagong kopya, o magkakaiba ang dalawa.
+Undo	I-undo
+Uploading the budget to {0}…	Ina-upload ang badyet sa {0}…
+Apply	Ilapat
+Swap with Payees	Ipagpalit sa mga Binayaran
++ Line	+ Linya
+Close {0}?	Isara ang {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Lilipat ang account sa Mga Saradong Account. Mananatili sa badyet ang mga transaksyon nito.
+Imported and matched with a transaction you entered: approve it to accept the match	Na-import at naitugma sa transaksyong inilagay mo: aprubahan para tanggapin ang pagtutugma
+Entered automatically: approve it to accept it	Awtomatikong nailagay: aprubahan para tanggapin
+Open from Yandex Disk	Buksan mula sa Yandex Disk
+Open from Yandex Disk…	Buksan mula sa Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	Tapusin ang pag-sign in sa Yandex Disk sa iyong web browser.
+Sync Yandex Disk now	I-sync ang Yandex Disk ngayon
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Walang nahanap na badyet ng YNAB sa Yandex Disk /jolly-budget.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Ilagay ang .ynab4 folder ng iyong badyet sa Yandex Disk /jolly-budget, hintaying matapos ang pag-upload at subukan muli.
+Save a Version	Mag-save ng Bersyon
+Version saved.	Na-save ang bersyon.
+Open as a copy	Buksan bilang kopya
+Open from Dropbox account…	Buksan mula sa Dropbox account…
+Open from local Dropbox folder…	Buksan mula sa lokal na Dropbox folder…
+(No Category)	(Walang Kategorya)
+1 transaction	1 transaksyon
+Add a New Rename Rule	Magdagdag ng Bagong Panuntunan sa Pangalan
+Approve	Aprubahan
+Autocomplete (all payees):	Autocomplete (lahat ng binayaran):
+Automatically categorize this payee as:	Awtomatikong ikategorya ang binayarang ito bilang:
+Categorize As	Ikategorya Bilang
+Category changed.	Napalitan ang kategorya.
+Changed the category of {0} transactions.	Napalitan ang kategorya ng {0} transaksyon.
+Click to rename	I-click para palitan ang pangalan
+Combine {0} into {1}? Their transactions will be renamed.	Pagsamahin ang {0} sa {1}? Papalitan ang pangalan sa mga transaksyon nila.
+Combined {0} payees.	Pinagsama ang {0} binayaran.
+Contains	Naglalaman ng
+Ends with	Nagtatapos sa
+For one transaction dated in the future.	Para sa isang transaksyong may petsa sa hinaharap.
+Imported transactions can't be renamed to a transfer.	Hindi puwedeng gawing transfer ang pangalan ng mga na-import na transaksyon.
+Imported transactions named like this get this payee from now on.	Mula ngayon, ang mga na-import na transaksyong ganito ang pangalan ay magkakaroon ng binayarang ito.
+Is	Ay
+List and Autocomplete this payee	Ilista at I-autocomplete ang binayarang ito
+Make recurring…	Gawing paulit-ulit…
+Match	Itugma
+Matched. Approve it to accept the match.	Naitugma. Aprubahan para tanggapin ang pagtutugma.
+Matches: {0}	Mga tugma: {0}
+Move to account	Ilipat sa account
+Move to scheduler…	Ilipat sa iskedyul…
+Moved 1 transaction.	Nailipat ang 1 transaksyon.
+Moved to Scheduled Transactions.	Nailipat sa Mga Naka-iskedyul na Transaksyon.
+Moved {0} transactions.	Nailipat ang {0} transaksyon.
+No other payee matches these rules.	Walang ibang binayaran na tumutugma sa mga panuntunang ito.
+Nothing to change.	Walang babaguhin.
+Nothing was moved.	Walang nailipat.
+Only the rule is added; no payee changes name.	Panuntunan lang ang idadagdag; walang binayarang magpapalit ng pangalan.
+Payee saved.	Na-save ang binayaran.
+Payee settings…	Mga setting ng binayaran…
+Payees renamed: {0}	Mga binayarang pinalitan ang pangalan: {0}
+Reject (Delete)	Tanggihan (I-delete)
+Remove this rule	Alisin ang panuntunang ito
+Rename Existing Payees	Palitan ang Pangalan ng mga Kasalukuyang Binayaran
+Rename Like Payees	Palitan ang Pangalan ng mga Katulad na Binayaran
+Rename imported transactions to {0} if payee:	Palitan ng {0} ang pangalan ng mga na-import na transaksyon kung ang binayaran ay:
+Rename like payees…	Palitan ang pangalan ng mga katulad na binayaran…
+Rename payees that	Palitan ang pangalan ng mga binayarang
+Rename rules saved.	Na-save ang mga panuntunan sa pangalan.
+Starts with	Nagsisimula sa
+That payee no longer exists.	Wala na ang binayarang iyon.
+Their old names become rename rules.	Magiging mga panuntunan sa pangalan ang mga luma nilang pangalan.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Lagyan ng tsek ang isang na-import na transaksyon at isang inilagay nang mano-mano, sa iisang account at magkaparehong halaga.
+Transfer payees can't be combined.	Hindi puwedeng pagsamahin ang mga binayaran sa transfer.
+Transfers don't get a category automatically.	Hindi awtomatikong nabibigyan ng kategorya ang mga transfer.
+Unmatch	Paghiwalayin
+Unmatched.	Napaghiwalay na.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Kapag naka-off ito, hindi iminumungkahi ang binayaran habang nagta-type ka. Hindi nagbabago ang mga transaksyon nito.
+Rename them to	Palitan ang pangalan nila ng
+(used in {0})	(ginagamit sa {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} ang hindi inilipat (na-reconcile, o transfer na hindi puwedeng ilipat doon).
+{0} payees will become one:	{0} binayaran ang magiging isa:
+Back	Bumalik
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Suriin ang status ng sync sa desktop app ng storage provider at gawing available offline ang buong badyet. Mga detalye: {0}
+Close guide	Isara ang gabay
+Cloud sync	Cloud sync
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Hindi masimulan ang cloud sync. Suriin ang folder ng settings ng app at mag-sign in muli sa Mga cloud account.
+Details	Mga detalye
+Dismiss	I-dismiss
+Edit balance	I-edit ang balanse
+Is {0} your starting balance?	{0} ba ang panimulang balanse mo?
+Keep zero balance	Panatilihing zero ang balanse
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Tiyaking naka-sign in ka sa tamang account at nasa jolly-budget folder nito ang kumpletong .ynab4 package.
+Personal/Family	Personal/Pamilya
+Small Business	Maliit na Negosyo
+Start walkthrough	Simulan ang tour
+Starting categories	Mga panimulang kategorya
+Step {0} of {1}	Hakbang {0} sa {1}
+Take a short tour of categories, accounts, and planning your first month.	Kumuha ng maikling tour sa mga kategorya, account at pagpaplano ng una mong buwan.
+The app settings folder is unavailable.	Hindi available ang folder ng settings ng app.
+You can keep this balance or go back and enter another amount.	Puwede mong panatilihin ang balanseng ito o bumalik at maglagay ng ibang halaga.
+Your new budget is ready	Handa na ang bago mong badyet
+Date of Current Balance:	Petsa ng Kasalukuyang Balanse:
+You can always change this later	Puwede mo itong baguhin mamaya
+Select an Account Type…	Pumili ng Uri ng Account…
+This account should affect my budget	Dapat makaapekto sa badyet ko ang account na ito
+This account should not affect my budget	Hindi dapat makaapekto sa badyet ko ang account na ito
+Edit category	I-edit ang kategorya
+Hide this category	Itago ang kategoryang ito
+Delete this category	I-delete ang kategoryang ito
+Delete Note	I-delete ang Tala
+Click to add a note here	I-click para magdagdag ng tala rito
+Edit Payees	I-edit ang mga Binayaran
+Budget Categories	Mga Kategorya ng Badyet
+What date do you want to reconcile against?	Sa anong petsa mo gustong mag-reconcile?
+What is your account balance on that date?	Magkano ang balanse ng account mo sa petsang iyon?
+Fill in all empty budget cells with:	Punan ang lahat ng blangkong cell ng badyet ng:
+Remove Flag	Alisin ang Bandila
+Create a New Account	Gumawa ng Bagong Account
+Budget Account	Account sa Badyet
+Off-Budget	Labas ng Badyet
+Add Category	Magdagdag ng Kategorya
+Memorized Payees	Mga Natandaang Binayaran
+Budget values used last month	Mga halaga ng badyet noong nakaraang buwan
+Average outflows for the last {0} months	Average na lumabas sa huling {0} buwan
+Average outflows for the last year	Average na lumabas noong nakaraang taon
+Name:	Pangalan:
+Current Balance:	Kasalukuyang Balanse:
+Type:	Uri:
+Go to Accounts	Pumunta sa Mga Account
+Go to Budget	Pumunta sa Badyet
+Go to Reports	Pumunta sa Mga Ulat
+Go to Payee Settings	Pumunta sa Mga Setting ng Binayaran
+Help	Tulong
+User Guide (English)	Gabay ng User (Ingles)
+Getting Started	Pagsisimula
+About {0}	Tungkol sa {0}
+Quit {0}	Isara ang {0}
+Hide {0}	Itago ang {0}
+Hide Others	Itago ang Iba
+Services	Mga Serbisyo
+Window	Window
+Minimize	I-minimize
+Zoom	Mag-zoom
+Meet your budget	Kilalanin ang iyong badyet
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Ang Nakabadyet ang inilalaan mo. Ang Lumabas ang ginagastos mo. Ang Balanse ang natitira.
+Choose your categories	Piliin ang mga kategorya mo
+Expand a group to see its categories. Use + to add a group or category.	Buksan ang isang grupo para makita ang mga kategorya nito. Gamitin ang + para magdagdag ng grupo o kategorya.
+Add your first account	Idagdag ang una mong account
+Add an on-budget account with its current balance and date to continue.	Magdagdag ng account sa badyet na may kasalukuyang balanse at petsa para magpatuloy.
+Check the starting balance	Suriin ang panimulang balanse
+Check the account’s starting balance in its register.	Suriin ang panimulang balanse ng account sa rehistro nito.
+Give Every Dollar a Job	Bigyan ng Trabaho ang Bawat Piso
+Assign money in the Budgeted column, starting with what you need before payday.	Maglaan ng pera sa kolum na Nakabadyet, simula sa kailangan mo bago ang araw ng suweldo.
+Save for a Rainy Day	Mag-ipon Para sa Oras ng Kagipitan
+Set aside a little each month for future bills. Unspent amounts carry forward.	Magtabi ng kaunti bawat buwan para sa mga susunod na bayarin. Dadalhin sa susunod ang hindi nagastos.
+Roll with the Punches	Umangkop sa mga Pagbabago
+Open an overspent category’s balance and use Cover Overspending to move money.	Buksan ang balanse ng kategoryang sobra ang gastos at gamitin ang Takpan ang Sobrang Gastos para maglipat ng pera.
+Live on Last Month’s Income	Mabuhay sa Kita ng Nakaraang Buwan
+After covering this month’s bills, set aside what you can for next month.	Kapag natakpan na ang mga bayarin ngayong buwan, magtabi ng makakaya mo para sa susunod.
+Next	Susunod
+Account saved.	Na-save ang account.
+Category saved.	Na-save ang kategorya.
+Scheduled transaction saved.	Na-save ang naka-iskedyul na transaksyon.
+Scheduled transaction deleted.	Na-delete ang naka-iskedyul na transaksyon.
+Transaction added.	Naidagdag ang transaksyon.
+Transactions approved: {0}	Mga naaprubahang transaksyon: {0}
+Transactions updated: {0}	Mga na-update na transaksyon: {0}
+Transactions deleted: {0}	Mga na-delete na transaksyon: {0}
+Transactions restored: {0}	Mga na-restore na transaksyon: {0}
+Account closed.	Naisara ang account.
+Account reopened.	Nabuksan muli ang account.
+Category hidden.	Naitago ang kategorya.
+Category restored.	Naibalik ang kategorya.
+Budgeted {0} in {1}.	Naibadyet ang {0} sa {1}.
+Covered {0} from another category.	Natakpan ang {0} mula sa ibang kategorya.
+Moved {0} between categories.	Nailipat ang {0} sa pagitan ng mga kategorya.
+Overspending will come out of next month’s Available to Budget.	Ibabawas ang sobrang gastos sa Puwedeng Ibadyet sa susunod na buwan.
+Overspending will carry forward in this category.	Dadalhin sa susunod ang sobrang gastos sa kategoryang ito.
+Exported to {0}.	Na-export sa {0}.
+Could not export: {0}	Hindi ma-export: {0}
+Could not import: {0}	Hindi ma-import: {0}
+Could not read {0}.	Hindi mabasa ang {0}.
+No transactions to import in {0}.	Walang mai-import na transaksyon sa {0}.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Hindi mabasa ng Jolly Budget ang mga petsa sa file na ito. Gamitin ang MM/DD/YYYY, DD/MM/YYYY o YYYY/MM/DD.
+Open a budget before importing a bank file.	Magbukas ng badyet bago mag-import ng file ng bangko.
+Transactions to import: {0}	Mga transaksyong ii-import: {0}
+Choose an account…	Pumili ng account…
+Reconciled transactions: {0}. Reconciled up to {1}.	Mga na-reconcile na transaksyon: {0}. Na-reconcile hanggang {1}.
+A balance adjustment was added for the difference.	Nagdagdag ng balance adjustment para sa diperensya.
+Could not restore the budget ZIP: {0}	Hindi ma-restore ang ZIP ng badyet: {0}
+Could not create the budget: {0}	Hindi magawa ang badyet: {0}
+Pick an account.	Pumili ng account.
+Pick the account to transfer to.	Piliin ang account na paglilipatan.
+Choose how often it repeats.	Piliin kung gaano kadalas ito umuulit.
+Enter an outflow or an inflow.	Maglagay ng labas o pasok.
+Enter the amount to transfer as an outflow.	Ilagay bilang labas ang halagang ililipat.
+Enter a signed amount on each split line.	Maglagay ng halagang may sign sa bawat linya ng paghahati.
+Split amounts must add up to {0}.	Dapat umabot sa {0} ang kabuuan ng mga hinating halaga.
+The date should look like {0}.	Dapat ganito ang itsura ng petsa: {0}.
+Give the account a name.	Bigyan ng pangalan ang account.
+This transaction has changed. Open it again to edit it.	Nagbago ang transaksyong ito. Buksan muli para i-edit.
+Cleared: click to mark uncleared	Cleared: i-click para markahang hindi cleared
+Uncleared: click to mark cleared	Hindi cleared: i-click para markahang cleared
+Edit Scheduled Transaction	I-edit ang Naka-iskedyul na Transaksyon
+Save and add another	I-save at magdagdag ng isa pa
+To account…	Papunta sa account…
+From account…	Mula sa account…
+Bank:	Bangko:
+Yours:	Sa iyo:
+No spending in this timeframe	Walang gastos sa panahong ito
+Could not save: {0}	Hindi ma-save: {0}
+Saved to {0}.	Na-save sa {0}.
+Could not open cloud budgets	Hindi mabuksan ang mga cloud na badyet
+Could not download the budget	Hindi ma-download ang badyet
+Could not upload the budget	Hindi ma-upload ang badyet
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Hindi pinahintulutan ng provider ang koneksyong ito. Mag-sign in muli at aprubahan ang access sa browser mo.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Tinanggihan ng provider ang access. Tiyaking may pahintulot kang basahin at isulat ang badyet, o mag-sign in gamit ang account na nagmamay-ari nito.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	May badyet na sa cloud na ganito ang pangalan. Buksan ang kasalukuyang kopya, o bigyan ng ibang pangalan ang lokal na badyet bago mag-upload.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Hindi mahanap ang isang kinakailangang file. Tiyaking available sa cloud ang kumpletong .ynab4 package at hindi ito nailipat o na-delete.
+The provider has run out of storage. Free space in your cloud account, then try again.	Naubusan ng storage ang provider. Magbakante ng espasyo sa cloud account mo, saka subukan muli.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Pansamantalang hindi available ang provider o nililimitahan ang mga request. Maghintay sandali, saka subukan muli.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Hindi maabot ng Jolly Budget ang provider. Suriin ang koneksyon mo sa internet, saka subukan muli.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Nagbago ang cloud na badyet habang gumagana ang Jolly Budget. Hayaang matapos mag-sync ang ibang device, saka subukan muli.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Hindi bumalik ang browser sa Jolly Budget. Isara ang ibang window ng pag-sign in at subukan muli. Kung may iniulat na redirect error ang provider, ibahagi ang mga detalye sa support.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Hindi makapagsulat ang Jolly Budget sa computer na ito. Suriin ang espasyo sa disk at kung makakapagsulat ka sa folder ng badyet o ng settings.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Biglang huminto ang operasyon sa cloud. Subukan muli. Kung huminto ulit, ibahagi ang mga detalye sa support.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Tiyaking nabubuksan mo ang badyet sa cloud account mo, saka subukan muli. Kung magpatuloy ang problema, ibahagi ang mga detalye sa support.
+Open a cloud budget	Magbukas ng cloud na badyet
+No budgets found	Walang nahanap na badyet
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	I-upload ang badyet mula sa Jolly Budget at mag-sign in gamit ang parehong Google account sa bawat device.
+Check cloud folder	Suriin ang cloud folder
+Move cloud budget	Ilipat ang cloud na badyet
+Find existing budget	Hanapin ang kasalukuyang badyet
+Sign in again	Mag-sign in muli
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Hindi available ang nakabahaging iCloud folder ng Jolly Budget. I-on ang iCloud Drive sa Mac na ito at buksan ang Jolly Budget sa iPhone o iPad mo gamit ang parehong Apple Account.
+Enter the phone’s local IPv4 address.	Ilagay ang lokal na IPv4 address ng telepono.
+Enter the eight-character passcode shown on the phone.	Ilagay ang walong-karakter na passcode na nakikita sa telepono.
+Wi-Fi pairing expired.	Nag-expire ang pagpapares sa Wi-Fi.
+Could not open the user guide.	Hindi mabuksan ang gabay ng user.
+Previous topic	Nakaraang paksa
+Saving…	Sine-save…
+Rename budget	Palitan ang pangalan ng badyet
+My budget	Ang badyet ko
+This budget is read-only.	Read-only ang badyet na ito.
+The cloud upload is still pending.	Nakabinbin pa ang pag-upload sa cloud.
+The synced budget changed. This transaction is outside the current filter.	Nagbago ang naka-sync na badyet. Wala sa kasalukuyang filter ang transaksyong ito.
+Enter at least two splits that add up to the transaction amount.	Maglagay ng hindi bababa sa dalawang hati na ang kabuuan ay ang halaga ng transaksyon.
+Frequency unavailable	Hindi available ang dalas
+Getting location…	Kinukuha ang lokasyon…
+Find nearby	Maghanap sa malapit
+No saved payees are nearby.	Walang naka-save na binayaran sa malapit.
+No saved payee locations for this budget.	Walang naka-save na lokasyon ng binayaran para sa badyet na ito.
+Location saved for {0} on this device.	Na-save sa device na ito ang lokasyon ng {0}.
+Could not complete the location action. You can still choose or enter a payee.	Hindi makumpleto ang aksyon sa lokasyon. Puwede ka pa ring pumili o maglagay ng binayaran.
+Remove from ZIP copy	Alisin sa kopyang ZIP
+Remove transaction from the exported copy?	Alisin ang transaksyon sa na-export na kopya?
+iCloud Drive is not available.	Hindi available ang iCloud Drive.
+A different budget with the same name already exists in /jolly-budget.	May ibang badyet na sa /jolly-budget na pareho ang pangalan.
+category.MasterCategory/__PreYNABDebtMaster__	Utang Bago ang Badyet
+Turquoise	Turkesa
+Indigo	Indigo
+Graphite	Grapayt
+Sign in to {0}…	Mag-sign in sa {0}…
+Stop syncing…	Ihinto ang pag-sync…
+Stop syncing this budget	Ihinto ang pag-sync ng badyet na ito
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Magse-save ito ng kopya sa folder na pipiliin mo at bubuksan iyon. Mananatili ang kopya sa {0}, pero hindi na nito matatanggap ang mga pagbabago sa computer na ito.
+Changes made on other devices since the last sync aren’t included.	Hindi kasama ang mga pagbabagong ginawa sa ibang device mula noong huling pag-sync.
+Signed in to {0}.	Naka-sign in na sa {0}.
+This budget is now only on this computer, in {0}.	Nasa computer lang na ito ngayon ang badyet na ito, sa {0}.
+Choose folder…	Pumili ng folder…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Pumili ng folder na hindi sini-sync ng Dropbox o iCloud Drive.

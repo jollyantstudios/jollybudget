@@ -1,0 +1,231 @@
+A budget write is already in progress.	Budžetā jau notiek rakstīšana.
+A location update is already in progress.	Atrašanās vieta jau tiek atjaunināta.
+A queued transaction has no matching account.	Rindā esošam darījumam nav atbilstoša konta.
+Action	Darbība
+Add budget	Pievienot budžetu
+Add transaction in this category	Pievienot darījumu šajā kategorijā
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Pēc autorizācijas Dropbox atgriezieties šeit un ielīmējiet Dropbox parādīto kodu.
+Allow location access in your device settings to find nearby payees.	Ierīces iestatījumos atļaujiet piekļuvi atrašanās vietai, lai atrastu tuvumā esošus saņēmējus.
+Amount to move	Pārvietojamā summa
+App lock	Lietotnes bloķēšana
+Authorization code	Autorizācijas kods
+Authorization link copied	Autorizācijas saite nokopēta
+Authorize Dropbox	Autorizēt Dropbox
+Back up now	Dublēt tūlīt
+Budget archive is larger than 64 MB.	Budžeta arhīvs ir lielāks par 64 MB.
+Camera unavailable. Allow camera access to scan the pairing code.	Kamera nav pieejama. Atļaujiet piekļuvi kamerai, lai noskenētu savienošanas kodu.
+Carry in this category	Pārnest šajā kategorijā
+Check number (optional)	Čeka numurs (nav obligāts)
+Check the desktop register	Pārbaudiet reģistru datorā
+Checking Dropbox…	Pārbauda Dropbox…
+Choose a Jolly Budget recovery file.	Izvēlieties Jolly Budget atkopšanas failu.
+Choose budget month	Izvēlēties budžeta mēnesi
+Choose payee	Izvēlēties saņēmēju
+Choose the phone’s Wi-Fi address	Izvēlieties tālruņa Wi-Fi adresi
+Choose {0}	Izvēlēties: {0}
+Clear search and filters	Notīrīt meklēšanu un filtrus
+Clear sent batch	Notīrīt nosūtīto partiju
+Cloud budget file is too large.	Mākoņa budžeta fails ir pārāk liels.
+Cloud package contains ambiguous file names.	Mākoņa pakotnē ir neviennozīmīgi failu nosaukumi.
+Cloud package is nested too deeply.	Mākoņa pakotnē ir pārāk daudz mapju līmeņu.
+Cloud recovery copy saved.	Atkopšanas kopija saglabāta mākonī.
+Cloud sync for this budget	Šī budžeta sinhronizācija ar mākoni
+Connect this phone to Wi-Fi first.	Vispirms pievienojiet šo tālruni Wi-Fi tīklam.
+Connected to Dropbox	Savienots ar Dropbox
+Copy authorization link	Kopēt autorizācijas saiti
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Kopējiet budžetu uz Dropbox no datora lietotnes, pagaidiet, līdz Dropbox sinhronizējas, un pārbaudiet, vai abas ierīces izmanto vienu Dropbox kontu.
+Could not confirm the cloud edit. Sync before trying again.	Nevarēja apstiprināt izmaiņu mākonī. Pirms mēģināt vēlreiz, sinhronizējiet.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Nevarēja izveidot savienojumu ar Jolly Budget datorā. Pārbaudiet Wi-Fi un noskenējiet jaunu kodu.
+Could not export the edited budget ZIP.	Nevarēja eksportēt rediģētā budžeta ZIP.
+Could not import the cloud budget.	Nevarēja importēt mākoņa budžetu.
+Could not link your Dropbox account.	Nevarēja piesaistīt jūsu Dropbox kontu.
+Could not listen on Wi-Fi port {0}.	Nevarēja klausīties Wi-Fi portā {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Nevarēja atvērt Dropbox. Nokopējiet autorizācijas saiti un atveriet to pārlūkā.
+Could not open the budget from Dropbox.	Nevarēja atvērt budžetu no Dropbox.
+Could not open the cloud backup folder.	Nevarēja atvērt dublējumu mapi mākonī.
+Could not read saved locations.	Nevarēja nolasīt saglabātās vietas.
+Could not read the app lock setting.	Nevarēja nolasīt lietotnes bloķēšanas iestatījumu.
+Could not refresh the budget from Dropbox.	Nevarēja atsvaidzināt budžetu no Dropbox.
+Could not register this device. Try again.	Nevarēja reģistrēt šo ierīci. Mēģiniet vēlreiz.
+Could not register this phone with the Dropbox budget.	Nevarēja reģistrēt šo tālruni Dropbox budžetā.
+Could not remove the saved location.	Nevarēja noņemt saglabāto vietu.
+Could not save the app lock setting.	Nevarēja saglabāt lietotnes bloķēšanas iestatījumu.
+Could not save the appearance preference.	Nevarēja saglabāt izskata preferenci.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Nevarēja saglabāt atkopšanas kopiju mākonī. Iestatījumos pamēģiniet Dublēt tūlīt.
+Could not save the cloud sync preference.	Nevarēja saglabāt mākoņa sinhronizācijas preferenci.
+Could not save the language preference.	Nevarēja saglabāt valodas preferenci.
+Could not save the transaction queue.	Nevarēja saglabāt darījumu rindu.
+Could not send the queued transactions to Dropbox.	Nevarēja nosūtīt rindā esošos darījumus uz Dropbox.
+Deduct from Available to Budget	Atņemt no Pieejams budžetam
+Desktop budget received.	Budžets no datora saņemts.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Dators noraidīja Wi-Fi sinhronizāciju. Pārbaudiet, vai ir atvērts tas pats budžets, un noskenējiet jaunu kodu.
+Desktop did not confirm the transaction queue.	Dators neapstiprināja darījumu rindu.
+Desktop did not request the transaction queue.	Dators nepieprasīja darījumu rindu.
+Desktop disconnected before receiving the response.	Dators atvienojās, pirms saņēma atbildi.
+Desktop upload timed out.	Augšupielādei no datora iestājās noildze.
+Device authentication could not finish ({0}). Try again.	Ierīces autentifikāciju nevarēja pabeigt ({0}). Mēģiniet vēlreiz.
+Device authentication was canceled.	Ierīces autentifikācija atcelta.
+Discard	Atmest
+Discard budget changes?	Vai atmest budžeta izmaiņas?
+Discard transaction changes?	Vai atmest darījuma izmaiņas?
+Disconnect Dropbox for this session	Atvienot Dropbox šai sesijai
+Download a budget from Dropbox. Phone edits stay in the local queue.	Lejupielādējiet budžetu no Dropbox. Tālrunī veiktās izmaiņas paliek lokālajā rindā.
+Dropbox app key	Dropbox lietotnes atslēga
+Dropbox authorization is temporarily unavailable.	Dropbox autorizācija īslaicīgi nav pieejama.
+Dropbox budget downloaded.	Dropbox budžets lejupielādēts.
+Dropbox budget synced.	Dropbox budžets sinhronizēts.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox nepieņēma autorizācijas kodu. Sāciet autorizāciju vēlreiz.
+Dropbox did not return a file revision.	Dropbox neatgrieza faila versiju.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox neatgriezās Jolly Budget. Atļaujiet pārlūkam atvērt saites lietotnēs vai izmantojiet manuālu autorizācijas kodu.
+Edit budget ZIP	Rediģēt budžeta ZIP
+Edit queued transaction	Rediģēt rindā esošu darījumu
+Edit synced budget	Rediģēt sinhronizēto budžetu
+Edit transactions in ZIP	Rediģēt darījumus ZIP failā
+Edited budget ZIP exported.	Rediģētā budžeta ZIP eksportēts.
+Enter a month in YYYY-MM format	Ievadiet mēnesi formātā GGGG-MM
+Enter a unique budget name.	Ievadiet unikālu budžeta nosaukumu.
+Enter a valid amount, including zero	Ievadiet derīgu summu, var būt arī nulle
+Enter due transactions and export ZIP	Ievadīt darījumus, kam pienācis termiņš, un eksportēt ZIP
+Enter scheduled transactions in ZIP	Ievadīt plānotos darījumus ZIP failā
+Expected a multipart YNAB 4 upload.	Bija gaidāma daudzdaļu YNAB 4 augšupielāde.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Pabeidziet autorizāciju Dropbox un atgriezieties Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Pirms atsvaidzināt no Dropbox, pabeidziet pārskatīt pa Wi-Fi nosūtīto partiju.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Pirms atsvaidzināt no mākoņa, pabeidziet pārskatīt pa Wi-Fi nosūtīto partiju.
+Forget	Aizmirst
+Forget this location	Aizmirst šo vietu
+Forget this location for {0}?	Vai aizmirst šo vietu saņēmējam {0}?
+From category	No kategorijas
+From the last desktop snapshot. Manage schedules in the desktop application.	No pēdējā datora momentuzņēmuma. Plānotos darījumus pārvaldiet datora lietotnē.
+Google Drive budget synced.	Google Drive budžets sinhronizēts.
+Google Drive contains duplicate budget file names.	Google Drive ir dublēti budžeta failu nosaukumi.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Ja neviens nosūtītais darījums nav saņemts, ievietojiet tos rindā vēlreiz. Ja saņemti visi un pēdējais momentuzņēmums tos jau rāda, notīriet nosūtīto partiju. Pretējā gadījumā atstājiet to gaidām.
+Import a budget from this provider to pull its changes.	Importējiet budžetu no šī nodrošinātāja, lai saņemtu tā izmaiņas.
+Import budget ZIP	Importēt budžetu no ZIP
+Import from Dropbox	Importēt no Dropbox
+Import from Google Drive	Importēt no Google Drive
+Import from iCloud Drive	Importēt no iCloud Drive
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	Datorā lietotnē Jolly Budget izvēlieties Fails → Savienot pārī ar tālruni, izmantojot Wi-Fi.
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	Pirms sinhronizācijas YNAB 4 atveriet “{0}”. Vecā datora lietotne pieprasa rindā esošos darījumus, pirms augšupielādē savu momentuzņēmumu.
+Invalid budget amount.	Nederīga budžeta summa.
+Invalid cursor.	Nederīgs kursors.
+Invalid saved budget identifier.	Nederīgs saglabātā budžeta identifikators.
+Invalid transaction date.	Nederīgs darījuma datums.
+Keep editing	Turpināt rediģēšanu
+Last Dropbox download	Pēdējā lejupielāde no Dropbox
+Last Wi-Fi sync	Pēdējā Wi-Fi sinhronizācija
+Left to allocate	Vēl jāiedala
+Light Sidebar	Gaiša sānjosla
+Link Account	Piesaistīt kontu
+Link your Dropbox account again.	Vēlreiz piesaistiet savu Dropbox kontu.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Vēlreiz piesaistiet savu Dropbox kontu. Izmaiņu sūtīšanai vajadzīga atļauja rakstīt Dropbox.
+Linked budget	Piesaistītais budžets
+Manage locations saved on this device	Pārvaldīt šajā ierīcē saglabātās vietas
+Month (YYYY-MM)	Mēnesis (GGGG-MM)
+My Drive has more than one jolly-budget folder. Keep one and try again.	Manā diskā ir vairāk nekā viena mape jolly-budget. Paturiet vienu un mēģiniet vēlreiz.
+Nearby payees	Tuvumā esošie saņēmēji
+Needs desktop approval	Jāakceptē datorā
+New total budgeted	Jaunā kopā iedalītā summa
+Newest first	Vispirms jaunākie
+Next year	Nākamais gads
+No YNAB budgets were found in Dropbox /jolly-budget.	Dropbox /jolly-budget netika atrasts neviens YNAB budžets.
+No YNAB budgets were found in Google Drive /jolly-budget.	Google Drive /jolly-budget netika atrasts neviens YNAB budžets.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	iCloud Drive /jolly-budget netika atrasts neviens YNAB budžets.
+No locations saved on this device.	Šajā ierīcē nav saglabātu vietu.
+No payee	Bez saņēmēja
+No scheduled transactions in the latest snapshot.	Pēdējā momentuzņēmumā nav plānotu darījumu.
+No transactions	Nav darījumu
+Oldest first	Vispirms vecākie
+Open Dropbox again	Vēlreiz atvērt Dropbox
+Over-allocated	Iedalīts par daudz
+Overspending treatment	Rīcība ar pārtēriņu
+Pairing session ended.	Savienošanas pārī sesija beidzās.
+Paste authorization code	Ielīmēt autorizācijas kodu
+Previous year	Iepriekšējais gads
+Pull changes	Saņemt izmaiņas
+Push changes	Nosūtīt izmaiņas
+Push saves a recovery copy of your budget and queued transactions.	Nosūtot tiek saglabāta budžeta un rindā esošo darījumu atkopšanas kopija.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Ievietojiet budžeta .ynab4 mapi iCloud Drive › Jolly Budget › jolly-budget, pagaidiet, līdz tā tiek augšupielādēta, un mēģiniet vēlreiz.
+Queue again	Ievietot rindā vēlreiz
+Queued	Rindā
+Receiving desktop budget…	Saņem budžetu no datora…
+Refresh from Dropbox	Atsvaidzināt no Dropbox
+Register again	Reģistrēt vēlreiz
+Remove	Noņemt
+Remove queued transaction?	Vai noņemt rindā esošo darījumu?
+Remove this transaction from the synced budget?	Vai noņemt šo darījumu no sinhronizētā budžeta?
+Removing a transfer also removes its linked entry.	Noņemot pārskaitījumu, tiek noņemts arī ar to saistītais ieraksts.
+Rename active budget	Pārdēvēt aktīvo budžetu
+Restore cloud recovery file	Atjaunot mākoņa atkopšanas failu
+Review sent transactions	Pārskatīt nosūtītos darījumus
+Review sent transactions before starting another Wi-Fi sync.	Pirms jaunas Wi-Fi sinhronizācijas pārskatiet nosūtītos darījumus.
+Save line	Saglabāt rindu
+Save payee location	Saglabāt saņēmēja vietu
+Saved budget is missing.	Trūkst saglabātā budžeta.
+Saved payee locations	Saglabātās saņēmēju vietas
+Scheduled transaction	Plānots darījums
+Search or enter a payee	Meklējiet vai ievadiet saņēmēju
+Select a Dropbox budget	Izvēlieties Dropbox budžetu
+Select a Google Drive budget	Izvēlieties Google Drive budžetu
+Select an iCloud Drive budget	Izvēlieties iCloud Drive budžetu
+Send queued transactions?	Vai nosūtīt rindā esošos darījumus?
+Sent	Nosūtīts
+Set up a screen lock in your device settings first.	Vispirms ierīces iestatījumos iestatiet ekrāna bloķēšanu.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Dažas citu ierīču izmaiņas vēl tiek augšupielādētas. Tās tiks importētas nākamajā atsvaidzināšanas reizē.
+Split line	Sadalījuma rinda
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Sāciet savienošanu pārī, lai redzētu tālruņa IP adresi un piekļuves kodu. Ievadiet tos Jolly Budget vai YNAB 4 datorā.
+Starting…	Sāk…
+Sync Dropbox now	Sinhronizēt Dropbox tūlīt
+Sync Google Drive now	Sinhronizēt Google Drive tūlīt
+Sync failed. Your last saved budget is still available.	Sinhronizācija neizdevās. Pēdējais saglabātais budžets joprojām ir pieejams.
+Sync iCloud Drive now	Sinhronizēt iCloud Drive tūlīt
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Šis Dropbox budžets vairs nav pieejams. Atveriet Importēt no Dropbox, lai atsvaidzinātu sarakstu.
+The Dropbox file is too large.	Dropbox fails ir pārāk liels.
+The Wi-Fi transaction queue is too large.	Wi-Fi darījumu rinda ir pārāk liela.
+The active saved budget is missing.	Trūkst aktīvā saglabātā budžeta.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Mākoņa budžets ir vecāks vai nepilnīgs. Pagaidiet, līdz sinhronizācija beidzas.
+The cloud budget kept changing while it downloaded. Try again.	Lejupielādes laikā mākoņa budžets turpināja mainīties. Mēģiniet vēlreiz.
+The desktop snapshot exceeds 64 MB.	Datora momentuzņēmums pārsniedz 64 MB.
+The desktop upload has an invalid boundary.	Datora augšupielādei ir nederīgs atdalītājs.
+The desktop upload was incomplete.	Datora augšupielāde bija nepilnīga.
+The edited ZIP is too large to export on mobile.	Rediģētais ZIP ir pārāk liels eksportēšanai tālrunī.
+The exported copy will include all occurrences due through {0}.	Eksportētajā kopijā būs visi atkārtojumi līdz {0}.
+The incoming budget is missing an account or category used by a queued transaction.	Saņemtajā budžetā trūkst konta vai kategorijas, ko izmanto rindā esošs darījums.
+The linked Dropbox folder is missing.	Trūkst piesaistītās Dropbox mapes.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Trūkst piesaistītās Dropbox mapes. Atveriet Saglabātie budžeti un izvēlieties Importēt no Dropbox, lai atlasītu citu. Saglabātais budžets un gaidošie darījumi joprojām ir šajā ierīcē.
+The recovery file is too large.	Atkopšanas fails ir pārāk liels.
+The saved budget could not be opened.	Saglabāto budžetu nevarēja atvērt.
+The source category cannot cover {0}.	Avota kategorija nevar segt {0}.
+The synced budget changed. Reopen the editor and try again.	Sinhronizētais budžets ir mainījies. Atveriet redaktoru vēlreiz un mēģiniet no jauna.
+The upload did not contain syncFile.ynab4.	Augšupielādē nebija syncFile.ynab4.
+Theme	Motīvs
+This Dropbox budget contains unresolved changes.	Šajā Dropbox budžetā ir neatrisinātas izmaiņas.
+This category has no overspending.	Šajā kategorijā nav pārtēriņa.
+This is a different cloud budget folder.	Šī ir cita mākoņa budžeta mape.
+This phone is registered with the budget again.	Šis tālrunis atkal ir reģistrēts budžetā.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Šķiet, ka šis momentuzņēmums pieder citam budžetam. Pirms sinhronizācijas nomainiet budžetu tālrunī.
+To category	Uz kategoriju
+Transaction export requested by desktop.	Dators pieprasīja darījumu eksportu.
+Transfer from {0}	Pārskaitījums no {0}
+Transfer to {0}	Pārskaitījums uz {0}
+Try automatic authorization	Mēģināt automātisku autorizāciju
+Turn on location services to find nearby payees.	Ieslēdziet atrašanās vietas pakalpojumus, lai atrastu tuvumā esošus saņēmējus.
+Unexpected cloud storage URL.	Negaidīts mākoņkrātuves URL.
+Unknown upload mode.	Nezināms augšupielādes režīms.
+Unlock Jolly Budget	Atbloķēt Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	Atbloķējiet tālruni ar PIN vai paroli un mēģiniet vēlreiz.
+Use a manual authorization code	Izmantot manuālu autorizācijas kodu
+Use last month’s allocation	Izmantot pagājušajā mēnesī iedalīto summu
+Use last month’s net spending	Izmantot pagājušā mēneša neto tēriņus
+Use previous month’s setting	Izmantot iepriekšējā mēneša iestatījumu
+Use your device screen lock or biometrics to reopen Jolly Budget.	Lai atkal atvērtu Jolly Budget, izmantojiet ierīces ekrāna bloķēšanu vai biometriju.
+Use “{0}”	Izmantot “{0}”
+Verify your identity to enable app lock	Apstipriniet identitāti, lai ieslēgtu lietotnes bloķēšanu
+Verify your identity to turn off app lock	Apstipriniet identitāti, lai izslēgtu lietotnes bloķēšanu
+Wi-Fi connection interrupted.	Wi-Fi savienojums pārtrūka.
+iCloud Drive budget synced.	iCloud Drive budžets sinhronizēts.
+iCloud Drive did not return a revision.	iCloud Drive neatgrieza versiju.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive nav pieejams. Pierakstieties iCloud un Iestatījumos ieslēdziet iCloud Drive lietotnei Jolly Budget.
+{0} (active)	{0} (aktīvs)
+{0} carries into next month	{0} pāriet uz nākamo mēnesi
+{0} flag	Karodziņš: {0}
+{0} queued · {1} awaiting desktop snapshot	Rindā: {0} · gaida datora momentuzņēmumu: {1}

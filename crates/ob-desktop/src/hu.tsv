@@ -1,0 +1,780 @@
+Language	Nyelv
+Settings	Beállítások
+Budget	Költségvetés
+Reports	Jelentések
+File	Fájl
+Appearance	Megjelenés
+All Accounts	Összes számla
+Budget Accounts	Költségvetésben szereplő számlák
+Off-Budget Accounts	Költségvetésen kívüli számlák
+Saved budgets	Mentett költségvetések
+Active budget	Aktív költségvetés
+Set up your budget	Állítsa be a költségvetését
+Open a budget on this device	Költségvetés megnyitása ezen az eszközön
+Sync with a computer over Wi-Fi	Szinkronizálás számítógéppel Wi-Fi-n keresztül
+Open from Google Drive	Megnyitás a Google Drive-ról
+Open from Dropbox	Megnyitás a Dropboxból
+Open from iCloud Drive	Megnyitás az iCloud Drive-ról
+Restore a budget from ZIP	Költségvetés visszaállítása ZIP-fájlból
+Create a new budget	Új költségvetés létrehozása
+Browse for a budget snapshot	Mentett költségvetési másolat keresése
+First account name	Az első számla neve
+Budget name	Költségvetés neve
+Enter a name for your first account.	Adja meg az első számla nevét.
+Enter a budget name.	Adja meg a költségvetés nevét.
+Could not open or save that budget.	A költségvetést nem sikerült megnyitni vagy menteni.
+Open Budget…	Költségvetés megnyitása…
+Open Budget	Költségvetés megnyitása
+Opened {0}.	A(z) „{0}” költségvetés megnyílt.
+Budget Properties	Költségvetés tulajdonságai
+Save	Mentés
+Save Changes	Módosítások mentése
+Cancel	Mégse
+Close	Bezárás
+Delete	Törlés
+Edit	Szerkesztés
+Categories	Kategóriák
+Category	Kategória
+Account	Számla
+Budgeted	Tervezett összeg
+Balance	Egyenleg
+Available to Budget	Felosztható összeg
+Overbudgeted	Költségvetés túllépve
+Not Budgeted in {0}	Felosztatlan összeg, {0}
+Overspent in {0}	Túlköltés, {0}
+Budgeted in {0}	Tervezett összeg, {0}
+Income for {0}	Bevétel, {0}
+Month year	{1}. {0}
+Short month year	{1} {0}
+{0} to {1}	{0} – {1}
+Transaction	Tranzakció
+New transaction	Új tranzakció
+Edit Transactions	Tranzakciók szerkesztése
+Needs approval	Jóváhagyásra vár
+Date	Dátum
+Amount	Összeg
+Payee	Kedvezményezett
+Memo	Megjegyzés
+Currency	Pénznem
+System default	Rendszer alapértelmezése
+Wi-Fi Sync	Wi-Fi-szinkronizálás
+Scan desktop QR code	Olvassa be a számítógépen látható QR-kódot
+Pair manually	Kézi párosítás
+IP address	IP-cím
+Passcode	Hozzáférési kód
+Try again	Próbálja újra
+Sync now	Szinkronizálás most
+Net Worth	Nettó vagyon
+category.MasterCategory/__Hidden__	Rejtett kategóriák
+category.A4	Adományok
+category.A5	Tized
+category.A6	Jótékonyság
+category.A7	Havi számlák
+category.A8	Lakbér vagy lakáshitel
+category.A9	Telefon
+category.A10	Internet
+category.A11	Kábeltévé
+category.A12	Villany
+category.A13	Víz
+category.A14	Földgáz, propán vagy fűtőolaj
+category.A15	Mindennapi kiadások
+category.A16	Élelmiszer
+category.A17	Üzemanyag
+category.A18	Személyes kiadások
+category.A19	Éttermek
+category.A20	Egészségügyi kiadások
+category.A21	Ruházat
+category.A22	Háztartási cikkek
+category.A23	Tartalék váratlan kiadásokra
+category.A24	Vésztartalék
+category.A25	Autójavítás
+category.A26	Otthon karbantartása
+category.A27	Autóbiztosítás
+category.A28	Életbiztosítás
+category.A29	Egészségbiztosítás
+category.A30	Születésnapok
+category.A31	Karácsony
+category.A32	Megtakarítási célok
+category.A33	Autócsere
+category.A34	Nyaralás
+category.A35	Adósságok
+category.A36	Autóhitel törlesztése
+category.A37	Diákhitel törlesztése
+category.A38	Személyi kölcsön törlesztése
+month.Jan	jan.
+month.Feb	febr.
+month.Mar	márc.
+month.Apr	ápr.
+month.May.short	máj.
+month.Jun	jún.
+month.Jul	júl.
+month.Aug	aug.
+month.Sep	szept.
+month.Oct	okt.
+month.Nov	nov.
+month.Dec	dec.
+month.January	január
+month.February	február
+month.March	március
+month.April	április
+month.May	május
+month.June	június
+month.July	július
+month.August	augusztus
+month.September	szeptember
+month.October	október
+month.November	november
+month.December	december
+Closed Accounts	Lezárt számlák
+Import transactions…	Tranzakciók importálása…
+Export budget ZIP…	Költségvetés exportálása ZIP-be…
+Budget Properties…	Költségvetés tulajdonságai…
+Reload	Újratöltés
+Blue	Kék
+Forest	Erdőzöld
+Plum	Szilvalila
+Custom accent…	Egyéni kiemelőszín…
+Ready.	Kész.
+Budget formats saved.	A költségvetési formátumok mentve.
+Search currencies	Pénznemek keresése
+Import transactions	Tranzakciók importálása
+Choose statement…	Kivonat kiválasztása…
+Skip this guide next time	Útmutató kihagyása legközelebb
+Import	Importálás
+Hide reconciled	Egyeztetett tételek elrejtése
+All Dates	Minden dátum
+This Month	Ez a hónap
+Last Month	Múlt hónap
+This Year	Ez az év
+Show	Megjelenítés
+Show all	Összes megjelenítése
+Outflow	Kiadás
+Inflow	Bevétel
+Done	Kész
+Check number	Csekkszám
+Add a new transaction	Új tranzakció hozzáadása
+Make a transfer	Átvezetés indítása
+Scheduled Transactions	Ütemezett tranzakciók
+Cleared Balance	Lekönyvelt egyenleg
+Uncleared Transactions	Könyveletlen tranzakciók
+Working Balance	Aktuális egyenleg
+Reconcile Account	Számla egyeztetése
+Spending By Category	Kiadások kategóriánként
+Spending By Payee	Kiadások kedvezményezettenként
+Spending Trends	Kiadási trendek
+Income v. Expense	Bevételek és kiadások
+Debts	Tartozások
+Assets	Eszközök
+Month	Hónap
+Export	Exportálás
+Timeframe:	Időszak:
+Categories:	Kategóriák:
+Payees:	Kedvezményezettek:
+Accounts:	Számlák:
+All Categories	Összes kategória
+All Payees	Összes kedvezményezett
+Outflows	Kiadások
+Move money	Pénz átcsoportosítása
+Move Money…	Pénz átcsoportosítása…
+Search	Keresés
+Add	Hozzáadás
+Approve Transaction	Tranzakció jóváhagyása
+Calculator	Számológép
+Close Account…	Számla lezárása…
+Close account	Számla lezárása
+Create Account	Számla létrehozása
+Delete Scheduled Transaction	Ütemezett tranzakció törlése
+Edit Transaction…	Tranzakció szerkesztése…
+Import Preview	Importálás előnézete
+Mark as Cleared	Megjelölés lekönyveltként
+Mark as Uncleared	Megjelölés könyveletlenként
+Name	Név
+Reconcile	Egyeztetés
+Reopen Account	Számla újranyitása
+Type	Típus
+Use amount	Összeg használata
+Uncategorized	Besorolatlan
+Choose category	Kategória kiválasztása
+Search payees	Kedvezményezettek keresése
+Choose date	Dátum kiválasztása
+Previous month	Előző hónap
+Next month	Következő hónap
+Calculate amount	Összeg kiszámítása
+Signed amount	Előjeles összeg
+No flag	Nincs jelölő
+Red	Piros
+Orange	Narancssárga
+Yellow	Sárga
+Green	Zöld
+Purple	Lila
+Last Year	Tavaly
+Custom	Egyéni
+Open all	Összes kibontása
+Close all	Összes összecsukása
+Income	Bevétel
+Expenses	Kiadások
+Total	Összesen
+Choose destination	Cél kiválasztása
+Move	Áthelyezés
+Enter a positive amount.	Adjon meg pozitív összeget.
+Enter a valid amount.	Adjon meg érvényes összeget.
+Enter a valid date.	Adjon meg érvényes dátumot.
+Cannot divide by zero.	Nullával nem lehet osztani.
+Enter a second amount.	Adjon meg egy második összeget.
+Result is out of range.	Az eredmény kívül esik a tartományon.
+Enter a nonnegative amount.	Adjon meg nullát vagy pozitív összeget.
+Transaction saved.	A tranzakció mentve.
+Jan	jan.
+January	január
+Feb	febr.
+February	február
+Mar	márc.
+March	március
+Apr	ápr.
+April	április
+May	május
+Jun	jún.
+June	június
+Jul	júl.
+July	július
+Aug	aug.
+August	augusztus
+Sep	szept.
+September	szeptember
+Oct	okt.
+October	október
+Nov	nov.
+November	november
+Dec	dec.
+December	december
+Start pairing	Párosítás indítása
+End pairing	Párosítás befejezése
+Waiting for desktop…	Várakozás a számítógépre…
+Pending sync	Szinkronizálásra vár
+Dropbox Sync	Dropbox-szinkronizálás
+Changes synced.	A módosítások szinkronizálva.
+Sync	Szinkronizálás
+Last synced at	Legutóbbi szinkronizálás
+Waiting for the first sync.	Várakozás az első szinkronizálásra.
+Syncing now…	Szinkronizálás folyamatban…
+Open from Google Drive…	Megnyitás a Google Drive-ról…
+Open iCloud Drive budget…	iCloud Drive-on tárolt költségvetés megnyitása…
+Upload	Feltöltés
+Download	Letöltés
+The budget file is larger than 64 MB.	A költségvetési fájl mérete meghaladja a 64 MB-ot.
+Expected a YNAB 4 budget snapshot.	Egy YNAB 4-költségvetés mentett másolata szükséges.
+Could not select a budget archive.	Nem sikerült kiválasztani a költségvetési archívumot.
+No matches	Nincs találat
+No matching transactions	Nincs megfelelő tranzakció
+No transactions this month	Ebben a hónapban nincsenek tranzakciók
+Search transactions	Tranzakciók keresése
+All transactions	Minden tranzakció
+Cleared	Lekönyvelt
+Uncleared	Könyveletlen
+Reconciled	Egyeztetett
+Account moved.	A számla áthelyezve.
+Category moved.	A kategória áthelyezve.
+Category group moved.	A kategóriacsoport áthelyezve.
+Transfer updated.	Az átvezetés frissítve.
+Add a master category	Kategóriacsoport hozzáadása
+Added {0}.	Hozzáadva: {0}.
+All Income Sources	Összes bevételi forrás
+All Other Categories	Összes többi kategória
+All Other Payees	Összes többi kedvezményezett
+Amount budgeted last month	Múlt hónapban tervezett összeg
+Arabic	Arab
+Average outflows for last year	Az elmúlt 12 hónap átlagos kiadása
+Average outflows for last year (only {0} months available)	Az elmúlt 12 hónap átlagos kiadása ({0} hónap adatai érhetők el)
+Average outflows for last {0} months	Az elmúlt {0} hónap átlagos kiadása
+Balance to {0}	Egyenleg eddig: {0}
+Budget account	Költségvetésben szereplő számla
+Budget updated from	Költségvetés frissítve innen:
+Copy to your Dropbox folder	Másolás a Dropbox-mappába
+Custom accent	Egyéni kiemelőszín
+Dark	Sötét
+Dates	Dátumok
+Dates are written as	Dátumok megjelenítése
+Delete everything before:	Összes adat törlése ez előtt:
+Erased all transactions and budget data prior to {0}.	A(z) {0} előtti tranzakciók és költségvetési adatok törölve.
+Erased all transactions and budget data.	Minden tranzakció és költségvetési adat törölve.
+Every 3 months	3 havonta
+Every 4 months	4 havonta
+Every 4 weeks	4 hetente
+Every other year	Kétévente
+Export edited ZIP	Módosított ZIP exportálása
+Formats	Formátumok
+Frequency…	Gyakoriság…
+From {0} · {1}	Innen: {0} · {1}
+From:	Kezdete:
+Through:	Vége:
+Gold	Arany
+High Contrast	Nagy kontraszt
+How amounts and dates will look.	Az összegek és dátumok előnézete.
+Import transactions from a bank file	Tranzakciók importálása banki fájlból
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Tranzakciók importálása banki fájlból (OFX, QFX, QIF vagy CSV)
+In iCloud Drive	Az iCloud Drive-on
+In your Dropbox folder	A Dropbox-mappában
+Income for next month	Bevétel a következő hónapra
+Income for this month	Bevétel erre a hónapra
+Latest 3 Months	Legutóbbi 3 hónap
+Light	Világos
+Load This Version	Verzió betöltése
+Load the version saved on {0}?	Betölti a(z) {0} napján mentett verziót?
+Loaded the version saved on {0}.	A(z) {0} napján mentett verzió betöltve.
+Make a Fresh Start	Kezdés elölről
+Memos:	Megjegyzések:
+Merchant Account	Kereskedői számla
+Move to	Áthelyezés ide
+Nothing has changed.	Nem történt változás.
+Numbers	Számok
+OR	VAGY
+Only on this computer	Csak ezen a számítógépen
+Outflows last month	Múlt havi kiadások
+Pair with mobile over Wi-Fi…	Párosítás telefonnal Wi-Fi-n keresztül…
+PayPal	PayPal
+Rose	Rózsaszín
+Save this report as a CSV file	Jelentés mentése CSV-fájlként
+Search All Accounts	Keresés az összes számlán
+Sign out of	Kijelentkezés innen
+Spending	Kiadások
+Split memo	Megjegyzés a résztranzakcióhoz
+Synced with	Szinkronizálva ezzel
+There are no backups available yet	Még nincs biztonsági mentés
+This computer	Ez a számítógép
+This needs a category	Válasszon kategóriát
+Time	Idő
+Total scheduled outflows this month	E havi ütemezett kiadások összesen
+Transfer : {0}	Átvezetés: {0}
+Twice a year	Évente kétszer
+Updated {0} empty allocations.	Frissített üres felosztások: {0}.
+Upload to	Feltöltés ide
+Using the Dropbox desktop app?	A Dropbox asztali alkalmazását használja?
+macOS keeps it in sync.	A macOS szinkronizálja a költségvetést.
+read-only	csak olvasható
+synced	szinkronizálva
+syncing…	szinkronizálás…
+{0} of {1} Categories	Kategóriák: {0}/{1}
+{0} of {1} Payees	Kedvezményezettek: {0}/{1}
+{0} transactions	Tranzakciók száma: {0}
+ Split (Multiple Categories)…	 Felosztás több kategóriára…
+(none)	(nincs)
+(remembered)	(megjegyezve)
+A copy was saved as "{0}".	Másolat mentve „{0}” néven.
+ALL DATES	MINDEN DÁTUM
+Activity	Forgalom
+Add Account	Számla hozzáadása
+Add a Category	Kategória hozzáadása
+Add a Master Category	Kategóriacsoport hozzáadása
+Add split line	Résztranzakció hozzáadása
+Remove split line	Résztranzakció eltávolítása
+Amount needed: {0}	Szükséges összeg: {0}
+Cash	Készpénz
+Category…	Kategória…
+Checking	Folyószámla
+Choose saved payee	Mentett kedvezményezett kiválasztása
+Clear search	Keresés törlése
+Cloud accounts	Felhőfiókok
+Cover Overspending	Túlköltés fedezése
+Credit Card	Hitelkártya
+Daily	Naponta
+Edit Scheduled Transfer	Ütemezett átvezetés szerkesztése
+Edit budget	Költségvetés szerkesztése
+Enter due transactions	Esedékes tranzakciók rögzítése
+Every other month	Kéthavonta
+Every other week	Kéthetente
+Export budget ZIP	Költségvetés exportálása ZIP-be
+Export report	Jelentés exportálása
+Flag	Jelölő
+Frequency	Gyakoriság
+Go	Ugrás
+Hidden Categories	Rejtett kategóriák
+Hide Category	Kategória elrejtése
+Import Transactions	Tranzakciók importálása
+Import successful	Sikeres importálás
+Investment Account	Befektetési számla
+Line of Credit	Hitelkeret
+Load Another Version	Másik verzió betöltése
+Make a Fresh Start…	Kezdés elölről…
+Monthly	Havonta
+Mortgage	Lakáshitel
+Move Down	Mozgatás lefelé
+Move Up	Mozgatás felfelé
+Move to Group	Áthelyezés csoportba
+Net Income	Nettó bevétel
+New Budget…	Új költségvetés…
+No transfer	Nincs átvezetés
+None due	Nincs esedékes tranzakció
+Note	Megjegyzés
+OK	OK
+Once	Egyszer
+Open Recent	Legutóbbi költségvetés megnyitása
+Other Asset	Egyéb eszköz
+Other Liability	Egyéb kötelezettség
+Quick Budget	Gyors költségvetés
+Restore budget ZIP…	Költségvetés visszaállítása ZIP-ből…
+Savings	Megtakarítási számla
+Schedule a new transaction	Új tranzakció ütemezése
+Schedule a transfer	Átvezetés ütemezése
+Search {0}	Keresés itt: {0}
+Select All	Összes kijelölése
+Select None	Kijelölés törlése
+Set allocation	Felosztás beállítása
+Show reconciled	Egyeztetett tételek megjelenítése
+Split	Felosztás
+Timeframe	Időszak
+Total Expenses	Összes kiadás
+Total Income	Összes bevétel
+Total Spending	Összes költés
+Transactions	Tranzakciók
+Transfer	Átvezetés
+Transfer to	Átvezetés ide
+Twice a month	Havonta kétszer
+Unhide Category	Kategória újbóli megjelenítése
+Use system language	Rendszernyelv használata
+Weekly	Hetente
+Yearly	Évente
+into:	ide:
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	A számlaegyenlegek csak a megtartott tranzakciókat tartalmazzák. Ezután egyeztesse az egyes számlákat az egyenleg beállításához.
+Carry overspending forward (red arrow)	Túlköltés átvitele a következő hónapra (piros nyíl)
+Choose an account and check the date format in the import preview.	Válasszon számlát, és ellenőrizze a dátumformátumot az importálási előnézetben.
+Could not enter scheduled transactions: {0}	Az ütemezett tranzakciók rögzítése sikertelen: {0}
+Download a statement from your bank or credit card provider.	Töltse le a kivonatot bankjától vagy a hitelkártya kibocsátójától.
+Enter a six-digit hex color.	Adjon meg egy hatjegyű hexadecimális színkódot.
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Adja meg a kivonaton szereplő egyenleget és dátumot. Az addig lekönyvelt tételek egyeztetetté válnak, az eltérés pedig korrekcióként kerül rögzítésre.
+Entered scheduled transactions ({0}). They’re waiting for approval.	Ütemezett tranzakciók rögzítve ({0}), jóváhagyásra várnak.
+Fr	P
+Keep this budget up to date on your other devices.	Szinkronizálja a költségvetést a többi eszközével.
+Make a fresh start with your budget	Kezdje elölről a költségvetést
+Mo	H
+Negative for outflow, positive for inflow	Negatív kiadáshoz, pozitív bevételhez
+On your phone, open Wi-Fi Sync and scan this code.	Nyissa meg a Wi-Fi-szinkronizálást a telefonon, és olvassa be a kódot.
+On-Budget Accounts	Költségvetésben szereplő számlák
+Only changes how Jolly Budget looks here.	Csak a Jolly Budget megjelenését módosítja ezen az eszközön.
+Open a YNAB 4 budget (.ynab4)	YNAB 4-költségvetés megnyitása (.ynab4)
+Recommended when your bank offers either format.	Akkor ajánlott, ha a bank mindkét formátumot biztosítja.
+Sa	Szo
+Saved in the budget, so every device shows amounts and dates this way.	A formátumok a költségvetésbe kerülnek, így az összegek és dátumok minden eszközön ugyanúgy jelennek meg.
+Su	V
+Take overspending from next month	Túlköltés fedezése a következő hónapból
+Th	Cs
+The Dropbox desktop app keeps it in sync.	A Dropbox asztali alkalmazása szinkronizálja a költségvetést.
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	A jelenlegi költségvetésről először biztonsági másolat készül, amely ebből a menüből visszatölthető. A többi eszköz a következő megnyitáskor a kiválasztott verziót tölti be.
+Tu	K
+Upload it to sync with your phone and other computers.	Töltse fel a költségvetést a telefonnal és a többi számítógéppel való szinkronizáláshoz.
+We	Sze
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	A számlák, ütemezett tranzakciók és kategóriák megmaradnak. A többi tranzakció és a költségvetési adatok törlődnek. A mai naptól újrakezdheti a meglévő beállításokkal. Szükség esetére másolat készül a jelenlegi költségvetésről.
+Amount to cover {0}	Fedezendő összeg: {0}
+Budget refreshed from Dropbox.	A költségvetés frissítve a Dropboxból.
+Budget refreshed from iCloud Drive.	A költségvetés frissítve az iCloud Drive-ról.
+Budget refreshed.	A költségvetés frissítve.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Nem található a számítógép beállításmappája, ezért a felhős bejelentkezések nem menthetők.
+Choose a payee to rename it or combine others into it.	Válasszon kedvezményezettet az átnevezéséhez vagy mások vele való összevonásához.
+Choose where to restore the budget	Válassza ki, hová állítsa vissza a költségvetést
+Close all master categories	Minden kategóriacsoport összecsukása
+Cloud budgets	Felhős költségvetések
+Cloud sync failed: {0}	A felhős szinkronizálás sikertelen: {0}
+Combine payees	Kedvezményezettek összevonása
+Copy to Dropbox with a new name	Másolás a Dropboxba új néven
+Could not set up this computer’s budget identity.	Nem sikerült beállítani a számítógép költségvetési azonosítóját.
+Cover Overspending…	Túlköltés fedezése…
+Deleted {0}.	{0} törölve.
+Downloading the budget from {0}…	A költségvetés letöltése innen: {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	A Dropbox-bejelentkezéshez egy fájlhozzáféréssel rendelkező Dropbox-alkalmazás alkalmazáskulcsa szükséges. Állítsa be az OB_DROPBOX_APP_KEY változót a Jolly Budget indítása előtt.
+Edit Account	Számla szerkesztése
+Edit Account…	Számla szerkesztése…
+End Wi-Fi pairing before opening another budget.	Másik költségvetés megnyitása előtt fejezze be a Wi-Fi-párosítást.
+Enter details manually	Adatok kézi megadása
+Export budget and register	Költségvetés és nyilvántartás exportálása
+Export budget and register (CSV, QIF)…	Költségvetés és nyilvántartás exportálása (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Fejezze be a Dropbox-bejelentkezést a webböngészőben.
+Finish signing in to Google Drive in your web browser.	Fejezze be a Google Drive-bejelentkezést a webböngészőben.
+Looking for budgets in {0}…	Költségvetések keresése itt: {0}…
+Master category	Kategóriacsoport
+Mobile budget synced.	A mobil költségvetés szinkronizálva.
+Month note saved.	Havi megjegyzés mentve.
+New Budget	Új költségvetés
+No category can cover the shortfall in this view.	Ebben a nézetben egyik kategória sem tudja fedezni a hiányt.
+On your phone, open Wi-Fi Sync and choose Start pairing.	A telefonon nyissa meg a Wi-Fi-szinkronizálást, és válassza a Párosítás indítása lehetőséget.
+Only a category no transaction uses can be deleted.	Csak olyan kategória törölhető, amelyet egy tranzakció sem használ.
+Only an empty master category can be deleted.	Csak üres kategóriacsoport törölhető.
+Open Dropbox budget…	Dropbox-költségvetés megnyitása…
+Open all master categories	Minden kategóriacsoport kibontása
+Payee Settings	Kedvezményezett-beállítások
+Phone IP address	A telefon IP-címe
+Phone passcode	A telefon hozzáférési kódja
+Rename	Átnevezés
+Rename, Note or Delete…	Átnevezés, megjegyzés vagy törlés…
+Renamed to {0}.	Átnevezve erre: {0}.
+Restore budget ZIP	Költségvetés visszaállítása ZIP-ből
+Scan QR code	QR-kód beolvasása
+Sign in to {0} from the File menu to sync this budget.	A költségvetés szinkronizálásához jelentkezzen be ide: {0} a Fájl menüben.
+Signed out of {0}.	Kijelentkezve innen: {0}.
+Syncing…	Szinkronizálás…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	A költségvetés most itt van: {0} {1}. A Jolly Budget megnyitotta a felhős másolatot, és szinkronban tartja. Továbbra is ezt a másolatot használja; a számítógépen lévő eredeti már nem frissül.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	A költségvetés feltöltődik ide: {0} {1}, és ott szinkronizálódik a(z) {2} helyett. A(z) {2} szolgáltatásban lévő másolat megmarad, de már nem kapja meg a számítógép módosításait. A többi eszközt is állítsa át az új másolatra, különben a kettő eltér egymástól.
+Undo	Visszavonás
+Uploading the budget to {0}…	A költségvetés feltöltése ide: {0}…
+Apply	Alkalmaz
+Swap with Payees	Csere a kedvezményezettekkel
++ Line	+ sor
+Close {0}?	Lezárja ezt: {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	A számla a lezárt számlák közé kerül. A tranzakciói a költségvetésben maradnak.
+Imported and matched with a transaction you entered: approve it to accept the match	Importálva, és párosítva egy Ön által rögzített tranzakcióval: hagyja jóvá a párosítás elfogadásához
+Entered automatically: approve it to accept it	Automatikusan rögzítve: hagyja jóvá az elfogadásához
+Open from Yandex Disk	Megnyitás a Yandex Disk-ról
+Open from Yandex Disk…	Megnyitás a Yandex Disk-ról…
+Finish signing in to Yandex Disk in your web browser.	Fejezze be a Yandex Disk-bejelentkezést a webböngészőben.
+Sync Yandex Disk now	Szinkronizálás a Yandex Diskkel most
+No YNAB budgets were found in Yandex Disk /jolly-budget.	A Yandex Disk /jolly-budget mappájában nincsenek YNAB-költségvetések.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Helyezze a költségvetés .ynab4 mappáját az Yandex Disk /jolly-budget mappába. Várja meg a feltöltés végét, majd próbálja újra.
+Save a Version	Verzió mentése
+Version saved.	A verzió mentve.
+Open as a copy	Megnyitás másolatként
+Open from Dropbox account…	Megnyitás Dropbox-fiókból…
+Open from local Dropbox folder…	Megnyitás a helyi Dropbox-mappából…
+(No Category)	(Nincs kategória)
+1 transaction	Tranzakciók száma: 1
+Add a New Rename Rule	Új átnevezési szabály hozzáadása
+Approve	Jóváhagyás
+Autocomplete (all payees):	Automatikus kitöltés (minden kedvezményezett):
+Automatically categorize this payee as:	A kedvezményezett automatikus kategóriája:
+Categorize As	Kategorizálás
+Category changed.	Kategória módosítva.
+Changed the category of {0} transactions.	Módosult a kategória ennyi tranzakciónál: {0}.
+Click to rename	Kattintson az átnevezéshez
+Combine {0} into {1}? Their transactions will be renamed.	Összevonja: {0} → {1}? A tranzakcióik átnevezésre kerülnek.
+Combined {0} payees.	Összevont kedvezményezettek: {0}.
+Contains	Tartalmazza
+Ends with	Így végződik
+For one transaction dated in the future.	Egy jövőbeli dátumú tranzakcióhoz.
+Imported transactions can't be renamed to a transfer.	Importált tranzakció nem nevezhető át átvezetéssé.
+Imported transactions named like this get this payee from now on.	Az ilyen nevű importált tranzakciók mostantól ezt a kedvezményezettet kapják.
+Is	Egyenlő
+List and Autocomplete this payee	Kedvezményezett listázása és automatikus kitöltése
+Make recurring…	Ismétlődővé tétel…
+Match	Párosítás
+Matched. Approve it to accept the match.	Párosítva. Hagyja jóvá a tranzakciót a párosítás elfogadásához.
+Matches: {0}	Egyezések: {0}
+Move to account	Áthelyezés számlára
+Move to scheduler…	Áthelyezés az ütemezettek közé…
+Moved 1 transaction.	1 tranzakció áthelyezve.
+Moved to Scheduled Transactions.	Áthelyezve az ütemezett tranzakciók közé.
+Moved {0} transactions.	Áthelyezett tranzakciók: {0}.
+No other payee matches these rules.	Egyetlen másik kedvezményezett sem felel meg ezeknek a szabályoknak.
+Nothing to change.	Nincs mit módosítani.
+Nothing was moved.	Semmi sem lett áthelyezve.
+Only the rule is added; no payee changes name.	Csak a szabály kerül hozzáadásra; egyetlen kedvezményezett sem kap új nevet.
+Payee saved.	Kedvezményezett mentve.
+Payee settings…	Kedvezményezett beállításai…
+Payees renamed: {0}	Átnevezett kedvezményezettek: {0}
+Reject (Delete)	Elutasítás (törlés)
+Remove this rule	Szabály eltávolítása
+Rename Existing Payees	Meglévő kedvezményezettek átnevezése
+Rename Like Payees	Hasonló kedvezményezettek átnevezése
+Rename imported transactions to {0} if payee:	Importált tranzakciók átnevezése erre: {0}, ha a kedvezményezett:
+Rename like payees…	Hasonló kedvezményezettek átnevezése…
+Rename payees that	Kedvezményezettek átnevezése, amelyek
+Rename rules saved.	Átnevezési szabályok mentve.
+Starts with	Így kezdődik
+That payee no longer exists.	Ez a kedvezményezett már nem létezik.
+Their old names become rename rules.	A régi nevük átnevezési szabállyá válik.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Jelöljön ki egy importált és egy kézzel rögzített tranzakciót ugyanazon a számlán, ugyanakkora összeggel.
+Transfer payees can't be combined.	Átvezetési kedvezményezettek nem vonhatók össze.
+Transfers don't get a category automatically.	Az átvezetések nem kapnak automatikusan kategóriát.
+Unmatch	Párosítás megszüntetése
+Unmatched.	Párosítás megszüntetve.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Kikapcsolva a kedvezményezett nem jelenik meg javaslatként gépelés közben. A tranzakciói nem változnak.
+Rename them to	Átnevezés erre:
+(used in {0})	(tranzakciókban: {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	Helyén maradt: {0} (lekönyvelt, vagy oda át nem helyezhető átvezetés).
+{0} payees will become one:	Eggyé váló kedvezményezettek száma: {0}
+Back	Vissza
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Ellenőrizze a szinkronizálás állapotát a tárhelyszolgáltató asztali alkalmazásában, és tegye a teljes költségvetést offline is elérhetővé. Részletek: {0}
+Close guide	Útmutató bezárása
+Cloud sync	Felhőszinkronizálás
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	A felhőszinkronizálás nem tudott elindulni. Ellenőrizze az alkalmazás beállításmappáját, és jelentkezzen be újra a Felhőfiókok között.
+Details	Részletek
+Dismiss	Elrejtés
+Edit balance	Egyenleg szerkesztése
+Is {0} your starting balance?	{0} a nyitó egyenlege?
+Keep zero balance	Nulla egyenleg megtartása
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Ellenőrizze, hogy a megfelelő fiókba jelentkezett-e be, és hogy a teljes .ynab4 csomag a saját jolly-budget mappájában van-e.
+Personal/Family	Személyes/családi
+Small Business	Kisvállalkozás
+Start walkthrough	Bemutató indítása
+Starting categories	Kezdő kategóriák
+Step {0} of {1}	{0}. lépés / {1}
+Take a short tour of categories, accounts, and planning your first month.	Rövid bemutató a kategóriákról, a számlákról és az első hónap megtervezéséről.
+The app settings folder is unavailable.	Az alkalmazás beállításmappája nem érhető el.
+You can keep this balance or go back and enter another amount.	Megtarthatja ezt az egyenleget, vagy visszaléphet, és megadhat egy másik összeget.
+Your new budget is ready	Az új költségvetése elkészült
+Date of Current Balance:	Az aktuális egyenleg dátuma:
+You can always change this later	Ezt később bármikor módosíthatja
+Select an Account Type…	Válasszon számlatípust…
+This account should affect my budget	Ez a számla befolyásolja a költségvetésemet
+This account should not affect my budget	Ez a számla ne befolyásolja a költségvetésemet
+Edit category	Kategória szerkesztése
+Hide this category	Kategória elrejtése
+Delete this category	Kategória törlése
+Delete Note	Megjegyzés törlése
+Click to add a note here	Kattintson ide megjegyzés hozzáadásához
+Edit Payees	Kedvezményezettek szerkesztése
+Budget Categories	Költségvetési kategóriák
+What date do you want to reconcile against?	Melyik dátumhoz szeretne egyeztetni?
+What is your account balance on that date?	Mennyi a számla egyenlege ezen a napon?
+Fill in all empty budget cells with:	Az összes üres költségvetési mező kitöltése ezzel:
+Remove Flag	Jelölő eltávolítása
+Create a New Account	Új számla hozzáadása
+Budget Account	Költségvetésben szereplő számla
+Off-Budget	Költségvetésen kívüli számla
+Add Category	Kategória hozzáadása
+Memorized Payees	Mentett kedvezményezettek
+Budget values used last month	Múlt hónapban tervezett összeg
+Average outflows for the last {0} months	Az elmúlt {0} hónap átlagos kiadása
+Average outflows for the last year	Az elmúlt 12 hónap átlagos kiadása
+Name:	Név:
+Current Balance:	Aktuális egyenleg:
+Type:	Típus:
+Go to Accounts	Ugrás a Számlákhoz
+Go to Budget	Ugrás a Költségvetéshez
+Go to Reports	Ugrás a Jelentésekhez
+Go to Payee Settings	Ugrás a Kedvezményezett-beállításokhoz
+Help	Súgó
+User Guide (English)	Felhasználói útmutató (angol)
+Getting Started	Első lépések
+About {0}	A(z) {0} névjegye
+Quit {0}	Kilépés: {0}
+Hide {0}	{0} elrejtése
+Hide Others	Többi elrejtése
+Services	Szolgáltatások
+Window	Ablak
+Minimize	Minimalizálás
+Zoom	Nagyítás
+Meet your budget	Ismerd meg a költségvetésedet
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	A Tervezett összeg az, amit felosztasz. A Kiadások az, amit elköltesz. Az Egyenleg az, ami megmarad.
+Choose your categories	Válaszd ki a kategóriáidat
+Expand a group to see its categories. Use + to add a group or category.	Nyiss ki egy csoportot a kategóriái megtekintéséhez. A + gombbal csoportot vagy kategóriát adhatsz hozzá.
+Add your first account	Add hozzá az első számládat
+Add an on-budget account with its current balance and date to continue.	A folytatáshoz adj hozzá egy költségvetési számlát a jelenlegi egyenleggel és dátummal.
+Check the starting balance	Ellenőrizd a nyitó egyenleget
+Check the account’s starting balance in its register.	Ellenőrizd a számla nyitó egyenlegét a nyilvántartásában.
+Give Every Dollar a Job	Adj minden forintnak feladatot
+Assign money in the Budgeted column, starting with what you need before payday.	Oszd el a pénzt a Tervezett összeg oszlopban, és kezdd azzal, amire fizetésig szükséged van.
+Save for a Rainy Day	Takarékoskodj nehezebb időkre
+Set aside a little each month for future bills. Unspent amounts carry forward.	Tegyél félre minden hónapban egy keveset a jövőbeli számlákra. Az el nem költött összegek továbbmennek.
+Roll with the Punches	Alkalmazkodj a váratlanhoz
+Open an overspent category’s balance and use Cover Overspending to move money.	Nyisd meg egy túlköltött kategória egyenlegét, és a Túlköltés fedezése paranccsal mozgass át pénzt.
+Live on Last Month’s Income	Élj a múlt havi bevételedből
+After covering this month’s bills, set aside what you can for next month.	Ha a havi számlákat fedezted, tegyél félre annyit a következő hónapra, amennyit tudsz.
+Next	Tovább
+Account saved.	A számla elmentve.
+Category saved.	A kategória elmentve.
+Scheduled transaction saved.	Az ütemezett tranzakció elmentve.
+Scheduled transaction deleted.	Az ütemezett tranzakció törölve.
+Transaction added.	A tranzakció hozzáadva.
+Transactions approved: {0}	Jóváhagyott tranzakciók: {0}
+Transactions updated: {0}	Frissített tranzakciók: {0}
+Transactions deleted: {0}	Törölt tranzakciók: {0}
+Transactions restored: {0}	Visszaállított tranzakciók: {0}
+Account closed.	A számla lezárva.
+Account reopened.	A számla újra megnyitva.
+Category hidden.	A kategória elrejtve.
+Category restored.	A kategória visszaállítva.
+Budgeted {0} in {1}.	Tervezett összeg: {0} ({1}).
+Covered {0} from another category.	Másik kategóriából fedezve: {0}.
+Moved {0} between categories.	Kategóriák között áthelyezve: {0}.
+Overspending will come out of next month’s Available to Budget.	A túlköltés a következő havi felosztható összegből lesz levonva.
+Overspending will carry forward in this category.	A túlköltés ebben a kategóriában továbbmegy.
+Exported to {0}.	Exportálva ide: {0}.
+Could not export: {0}	Az exportálás nem sikerült: {0}
+Could not import: {0}	Az importálás nem sikerült: {0}
+Could not read {0}.	Nem olvasható: {0}.
+No transactions to import in {0}.	Nincs importálható tranzakció itt: {0}.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	A Jolly Budget nem tudja olvasni a fájlban lévő dátumokat. Használd a MM/DD/YYYY, DD/MM/YYYY vagy YYYY/MM/DD formátumot.
+Open a budget before importing a bank file.	Banki fájl importálása előtt nyiss meg egy költségvetést.
+Transactions to import: {0}	Importálandó tranzakciók: {0}
+Choose an account…	Válassz számlát…
+Reconciled transactions: {0}. Reconciled up to {1}.	Egyeztetett tranzakciók: {0}. Egyeztetve eddig: {1}.
+A balance adjustment was added for the difference.	A különbségre egyenlegkorrekció került be.
+Could not restore the budget ZIP: {0}	A költségvetés ZIP nem állítható vissza: {0}
+Could not create the budget: {0}	A költségvetés nem hozható létre: {0}
+Pick an account.	Válassz számlát.
+Pick the account to transfer to.	Válaszd ki, melyik számlára utalsz át.
+Choose how often it repeats.	Válaszd ki, milyen gyakran ismétlődik.
+Enter an outflow or an inflow.	Adj meg egy kiadást vagy bevételt.
+Enter the amount to transfer as an outflow.	Az átvezetendő összeget kiadásként add meg.
+Enter a signed amount on each split line.	Minden felosztási sorban adj meg egy előjeles összeget.
+Split amounts must add up to {0}.	A felosztott összegek összege {0} legyen.
+The date should look like {0}.	A dátum így nézzen ki: {0}.
+Give the account a name.	Adj nevet a számlának.
+This transaction has changed. Open it again to edit it.	Ez a tranzakció megváltozott. A szerkesztéshez nyisd meg újra.
+Cleared: click to mark uncleared	Lekönyvelt: kattints, ha könyveletlenként jelölnéd meg
+Uncleared: click to mark cleared	Könyveletlen: kattints, ha lekönyveltként jelölnéd meg
+Edit Scheduled Transaction	Ütemezett tranzakció szerkesztése
+Save and add another	Mentés és új hozzáadása
+To account…	Erre a számlára…
+From account…	Erről a számláról…
+Bank:	Bank:
+Yours:	Saját:
+No spending in this timeframe	Ebben az időszakban nincs költés
+Could not save: {0}	A mentés nem sikerült: {0}
+Saved to {0}.	Mentve ide: {0}.
+Could not open cloud budgets	A felhőbeli költségvetések nem nyithatók meg
+Could not download the budget	A költségvetés nem tölthető le
+Could not upload the budget	A költségvetés nem tölthető fel
+The provider did not authorize this connection. Sign in again and approve access in your browser.	A szolgáltató nem engedélyezte ezt a kapcsolatot. Jelentkezz be újra, és hagyd jóvá a hozzáférést a böngészőben.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	A szolgáltató megtagadta a hozzáférést. Ellenőrizd, hogy olvashatod és írhatod-e a költségvetést, vagy jelentkezz be a tulajdonos fiókkal.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Ilyen nevű költségvetés már van a felhőben. Nyisd meg a meglévő példányt, vagy feltöltés előtt adj más nevet a helyi költségvetésnek.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Egy szükséges fájl nem található. Ellenőrizd, hogy a teljes .ynab4 csomag elérhető-e a felhőben, és nem helyezték-e át vagy törölték.
+The provider has run out of storage. Free space in your cloud account, then try again.	A szolgáltatónál elfogyott a tárhely. Szabadíts fel helyet a felhőfiókodban, majd próbáld újra.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	A szolgáltató átmenetileg nem érhető el, vagy korlátozza a kéréseket. Várj egy kicsit, majd próbáld újra.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	A Jolly Budget nem érte el a szolgáltatót. Ellenőrizd az internetkapcsolatot, majd próbáld újra.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	A felhőbeli költségvetés megváltozott, miközben a Jolly Budget dolgozott. Várd meg, amíg a többi eszköz befejezi a szinkronizálást, majd próbáld újra.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	A böngésző nem tért vissza a Jolly Budgethez. Zárd be a többi bejelentkezési ablakot, és próbáld újra. Ha a szolgáltató átirányítási hibát jelez, oszd meg a részleteket az ügyfélszolgálattal.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	A Jolly Budget nem tudott írni erre a számítógépre. Ellenőrizd a szabad lemezterületet, és hogy írhatsz-e a költségvetés vagy a beállítások mappájába.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	A felhőművelet váratlanul leállt. Próbáld újra. Ha ismét leáll, oszd meg a részleteket az ügyfélszolgálattal.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Ellenőrizd, hogy meg tudod-e nyitni a költségvetést a felhőfiókodban, majd próbáld újra. Ha a hiba továbbra is fennáll, oszd meg a részleteket az ügyfélszolgálattal.
+Open a cloud budget	Felhőbeli költségvetés megnyitása
+No budgets found	Nem található költségvetés
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Töltsd fel a költségvetést a Jolly Budgetből, és minden eszközön ugyanazzal a Google-fiókkal jelentkezz be.
+Check cloud folder	Felhőmappa ellenőrzése
+Move cloud budget	Felhőbeli költségvetés áthelyezése
+Find existing budget	Meglévő költségvetés keresése
+Sign in again	Bejelentkezés újra
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	A Jolly Budget megosztott iCloud-mappája nem érhető el. Kapcsold be az iCloud Drive-ot ezen a Macen, és nyisd meg a Jolly Budgetet az iPhone-odon vagy iPadeden ugyanazzal az Apple-fiókkal.
+Enter the phone’s local IPv4 address.	Add meg a telefon helyi IPv4-címét.
+Enter the eight-character passcode shown on the phone.	Add meg a telefonon látható nyolckarakteres hozzáférési kódot.
+Wi-Fi pairing expired.	A Wi-Fi-párosítás lejárt.
+Could not open the user guide.	A felhasználói útmutató nem nyitható meg.
+Previous topic	Előző témakör
+Saving…	Mentés…
+Rename budget	Költségvetés átnevezése
+My budget	Saját költségvetés
+This budget is read-only.	Ez a költségvetés csak olvasható.
+The cloud upload is still pending.	A felhőbe feltöltés még folyamatban van.
+The synced budget changed. This transaction is outside the current filter.	A szinkronizált költségvetés megváltozott. Ez a tranzakció kívül esik a jelenlegi szűrőn.
+Enter at least two splits that add up to the transaction amount.	Adj meg legalább két részösszeget, amelyek összege a tranzakció összege.
+Frequency unavailable	A gyakoriság nem érhető el
+Getting location…	Helymeghatározás…
+Find nearby	Keresés a közelben
+No saved payees are nearby.	Nincs mentett kedvezményezett a közelben.
+No saved payee locations for this budget.	Ehhez a költségvetéshez nincs mentett kedvezményezetti hely.
+Location saved for {0} on this device.	{0} helye elmentve ezen az eszközön.
+Could not complete the location action. You can still choose or enter a payee.	A helyművelet nem fejeződött be. Ettől még választhatsz vagy megadhatsz kedvezményezettet.
+Remove from ZIP copy	Eltávolítás a ZIP-másolatból
+Remove transaction from the exported copy?	Eltávolítod a tranzakciót az exportált másolatból?
+iCloud Drive is not available.	Az iCloud Drive nem érhető el.
+A different budget with the same name already exists in /jolly-budget.	A /jolly-budget mappában már van egy másik, azonos nevű költségvetés.
+category.MasterCategory/__PreYNABDebtMaster__	Költségvetés előtti adósság
+Turquoise	Türkiz
+Indigo	Indigó
+Graphite	Grafit
+Sign in to {0}…	Bejelentkezés ide: {0}…
+Stop syncing…	Szinkronizálás leállítása…
+Stop syncing this budget	A költségvetés szinkronizálásának leállítása
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Egy másolat kerül az általad választott mappába, és az nyílik meg. A(z) {0} szolgáltatásban lévő példány megmarad, de már nem kapja meg ennek a számítógépnek a módosításait.
+Changes made on other devices since the last sync aren’t included.	A legutóbbi szinkronizálás óta más eszközökön végzett módosításokat nem tartalmazza.
+Signed in to {0}.	Bejelentkezve ide: {0}.
+This budget is now only on this computer, in {0}.	Ez a költségvetés mostantól csak ezen a számítógépen van: {0}.
+Choose folder…	Mappa kiválasztása…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Olyan mappát válassz, amelyet nem szinkronizál a Dropbox vagy az iCloud Drive.

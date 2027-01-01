@@ -1,0 +1,203 @@
+Use your device screen lock or biometrics to reopen Jolly Budget.	Чтобы снова открыть Jolly Budget, используйте блокировку экрана устройства или биометрию.
+Cloud sync for this budget	Облачная синхронизация бюджета
+Linked budget	Связанный бюджет
+Pull changes	Получать изменения
+Push changes	Отправлять изменения
+Push saves a recovery copy of your budget and queued transactions.	Отправка сохраняет резервную копию бюджета и операций в очереди.
+Import a budget from this provider to pull its changes.	Чтобы получать изменения, импортируйте бюджет из этого сервиса.
+Back up now	Создать резервную копию
+Could not save the appearance preference.	Не удалось сохранить настройки оформления.
+Could not save the language preference.	Не удалось сохранить выбранный язык.
+Could not save the cloud sync preference.	Не удалось сохранить настройки облачной синхронизации.
+Manage locations saved on this device	Управление местами, сохранёнными на этом устройстве
+Forget this location for {0}?	Удалить сохранённое место для «{0}»?
+Forget this location	Удалить сохранённое место
+Forget	Удалить
+Could not remove the saved location.	Не удалось удалить сохранённое место.
+Could not read saved locations.	Не удалось загрузить сохранённые места.
+No locations saved on this device.	На этом устройстве нет сохранённых мест.
+Action	Действие
+Carry in this category	Перенести остаток в этой категории
+Deduct from Available to Budget	Вычесть из суммы, доступной для распределения
+Month (YYYY-MM)	Месяц (ГГГГ-ММ)
+Enter a month in YYYY-MM format	Введите месяц в формате ГГГГ-ММ
+Overspending treatment	Учёт перерасхода
+To category	В категорию
+From category	Из категории
+Use previous month’s setting	Использовать настройку прошлого месяца
+Amount to move	Сумма для перемещения
+New total budgeted	Новая распределённая сумма
+Enter a valid amount, including zero	Введите допустимую сумму, включая ноль
+Authorize Dropbox	Разрешить доступ к Dropbox
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Не удалось открыть Dropbox. Скопируйте ссылку для авторизации и откройте её в браузере.
+Download a budget from Dropbox. Phone edits stay in the local queue.	Загрузите бюджет из Dropbox. Изменения на телефоне сохраняются в очереди на устройстве.
+Link Account	Подключить аккаунт
+Open Dropbox again	Открыть Dropbox снова
+Paste authorization code	Вставить код авторизации
+Try automatic authorization	Попробовать автоматическую авторизацию
+Use a manual authorization code	Ввести код авторизации вручную
+Choose payee	Выбрать получателя
+Save line	Сохранить строку
+Split line	Часть операции
+Over-allocated	Распределено слишком много
+Left to allocate	Осталось распределить
+Add transaction in this category	Добавить операцию в эту категорию
+Check the desktop register	Проверьте операции в приложении на компьютере
+Choose budget month	Выбрать месяц бюджета
+Choose the phone’s Wi-Fi address	Выбрать IP-адрес телефона в сети Wi-Fi
+Clear search and filters	Сбросить поиск и фильтры
+Clear sent batch	Очистить список отправленных операций
+Cloud recovery copy saved.	Облачная резервная копия сохранена.
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Скопируйте бюджет в Dropbox из приложения на компьютере, дождитесь синхронизации и убедитесь, что на обоих устройствах используется один аккаунт Dropbox.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Не удалось подключиться к Jolly Budget на компьютере. Проверьте подключение к Wi-Fi и отсканируйте новый код.
+Could not export the edited budget ZIP.	Не удалось экспортировать изменённый бюджет в ZIP.
+Could not import the cloud budget.	Не удалось импортировать бюджет из облака.
+Could not link your Dropbox account.	Не удалось подключить аккаунт Dropbox.
+Could not open the budget from Dropbox.	Не удалось открыть бюджет из Dropbox.
+Could not refresh the budget from Dropbox.	Не удалось обновить бюджет из Dropbox.
+Could not register this phone with the Dropbox budget.	Не удалось зарегистрировать этот телефон в бюджете Dropbox.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Не удалось сохранить облачную резервную копию. В настройках выберите «Создать резервную копию».
+Could not save the transaction queue.	Не удалось сохранить очередь операций.
+Could not send the queued transactions to Dropbox.	Не удалось отправить операции из очереди в Dropbox.
+Desktop budget received.	Бюджет с компьютера получен.
+Disconnect Dropbox for this session	Отключить Dropbox до конца сеанса
+Dropbox budget downloaded.	Бюджет из Dropbox загружен.
+Dropbox budget synced.	Бюджет синхронизирован с Dropbox.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox не принял код авторизации. Начните авторизацию заново.
+Edit budget ZIP	Изменить бюджет в ZIP
+Edit transactions in ZIP	Изменить операции в ZIP
+Edited budget ZIP exported.	Изменённый бюджет экспортирован в ZIP.
+Enter scheduled transactions in ZIP	Внести запланированные операции в ZIP
+Enter due transactions and export ZIP	Внести операции к исполнению и экспортировать ZIP
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Завершите проверку операций, отправленных по Wi-Fi, перед обновлением из Dropbox.
+Import from Dropbox	Импортировать из Dropbox
+Import from Google Drive	Импортировать из Google Диска
+Last Dropbox download	Последняя загрузка из Dropbox
+Last Wi-Fi sync	Последняя синхронизация по Wi-Fi
+Link your Dropbox account again.	Подключите аккаунт Dropbox заново.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Подключите аккаунт Dropbox заново. Для отправки изменений нужен доступ на запись в Dropbox.
+Next year	Следующий год
+No YNAB budgets were found in Dropbox /jolly-budget.	В папке /jolly-budget в Dropbox не найдено бюджетов YNAB.
+Previous year	Предыдущий год
+Queue again	Снова добавить в очередь
+Refresh from Dropbox	Обновить из Dropbox
+Register again	Зарегистрировать заново
+Remove	Удалить
+Remove queued transaction?	Удалить операцию из очереди?
+Rename active budget	Переименовать активный бюджет
+Restore cloud recovery file	Восстановить из облачной резервной копии
+Review sent transactions	Проверить отправленные операции
+Review sent transactions before starting another Wi-Fi sync.	Проверьте отправленные операции перед повторной синхронизацией по Wi-Fi.
+Select a Dropbox budget	Выбрать бюджет из Dropbox
+Send queued transactions?	Отправить операции из очереди?
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Некоторые изменения с других устройств ещё загружаются. Они будут импортированы при следующем обновлении.
+Sync Dropbox now	Синхронизировать с Dropbox сейчас
+Sync Google Drive now	Синхронизировать с Google Диском сейчас
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Этот бюджет Dropbox больше недоступен. Выберите «Импортировать из Dropbox», чтобы обновить список.
+The linked Dropbox folder is missing.	Связанная папка Dropbox отсутствует.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Связанная папка Dropbox отсутствует. Откройте «Сохранённые бюджеты» и выберите «Импортировать из Dropbox», чтобы выбрать другой бюджет. Сохранённый бюджет и операции в очереди остаются на этом устройстве.
+This phone is registered with the budget again.	Этот телефон снова зарегистрирован в бюджете.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive недоступен. Войдите в iCloud и включите iCloud Drive для Jolly Budget в настройках.
+No payee	Без получателя
+Save payee location	Сохранить место получателя
+Search or enter a payee	Найдите или введите получателя
+No scheduled transactions in the latest snapshot.	В последней копии бюджета нет запланированных операций.
+Approve	Подтвердить
+Removing a transfer also removes its linked entry.	При удалении перевода связанная операция тоже удаляется.
+Needs desktop approval	Требуется подтверждение на компьютере
+Connected to Dropbox	Подключено к Dropbox
+Checking Dropbox…	Проверка Dropbox…
+No transactions	Нет операций
+Newest first	Сначала новые
+Oldest first	Сначала старые
+Sent	Отправлено
+Queued	В очереди
+Transfer to {0}	Перевод на счёт «{0}»
+Scheduled transaction	Запланированная операция
+From the last desktop snapshot. Manage schedules in the desktop application.	Данные из последней копии с компьютера. Управляйте запланированными операциями в настольном приложении.
+The exported copy will include all occurrences due through {0}.	В экспортируемую копию войдут все операции со сроком до {0} включительно.
+Search {0}	Поиск: {0}
+Choose {0}	Выбрать: {0}
+Could not read the app lock setting.	Не удалось загрузить настройку блокировки приложения.
+Set up a screen lock in your device settings first.	Сначала настройте блокировку экрана в настройках устройства.
+Device authentication was canceled.	Проверка личности отменена.
+Unlock the phone with your device PIN or password, then try again.	Разблокируйте телефон PIN-кодом или паролем и повторите попытку.
+Device authentication could not finish ({0}). Try again.	Не удалось завершить проверку личности ({0}). Повторите попытку.
+Verify your identity to enable app lock	Подтвердите личность, чтобы включить блокировку приложения
+Verify your identity to turn off app lock	Подтвердите личность, чтобы отключить блокировку приложения
+Could not save the app lock setting.	Не удалось сохранить настройку блокировки приложения.
+Unlock Jolly Budget	Разблокировать Jolly Budget
+Use “{0}”	Использовать «{0}»
+Transfer from {0}	Перевод со счёта «{0}»
+Dropbox app key	Ключ приложения Dropbox
+Authorization code	Код авторизации
+The saved budget could not be opened.	Не удалось открыть сохранённый бюджет.
+Connect this phone to Wi-Fi first.	Сначала подключите телефон к Wi-Fi.
+Pairing session ended.	Сеанс сопряжения завершён.
+Could not listen on Wi-Fi port {0}.	Не удалось открыть порт Wi-Fi {0}.
+Wi-Fi connection interrupted.	Соединение Wi-Fi прервано.
+Transaction export requested by desktop.	Приложение на компьютере запросило отправку операций.
+Receiving desktop budget…	Получение бюджета с компьютера…
+Desktop upload timed out.	Истекло время ожидания отправки с компьютера.
+Sync failed. Your last saved budget is still available.	Не удалось синхронизировать. Последняя сохранённая копия бюджета по-прежнему доступна.
+Desktop disconnected before receiving the response.	Компьютер отключился до получения ответа.
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	Перед синхронизацией откройте «{0}» в YNAB 4. Приложение на компьютере запросит операции из очереди, прежде чем отправить свою копию бюджета.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Если ни одна отправленная операция не получена, снова добавьте их в очередь. Если все операции получены и уже есть в последней копии бюджета, очистите список отправленных. В остальных случаях оставьте его на проверке.
+{0} (active)	{0} (активный)
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Компьютер отклонил синхронизацию по Wi-Fi. Убедитесь, что открыт нужный бюджет, и отсканируйте новый код.
+The desktop snapshot exceeds 64 MB.	Копия бюджета с компьютера превышает 64 МБ.
+Desktop did not confirm the transaction queue.	Компьютер не подтвердил получение операций из очереди.
+The Wi-Fi transaction queue is too large.	Очередь операций для синхронизации по Wi-Fi слишком велика.
+Desktop did not request the transaction queue.	Компьютер не запросил операции из очереди.
+Expected a multipart YNAB 4 upload.	Ожидался составной запрос загрузки от YNAB 4.
+The desktop upload has an invalid boundary.	Данные с компьютера содержат недопустимый разделитель.
+The desktop upload was incomplete.	Данные с компьютера получены не полностью.
+The upload did not contain syncFile.ynab4.	В полученных данных нет файла syncFile.ynab4.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	После авторизации Dropbox не открыл Jolly Budget. Разрешите браузеру открывать ссылки в приложениях или введите код авторизации вручную.
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	После авторизации в Dropbox вернитесь сюда и вставьте показанный код.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Завершите авторизацию в Dropbox и вернитесь в Jolly Budget.
+Authorization link copied	Ссылка для авторизации скопирована
+Copy authorization link	Скопировать ссылку для авторизации
+{0} flag	Флаг: {0}
+Discard	Отменить изменения
+Keep editing	Продолжить редактирование
+Discard budget changes?	Отменить изменения в бюджете?
+Discard transaction changes?	Отменить изменения в операции?
+{0} carries into next month	{0} переносится на следующий месяц
+A budget write is already in progress.	Бюджет уже сохраняется.
+A location update is already in progress.	Местоположение уже обновляется.
+A queued transaction has no matching account.	Для операции в очереди не найден соответствующий счёт.
+Allow location access in your device settings to find nearby payees.	Разрешите доступ к геопозиции в настройках устройства, чтобы находить контрагентов поблизости.
+Budget archive is larger than 64 MB.	Архив бюджета больше 64 МБ.
+Choose a Jolly Budget recovery file.	Выберите файл восстановления Jolly Budget.
+Cloud budget file is too large.	Файл облачного бюджета слишком большой.
+Cloud package contains ambiguous file names.	В облачном пакете есть неоднозначные имена файлов.
+Cloud package is nested too deeply.	В облачном пакете слишком глубокая вложенность папок.
+Could not open the cloud backup folder.	Не удалось открыть папку облачных резервных копий.
+Could not register this device. Try again.	Не удалось зарегистрировать это устройство. Повторите попытку.
+Dropbox authorization is temporarily unavailable.	Авторизация Dropbox временно недоступна.
+Dropbox did not return a file revision.	Dropbox не вернул версию файла.
+Enter a unique budget name.	Введите уникальное название бюджета.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Прежде чем обновлять бюджет из облака, завершите проверку отправленного по Wi-Fi пакета операций.
+Google Drive contains duplicate budget file names.	На Google Диске есть файлы бюджета с одинаковыми именами.
+Invalid budget amount.	Недопустимая сумма бюджета.
+Invalid cursor.	Недопустимый курсор.
+Invalid saved budget identifier.	Недопустимый идентификатор сохранённого бюджета.
+Invalid transaction date.	Недопустимая дата операции.
+My Drive has more than one jolly-budget folder. Keep one and try again.	В разделе «Мой диск» больше одной папки jolly-budget. Оставьте одну и повторите попытку.
+Saved budget is missing.	Сохранённый бюджет не найден.
+The Dropbox file is too large.	Файл Dropbox слишком большой.
+The active saved budget is missing.	Активный сохранённый бюджет не найден.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Облачный бюджет устарел или загружен не полностью. Дождитесь окончания синхронизации.
+The cloud budget kept changing while it downloaded. Try again.	Облачный бюджет менялся во время загрузки. Повторите попытку.
+The edited ZIP is too large to export on mobile.	Изменённый ZIP слишком большой для экспорта на телефоне.
+The incoming budget is missing an account or category used by a queued transaction.	В полученном бюджете нет счёта или категории, которые использует операция в очереди.
+The recovery file is too large.	Файл восстановления слишком большой.
+This Dropbox budget contains unresolved changes.	В этом бюджете Dropbox есть неразрешённые изменения.
+This is a different cloud budget folder.	Это другая папка облачного бюджета.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Похоже, эта копия относится к другому бюджету. Перед синхронизацией переключите бюджет на телефоне.
+Turn on location services to find nearby payees.	Включите службы геолокации, чтобы находить контрагентов поблизости.
+Unexpected cloud storage URL.	Неожиданный URL облачного хранилища.
+Unknown upload mode.	Неизвестный режим загрузки.
+iCloud Drive did not return a revision.	iCloud Drive не вернул версию файла.
+Theme	Тема

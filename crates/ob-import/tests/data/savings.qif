@@ -1,0 +1,25 @@
+!Type:Bank
+D21/11/2026
+T500.00
+PEmployer
+^
+D24/11/2026
+T-15.20
+PCorner Shop
+Msecond shop
+^
+D25/11/2026
+T3.10
+PInterest Paid
+^
+D26/11/2026
+T-40.00
+PHardware Store
+LEveryday Expenses:Household Goods
+SEveryday Expenses:Household Goods
+Epaint
+$-30.00
+SEveryday Expenses:Groceries
+Esnacks
+$-10.00
+^

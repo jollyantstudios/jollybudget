@@ -1,0 +1,195 @@
+Action	행동
+Add transaction in this category	이 카테고리에 트랜잭션을 추가
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Dropbox에서 승인한 후 다시 여기에 돌아가서 Dropbox 코드가 표시됩니다.
+Amount to move	송금 금액
+Approve	승인
+Authorization code	허가 코드
+Authorization link copied	권한 링크 복사
+Authorize Dropbox	Dropbox에 접속할 수 있도록 지원
+Back up now	지금 백업
+Carry in this category	이 카테고리에서의 과잉 지출
+Check the desktop register	데스크톱 앱에서 트랜잭션 레지스터를 확인하세요
+Checking Dropbox…	Dropbox에서 변경사항을 확인하고 있습니다.
+Choose budget month	예산 달을 선택
+Choose payee	지불자 선택
+Choose the phone’s Wi-Fi address	전화의 Wi-Fi 주소를 선택하세요
+Choose {0}	{0} 선택
+Clear search and filters	검색 및 모든 필터를 다시 설정
+Clear sent batch	이미 전송된 거래의 기록을 삭제
+Cloud recovery copy saved.	클라우드 복구 복사본이 저장되었습니다.
+Connect this phone to Wi-Fi first.	먼저 이 전화를 와이파이로 연결해 주세요.
+Connected to Dropbox	Dropbox에 연결된
+Copy authorization link	클립보드에 권한 링크를 복사
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	데스크톱 앱에서 예산을 Dropbox에 복사하고, Dropbox가 동기화될 때까지 기다리며, 두 장치 모두 같은 Dropbox 계정을 사용하고 있는지 확인하십시오.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	컴퓨터에서 Jolly Budget로 연결할 수 없었습니다. 와이파이를 확인하고 새로운 코드를 스캔하세요.
+Could not export the edited budget ZIP.	편집된 예산 ZIP를 수출할 수 없었습니다.
+Could not import the cloud budget.	클라우드 예산을 수입할 수 없었어요
+Could not link your Dropbox account.	Dropbox 계정을 연결할 수 없었습니다.
+Could not listen on Wi-Fi port {0}.	와이파이 포트 {0}에서 들을 수 없었습니다.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Dropbox을 열지 못했어요 권한 링크를 복사하고 브라우저에서 열 수 있습니다.
+Could not open the budget from Dropbox.	Dropbox에서 예산을 개설할 수 없었습니다.
+Could not read saved locations.	저장된 위치를 읽을 수 없었습니다.
+Could not read the app lock setting.	앱 잠금 설정을 읽을 수 없었습니다.
+Could not refresh the budget from Dropbox.	Dropbox년 이후의 예산을 새로 만들 수 없었습니다.
+Could not register this phone with the Dropbox budget.	Dropbox 예산으로 이 전화를 등록할 수 없었습니다.
+Could not remove the saved location.	저장된 위치를 제거할 수 없었습니다.
+Could not save the app lock setting.	앱 잠금 설정을 저장할 수 없었습니다.
+Could not save the appearance preference.	외모 선호도를 살리지 못했어요.
+Could not save the cloud recovery copy. Try Back up now in Settings.	클라우드에 복구용 사본을 저장할 수 없습니다. ‘설정’에서 ‘지금 백업’을 선택해 보세요.
+Could not save the cloud sync preference.	클라우드 동기화 선호도를 저장할 수 없었습니다.
+Could not save the language preference.	언어 선호도를 저장할 수 없었습니다.
+Could not save the transaction queue.	트랜잭션 줄을 저장할 수 없었습니다.
+Could not send the queued transactions to Dropbox.	Dropbox에 줄을 서 있는 트랜잭션을 보낼 수 없었습니다.
+Deduct from Available to Budget	예산에 사용할 수 있는 금액에서 추론
+Desktop budget received.	데스크톱 예산이 들어왔습니다.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	데스크톱 Wi-Fi 동기화가 중단되었습니다. 같은 예산이 열려 있는지 확인하고 새로운 코드를 스캔하십시오.
+Desktop did not confirm the transaction queue.	데스크톱은 트랜잭션 줄을 확인하지 않았습니다.
+Desktop did not request the transaction queue.	데스크톱은 트랜잭션 줄을 요청하지 않았습니다.
+Desktop disconnected before receiving the response.	응답을 받기 전에 데스크톱 연결이 끊어졌습니다.
+Desktop upload timed out.	컴퓨터가 예산을 올리기에는 너무 오래 걸렸습니다.
+Device authentication could not finish ({0}). Try again.	장치 인증은 완료되지 않았다 ({0}). 다시 시도해봐
+Device authentication was canceled.	장치 인증이 취소되었습니다.
+Disconnect Dropbox for this session	이 세션에서 Dropbox을 연결하지 마십시오
+Download a budget from Dropbox. Phone edits stay in the local queue.	Dropbox에서 예산을 다운로드하세요. 전화 편집은 지역 대기열에 남아 있습니다.
+Dropbox app key	Dropbox 앱 키
+Dropbox budget downloaded.	Dropbox 예산 다운로드
+Dropbox budget synced.	Dropbox 예산 동기화
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox은 허가 코드를 받아들이지 않았습니다. 승인 다시 시작하세요.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox은 Jolly Budget로 돌아가지 않았습니다. 응용 프로그램에서 링크를 열거나 수동 인증 코드를 사용하도록 브라우저를 허용하십시오.
+Edit budget ZIP	예산 ZIP를 편집
+Edit transactions in ZIP	ZIP에서 트랜잭션을 편집
+Edited budget ZIP exported.	편집된 예산 ZIP 수출
+Enter a month in YYYY-MM format	YYYY-MM 형식으로 한 달을 입력
+Enter a valid amount, including zero	0을 포함하여 유효한 금액을 입력합니다
+Enter due transactions and export ZIP	채무 거래를 입력하고 수출 ZIP
+Enter scheduled transactions in ZIP	ZIP로 예정된 거래를 입력
+Expected a multipart YNAB 4 upload.	YNAB 4에서 업로드하는 것은 멀티 파트 형식을 사용해야 합니다.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Dropbox번으로 승인을 완료하고 Jolly Budget번으로 돌아가세요.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	전송된 Wi-Fi 패치를 검토하고, Dropbox에서 새로워지기 전에
+Forget	저장된 위치를 삭제
+Forget this location	저장된 위치를 삭제
+Forget this location for {0}?	{0}에 저장된 위치를 삭제하세요?
+From category	가져올 카테고리
+From the last desktop snapshot. Manage schedules in the desktop application.	마지막 데스크톱 스냅샷의 데이터입니다. 예약 거래는 데스크톱 앱에서 관리하세요.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	보낸 거래가 하나도 도착하지 않았다면 다시 전송 대기열에 추가하세요. 모두 도착했고 최신 예산 사본에 표시된다면 전송한 거래 목록을 지우세요. 그 외에는 보류 상태로 두세요.
+Import from Dropbox	Dropbox에서 수입
+Import from Google Drive	Google Drive에서 가져오기
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	YNAB 4에서는 동기화하기 전에 {0}을 열 수 있습니다. 기존의 데스크톱 클라이언트는 스냅샷을 업로드하기 전에 줄을 서 있는 트랜잭션을 요청합니다.
+Last Dropbox download	가장 최근 다운로드 Dropbox
+Last Wi-Fi sync	마지막 Wi-Fi 동기화
+Left to allocate	할당해야 할 금액
+Link Account	드롭박스 계정을 연결
+Link your Dropbox account again.	다시 Dropbox 계정을 연결하세요.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	다시 Dropbox 계정을 연결하세요. 변경사항을 전송하려면 드롭박스로 작성할 수 있는 권한이 필요합니다.
+Manage locations saved on this device	이 장치에서 저장된 위치를 관리
+Month (YYYY-MM)	달 (YYYY-MM)
+Needs desktop approval	데스크톱 앱에서 승인을 기다리고 있습니다
+New total budgeted	새로운 전체 예산
+Newest first	최신순
+Next year	다음 연도
+No YNAB budgets were found in Dropbox /jolly-budget.	YNAB 예산은 Dropbox/jolly-budget에서 발견되지 않았습니다.
+No locations saved on this device.	이 장치에 저장된 위치가 없습니다.
+No payee	유료 대상자가 선택되지 않았다
+No scheduled transactions in the latest snapshot.	최신 스냅샷에서 예정된 거래가 없습니다.
+No transactions	거래가 없습니다
+Oldest first	오래된 순
+Open Dropbox again	다시 Dropbox를 열
+Over-allocated	사용할 수 있는 것보다 더 많은 분배
+Overspending treatment	초과 지출 처리
+Pairing session ended.	짝짓기 세션이 끝났습니다.
+Paste authorization code	권한 코드를 붙여넣기
+Previous year	이전 연도
+Queue again	동기화 줄을 다시 추가
+Queued	전송 대기 중
+Receiving desktop budget…	컴퓨터에서 예산을 받고…
+Refresh from Dropbox	Dropbox에서 최신 변경 사항을 얻으십시오
+Register again	이 전화를 다시 등록하세요
+Remove	삭제
+Remove queued transaction?	이 트랜잭션을 동기화 대기열에서 제거하세요?
+Removing a transfer also removes its linked entry.	이적을 제거하는 것은 또한 연결된 항목을 제거합니다.
+Rename active budget	활성 예산의 명칭 변경
+Restore cloud recovery file	클라우드 복구 파일을 복원
+Review sent transactions	전송된 거래를 검토
+Review sent transactions before starting another Wi-Fi sync.	또 다른 Wi-Fi 동기화를 시작하기 전에 전송된 트랜잭션을 검토하십시오.
+Save line	분할 라인을 저장
+Save payee location	이 지급자의 위치를 저장하세요
+Scheduled transaction	계획된 거래
+Search or enter a payee	지불자를 검색하거나 입력
+Select a Dropbox budget	Dropbox 예산을 선택하세요
+Send queued transactions?	큐 트랜잭션을 보내세요?
+Sent	전송됨
+Set up a screen lock in your device settings first.	먼저 장치 설정에 화면 잠금을 설정하세요.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	다른 장치에서 일부 변경 사항은 여전히 업로드됩니다. 다음 업데이트에 수입될 것입니다.
+Split line	분할 행
+Sync Dropbox now	지금 Dropbox를 동기화
+Sync Google Drive now	지금 동기화 Google Drive
+Sync failed. Your last saved budget is still available.	동기화 실패 당신의 마지막 예산을 아직 사용할 수 있습니다.
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	그 드롭박스 예산은 더 이상 사용할 수 없습니다. 목록의 업데이트를 위해 Dropbox에서 수입을 열 수 있습니다.
+The Wi-Fi transaction queue is too large.	와이파이 트랜잭션 큐는 너무 커요
+The desktop snapshot exceeds 64 MB.	데스크톱 스냅샷은 64 MB를 초과합니다.
+The desktop upload has an invalid boundary.	컴퓨터에서 업로드하는 것은 무효 다부문 경계를 가지고 있습니다.
+The desktop upload was incomplete.	데스크톱 업로드가 불완전했습니다.
+The exported copy will include all occurrences due through {0}.	수출된 복사본은 {0}까지의 모든 사건들을 포함합니다.
+The linked Dropbox folder is missing.	링크된 폴더는 Dropbox에서 찾을 수 없었습니다.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	연결된 드롭박스 폴더가 없어졌습니다. 저장된 예산을 열고 Dropbox에서 가져오기를 선택하여 교체기를 선택하십시오. 당신의 저장된 예산과 대기 중인 거래는 여전히 이 장치에 있습니다.
+The saved budget could not be opened.	저장된 예산을 열 수 없습니다.
+The upload did not contain syncFile.ynab4.	업로드에는 syncFile.ynab4가 포함되지 않았습니다.
+This phone is registered with the budget again.	이 전화는 다시 예산에 등록되어 있습니다.
+To category	보낼 카테고리
+Transaction export requested by desktop.	데스크톱에서 요청한 거래 수출
+Transfer from {0}	{0}에서 이체
+Transfer to {0}	{0}로 이체
+Try automatic authorization	자동 승인 시도
+Unlock Jolly Budget	Jolly Budget 앱을 잠금 해제
+Unlock the phone with your device PIN or password, then try again.	장치 PIN 또는 비밀번호를 사용하여 전화를 잠금 해제하고 다시 시도하십시오.
+Use a manual authorization code	수동 승인 코드를 사용
+Use previous month’s setting	이전 달의 설정을 사용
+Use “{0}”	사용 {0}
+Verify your identity to enable app lock	앱 잠금을 활성화하기 위해 신원을 확인하세요
+Verify your identity to turn off app lock	앱 잠금을 끄기 위해 신원을 확인하세요
+Wi-Fi connection interrupted.	와이파이 연결이 끊어졌어
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive은 사용할 수 없습니다. iCloud에 로그인하여 설정에서 iCloud Drive을 Jolly Budget로 활성화하십시오.
+{0} (active)	{0} (활성)
+{0} flag	플래그: {0}
+Discard	버리기
+Keep editing	계속 편집
+Discard budget changes?	예산 변경 사항을 버릴까요?
+Discard transaction changes?	거래 변경 사항을 버릴까요?
+{0} carries into next month	{0}은(는) 다음 달로 이월됩니다
+A budget write is already in progress.	이미 예산을 저장하는 중입니다.
+A location update is already in progress.	이미 위치를 업데이트하는 중입니다.
+A queued transaction has no matching account.	전송 대기 중인 거래와 일치하는 계좌가 없습니다.
+Allow location access in your device settings to find nearby payees.	근처 거래처를 찾으려면 기기 설정에서 위치 접근을 허용하세요.
+Budget archive is larger than 64 MB.	예산 압축 파일이 64MB보다 큽니다.
+Choose a Jolly Budget recovery file.	Jolly Budget 복구 파일을 선택하세요.
+Cloud budget file is too large.	클라우드 예산 파일이 너무 큽니다.
+Cloud package contains ambiguous file names.	클라우드 패키지에 모호한 파일 이름이 있습니다.
+Cloud package is nested too deeply.	클라우드 패키지의 폴더 단계가 너무 깊습니다.
+Could not open the cloud backup folder.	클라우드 백업 폴더를 열 수 없습니다.
+Could not register this device. Try again.	이 기기를 등록할 수 없습니다. 다시 시도하세요.
+Dropbox authorization is temporarily unavailable.	Dropbox 인증을 일시적으로 사용할 수 없습니다.
+Dropbox did not return a file revision.	Dropbox가 파일 리비전을 반환하지 않았습니다.
+Enter a unique budget name.	중복되지 않는 예산 이름을 입력하세요.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	클라우드 저장소에서 새로 고치기 전에 Wi-Fi로 보낸 거래 묶음 검토를 끝내세요.
+Google Drive contains duplicate budget file names.	Google Drive에 이름이 같은 예산 파일이 있습니다.
+Invalid budget amount.	예산 금액이 잘못되었습니다.
+Invalid cursor.	커서가 잘못되었습니다.
+Invalid saved budget identifier.	저장된 예산 ID가 잘못되었습니다.
+Invalid transaction date.	거래 날짜가 잘못되었습니다.
+My Drive has more than one jolly-budget folder. Keep one and try again.	내 드라이브에 jolly-budget 폴더가 두 개 이상 있습니다. 하나만 남기고 다시 시도하세요.
+Saved budget is missing.	저장된 예산이 없습니다.
+The Dropbox file is too large.	Dropbox 파일이 너무 큽니다.
+The active saved budget is missing.	사용 중인 저장된 예산이 없습니다.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	클라우드 예산이 오래되었거나 불완전합니다. 동기화가 끝날 때까지 기다리세요.
+The cloud budget kept changing while it downloaded. Try again.	다운로드하는 동안 클라우드 예산이 계속 바뀌었습니다. 다시 시도하세요.
+The edited ZIP is too large to export on mobile.	편집한 ZIP이 너무 커서 모바일에서 내보낼 수 없습니다.
+The incoming budget is missing an account or category used by a queued transaction.	받은 예산에 전송 대기 중인 거래가 사용하는 계좌나 카테고리가 없습니다.
+The recovery file is too large.	복구 파일이 너무 큽니다.
+This Dropbox budget contains unresolved changes.	이 Dropbox 예산에 해결되지 않은 변경 사항이 있습니다.
+This is a different cloud budget folder.	다른 클라우드 예산 폴더입니다.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	이 스냅샷은 다른 예산의 것으로 보입니다. 동기화하기 전에 휴대전화에서 예산을 전환하세요.
+Turn on location services to find nearby payees.	근처 거래처를 찾으려면 위치 서비스를 켜세요.
+Unexpected cloud storage URL.	예상하지 못한 클라우드 저장소 URL입니다.
+Unknown upload mode.	알 수 없는 업로드 모드입니다.
+iCloud Drive did not return a revision.	iCloud Drive가 리비전을 반환하지 않았습니다.
+Theme	테마

@@ -1,0 +1,231 @@
+A budget write is already in progress.	O scriere în buget este deja în curs.
+A location update is already in progress.	O actualizare a locației este deja în curs.
+A queued transaction has no matching account.	O tranzacție în așteptare nu are un cont corespunzător.
+Action	Acțiune
+Add budget	Adaugă un buget
+Add transaction in this category	Adaugă o tranzacție în această categorie
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	După autorizarea în Dropbox, revino aici și lipește codul afișat de Dropbox.
+Allow location access in your device settings to find nearby payees.	Permite accesul la locație în setările dispozitivului pentru a găsi beneficiari din apropiere.
+Amount to move	Suma de mutat
+App lock	Blocarea aplicației
+Authorization code	Cod de autorizare
+Authorization link copied	Linkul de autorizare a fost copiat
+Authorize Dropbox	Autorizează Dropbox
+Back up now	Fă o copie acum
+Budget archive is larger than 64 MB.	Arhiva bugetului depășește 64 MB.
+Camera unavailable. Allow camera access to scan the pairing code.	Camera nu este disponibilă. Permite accesul la cameră pentru a scana codul de asociere.
+Carry in this category	Reportează în această categorie
+Check number (optional)	Număr cec (opțional)
+Check the desktop register	Verifică registrul de pe computer
+Checking Dropbox…	Se verifică Dropbox…
+Choose a Jolly Budget recovery file.	Alege un fișier de recuperare Jolly Budget.
+Choose budget month	Alege luna bugetului
+Choose payee	Alege beneficiarul
+Choose the phone’s Wi-Fi address	Alege adresa Wi-Fi a telefonului
+Choose {0}	Alege {0}
+Clear search and filters	Șterge căutarea și filtrele
+Clear sent batch	Șterge lotul trimis
+Cloud budget file is too large.	Fișierul bugetului din cloud este prea mare.
+Cloud package contains ambiguous file names.	Pachetul din cloud conține nume de fișiere ambigue.
+Cloud package is nested too deeply.	Pachetul din cloud are prea multe niveluri de dosare.
+Cloud recovery copy saved.	Copia de recuperare din cloud a fost salvată.
+Cloud sync for this budget	Sincronizare cloud pentru acest buget
+Connect this phone to Wi-Fi first.	Conectează mai întâi telefonul la Wi-Fi.
+Connected to Dropbox	Conectat la Dropbox
+Copy authorization link	Copiază linkul de autorizare
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Copiază bugetul în Dropbox din aplicația de pe computer, așteaptă sincronizarea Dropbox și verifică dacă ambele dispozitive folosesc același cont Dropbox.
+Could not confirm the cloud edit. Sync before trying again.	Modificarea din cloud nu a putut fi confirmată. Sincronizează înainte de a încerca din nou.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Nu s-a putut face conexiunea cu Jolly Budget de pe computer. Verifică rețeaua Wi-Fi și scanează un cod nou.
+Could not export the edited budget ZIP.	ZIP-ul bugetului editat nu a putut fi exportat.
+Could not import the cloud budget.	Bugetul din cloud nu a putut fi importat.
+Could not link your Dropbox account.	Contul Dropbox nu a putut fi conectat.
+Could not listen on Wi-Fi port {0}.	Nu se poate asculta pe portul Wi-Fi {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Dropbox nu a putut fi deschis. Copiază linkul de autorizare și deschide-l în browser.
+Could not open the budget from Dropbox.	Bugetul din Dropbox nu a putut fi deschis.
+Could not open the cloud backup folder.	Dosarul copiilor de rezervă din cloud nu a putut fi deschis.
+Could not read saved locations.	Locațiile salvate nu au putut fi citite.
+Could not read the app lock setting.	Setarea de blocare a aplicației nu a putut fi citită.
+Could not refresh the budget from Dropbox.	Bugetul nu a putut fi actualizat din Dropbox.
+Could not register this device. Try again.	Acest dispozitiv nu a putut fi înregistrat. Încearcă din nou.
+Could not register this phone with the Dropbox budget.	Acest telefon nu a putut fi înregistrat la bugetul din Dropbox.
+Could not remove the saved location.	Locația salvată nu a putut fi eliminată.
+Could not save the app lock setting.	Setarea de blocare a aplicației nu a putut fi salvată.
+Could not save the appearance preference.	Preferința de aspect nu a putut fi salvată.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Copia de recuperare din cloud nu a putut fi salvată. Încearcă Fă o copie acum din Setări.
+Could not save the cloud sync preference.	Preferința de sincronizare cloud nu a putut fi salvată.
+Could not save the language preference.	Preferința de limbă nu a putut fi salvată.
+Could not save the transaction queue.	Coada de tranzacții nu a putut fi salvată.
+Could not send the queued transactions to Dropbox.	Tranzacțiile din coadă nu au putut fi trimise în Dropbox.
+Deduct from Available to Budget	Scade din Disponibil pentru bugetare
+Desktop budget received.	Bugetul de pe computer a fost primit.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Computerul a refuzat sincronizarea Wi-Fi. Verifică dacă este deschis același buget și scanează un cod nou.
+Desktop did not confirm the transaction queue.	Computerul nu a confirmat coada de tranzacții.
+Desktop did not request the transaction queue.	Computerul nu a cerut coada de tranzacții.
+Desktop disconnected before receiving the response.	Computerul s-a deconectat înainte de a primi răspunsul.
+Desktop upload timed out.	Încărcarea de pe computer a expirat.
+Device authentication could not finish ({0}). Try again.	Autentificarea pe dispozitiv nu s-a putut finaliza ({0}). Încearcă din nou.
+Device authentication was canceled.	Autentificarea pe dispozitiv a fost anulată.
+Discard	Renunță
+Discard budget changes?	Renunți la modificările bugetului?
+Discard transaction changes?	Renunți la modificările tranzacției?
+Disconnect Dropbox for this session	Deconectează Dropbox pentru această sesiune
+Download a budget from Dropbox. Phone edits stay in the local queue.	Descarcă un buget din Dropbox. Modificările de pe telefon rămân în coada locală.
+Dropbox app key	Cheia aplicației Dropbox
+Dropbox authorization is temporarily unavailable.	Autorizarea Dropbox este temporar indisponibilă.
+Dropbox budget downloaded.	Bugetul din Dropbox a fost descărcat.
+Dropbox budget synced.	Bugetul din Dropbox a fost sincronizat.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox nu a acceptat codul de autorizare. Începe din nou autorizarea.
+Dropbox did not return a file revision.	Dropbox nu a returnat o revizie a fișierului.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox nu a revenit la Jolly Budget. Permite browserului să deschidă linkuri în aplicații sau folosește un cod de autorizare manual.
+Edit budget ZIP	Editează ZIP-ul bugetului
+Edit queued transaction	Editează tranzacția din coadă
+Edit synced budget	Editează bugetul sincronizat
+Edit transactions in ZIP	Editează tranzacțiile din ZIP
+Edited budget ZIP exported.	ZIP-ul bugetului editat a fost exportat.
+Enter a month in YYYY-MM format	Introdu luna în formatul AAAA-LL
+Enter a unique budget name.	Introdu un nume de buget unic.
+Enter a valid amount, including zero	Introdu o sumă validă, inclusiv zero
+Enter due transactions and export ZIP	Introdu tranzacțiile scadente și exportă ZIP
+Enter scheduled transactions in ZIP	Introdu tranzacțiile programate în ZIP
+Expected a multipart YNAB 4 upload.	Se aștepta o încărcare YNAB 4 din mai multe părți.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Finalizează autorizarea în Dropbox, apoi revino la Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Termină verificarea lotului trimis prin Wi-Fi înainte de a actualiza din Dropbox.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Termină verificarea lotului trimis prin Wi-Fi înainte de a actualiza din cloud.
+Forget	Uită
+Forget this location	Uită această locație
+Forget this location for {0}?	Uiți această locație pentru {0}?
+From category	Din categoria
+From the last desktop snapshot. Manage schedules in the desktop application.	Din ultimul instantaneu de pe computer. Gestionează programările în aplicația de pe computer.
+Google Drive budget synced.	Bugetul din Google Drive a fost sincronizat.
+Google Drive contains duplicate budget file names.	Google Drive conține nume duplicate de fișiere ale bugetului.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Dacă niciuna dintre tranzacțiile trimise nu a ajuns, pune-le din nou în coadă. Dacă au ajuns toate și ultimul instantaneu le afișează deja, șterge lotul trimis. Altfel, lasă-l în așteptare.
+Import a budget from this provider to pull its changes.	Importă un buget de la acest furnizor pentru a-i prelua modificările.
+Import budget ZIP	Importă bugetul din ZIP
+Import from Dropbox	Importă din Dropbox
+Import from Google Drive	Importă din Google Drive
+Import from iCloud Drive	Importă din iCloud Drive
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	În Jolly Budget de pe computer, alege Fișier → Asociază cu telefonul prin Wi-Fi.
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	În YNAB 4, deschide „{0}” înainte de sincronizare. Aplicația veche de pe computer cere tranzacțiile din coadă înainte de a-și încărca instantaneul.
+Invalid budget amount.	Sumă bugetată nevalidă.
+Invalid cursor.	Cursor nevalid.
+Invalid saved budget identifier.	Identificator de buget salvat nevalid.
+Invalid transaction date.	Dată de tranzacție nevalidă.
+Keep editing	Continuă editarea
+Last Dropbox download	Ultima descărcare din Dropbox
+Last Wi-Fi sync	Ultima sincronizare Wi-Fi
+Left to allocate	Rămas de alocat
+Light Sidebar	Bară laterală luminoasă
+Link Account	Conectează contul
+Link your Dropbox account again.	Conectează din nou contul Dropbox.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Conectează din nou contul Dropbox. Trimiterea modificărilor necesită permisiunea de a scrie în Dropbox.
+Linked budget	Buget conectat
+Manage locations saved on this device	Gestionează locațiile salvate pe acest dispozitiv
+Month (YYYY-MM)	Lună (AAAA-LL)
+My Drive has more than one jolly-budget folder. Keep one and try again.	Drive-ul meu are mai multe dosare jolly-budget. Păstrează unul și încearcă din nou.
+Nearby payees	Beneficiari din apropiere
+Needs desktop approval	Necesită aprobare pe computer
+New total budgeted	Noul total bugetat
+Newest first	Cele mai noi întâi
+Next year	Anul următor
+No YNAB budgets were found in Dropbox /jolly-budget.	Nu s-au găsit bugete YNAB în Dropbox /jolly-budget.
+No YNAB budgets were found in Google Drive /jolly-budget.	Nu s-au găsit bugete YNAB în Google Drive /jolly-budget.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	Nu s-au găsit bugete YNAB în iCloud Drive /jolly-budget.
+No locations saved on this device.	Nicio locație salvată pe acest dispozitiv.
+No payee	Fără beneficiar
+No scheduled transactions in the latest snapshot.	Nicio tranzacție programată în ultimul instantaneu.
+No transactions	Nicio tranzacție
+Oldest first	Cele mai vechi întâi
+Open Dropbox again	Deschide din nou Dropbox
+Over-allocated	Alocat în exces
+Overspending treatment	Tratarea depășirii
+Pairing session ended.	Sesiunea de asociere s-a încheiat.
+Paste authorization code	Lipește codul de autorizare
+Previous year	Anul precedent
+Pull changes	Preia modificările
+Push changes	Trimite modificările
+Push saves a recovery copy of your budget and queued transactions.	Trimiterea salvează o copie de recuperare a bugetului și a tranzacțiilor din coadă.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Pune dosarul .ynab4 al bugetului în iCloud Drive › Jolly Budget › jolly-budget, așteaptă să se încarce complet și încearcă din nou.
+Queue again	Pune din nou în coadă
+Queued	În coadă
+Receiving desktop budget…	Se primește bugetul de pe computer…
+Refresh from Dropbox	Actualizează din Dropbox
+Register again	Înregistrează din nou
+Remove	Elimină
+Remove queued transaction?	Elimini tranzacția din coadă?
+Remove this transaction from the synced budget?	Elimini această tranzacție din bugetul sincronizat?
+Removing a transfer also removes its linked entry.	Eliminarea unui transfer îi elimină și înregistrarea asociată.
+Rename active budget	Redenumește bugetul activ
+Restore cloud recovery file	Restaurează fișierul de recuperare din cloud
+Review sent transactions	Verifică tranzacțiile trimise
+Review sent transactions before starting another Wi-Fi sync.	Verifică tranzacțiile trimise înainte de a începe altă sincronizare Wi-Fi.
+Save line	Salvează linia
+Save payee location	Salvează locația beneficiarului
+Saved budget is missing.	Bugetul salvat lipsește.
+Saved payee locations	Locații salvate ale beneficiarilor
+Scheduled transaction	Tranzacție programată
+Search or enter a payee	Caută sau introdu un beneficiar
+Select a Dropbox budget	Selectează un buget din Dropbox
+Select a Google Drive budget	Selectează un buget din Google Drive
+Select an iCloud Drive budget	Selectează un buget din iCloud Drive
+Send queued transactions?	Trimiți tranzacțiile din coadă?
+Sent	Trimise
+Set up a screen lock in your device settings first.	Configurează mai întâi o blocare a ecranului în setările dispozitivului.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Unele modificări de pe alte dispozitive încă se încarcă. Vor fi importate la următoarea actualizare.
+Split line	Linie de împărțire
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Începe asocierea pentru a afișa adresa IP și codul de acces ale telefonului. Introdu-le în Jolly Budget sau YNAB 4 pe computer.
+Starting…	Se pornește…
+Sync Dropbox now	Sincronizează Dropbox acum
+Sync Google Drive now	Sincronizează Google Drive acum
+Sync failed. Your last saved budget is still available.	Sincronizarea a eșuat. Ultimul buget salvat este în continuare disponibil.
+Sync iCloud Drive now	Sincronizează iCloud Drive acum
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Acel buget din Dropbox nu mai este disponibil. Deschide Importă din Dropbox pentru a reîmprospăta lista.
+The Dropbox file is too large.	Fișierul din Dropbox este prea mare.
+The Wi-Fi transaction queue is too large.	Coada de tranzacții Wi-Fi este prea mare.
+The active saved budget is missing.	Bugetul salvat activ lipsește.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Bugetul din cloud este mai vechi sau incomplet. Așteaptă să se termine sincronizarea.
+The cloud budget kept changing while it downloaded. Try again.	Bugetul din cloud s-a tot schimbat în timpul descărcării. Încearcă din nou.
+The desktop snapshot exceeds 64 MB.	Instantaneul de pe computer depășește 64 MB.
+The desktop upload has an invalid boundary.	Încărcarea de pe computer are un delimitator nevalid.
+The desktop upload was incomplete.	Încărcarea de pe computer a fost incompletă.
+The edited ZIP is too large to export on mobile.	ZIP-ul editat este prea mare pentru a fi exportat pe telefon.
+The exported copy will include all occurrences due through {0}.	Copia exportată va include toate aparițiile scadente până la {0}.
+The incoming budget is missing an account or category used by a queued transaction.	Bugetului primit îi lipsește un cont sau o categorie folosită de o tranzacție din coadă.
+The linked Dropbox folder is missing.	Dosarul Dropbox conectat lipsește.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Dosarul Dropbox conectat lipsește. Deschide Bugete salvate și alege Importă din Dropbox pentru a selecta un înlocuitor. Bugetul salvat și tranzacțiile în așteptare sunt încă pe acest dispozitiv.
+The recovery file is too large.	Fișierul de recuperare este prea mare.
+The saved budget could not be opened.	Bugetul salvat nu a putut fi deschis.
+The source category cannot cover {0}.	Categoria sursă nu poate acoperi {0}.
+The synced budget changed. Reopen the editor and try again.	Bugetul sincronizat s-a schimbat. Redeschide editorul și încearcă din nou.
+The upload did not contain syncFile.ynab4.	Încărcarea nu conținea syncFile.ynab4.
+Theme	Temă
+This Dropbox budget contains unresolved changes.	Acest buget din Dropbox conține modificări nerezolvate.
+This category has no overspending.	Această categorie nu are depășiri.
+This is a different cloud budget folder.	Acesta este alt dosar de buget din cloud.
+This phone is registered with the budget again.	Acest telefon este din nou înregistrat la buget.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Acest instantaneu pare să aparțină altui buget. Schimbă bugetul pe telefon înainte de sincronizare.
+To category	În categoria
+Transaction export requested by desktop.	Computerul a cerut exportul tranzacțiilor.
+Transfer from {0}	Transfer din {0}
+Transfer to {0}	Transfer în {0}
+Try automatic authorization	Încearcă autorizarea automată
+Turn on location services to find nearby payees.	Activează serviciile de localizare pentru a găsi beneficiari din apropiere.
+Unexpected cloud storage URL.	URL neașteptat al stocării în cloud.
+Unknown upload mode.	Mod de încărcare necunoscut.
+Unlock Jolly Budget	Deblochează Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	Deblochează telefonul cu codul PIN sau parola dispozitivului, apoi încearcă din nou.
+Use a manual authorization code	Folosește un cod de autorizare manual
+Use last month’s allocation	Folosește alocarea de luna trecută
+Use last month’s net spending	Folosește cheltuielile nete de luna trecută
+Use previous month’s setting	Folosește setarea din luna precedentă
+Use your device screen lock or biometrics to reopen Jolly Budget.	Folosește blocarea ecranului sau datele biometrice pentru a redeschide Jolly Budget.
+Use “{0}”	Folosește „{0}”
+Verify your identity to enable app lock	Confirmă-ți identitatea pentru a activa blocarea aplicației
+Verify your identity to turn off app lock	Confirmă-ți identitatea pentru a dezactiva blocarea aplicației
+Wi-Fi connection interrupted.	Conexiunea Wi-Fi a fost întreruptă.
+iCloud Drive budget synced.	Bugetul din iCloud Drive a fost sincronizat.
+iCloud Drive did not return a revision.	iCloud Drive nu a returnat o revizie.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive nu este disponibil. Autentifică-te la iCloud și activează iCloud Drive pentru Jolly Budget în Setări.
+{0} (active)	{0} (activ)
+{0} carries into next month	{0} se reportează în luna următoare
+{0} flag	Steguleț {0}
+{0} queued · {1} awaiting desktop snapshot	{0} în coadă · {1} în așteptarea instantaneului de pe computer

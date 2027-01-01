@@ -1,0 +1,16 @@
+[package]
+name = "ob-app"
+description = "Application state for Jolly Budget: the views a budget app shows and the edits it makes, with no UI."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+sys-locale = "0.3.2"
+ob-model.workspace = true
+ob-format.workspace = true
+ob-engine.workspace = true
+ob-import.workspace = true
+anyhow.workspace = true
+serde_json.workspace = true

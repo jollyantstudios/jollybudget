@@ -1,0 +1,780 @@
+File	Fitxer
+Appearance	Aparença
+Budget	Pressupost
+Reports	Informes
+All Accounts	Tots els comptes
+Budget Accounts	Comptes del pressupost
+Off-Budget Accounts	Comptes fora del pressupost
+Closed Accounts	Comptes tancats
+Open Budget…	Obre un pressupost…
+Open Budget	Obre un pressupost
+Import transactions…	Importa transaccions…
+Export budget ZIP…	Exporta el pressupost en ZIP…
+Budget Properties…	Propietats del pressupost…
+Budget Properties	Propietats del pressupost
+Reload	Torna a carregar
+Blue	Blau
+Forest	Verd bosc
+Plum	Pruna
+Custom accent…	Color d’accent personalitzat…
+Currency	Moneda
+Language	Llengua
+Save Changes	Desa els canvis
+Cancel	Cancel·la
+Ready.	A punt.
+Budget formats saved.	S’han desat els formats del pressupost.
+Search currencies	Cerca monedes
+Import transactions	Importa transaccions
+Choose statement…	Tria un extracte…
+Skip this guide next time	No mostris aquesta guia la propera vegada
+Download a statement from your bank or credit card provider.	Baixa un extracte del teu banc o de l’emissor de la targeta de crèdit.
+Recommended when your bank offers either format.	Recomanat si el teu banc ofereix algun d’aquests formats.
+Choose an account and check the date format in the import preview.	Tria un compte i comprova el format de la data a la previsualització de la importació.
+Edit Transactions	Edita les transaccions
+Import	Importa
+Hide reconciled	Amaga les conciliades
+All Dates	Totes les dates
+This Month	Aquest mes
+Last Month	Mes passat
+This Year	Aquest any
+Show	Mostra
+Show all	Mostra-ho tot
+Account	Compte
+Date	Data
+Payee	Beneficiari
+Category	Categoria
+Memo	Anotació
+Outflow	Sortida
+Inflow	Entrada
+Done	Fet
+Check number	Número de xec
+Add a new transaction	Afegeix una transacció
+Make a transfer	Fes una transferència
+Scheduled Transactions	Transaccions programades
+Cleared Balance	Saldo confirmat
+Uncleared Transactions	Transaccions sense confirmar
+Working Balance	Saldo actual
+Reconcile Account	Concilia el compte
+Spending By Category	Despeses per categoria
+Spending By Payee	Despeses per beneficiari
+Spending Trends	Evolució de les despeses
+Income v. Expense	Ingressos i despeses
+Net Worth	Patrimoni net
+Debts	Deutes
+Assets	Actius
+Month	Mes
+Export	Exporta
+Timeframe:	Període:
+Categories:	Categories:
+Payees:	Beneficiaris:
+Accounts:	Comptes:
+All Categories	Totes les categories
+All Payees	Tots els beneficiaris
+Budgeted	Pressupostat
+Outflows	Sortides
+Balance	Saldo
+Categories	Categories
+Available to Budget	Disponible per pressupostar
+Overbudgeted	Pressupostat de més
+Move money	Mou diners
+Move Money…	Mou diners…
+Save	Desa
+Search	Cerca
+Add	Afegeix
+Approve Transaction	Aprova la transacció
+Calculator	Calculadora
+Close	Tanca
+Close Account…	Tanca el compte…
+Close account	Tanca el compte
+Create Account	Crea el compte
+Custom accent	Color d’accent personalitzat
+Dates are written as	Les dates s’escriuen com
+Delete Scheduled Transaction	Suprimeix la transacció programada
+Edit Transaction…	Edita la transacció…
+Enter a six-digit hex color.	Introdueix un color hexadecimal de sis dígits.
+Export edited ZIP	Exporta el ZIP editat
+Import Preview	Previsualització de la importació
+Mark as Cleared	Marca com a confirmada
+Mark as Uncleared	Marca com a no confirmada
+Memos:	Anotacions:
+Name	Nom
+Reconcile	Concilia
+Reopen Account	Torna a obrir el compte
+Take overspending from next month	Descompta l’excés del mes següent
+Type	Tipus
+Use amount	Fes servir l’import
+Uncategorized	Sense categoria
+Choose category	Tria una categoria
+Search payees	Cerca beneficiaris
+Choose saved payee	Tria un beneficiari desat
+Choose date	Tria una data
+Previous month	Mes anterior
+Next month	Mes següent
+Calculate amount	Calcula l’import
+Amount	Import
+Signed amount	Import amb signe
+Split memo	Anotació de la divisió
+Remove split line	Elimina la línia
+Add split line	Afegeix una línia
+No flag	Sense bandera
+Red	Vermell
+Orange	Taronja
+Yellow	Groc
+Green	Verd
+Purple	Porpra
+Show reconciled	Mostra les conciliades
+Last Year	Any passat
+Custom	Personalitzat
+Open all	Obre-ho tot
+Close all	Tanca-ho tot
+Income	Ingressos
+Expenses	Despeses
+Total	Total
+Choose destination	Tria la destinació
+Move	Mou
+Enter a positive amount.	Introdueix un import positiu.
+Enter a valid amount.	Introdueix un import vàlid.
+Enter a valid date.	Introdueix una data vàlida.
+Cannot divide by zero.	No es pot dividir per zero.
+Enter a second amount.	Introdueix un segon import.
+Result is out of range.	El resultat és fora dels límits.
+Enter a nonnegative amount.	Introdueix un import que no sigui negatiu.
+Transaction saved.	S’ha desat la transacció.
+January	gener
+February	febrer
+March	març
+April	abril
+May	maig
+June	juny
+July	juliol
+August	agost
+September	setembre
+October	octubre
+November	novembre
+December	desembre
+Jan	gen.
+Feb	febr.
+Mar	març
+Apr	abr.
+Jun	juny
+Jul	jul.
+Aug	ag.
+Sep	set.
+Oct	oct.
+Nov	nov.
+Dec	des.
+Latest 3 Months	Últims 3 mesos
+Timeframe	Període
+From:	Des de:
+Through:	Fins a:
+{0} to {1}	{0} – {1}
+Spending	Despeses
+All Other Categories	Totes les altres categories
+All Other Payees	Tots els altres beneficiaris
+Total Spending	Total de despeses
+Select All	Selecciona-ho tot
+Select None	No seleccionis res
+{0} of {1} Categories	{0} de {1} categories
+{0} of {1} Payees	{0} de {1} beneficiaris
+Not Budgeted in {0}	No pressupostat ({0})
+Overspent in {0}	Excés de despesa ({0})
+Income for {0}	Ingressos per a {0}
+Budgeted in {0}	Pressupostat ({0})
+From {0} · {1}	De {0} · {1}
+Total Income	Total d’ingressos
+Total Expenses	Total de despeses
+Net Income	Ingressos nets
+Save this report as a CSV file	Desa aquest informe com a fitxer CSV
+Mo	dl.
+Tu	dt.
+We	dc.
+Th	dj.
+Fr	dv.
+Sa	ds.
+Su	dg.
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	Transferència: {0}
+month.January	gener
+month.February	febrer
+month.March	març
+month.April	abril
+month.May	maig
+month.June	juny
+month.July	juliol
+month.August	agost
+month.September	setembre
+month.October	octubre
+month.November	novembre
+month.December	desembre
+month.Jan	gen.
+month.Feb	febr.
+month.Mar	març
+month.Apr	abr.
+month.Jun	juny
+month.Jul	jul.
+month.Aug	ag.
+month.Sep	set.
+month.Oct	oct.
+month.Nov	nov.
+month.Dec	des.
+month.May.short	maig
+Add a Category	Afegeix una categoria
+Added {0}.	S’ha afegit {0}.
+Income for this month	Ingressos per a aquest mes
+Income for next month	Ingressos per al mes que ve
+This needs a category	Cal una categoria
+ Split (Multiple Categories)…	 Dividida (diverses categories)…
+Category…	Categoria…
+(none)	(cap)
+Transfer	Transferència
+into:	a:
+(remembered)	(recordat)
+Negative for outflow, positive for inflow	Negatiu per a sortides, positiu per a entrades
+Add a Master Category	Afegeix una categoria principal
+Add a master category	Afegeix una categoria principal
+Carry overspending forward (red arrow)	Arrossega l’excés de despesa (fletxa vermella)
+Clear search	Esborra la cerca
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Introdueix el saldo i la data de l’extracte. Les transaccions confirmades fins a aquella data, inclosa, es marquen com a conciliades, i qualsevol diferència s’introdueix com a ajust.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Importa transaccions d’un fitxer bancari (OFX, QFX, QIF o CSV)
+Export budget ZIP	Exporta el pressupost en ZIP
+Import Transactions	Importa transaccions
+Import successful	Importació correcta
+Import transactions from a bank file	Importa transaccions d’un fitxer bancari
+Open a YNAB 4 budget (.ynab4)	Obre un pressupost de YNAB 4 (.ynab4)
+Export report	Exporta l’informe
+Schedule a new transaction	Programa una transacció
+Schedule a transfer	Programa una transferència
+Search {0}	Cerca a {0}
+Search All Accounts	Cerca a tots els comptes
+Frequency	Freqüència
+Once	Una vegada
+Daily	Cada dia
+Weekly	Cada setmana
+Every other week	Cada dues setmanes
+Twice a month	Dues vegades al mes
+Every 4 weeks	Cada 4 setmanes
+Monthly	Cada mes
+Every other month	Cada dos mesos
+Every 3 months	Cada 3 mesos
+Every 4 months	Cada 4 mesos
+Twice a year	Dues vegades l’any
+Yearly	Cada any
+Every other year	Cada dos anys
+Frequency…	Freqüència…
+All Income Sources	Totes les fonts d’ingressos
+category.MasterCategory/__Hidden__	Categories amagades
+category.A4	Donacions
+category.A5	Delme
+category.A6	Beneficència
+category.A7	Factures mensuals
+category.A8	Lloguer/Hipoteca
+category.A9	Telèfon
+category.A10	Internet
+category.A11	Televisió per cable
+category.A12	Electricitat
+category.A13	Aigua
+category.A14	Gas natural/Propà/Gasoil
+category.A15	Despeses diàries
+category.A16	Supermercat
+category.A17	Combustible
+category.A18	Diners de butxaca
+category.A19	Restaurants
+category.A20	Salut
+category.A21	Roba
+category.A22	Articles per a la llar
+category.A23	Fons per a imprevistos
+category.A24	Fons d’emergència
+category.A25	Reparacions del cotxe
+category.A26	Manteniment de la llar
+category.A27	Assegurança del cotxe
+category.A28	Assegurança de vida
+category.A29	Assegurança mèdica
+category.A30	Aniversaris
+category.A31	Nadal
+category.A32	Objectius d’estalvi
+category.A33	Canvi de cotxe
+category.A34	Vacances
+category.A35	Deutes
+category.A36	Quota del cotxe
+category.A37	Quota del préstec d’estudis
+category.A38	Quota del préstec personal
+Checking	Compte corrent
+Savings	Estalvis
+Credit Card	Targeta de crèdit
+Cash	Efectiu
+Line of Credit	Línia de crèdit
+PayPal	PayPal
+Merchant Account	Compte de comerç
+Investment Account	Compte d’inversió
+Mortgage	Hipoteca
+Other Asset	Un altre actiu
+Other Liability	Un altre passiu
+Budget account	Compte del pressupost
+Arabic	àrab
+Open from Google Drive…	Obre des de Google Drive…
+Open iCloud Drive budget…	Obre un pressupost d’iCloud Drive…
+Sync now	Sincronitza ara
+Cloud accounts	Comptes al núvol
+Sign out of	Tanca la sessió de
+synced	sincronitzat
+syncing…	s’està sincronitzant…
+read-only	només lectura
+Budget updated from	Pressupost actualitzat des de
+OK	D’acord
+Upload to	Puja a
+Move to	Mou a
+Pair with mobile over Wi-Fi…	Vincula amb el mòbil per Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	Al telèfon, obre Sincronització per Wi-Fi i escaneja aquest codi.
+OR	O BÉ
+Rose	Rosa
+Gold	Daurat
+Use system language	Fes servir la llengua del sistema
+Formats	Formats
+Saved in the budget, so every device shows amounts and dates this way.	Es desa al pressupost, de manera que tots els dispositius mostren els imports i les dates igual.
+Numbers	Nombres
+Dates	Dates
+How amounts and dates will look.	Com es veuran els imports i les dates.
+This computer	Aquest ordinador
+Only changes how Jolly Budget looks here.	Només canvia com es veu Jolly Budget aquí.
+Time	Hora
+Sync	Sincronització
+Keep this budget up to date on your other devices.	Mantén aquest pressupost al dia als altres dispositius.
+Synced with	Sincronitzat amb
+Syncing now…	S’està sincronitzant…
+Last synced at	Última sincronització a les
+Waiting for the first sync.	S’està esperant la primera sincronització.
+In your Dropbox folder	A la teva carpeta de Dropbox
+The Dropbox desktop app keeps it in sync.	L’aplicació d’escriptori de Dropbox el manté sincronitzat.
+In iCloud Drive	A iCloud Drive
+macOS keeps it in sync.	macOS el manté sincronitzat.
+Only on this computer	Només en aquest ordinador
+Upload it to sync with your phone and other computers.	Puja’l per sincronitzar-lo amb el telèfon i altres ordinadors.
+Using the Dropbox desktop app?	Fas servir l’aplicació d’escriptori de Dropbox?
+Copy to your Dropbox folder	Copia a la teva carpeta de Dropbox
+Nothing has changed.	No ha canviat res.
+Quick Budget	Pressupost ràpid
+Amount budgeted last month	Import pressupostat el mes passat
+Outflows last month	Sortides del mes passat
+Average outflows for last year	Mitjana de sortides de l’últim any
+Total scheduled outflows this month	Total de sortides programades aquest mes
+Updated {0} empty allocations.	Assignacions buides emplenades: {0}.
+Average outflows for last {0} months	Mitjana de sortides dels últims {0} mesos
+Average outflows for last year (only {0} months available)	Mitjana de sortides de l’últim any (només hi ha {0} mesos disponibles)
+Balance to {0}	Saldo a {0}
+Load Another Version	Carrega una altra versió
+There are no backups available yet	Encara no hi ha còpies de seguretat
+Make a Fresh Start…	Torna a començar…
+Load the version saved on {0}?	Vols carregar la versió desada el {0}?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Primer es fa una còpia de seguretat del pressupost tal com és ara, perquè el puguis tornar a carregar des d’aquest menú. Els altres dispositius carregaran la versió que triïs la propera vegada que obrin el pressupost.
+Load This Version	Carrega aquesta versió
+Make a fresh start with your budget	Torna a començar el pressupost
+Delete everything before:	Suprimeix-ho tot abans de:
+ALL DATES	TOTES LES DATES
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Es conservaran els comptes, les transaccions programades i les categories, i se suprimiran totes les transaccions i dades del pressupost. Així pots començar a pressupostar des d’avui sense haver de tornar a configurar-ho tot. Es desarà una còpia del pressupost actual per si la necessites més endavant.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Els saldos dels comptes només tindran en compte les transaccions que conservis. Després, concilia cada compte per fixar-ne el saldo.
+Make a Fresh Start	Torna a començar
+Loaded the version saved on {0}.	S’ha carregat la versió desada el {0}.
+Erased all transactions and budget data prior to {0}.	S’han esborrat totes les transaccions i dades del pressupost anteriors a {0}.
+Erased all transactions and budget data.	S’han esborrat totes les transaccions i dades del pressupost.
+A copy was saved as "{0}".	S’ha desat una còpia com a «{0}».
+Move to Group	Mou al grup
+Category moved.	S’ha mogut la categoria.
+Category group moved.	S’ha mogut el grup de categories.
+Account moved.	S’ha mogut el compte.
+Transfer updated.	S’ha actualitzat la transferència.
+{0} transactions	{0} transaccions
+Move Up	Mou amunt
+Move Down	Mou avall
+Light	Clar
+Dark	Fosc
+High Contrast	Contrast alt
+Active budget	Pressupost actiu
+Activity	Activitat
+Add Account	Afegeix un compte
+All transactions	Totes les transaccions
+Amount needed: {0}	Import necessari: {0}
+Browse for a budget snapshot	Cerca una instantània del pressupost
+Budget name	Nom del pressupost
+Changes synced.	S’han sincronitzat els canvis.
+Cleared	Confirmada
+Could not enter scheduled transactions: {0}	No s’han pogut introduir les transaccions programades: {0}
+Could not open or save that budget.	No s’ha pogut obrir o desar aquest pressupost.
+Could not select a budget archive.	No s’ha pogut seleccionar un arxiu de pressupost.
+Cover Overspending	Cobreix l’excés de despesa
+Create a new budget	Crea un pressupost
+Delete	Suprimeix
+Download	Baixa
+Dropbox Sync	Sincronització amb Dropbox
+Edit	Edita
+Edit Scheduled Transfer	Edita la transferència programada
+Edit budget	Edita el pressupost
+End pairing	Finalitza la vinculació
+Enter a budget name.	Introdueix un nom per al pressupost.
+Enter a name for your first account.	Introdueix un nom per al primer compte.
+Enter due transactions	Introdueix les transaccions vençudes
+Entered scheduled transactions ({0}). They’re waiting for approval.	S’han introduït transaccions programades ({0}). Estan pendents d’aprovació.
+Expected a YNAB 4 budget snapshot.	S’esperava una instantània d’un pressupost de YNAB 4.
+First account name	Nom del primer compte
+Flag	Bandera
+Go	Ves
+Hidden Categories	Categories amagades
+Hide Category	Amaga la categoria
+IP address	Adreça IP
+Needs approval	Cal aprovació
+New Budget…	Pressupost nou…
+New transaction	Transacció nova
+No matches	Cap coincidència
+No matching transactions	Cap transacció coincident
+No transactions this month	Cap transacció aquest mes
+No transfer	Sense transferència
+None due	Res pendent
+Note	Nota
+On-Budget Accounts	Comptes del pressupost
+Open Recent	Obre recents
+Open a budget on this device	Obre un pressupost d’aquest dispositiu
+Open from Dropbox	Obre des de Dropbox
+Open from Google Drive	Obre des de Google Drive
+Open from iCloud Drive	Obre des d’iCloud Drive
+Opened {0}.	S’ha obert {0}.
+Pair manually	Vincula manualment
+Passcode	Codi d’accés
+Pending sync	Sincronització pendent
+Reconciled	Conciliada
+Restore a budget from ZIP	Restaura un pressupost des d’un ZIP
+Restore budget ZIP…	Restaura el pressupost des d’un ZIP…
+Saved budgets	Pressupostos desats
+Scan desktop QR code	Escaneja el codi QR de l’ordinador
+Search transactions	Cerca transaccions
+Set allocation	Defineix l’assignació
+Set up your budget	Configura el pressupost
+Settings	Configuració
+Split	Divideix
+Start pairing	Inicia la vinculació
+Sync with a computer over Wi-Fi	Sincronitza amb un ordinador per Wi-Fi
+System default	Valor per defecte del sistema
+The budget file is larger than 64 MB.	El fitxer del pressupost supera els 64 MB.
+Transaction	Transacció
+Transactions	Transaccions
+Transfer to	Transfereix a
+Try again	Torna-ho a provar
+Uncleared	Sense confirmar
+Unhide Category	Mostra la categoria
+Upload	Puja
+Waiting for desktop…	S’està esperant l’ordinador…
+Wi-Fi Sync	Sincronització per Wi-Fi
+Amount to cover {0}	Import per cobrir {0}
+Budget refreshed from Dropbox.	S’ha actualitzat el pressupost des de Dropbox.
+Budget refreshed from iCloud Drive.	S’ha actualitzat el pressupost des d’iCloud Drive.
+Budget refreshed.	S’ha actualitzat el pressupost.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	No s’ha trobat la carpeta de configuració d’aquest ordinador i no es poden desar les sessions del núvol.
+Choose a payee to rename it or combine others into it.	Tria un beneficiari per canviar-li el nom o combinar-n’hi d’altres.
+Choose where to restore the budget	Tria on vols restaurar el pressupost
+Close all master categories	Tanca totes les categories principals
+Cloud budgets	Pressupostos al núvol
+Cloud sync failed: {0}	Ha fallat la sincronització amb el núvol: {0}
+Combine payees	Combina beneficiaris
+Copy to Dropbox with a new name	Copia a Dropbox amb un altre nom
+Could not set up this computer’s budget identity.	No s’ha pogut configurar la identitat d’aquest ordinador al pressupost.
+Cover Overspending…	Cobreix l’excés de despesa…
+Deleted {0}.	S’ha suprimit {0}.
+Downloading the budget from {0}…	S’està baixant el pressupost de {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Per iniciar la sessió a Dropbox cal la clau d’una aplicació de Dropbox amb accés a fitxers. Defineix OB_DROPBOX_APP_KEY abans d’obrir Jolly Budget.
+Edit Account	Edita el compte
+Edit Account…	Edita el compte…
+End Wi-Fi pairing before opening another budget.	Finalitza la vinculació per Wi-Fi abans d’obrir un altre pressupost.
+Enter details manually	Introdueix les dades manualment
+Export budget and register	Exporta el pressupost i el registre
+Export budget and register (CSV, QIF)…	Exporta el pressupost i el registre (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Acaba d’iniciar la sessió a Dropbox al navegador.
+Finish signing in to Google Drive in your web browser.	Acaba d’iniciar la sessió a Google Drive al navegador.
+Looking for budgets in {0}…	S’estan cercant pressupostos a {0}…
+Master category	Categoria principal
+Mobile budget synced.	S’ha sincronitzat el pressupost del mòbil.
+Month note saved.	S’ha desat la nota del mes.
+New Budget	Pressupost nou
+No category can cover the shortfall in this view.	Cap categoria d’aquesta vista no pot cobrir el dèficit.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Al telèfon, obre Sincronització per Wi-Fi i tria Inicia la vinculació.
+Only a category no transaction uses can be deleted.	Només es pot suprimir una categoria que no faci servir cap transacció.
+Only an empty master category can be deleted.	Només es pot suprimir una categoria principal buida.
+Open Dropbox budget…	Obre un pressupost de Dropbox…
+Open all master categories	Obre totes les categories principals
+Payee Settings	Configuració dels beneficiaris
+Phone IP address	Adreça IP del telèfon
+Phone passcode	Codi d’accés del telèfon
+Rename	Canvia el nom
+Rename, Note or Delete…	Canvia el nom, anota o suprimeix…
+Renamed to {0}.	S’ha canviat el nom a {0}.
+Restore budget ZIP	Restaura el pressupost des d’un ZIP
+Scan QR code	Escaneja el codi QR
+Sign in to {0} from the File menu to sync this budget.	Inicia la sessió a {0} des del menú Fitxer per sincronitzar aquest pressupost.
+Signed out of {0}.	S’ha tancat la sessió de {0}.
+Syncing…	S’està sincronitzant…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	El pressupost ara és a {0} {1}. Jolly Budget ha obert la còpia del núvol i la manté sincronitzada. Continua fent servir aquesta còpia; l’original d’aquest ordinador ja no s’actualitza.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Això puja el pressupost a {0} {1} i el sincronitza allà en lloc de {2}. La còpia de {2} es conserva, però deixa de rebre els canvis d’aquest ordinador. Passa també els altres dispositius a la còpia nova o les dues acabaran sent diferents.
+Undo	Desfés
+Uploading the budget to {0}…	S’està pujant el pressupost a {0}…
+Apply	Aplica
+Swap with Payees	Intercanvia amb els beneficiaris
++ Line	+ Línia
+Close {0}?	Vols tancar {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	El compte passarà a Comptes tancats. Les seves transaccions es queden al pressupost.
+Imported and matched with a transaction you entered: approve it to accept the match	Importada i aparellada amb una transacció que has introduït: aprova-la per acceptar l’aparellament
+Entered automatically: approve it to accept it	Introduïda automàticament: aprova-la per acceptar-la
+Open from Yandex Disk	Obre des de Yandex Disk
+Open from Yandex Disk…	Obre des de Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	Acaba d’iniciar la sessió a Yandex Disk al navegador.
+Sync Yandex Disk now	Sincronitza Yandex Disk ara
+No YNAB budgets were found in Yandex Disk /jolly-budget.	No s’ha trobat cap pressupost de YNAB a Yandex Disk /jolly-budget.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Posa la carpeta .ynab4 del pressupost a Yandex Disk /jolly-budget, espera que s’acabi de pujar i torna-ho a provar.
+Save a Version	Desa una versió
+Version saved.	S’ha desat la versió.
+Open as a copy	Obre com a còpia
+Open from Dropbox account…	Obre des del compte de Dropbox…
+Open from local Dropbox folder…	Obre des de la carpeta local de Dropbox…
+(No Category)	(Sense categoria)
+1 transaction	1 transacció
+Add a New Rename Rule	Afegeix una regla de canvi de nom
+Approve	Aprova
+Autocomplete (all payees):	Emplenament automàtic (tots els beneficiaris):
+Automatically categorize this payee as:	Assigna automàticament aquest beneficiari a:
+Categorize As	Assigna la categoria
+Category changed.	S’ha canviat la categoria.
+Changed the category of {0} transactions.	S’ha canviat la categoria de {0} transaccions.
+Click to rename	Fes clic per canviar el nom
+Combine {0} into {1}? Their transactions will be renamed.	Vols combinar {0} amb {1}? Es canviarà el nom a les seves transaccions.
+Combined {0} payees.	S’han combinat {0} beneficiaris.
+Contains	Conté
+Ends with	Acaba amb
+For one transaction dated in the future.	Per a una sola transacció amb data futura.
+Imported transactions can't be renamed to a transfer.	Les transaccions importades no es poden reanomenar com a transferència.
+Imported transactions named like this get this payee from now on.	D’ara endavant, les transaccions importades amb un nom així rebran aquest beneficiari.
+Is	És
+List and Autocomplete this payee	Llista i emplena automàticament aquest beneficiari
+Make recurring…	Fes-la recurrent…
+Match	Aparella
+Matched. Approve it to accept the match.	S’han aparellat. Aprova la transacció per acceptar l’aparellament.
+Matches: {0}	Coincidències: {0}
+Move to account	Mou al compte
+Move to scheduler…	Mou a les programades…
+Moved 1 transaction.	S’ha mogut 1 transacció.
+Moved to Scheduled Transactions.	S’ha mogut a Transaccions programades.
+Moved {0} transactions.	S’han mogut {0} transaccions.
+No other payee matches these rules.	Cap altre beneficiari no coincideix amb aquestes regles.
+Nothing to change.	No hi ha res a canviar.
+Nothing was moved.	No s’ha mogut res.
+Only the rule is added; no payee changes name.	Només s’afegeix la regla; cap beneficiari no canvia de nom.
+Payee saved.	S’ha desat el beneficiari.
+Payee settings…	Configuració dels beneficiaris…
+Payees renamed: {0}	Beneficiaris amb el nom canviat: {0}
+Reject (Delete)	Rebutja (suprimeix)
+Remove this rule	Elimina aquesta regla
+Rename Existing Payees	Canvia el nom dels beneficiaris existents
+Rename Like Payees	Canvia el nom de beneficiaris semblants
+Rename imported transactions to {0} if payee:	Canvia el nom de les transaccions importades a {0} si el beneficiari:
+Rename like payees…	Canvia el nom de beneficiaris semblants…
+Rename payees that	Canvia el nom dels beneficiaris que
+Rename rules saved.	S’han desat les regles de canvi de nom.
+Starts with	Comença per
+That payee no longer exists.	Aquest beneficiari ja no existeix.
+Their old names become rename rules.	Els noms antics es converteixen en regles de canvi de nom.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Marca una transacció importada i una d’introduïda a mà, del mateix compte i amb el mateix import.
+Transfer payees can't be combined.	Els beneficiaris de transferència no es poden combinar.
+Transfers don't get a category automatically.	Les transferències no reben cap categoria automàticament.
+Unmatch	Desaparella
+Unmatched.	S’han desaparellat.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Si està desactivat, el beneficiari no se suggereix mentre escrius. Les seves transaccions queden igual.
+Rename them to	Canvia’ls el nom a
+(used in {0})	(es fa servir a {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} s’han quedat on eren (conciliades o transferències que no s’hi poden moure).
+{0} payees will become one:	{0} beneficiaris es convertiran en un:
+Back	Enrere
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Comprova l’estat de la sincronització a l’aplicació del proveïdor d’emmagatzematge i fes que tot el pressupost estigui disponible sense connexió. Detalls: {0}
+Close guide	Tanca la guia
+Cloud sync	Sincronització amb el núvol
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	No s’ha pogut iniciar la sincronització amb el núvol. Comprova la carpeta de configuració de l’aplicació i torna a iniciar la sessió des de Comptes al núvol.
+Details	Detalls
+Dismiss	Descarta
+Edit balance	Edita el saldo
+Is {0} your starting balance?	{0} és el teu saldo inicial?
+Keep zero balance	Deixa el saldo a zero
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Comprova que has iniciat la sessió al compte correcte i que el paquet .ynab4 complet és a la seva carpeta jolly-budget.
+Personal/Family	Personal/Família
+Small Business	Petita empresa
+Start walkthrough	Comença la visita
+Starting categories	Categories inicials
+Step {0} of {1}	Pas {0} de {1}
+Take a short tour of categories, accounts, and planning your first month.	Fes una visita breu a les categories, els comptes i la planificació del primer mes.
+The app settings folder is unavailable.	La carpeta de configuració de l’aplicació no està disponible.
+You can keep this balance or go back and enter another amount.	Pots deixar aquest saldo o tornar enrere i introduir un altre import.
+Your new budget is ready	El teu pressupost nou està a punt
+Date of Current Balance:	Data del saldo actual:
+You can always change this later	Ho podràs canviar més endavant
+Select an Account Type…	Selecciona un tipus de compte…
+This account should affect my budget	Aquest compte ha d’afectar el meu pressupost
+This account should not affect my budget	Aquest compte no ha d’afectar el meu pressupost
+Edit category	Edita la categoria
+Hide this category	Amaga aquesta categoria
+Delete this category	Suprimeix aquesta categoria
+Delete Note	Suprimeix la nota
+Click to add a note here	Fes clic per afegir una nota aquí
+Edit Payees	Edita els beneficiaris
+Budget Categories	Categories del pressupost
+What date do you want to reconcile against?	Fins a quina data vols conciliar?
+What is your account balance on that date?	Quin és el saldo del compte en aquesta data?
+Fill in all empty budget cells with:	Emplena totes les cel·les buides del pressupost amb:
+Remove Flag	Treu la bandera
+Create a New Account	Crea un compte nou
+Budget Account	Compte del pressupost
+Off-Budget	Fora del pressupost
+Add Category	Afegeix una categoria
+Memorized Payees	Beneficiaris memoritzats
+Budget values used last month	Valors pressupostats el mes passat
+Average outflows for the last {0} months	Mitjana de sortides dels últims {0} mesos
+Average outflows for the last year	Mitjana de sortides de l’últim any
+Name:	Nom:
+Current Balance:	Saldo actual:
+Type:	Tipus:
+Go to Accounts	Ves a Comptes
+Go to Budget	Ves a Pressupost
+Go to Reports	Ves a Informes
+Go to Payee Settings	Ves a Configuració dels beneficiaris
+Help	Ajuda
+User Guide (English)	Guia de l’usuari (en anglès)
+Getting Started	Primers passos
+About {0}	Quant a {0}
+Quit {0}	Surt de {0}
+Hide {0}	Amaga {0}
+Hide Others	Amaga les altres
+Services	Serveis
+Window	Finestra
+Minimize	Minimitza
+Zoom	Zoom
+Meet your budget	Coneix el teu pressupost
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Pressupostat és el que assignes. Sortides és el que gastes. Saldo és el que queda.
+Choose your categories	Tria les categories
+Expand a group to see its categories. Use + to add a group or category.	Desplega un grup per veure’n les categories. Fes servir + per afegir un grup o una categoria.
+Add your first account	Afegeix el primer compte
+Add an on-budget account with its current balance and date to continue.	Per continuar, afegeix un compte del pressupost amb el saldo actual i la data.
+Check the starting balance	Comprova el saldo inicial
+Check the account’s starting balance in its register.	Comprova el saldo inicial del compte al seu registre.
+Give Every Dollar a Job	Dona una feina a cada euro
+Assign money in the Budgeted column, starting with what you need before payday.	Assigna diners a la columna Pressupostat, començant pel que necessites fins que cobris.
+Save for a Rainy Day	Estalvia per als imprevistos
+Set aside a little each month for future bills. Unspent amounts carry forward.	Reserva una mica cada mes per a factures futures. El que no gastis passa al mes següent.
+Roll with the Punches	Adapta’t als cops
+Open an overspent category’s balance and use Cover Overspending to move money.	Obre el saldo d’una categoria amb excés de despesa i fes servir Cobreix l’excés de despesa per moure diners.
+Live on Last Month’s Income	Viu dels ingressos del mes passat
+After covering this month’s bills, set aside what you can for next month.	Després de cobrir les factures d’aquest mes, reserva el que puguis per al següent.
+Next	Següent
+Account saved.	S’ha desat el compte.
+Category saved.	S’ha desat la categoria.
+Scheduled transaction saved.	S’ha desat la transacció programada.
+Scheduled transaction deleted.	S’ha suprimit la transacció programada.
+Transaction added.	S’ha afegit la transacció.
+Transactions approved: {0}	Transaccions aprovades: {0}
+Transactions updated: {0}	Transaccions actualitzades: {0}
+Transactions deleted: {0}	Transaccions suprimides: {0}
+Transactions restored: {0}	Transaccions restaurades: {0}
+Account closed.	S’ha tancat el compte.
+Account reopened.	S’ha tornat a obrir el compte.
+Category hidden.	S’ha amagat la categoria.
+Category restored.	S’ha restaurat la categoria.
+Budgeted {0} in {1}.	S’han pressupostat {0} per a {1}.
+Covered {0} from another category.	S’han cobert {0} des d’una altra categoria.
+Moved {0} between categories.	S’han mogut {0} entre categories.
+Overspending will come out of next month’s Available to Budget.	L’excés es descomptarà de l’import disponible per pressupostar del mes que ve.
+Overspending will carry forward in this category.	L’excés s’arrossegarà en aquesta categoria.
+Exported to {0}.	S’ha exportat a {0}.
+Could not export: {0}	No s’ha pogut exportar: {0}
+Could not import: {0}	No s’ha pogut importar: {0}
+Could not read {0}.	No s’ha pogut llegir {0}.
+No transactions to import in {0}.	No hi ha transaccions per importar a {0}.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget no pot llegir les dates d’aquest fitxer. Fes servir MM/DD/YYYY, DD/MM/YYYY o YYYY/MM/DD.
+Open a budget before importing a bank file.	Obre un pressupost abans d’importar un fitxer bancari.
+Transactions to import: {0}	Transaccions per importar: {0}
+Choose an account…	Tria un compte…
+Reconciled transactions: {0}. Reconciled up to {1}.	Transaccions conciliades: {0}. Conciliat fins al {1}.
+A balance adjustment was added for the difference.	S’ha afegit un ajust de saldo per la diferència.
+Could not restore the budget ZIP: {0}	No s’ha pogut restaurar el pressupost del ZIP: {0}
+Could not create the budget: {0}	No s’ha pogut crear el pressupost: {0}
+Pick an account.	Tria un compte.
+Pick the account to transfer to.	Tria el compte on vols transferir.
+Choose how often it repeats.	Tria cada quant es repeteix.
+Enter an outflow or an inflow.	Introdueix una sortida o una entrada.
+Enter the amount to transfer as an outflow.	Introdueix l’import que vols transferir com a sortida.
+Enter a signed amount on each split line.	Introdueix un import amb signe a cada línia.
+Split amounts must add up to {0}.	Els imports de la divisió han de sumar {0}.
+The date should look like {0}.	La data ha de tenir aquest format: {0}.
+Give the account a name.	Posa un nom al compte.
+This transaction has changed. Open it again to edit it.	Aquesta transacció ha canviat. Torna-la a obrir per editar-la.
+Cleared: click to mark uncleared	Confirmada: fes clic per marcar-la com a no confirmada
+Uncleared: click to mark cleared	Sense confirmar: fes clic per marcar-la com a confirmada
+Edit Scheduled Transaction	Edita la transacció programada
+Save and add another	Desa i afegeix-ne una altra
+To account…	Al compte…
+From account…	Del compte…
+Bank:	Banc:
+Yours:	Teva:
+No spending in this timeframe	Cap despesa en aquest període
+Could not save: {0}	No s’ha pogut desar: {0}
+Saved to {0}.	S’ha desat a {0}.
+Could not open cloud budgets	No s’han pogut obrir els pressupostos al núvol
+Could not download the budget	No s’ha pogut baixar el pressupost
+Could not upload the budget	No s’ha pogut pujar el pressupost
+The provider did not authorize this connection. Sign in again and approve access in your browser.	El proveïdor no ha autoritzat aquesta connexió. Torna a iniciar la sessió i aprova l’accés al navegador.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	El proveïdor ha denegat l’accés. Comprova que tens permís per llegir i escriure el pressupost o inicia la sessió amb el compte que n’és propietari.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Ja hi ha un pressupost amb aquest nom al núvol. Obre la còpia existent o posa un altre nom al pressupost local abans de pujar-lo.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	No s’ha trobat un fitxer necessari. Comprova que el paquet .ynab4 complet és al núvol i que no s’ha mogut ni suprimit.
+The provider has run out of storage. Free space in your cloud account, then try again.	El proveïdor s’ha quedat sense espai. Allibera espai al compte del núvol i torna-ho a provar.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	El proveïdor no està disponible temporalment o limita les peticions. Espera un moment i torna-ho a provar.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget no ha pogut contactar amb el proveïdor. Comprova la connexió a internet i torna-ho a provar.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	El pressupost del núvol ha canviat mentre Jolly Budget hi treballava. Deixa que els altres dispositius acabin de sincronitzar i torna-ho a provar.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	El navegador no ha tornat a Jolly Budget. Tanca les altres finestres d’inici de sessió i torna-ho a provar. Si el proveïdor indica un error de redirecció, comparteix els detalls amb l’assistència.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget no ha pogut escriure en aquest ordinador. Comprova l’espai de disc i que pots escriure a la carpeta del pressupost o de configuració.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	L’operació al núvol s’ha aturat inesperadament. Torna-ho a provar. Si es repeteix, comparteix els detalls amb l’assistència.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Comprova que pots obrir el pressupost al compte del núvol i torna-ho a provar. Si el problema continua, comparteix els detalls amb l’assistència.
+Open a cloud budget	Obre un pressupost del núvol
+No budgets found	No s’ha trobat cap pressupost
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Puja el pressupost des de Jolly Budget i inicia la sessió amb el mateix compte de Google a cada dispositiu.
+Check cloud folder	Comprova la carpeta del núvol
+Move cloud budget	Mou el pressupost del núvol
+Find existing budget	Cerca un pressupost existent
+Sign in again	Torna a iniciar la sessió
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	La carpeta compartida de Jolly Budget a iCloud no està disponible. Activa iCloud Drive en aquest Mac i obre Jolly Budget a l’iPhone o l’iPad amb el mateix compte d’Apple.
+Enter the phone’s local IPv4 address.	Introdueix l’adreça IPv4 local del telèfon.
+Enter the eight-character passcode shown on the phone.	Introdueix el codi d’accés de vuit caràcters que mostra el telèfon.
+Wi-Fi pairing expired.	La vinculació per Wi-Fi ha caducat.
+Could not open the user guide.	No s’ha pogut obrir la guia de l’usuari.
+Previous topic	Tema anterior
+Saving…	S’està desant…
+Rename budget	Canvia el nom del pressupost
+My budget	El meu pressupost
+This budget is read-only.	Aquest pressupost és només de lectura.
+The cloud upload is still pending.	La pujada al núvol encara està pendent.
+The synced budget changed. This transaction is outside the current filter.	El pressupost sincronitzat ha canviat. Aquesta transacció queda fora del filtre actual.
+Enter at least two splits that add up to the transaction amount.	Introdueix almenys dues línies que sumin l’import de la transacció.
+Frequency unavailable	Freqüència no disponible
+Getting location…	S’està obtenint la ubicació…
+Find nearby	Cerca a prop
+No saved payees are nearby.	No hi ha beneficiaris desats a prop.
+No saved payee locations for this budget.	No hi ha ubicacions de beneficiaris desades per a aquest pressupost.
+Location saved for {0} on this device.	S’ha desat la ubicació de {0} en aquest dispositiu.
+Could not complete the location action. You can still choose or enter a payee.	No s’ha pogut completar l’acció d’ubicació. Encara pots triar o introduir un beneficiari.
+Remove from ZIP copy	Elimina de la còpia ZIP
+Remove transaction from the exported copy?	Vols eliminar la transacció de la còpia exportada?
+iCloud Drive is not available.	iCloud Drive no està disponible.
+A different budget with the same name already exists in /jolly-budget.	Ja hi ha un pressupost diferent amb el mateix nom a /jolly-budget.
+category.MasterCategory/__PreYNABDebtMaster__	Deutes anteriors al pressupost
+Turquoise	Turquesa
+Indigo	Indi
+Graphite	Grafit
+Sign in to {0}…	Inicia la sessió a {0}…
+Stop syncing…	Atura la sincronització…
+Stop syncing this budget	Atura la sincronització d’aquest pressupost
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Es desarà una còpia a la carpeta que triïs i s’obrirà. La còpia de {0} es conserva, però ja no rebrà els canvis d’aquest ordinador.
+Changes made on other devices since the last sync aren’t included.	No s’hi inclouen els canvis fets en altres dispositius des de l’última sincronització.
+Signed in to {0}.	S’ha iniciat la sessió a {0}.
+This budget is now only on this computer, in {0}.	Aquest pressupost ara és només en aquest ordinador, a {0}.
+Choose folder…	Tria una carpeta…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Tria una carpeta que no estigui sincronitzada per Dropbox ni iCloud Drive.

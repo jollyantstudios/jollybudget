@@ -1,0 +1,225 @@
+Add budget	Προσθήκη προϋπολογισμού
+App lock	Κλείδωμα εφαρμογής
+Camera unavailable. Allow camera access to scan the pairing code.	Η κάμερα δεν είναι διαθέσιμη. Επιτρέψτε την πρόσβαση στην κάμερα για σάρωση του κωδικού σύζευξης.
+Check number (optional)	Αριθμός επιταγής (προαιρετικά)
+Could not confirm the cloud edit. Sync before trying again.	Δεν ήταν δυνατή η επιβεβαίωση της αλλαγής στο cloud. Συγχρονίστε πριν δοκιμάσετε ξανά.
+Edit queued transaction	Επεξεργασία συναλλαγής σε αναμονή
+Edit synced budget	Επεξεργασία συγχρονισμένου προϋπολογισμού
+Import budget ZIP	Εισαγωγή προϋπολογισμού από ZIP
+Import from iCloud Drive	Εισαγωγή από το iCloud Drive
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	Στο Jolly Budget του υπολογιστή επιλέξτε Αρχείο → Σύζευξη με τηλέφωνο μέσω Wi-Fi.
+Light Sidebar	Φωτεινή πλαϊνή στήλη
+Nearby payees	Κοντινοί δικαιούχοι
+No YNAB budgets were found in Google Drive /jolly-budget.	Δεν βρέθηκαν προϋπολογισμοί YNAB στον φάκελο /jolly-budget του Google Drive.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	Δεν βρέθηκαν προϋπολογισμοί YNAB στον φάκελο /jolly-budget του iCloud Drive.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Τοποθετήστε τον φάκελο .ynab4 του προϋπολογισμού στο iCloud Drive › Jolly Budget › jolly-budget. Περιμένετε να ολοκληρωθεί η μεταφόρτωση και δοκιμάστε ξανά.
+Remove this transaction from the synced budget?	Να αφαιρεθεί η συναλλαγή από τον συγχρονισμένο προϋπολογισμό;
+Saved payee locations	Αποθηκευμένες τοποθεσίες δικαιούχων
+Select a Google Drive budget	Επιλογή προϋπολογισμού από το Google Drive
+Select an iCloud Drive budget	Επιλογή προϋπολογισμού από το iCloud Drive
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Ξεκινήστε τη σύζευξη για να δείτε τη διεύθυνση IP και τον κωδικό του τηλεφώνου. Εισαγάγετέ τα στο Jolly Budget ή στο YNAB 4 στον υπολογιστή.
+Starting…	Εκκίνηση…
+Sync iCloud Drive now	Συγχρονισμός με το iCloud Drive τώρα
+The source category cannot cover {0}.	Η κατηγορία προέλευσης δεν μπορεί να καλύψει το ποσό {0}.
+The synced budget changed. Reopen the editor and try again.	Ο συγχρονισμένος προϋπολογισμός άλλαξε. Ανοίξτε ξανά την επεξεργασία και δοκιμάστε ξανά.
+This category has no overspending.	Δεν υπάρχει υπέρβαση δαπανών σε αυτήν την κατηγορία.
+Use last month’s allocation	Χρήση της κατανομής του προηγούμενου μήνα
+Use last month’s net spending	Χρήση των καθαρών δαπανών του προηγούμενου μήνα
+iCloud Drive budget synced.	Ο προϋπολογισμός στο iCloud Drive συγχρονίστηκε.
+{0} queued · {1} awaiting desktop snapshot	Στην ουρά: {0} · σε αναμονή αντιγράφου από τον υπολογιστή: {1}
+Action	Δράση
+Add transaction in this category	Προσθήκη συναλλαγών σε αυτή την κατηγορία
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Αφού εγκρίνετε στο Dropbox, επιστρέψτε εδώ και επικολλήστε τον κώδικα που εμφανίζεται στο Dropbox.
+Amount to move	Αριθμός χρημάτων που πρέπει να μεταφερθούν
+Approve	Έγκριση
+Authorization code	Κώδικας έγκρισης
+Authorization link copied	Αντικαπογραφή σύνδεσμου εξουσιοδότησης
+Authorize Dropbox	Επιχορήγηση πρόσβασης στο Dropbox
+Back up now	Δημιουργία αντιγράφου τώρα
+Carry in this category	Πληροφορίες σχετικά με τις υπερβολικές δαπάνες
+Check the desktop register	Ελέγξτε το μητρώο συναλλαγών στην εφαρμογή εργασίας
+Checking Dropbox…	Ελέγξαμε για αλλαγές στο Dropbox…
+Choose budget month	Επιλέξτε μήνα προϋπολογισμού
+Choose payee	Επιλέξτε δικαιούχο
+Choose the phone’s Wi-Fi address	Επιλέξτε τη διεύθυνση Wi-Fi του τηλεφώνου
+Choose {0}	Επιλέξτε: {0}
+Clear search and filters	Επανεγκαταστήστε την αναζήτηση και όλα τα φίλτρα
+Clear sent batch	Αφαίρεση της καταγραφής των ήδη αποσταλείτων συναλλαγών
+Cloud recovery copy saved.	Αποθηκευμένο αντίγραφο αποκατάστασης cloud.
+Connect this phone to Wi-Fi first.	Συνδέστε το τηλέφωνο με το Wi-Fi πρώτα.
+Connected to Dropbox	Συνδεδεμένο με το Dropbox
+Copy authorization link	Αντιγράψτε το σύνδεσμο εξουσιοδότησης στο κουμπί
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Αντιγράψτε το προϋπολογισμό σας στο Dropbox από την εφαρμογή εργασίας, περιμένετε το Dropbox να συγχρονιστεί και ελέγξτε αν και οι δύο συσκευές χρησιμοποιούν το ίδιο λογαριασμό Dropbox.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Δεν μπόρεσα να συνδεθώ στο Jolly Budget στον υπολογιστή σου. Ελέγξτε το Wi-Fi και σαρώστε έναν νέο κωδικό.
+Could not export the edited budget ZIP.	Δεν μπορούσε να εξαγάγει το επεξεργασμένο δημοσιονομικό ZIP.
+Could not import the cloud budget.	Δεν μπόρεσα να εισάξω το cloud budget.
+Could not link your Dropbox account.	Δεν μπόρεσα να συνδέσω το λογαριασμό Dropbox σου.
+Could not listen on Wi-Fi port {0}.	Δεν μπορούσα να ακούσω την ενότητα Wi-Fi {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Δεν μπόρεσα να ανοίξω το Dropbox. Αντιγράψτε το σύνδεσμο εξουσιοδότησης και ανοίξτε το στο πρόγραμμα περιήγησης σας.
+Could not open the budget from Dropbox.	Δεν μπόρεσα να ανοίξω το προϋπολογισμό από το Dropbox.
+Could not read saved locations.	Δεν μπορούσα να διαβάσω τις αποθηκευμένες τοποθεσίες.
+Could not read the app lock setting.	Δεν μπορούσα να διαβάσω τη ρύθμιση κλειδαριού της εφαρμογής.
+Could not refresh the budget from Dropbox.	Δεν μπορούσα να ανανεώσω το προϋπολογισμό από το Dropbox.
+Could not register this phone with the Dropbox budget.	Δεν μπόρεσα να καταχωρήσω αυτό το τηλέφωνο με το προϋπολογισμό του Dropbox.
+Could not remove the saved location.	Δεν μπόρεσα να αφαιρέσω την αποθηκευμένη θέση.
+Could not save the app lock setting.	Δεν μπόρεσα να σώσω τη ρύθμιση κλειδαριού της εφαρμογής.
+Could not save the appearance preference.	Δεν μπόρεσα να σώσω την προτίμηση εμφάνισης.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Δεν ήταν δυνατή η αποθήκευση του αντιγράφου ανάκτησης στο cloud. Δοκιμάστε την επιλογή «Δημιουργία αντιγράφου τώρα» στις «Ρυθμίσεις».
+Could not save the cloud sync preference.	Δεν μπόρεσα να σώσω την προτίμηση συγχρονισμού cloud.
+Could not save the language preference.	Δεν μπόρεσα να σώσω την προτίμηση γλώσσας.
+Could not save the transaction queue.	Δεν μπόρεσα να σώσω την ουρά των συναλλαγών.
+Could not send the queued transactions to Dropbox.	Δεν μπόρεσα να στείλω τις συναλλαγές σε ουρά στο Dropbox.
+Deduct from Available to Budget	Αποσβεσμός από το διαθέσιμο ποσό για τον προϋπολογισμό
+Desktop budget received.	Έγινε ο προϋπολογισμός για το γραφείο.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Η συγχρονιστική Wi-Fi απέρριψε. Ελέγξτε ότι το ίδιο προϋπολογισμό είναι ανοιχτό και σαρώστε έναν νέο κώδικα.
+Desktop did not confirm the transaction queue.	Το γραφείο δεν επιβεβαίωσε την ουρά των συναλλαγών.
+Desktop did not request the transaction queue.	Το Desktop δεν ζήτησε την ουρά συναλλαγών.
+Desktop disconnected before receiving the response.	Το γραφείο αποσυνδέθηκε πριν λάβει την απάντηση.
+Desktop upload timed out.	Ο υπολογιστής χρειάστηκε πολύ για να ανεβάσει το προϋπολογισμό.
+Device authentication could not finish ({0}). Try again.	Η επαλήθευση της συσκευής δεν μπόρεσε να ολοκληρωθεί ({0}). Δοκίμασε ξανά.
+Device authentication was canceled.	Η ταυτοποίηση της συσκευής ακυρώθηκε.
+Disconnect Dropbox for this session	Αποσυνδέστε το Dropbox για αυτή τη συνεδρίαση
+Download a budget from Dropbox. Phone edits stay in the local queue.	Κατεβάστε ένα προϋπολογισμό από το Dropbox. Οι τηλεφωνικές επεξεργασίες παραμένουν στην τοπική ουρά.
+Dropbox app key	Κλειδί εφαρμογής Dropbox
+Dropbox budget downloaded.	Το προϋπολογισμό του Dropbox κατεβάστηκε.
+Dropbox budget synced.	Ο προϋπολογισμός του Dropbox συγχρονίστηκε.
+Dropbox did not accept the authorization code. Start authorization again.	Το Dropbox δεν δέχτηκε τον κωδικό εξουσιοδότησης. Ξεκινήστε πάλι την έγκριση.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Το Dropbox δεν επέστρεψε στο Jolly Budget. Επιτρέψτε στο πρόγραμμα περιήγησής σας να ανοίξει συνδέσμους σε εφαρμογές ή να χρησιμοποιήσετε ένα εγχειρημένο κωδικό εξουσιοδότησης.
+Edit budget ZIP	Τροποποίηση του προϋπολογισμού ZIP
+Edit transactions in ZIP	Τροποποίηση συναλλαγών σε ZIP
+Edited budget ZIP exported.	Εξετασμένο προϋπολογισμό ZIP εξαγόρασε.
+Enter a month in YYYY-MM format	Εισάγετε ένα μήνα σε μορφή YYYY-MM
+Enter a valid amount, including zero	Εισάγετε ένα έγκυρο ποσό, συμπεριλαμβανομένου του μηδέν
+Enter due transactions and export ZIP	Καταχώρηση οφειλόμενων συναλλαγών και εξαγωγή ZIP
+Enter scheduled transactions in ZIP	Καταχώριση των προγραμματισμένων συναλλαγών στο ZIP
+Expected a multipart YNAB 4 upload.	Η αποστολή από το YNAB 4 πρέπει να χρησιμοποιεί τη μορφή πολυμερών.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Τελείωσε την εξουσιοδότηση στο Dropbox, και στη συνέχεια επιστρέψτε στο Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Τελειώστε την ανασκόπηση της αποστολής παρτίδας Wi-Fi πριν ανανεώσετε από το Dropbox.
+Forget	Διαγράψτε τοποθεσία που έχει αποθηκευτεί
+Forget this location	Διαγράψτε αυτή την αποθηκευμένη θέση
+Forget this location for {0}?	Διαγράψτε την αποθηκευμένη τοποθεσία για το {0};
+From category	Από κατηγορία
+From the last desktop snapshot. Manage schedules in the desktop application.	Από το τελευταίο στιγμιότυπο του υπολογιστή. Διαχειριστείτε τις προγραμματισμένες συναλλαγές στην εφαρμογή υπολογιστή.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Αν δεν έφτασε καμία από τις συναλλαγές που στάλθηκαν, προσθέστε τες ξανά στην ουρά. Αν έφτασαν όλες και εμφανίζονται στο πιο πρόσφατο αντίγραφο του προϋπολογισμού, εκκαθαρίστε τη λίστα αποστολής. Διαφορετικά, αφήστε τες σε εκκρεμότητα.
+Import from Dropbox	Εισαγωγή από το Dropbox
+Import from Google Drive	Εισαγωγή από το Google Drive
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	Στο YNAB 4, ανοίξτε {0} πριν από την συγχρονισμό. Ο κληρονομικός πελάτης εργασίας ζητά τις συναλλαγές σας σε ουρά πριν ανεβάσει τη στιγμιότυπη φωτογραφία του.
+Last Dropbox download	Τελευταία λήψη από το Dropbox
+Last Wi-Fi sync	Τελευταία συγχρονισμός Wi-Fi
+Left to allocate	Άλλος ποσό που πρέπει να διατεθεί
+Link Account	Συνδέστε το λογαριασμό Dropbox σας
+Link your Dropbox account again.	Συνδέστε πάλι το λογαριασμό Dropbox σας.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Συνδέστε πάλι το λογαριασμό Dropbox σας. Η αποστολή αλλαγών απαιτεί άδεια για να γράψετε στο Dropbox.
+Manage locations saved on this device	Διαχειρίστε τις τοποθεσίες που αποθηκεύονται σε αυτή τη συσκευή
+Month (YYYY-MM)	Μήνας (YYYY-MM)
+Needs desktop approval	Περιμένει έγκριση στην εφαρμογή εργασίας
+New total budgeted	Νέος συνολικός προϋπολογισμός
+Newest first	Νεότερες πρώτα
+Next year	Επόμενο έτος
+No YNAB budgets were found in Dropbox /jolly-budget.	Κανένας προϋπολογισμός YNAB δεν βρέθηκε στο Dropbox /jolly-budget.
+No locations saved on this device.	Δεν υπάρχουν αποθηκευμένες τοποθεσίες στην συσκευή.
+No payee	Δεν έχει επιλεγεί δικαιούχος πληρωμής
+No scheduled transactions in the latest snapshot.	Δεν υπάρχουν προγραμματισμένες συναλλαγές στην τελευταία στιγμιότυπο.
+No transactions	Χωρίς συναλλαγές
+Oldest first	Παλαιότερες πρώτα
+Open Dropbox again	Ανοίξτε ξανά το Dropbox
+Over-allocated	Πάνω από τις διαθέσιμες
+Overspending treatment	Χειρισμός υπέρβασης
+Pairing session ended.	Τελείωσε η συνεδρία συνδυασμού.
+Paste authorization code	Παρέψτε τον κωδικό έγκρισης
+Previous year	Προηγούμενο έτος
+Queue again	Προσθέστε στην ουρά συγχρονισμού ξανά
+Queued	Σε αναμονή αποστολής
+Receiving desktop budget…	Λαμβάνοντας το προϋπολογισμό από τον υπολογιστή…
+Refresh from Dropbox	Πάρτε τις τελευταίες αλλαγές από το Dropbox
+Register again	Καταγράψτε ξανά αυτό το τηλέφωνο.
+Remove	Διαγραφή
+Remove queued transaction?	Να αφαιρέσουμε αυτή τη συναλλαγή από την ουρά συγχρονισμού;
+Removing a transfer also removes its linked entry.	Η αφαίρεση μιας μεταφοράς αφαιρεί επίσης τη συνδεδεμένη καταχώριση της.
+Rename active budget	Μετονομασία ενεργού προϋπολογισμού
+Restore cloud recovery file	Αποκατάσταση αρχείου ανάκτησης cloud
+Review sent transactions	Επισκόπηση των αποστολεμένων συναλλαγών
+Review sent transactions before starting another Wi-Fi sync.	Εξετάστε τις αποστολές πριν ξεκινήσετε άλλη συγχρονισμό Wi-Fi.
+Save line	Αποθηκεύστε διαχωρισμένη γραμμή
+Save payee location	Κρατήστε τη θέση του δικαιούχου
+Scheduled transaction	Προγραμματισμένη συναλλαγή
+Search or enter a payee	Αναζήτηση ή εισαγωγή δικαιούχου
+Select a Dropbox budget	Επιλέξτε προϋπολογισμό Dropbox
+Send queued transactions?	Να στείλεις συναλλαγές σε ουρά;
+Sent	Απεστάλη
+Set up a screen lock in your device settings first.	Ετοιμάστε πρώτα μια κλειδαριά στην οθόνη στις ρυθμίσεις της συσκευής σας.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Μερικές αλλαγές από άλλες συσκευές εξακολουθούν να ανεβάζονται. Θα εισαχθούν στην επόμενη αναζωογόνηση.
+Split line	Γραμμή διαχωρισμού
+Sync Dropbox now	Συγχρονίστε το Dropbox τώρα
+Sync Google Drive now	Συγχρονισμός Google Drive τώρα
+Sync failed. Your last saved budget is still available.	Η συγχρονισμός απέτυχε. Ο τελευταίος σου οικονομικός προϋπολογισμός είναι ακόμα διαθέσιμος.
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Ο προϋπολογισμός του Dropbox δεν είναι πλέον διαθέσιμος. Ανοίξτε την εισαγωγή από το Dropbox για να ανανεώσετε τη λίστα.
+The Wi-Fi transaction queue is too large.	Η σειρά συναλλαγών Wi-Fi είναι πολύ μεγάλη.
+The desktop snapshot exceeds 64 MB.	Η στιγμιότυπη λήψη επιφάνειας υπερβαίνει τα 64 MB.
+The desktop upload has an invalid boundary.	Η ανάρτηση από τον υπολογιστή έχει ένα άκυρο σύνορο πολυμερών.
+The desktop upload was incomplete.	Η ανάρτηση στο γραφείο ήταν ελλιπής.
+The exported copy will include all occurrences due through {0}.	Η εξαγόμενη αντίγραφο θα περιλαμβάνει όλα τα γεγονότα που οφείλονται μέχρι το {0}.
+The linked Dropbox folder is missing.	Το συνδεδεμένο φάκελο δεν βρέθηκε στο Dropbox.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Το συνδεδεμένο φάκελο Dropbox λείπει. Ανοίξτε τα Προϋπολογιστικά Αποθηκευμένα και επιλέξτε Εισαγωγή από το Dropbox για να επιλέξετε μια αντικατάσταση. Ο αποθηκευμένος προϋπολογισμός και οι εκκρεμείς συναλλαγές σας είναι ακόμα σε αυτή τη συσκευή.
+The saved budget could not be opened.	Δεν ήταν δυνατό το άνοιγμα του αποθηκευμένου προϋπολογισμού.
+The upload did not contain syncFile.ynab4.	Η ανάρτηση δεν περιείχε syncFile.ynab4.
+This phone is registered with the budget again.	Αυτό το τηλέφωνο είναι πάλι εγγεγραμμένο στο προϋπολογισμό.
+To category	Προς κατηγορία
+Transaction export requested by desktop.	Εξαγωγή συναλλαγών που ζητείται από το γραφείο εργασίας.
+Transfer from {0}	Μεταφορά από {0}
+Transfer to {0}	Μεταφορά προς {0}
+Try automatic authorization	Δοκιμάστε την αυτόματη έγκριση
+Unlock Jolly Budget	Ανοίξτε την εφαρμογή Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	Ανοίξτε το τηλέφωνο με το PIN ή το κωδικό πρόσβασης της συσκευής σας, και μετά προσπαθήστε ξανά.
+Use a manual authorization code	Χρησιμοποιήστε κώδικα εγγραφής
+Use previous month’s setting	Χρησιμοποιήστε τη ρύθμιση προηγούμενων μηνών
+Use “{0}”	Χρησιμοποιήστε {0}
+Verify your identity to enable app lock	Ελέγξτε την ταυτότητά σας για να ενεργοποιήσετε την κλειδαριά της εφαρμογής
+Verify your identity to turn off app lock	Ελέγξτε την ταυτότητά σας για να απενεργοποιήσετε το κλειδί της εφαρμογής
+Wi-Fi connection interrupted.	Η σύνδεση Wi-Fi διακόπηκε.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	Το iCloud Drive δεν είναι διαθέσιμο. Εγκρίνετε το iCloud και ενεργοποιήστε το iCloud Drive για Jolly Budget στις ρυθμίσεις.
+{0} (active)	{0} (ενεργός)
+{0} flag	Σημαία: {0}
+Discard	Απόρριψη
+Keep editing	Συνέχεια επεξεργασίας
+Discard budget changes?	Απόρριψη αλλαγών στον προϋπολογισμό;
+Discard transaction changes?	Απόρριψη αλλαγών στη συναλλαγή;
+{0} carries into next month	{0} μεταφέρεται στον επόμενο μήνα
+A budget write is already in progress.	Η αποθήκευση του προϋπολογισμού βρίσκεται ήδη σε εξέλιξη.
+A location update is already in progress.	Η ενημέρωση τοποθεσίας βρίσκεται ήδη σε εξέλιξη.
+A queued transaction has no matching account.	Μια συναλλαγή σε αναμονή δεν έχει αντίστοιχο λογαριασμό.
+Allow location access in your device settings to find nearby payees.	Επιτρέψτε την πρόσβαση στην τοποθεσία στις ρυθμίσεις της συσκευής για να βρίσκετε κοντινούς δικαιούχους.
+Budget archive is larger than 64 MB.	Το αρχείο του προϋπολογισμού είναι μεγαλύτερο από 64 MB.
+Choose a Jolly Budget recovery file.	Επιλέξτε ένα αρχείο ανάκτησης του Jolly Budget.
+Cloud budget file is too large.	Το αρχείο του προϋπολογισμού στο cloud είναι πολύ μεγάλο.
+Cloud package contains ambiguous file names.	Το πακέτο στο cloud περιέχει αμφίσημα ονόματα αρχείων.
+Cloud package is nested too deeply.	Το πακέτο στο cloud έχει πάρα πολλούς ένθετους φακέλους.
+Could not open the cloud backup folder.	Δεν ήταν δυνατό το άνοιγμα του φακέλου αντιγράφων ασφαλείας στο cloud.
+Could not register this device. Try again.	Δεν ήταν δυνατή η καταχώριση αυτής της συσκευής. Δοκιμάστε ξανά.
+Dropbox authorization is temporarily unavailable.	Η εξουσιοδότηση του Dropbox δεν είναι προσωρινά διαθέσιμη.
+Dropbox did not return a file revision.	Το Dropbox δεν επέστρεψε αναθεώρηση αρχείου.
+Enter a unique budget name.	Εισαγάγετε ένα μοναδικό όνομα προϋπολογισμού.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Ολοκληρώστε τον έλεγχο της παρτίδας που στάλθηκε μέσω Wi-Fi πριν από την ανανέωση από τον χώρο αποθήκευσης cloud.
+Google Drive contains duplicate budget file names.	Το Google Drive περιέχει διπλότυπα ονόματα αρχείων προϋπολογισμού.
+Invalid budget amount.	Μη έγκυρο ποσό προϋπολογισμού.
+Invalid cursor.	Μη έγκυρος δρομέας.
+Invalid saved budget identifier.	Μη έγκυρο αναγνωριστικό αποθηκευμένου προϋπολογισμού.
+Invalid transaction date.	Μη έγκυρη ημερομηνία συναλλαγής.
+My Drive has more than one jolly-budget folder. Keep one and try again.	Το Drive μου περιέχει περισσότερους από έναν φακέλους jolly-budget. Κρατήστε έναν και δοκιμάστε ξανά.
+Saved budget is missing.	Ο αποθηκευμένος προϋπολογισμός λείπει.
+The Dropbox file is too large.	Το αρχείο του Dropbox είναι πολύ μεγάλο.
+The active saved budget is missing.	Ο ενεργός αποθηκευμένος προϋπολογισμός λείπει.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Ο προϋπολογισμός στο cloud είναι παλαιότερος ή ελλιπής. Περιμένετε να ολοκληρωθεί ο συγχρονισμός.
+The cloud budget kept changing while it downloaded. Try again.	Ο προϋπολογισμός στο cloud άλλαζε συνεχώς κατά τη λήψη. Δοκιμάστε ξανά.
+The edited ZIP is too large to export on mobile.	Το επεξεργασμένο ZIP είναι πολύ μεγάλο για εξαγωγή στο κινητό.
+The incoming budget is missing an account or category used by a queued transaction.	Στον εισερχόμενο προϋπολογισμό λείπει ένας λογαριασμός ή μια κατηγορία που χρησιμοποιεί μια συναλλαγή σε αναμονή.
+The recovery file is too large.	Το αρχείο ανάκτησης είναι πολύ μεγάλο.
+This Dropbox budget contains unresolved changes.	Αυτός ο προϋπολογισμός του Dropbox περιέχει αλλαγές που δεν έχουν επιλυθεί.
+This is a different cloud budget folder.	Αυτός είναι διαφορετικός φάκελος προϋπολογισμού στο cloud.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Αυτό το στιγμιότυπο φαίνεται να ανήκει σε διαφορετικό προϋπολογισμό. Αλλάξτε προϋπολογισμό στο τηλέφωνο πριν από τον συγχρονισμό.
+Turn on location services to find nearby payees.	Ενεργοποιήστε τις υπηρεσίες τοποθεσίας για να βρίσκετε κοντινούς δικαιούχους.
+Unexpected cloud storage URL.	Μη αναμενόμενη διεύθυνση URL χώρου αποθήκευσης cloud.
+Unknown upload mode.	Άγνωστη λειτουργία μεταφόρτωσης.
+iCloud Drive did not return a revision.	Το iCloud Drive δεν επέστρεψε αναθεώρηση.
+Theme	Θέμα
+Google Drive budget synced.	Ο προϋπολογισμός στο Google Drive συγχρονίστηκε.

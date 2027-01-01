@@ -1,0 +1,780 @@
+File	Fișier
+Appearance	Aspect
+Budget	Buget
+Reports	Rapoarte
+All Accounts	Toate conturile
+Budget Accounts	Conturi din buget
+Off-Budget Accounts	Conturi în afara bugetului
+Closed Accounts	Conturi închise
+Open Budget…	Deschide bugetul…
+Open Budget	Deschide bugetul
+Import transactions…	Importă tranzacții…
+Export budget ZIP…	Exportă bugetul ca ZIP…
+Budget Properties…	Proprietățile bugetului…
+Budget Properties	Proprietățile bugetului
+Reload	Reîncarcă
+Blue	Albastru
+Forest	Verde pădure
+Plum	Prună
+Custom accent…	Culoare de accent personalizată…
+Currency	Monedă
+Language	Limbă
+Save Changes	Salvează modificările
+Cancel	Anulează
+Ready.	Gata.
+Budget formats saved.	Formatele bugetului au fost salvate.
+Search currencies	Caută monede
+Import transactions	Importă tranzacții
+Choose statement…	Alege extrasul…
+Skip this guide next time	Nu mai afișa acest ghid data viitoare
+Download a statement from your bank or credit card provider.	Descarcă un extras de cont de la banca ta sau de la emitentul cardului de credit.
+Recommended when your bank offers either format.	Recomandat când banca ta oferă oricare dintre formate.
+Choose an account and check the date format in the import preview.	Alege un cont și verifică formatul datei în previzualizarea importului.
+Edit Transactions	Editează tranzacțiile
+Import	Importă
+Hide reconciled	Ascunde tranzacțiile reconciliate
+All Dates	Toate datele
+This Month	Luna aceasta
+Last Month	Luna trecută
+This Year	Anul acesta
+Show	Afișează
+Show all	Afișează tot
+Account	Cont
+Date	Dată
+Payee	Beneficiar
+Category	Categorie
+Memo	Mențiune
+Outflow	Ieșire
+Inflow	Intrare
+Done	Gata
+Check number	Număr cec
+Add a new transaction	Adaugă o tranzacție nouă
+Make a transfer	Fă un transfer
+Scheduled Transactions	Tranzacții programate
+Cleared Balance	Sold confirmat
+Uncleared Transactions	Tranzacții neconfirmate
+Working Balance	Sold curent
+Reconcile Account	Reconciliază contul
+Spending By Category	Cheltuieli pe categorii
+Spending By Payee	Cheltuieli pe beneficiari
+Spending Trends	Evoluția cheltuielilor
+Income v. Expense	Venituri și cheltuieli
+Net Worth	Avere netă
+Debts	Datorii
+Assets	Active
+Month	Lună
+Export	Exportă
+Timeframe:	Perioadă:
+Categories:	Categorii:
+Payees:	Beneficiari:
+Accounts:	Conturi:
+All Categories	Toate categoriile
+All Payees	Toți beneficiarii
+Budgeted	Bugetat
+Outflows	Ieșiri
+Balance	Sold
+Categories	Categorii
+Available to Budget	Disponibil pentru bugetare
+Overbudgeted	Bugetat în exces
+Move money	Mută bani
+Move Money…	Mută bani…
+Save	Salvează
+Search	Caută
+Add	Adaugă
+Approve Transaction	Aprobă tranzacția
+Calculator	Calculator
+Close	Închide
+Close Account…	Închide contul…
+Close account	Închide contul
+Create Account	Creează contul
+Custom accent	Culoare de accent personalizată
+Dates are written as	Datele sunt scrise ca
+Delete Scheduled Transaction	Șterge tranzacția programată
+Edit Transaction…	Editează tranzacția…
+Enter a six-digit hex color.	Introdu o culoare hexazecimală din șase cifre.
+Export edited ZIP	Exportă ZIP-ul editat
+Import Preview	Previzualizarea importului
+Mark as Cleared	Marchează ca confirmată
+Mark as Uncleared	Marchează ca neconfirmată
+Memos:	Mențiuni:
+Name	Nume
+Reconcile	Reconciliază
+Reopen Account	Redeschide contul
+Take overspending from next month	Scade depășirea din luna următoare
+Type	Tip
+Use amount	Folosește suma
+Uncategorized	Fără categorie
+Choose category	Alege categoria
+Search payees	Caută beneficiari
+Choose saved payee	Alege un beneficiar salvat
+Choose date	Alege data
+Previous month	Luna precedentă
+Next month	Luna următoare
+Calculate amount	Calculează suma
+Amount	Sumă
+Signed amount	Sumă cu semn
+Split memo	Mențiunea împărțirii
+Remove split line	Elimină linia
+Add split line	Adaugă o linie
+No flag	Fără steguleț
+Red	Roșu
+Orange	Portocaliu
+Yellow	Galben
+Green	Verde
+Purple	Violet
+Show reconciled	Afișează tranzacțiile reconciliate
+Last Year	Anul trecut
+Custom	Personalizat
+Open all	Deschide tot
+Close all	Închide tot
+Income	Venituri
+Expenses	Cheltuieli
+Total	Total
+Choose destination	Alege destinația
+Move	Mută
+Enter a positive amount.	Introdu o sumă pozitivă.
+Enter a valid amount.	Introdu o sumă validă.
+Enter a valid date.	Introdu o dată validă.
+Cannot divide by zero.	Nu se poate împărți la zero.
+Enter a second amount.	Introdu a doua sumă.
+Result is out of range.	Rezultatul este în afara limitelor.
+Enter a nonnegative amount.	Introdu o sumă care nu este negativă.
+Transaction saved.	Tranzacția a fost salvată.
+January	ianuarie
+February	februarie
+March	martie
+April	aprilie
+May	mai
+June	iunie
+July	iulie
+August	august
+September	septembrie
+October	octombrie
+November	noiembrie
+December	decembrie
+Jan	ian.
+Feb	feb.
+Mar	mar.
+Apr	apr.
+Jun	iun.
+Jul	iul.
+Aug	aug.
+Sep	sept.
+Oct	oct.
+Nov	nov.
+Dec	dec.
+Latest 3 Months	Ultimele 3 luni
+Timeframe	Perioadă
+From:	De la:
+Through:	Până la:
+{0} to {1}	{0} – {1}
+Spending	Cheltuieli
+All Other Categories	Toate celelalte categorii
+All Other Payees	Toți ceilalți beneficiari
+Total Spending	Total cheltuieli
+Select All	Selectează tot
+Select None	Deselectează tot
+{0} of {1} Categories	{0} din {1} categorii
+{0} of {1} Payees	{0} din {1} beneficiari
+Not Budgeted in {0}	Nebugetat în {0}
+Overspent in {0}	Depășit în {0}
+Income for {0}	Venituri pentru {0}
+Budgeted in {0}	Bugetat în {0}
+From {0} · {1}	Din {0} · {1}
+Total Income	Total venituri
+Total Expenses	Total cheltuieli
+Net Income	Venit net
+Save this report as a CSV file	Salvează raportul ca fișier CSV
+Mo	lu.
+Tu	ma.
+We	mi.
+Th	joi
+Fr	vi.
+Sa	sâ.
+Su	du.
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	Transfer: {0}
+month.January	ianuarie
+month.February	februarie
+month.March	martie
+month.April	aprilie
+month.May	mai
+month.June	iunie
+month.July	iulie
+month.August	august
+month.September	septembrie
+month.October	octombrie
+month.November	noiembrie
+month.December	decembrie
+month.Jan	ian.
+month.Feb	feb.
+month.Mar	mar.
+month.Apr	apr.
+month.Jun	iun.
+month.Jul	iul.
+month.Aug	aug.
+month.Sep	sept.
+month.Oct	oct.
+month.Nov	nov.
+month.Dec	dec.
+month.May.short	mai
+Add a Category	Adaugă o categorie
+Added {0}.	{0} a fost adăugat.
+Income for this month	Venituri pentru luna aceasta
+Income for next month	Venituri pentru luna următoare
+This needs a category	Are nevoie de o categorie
+ Split (Multiple Categories)…	 Împărțită (mai multe categorii)…
+Category…	Categorie…
+(none)	(niciunul)
+Transfer	Transfer
+into:	în:
+(remembered)	(memorat)
+Negative for outflow, positive for inflow	Negativ pentru ieșire, pozitiv pentru intrare
+Add a Master Category	Adaugă o categorie principală
+Add a master category	Adaugă o categorie principală
+Carry overspending forward (red arrow)	Reportează depășirea (săgeată roșie)
+Clear search	Șterge căutarea
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Introdu soldul și data din extrasul de cont. Tranzacțiile confirmate până la acea dată inclusiv sunt marcate ca reconciliate, iar orice diferență este introdusă ca ajustare.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Importă tranzacții dintr-un fișier bancar (OFX, QFX, QIF sau CSV)
+Export budget ZIP	Exportă bugetul ca ZIP
+Import Transactions	Importă tranzacții
+Import successful	Import reușit
+Import transactions from a bank file	Importă tranzacții dintr-un fișier bancar
+Open a YNAB 4 budget (.ynab4)	Deschide un buget YNAB 4 (.ynab4)
+Export report	Exportă raportul
+Schedule a new transaction	Programează o tranzacție nouă
+Schedule a transfer	Programează un transfer
+Search {0}	Caută în {0}
+Search All Accounts	Caută în toate conturile
+Frequency	Frecvență
+Once	O singură dată
+Daily	Zilnic
+Weekly	Săptămânal
+Every other week	La două săptămâni
+Twice a month	De două ori pe lună
+Every 4 weeks	La fiecare 4 săptămâni
+Monthly	Lunar
+Every other month	La două luni
+Every 3 months	La fiecare 3 luni
+Every 4 months	La fiecare 4 luni
+Twice a year	De două ori pe an
+Yearly	Anual
+Every other year	La doi ani
+Frequency…	Frecvență…
+All Income Sources	Toate sursele de venit
+category.MasterCategory/__Hidden__	Categorii ascunse
+category.A4	Donații
+category.A5	Zeciuială
+category.A6	Caritate
+category.A7	Facturi lunare
+category.A8	Chirie/Ipotecă
+category.A9	Telefon
+category.A10	Internet
+category.A11	Televiziune prin cablu
+category.A12	Electricitate
+category.A13	Apă
+category.A14	Gaz/Propan/Motorină
+category.A15	Cheltuieli zilnice
+category.A16	Alimente
+category.A17	Carburant
+category.A18	Bani de buzunar
+category.A19	Restaurante
+category.A20	Medical
+category.A21	Îmbrăcăminte
+category.A22	Articole pentru casă
+category.A23	Fonduri pentru zile negre
+category.A24	Fond de urgență
+category.A25	Reparații auto
+category.A26	Întreținerea casei
+category.A27	Asigurare auto
+category.A28	Asigurare de viață
+category.A29	Asigurare de sănătate
+category.A30	Zile de naștere
+category.A31	Crăciun
+category.A32	Obiective de economisire
+category.A33	Înlocuirea mașinii
+category.A34	Vacanță
+category.A35	Datorii
+category.A36	Rată auto
+category.A37	Rată împrumut studențesc
+category.A38	Rată împrumut personal
+Checking	Cont curent
+Savings	Economii
+Credit Card	Card de credit
+Cash	Numerar
+Line of Credit	Linie de credit
+PayPal	PayPal
+Merchant Account	Cont comercial
+Investment Account	Cont de investiții
+Mortgage	Ipotecă
+Other Asset	Alt activ
+Other Liability	Altă datorie
+Budget account	Cont din buget
+Arabic	arabă
+Open from Google Drive…	Deschide din Google Drive…
+Open iCloud Drive budget…	Deschide un buget din iCloud Drive…
+Sync now	Sincronizează acum
+Cloud accounts	Conturi cloud
+Sign out of	Deconectează-te de la
+synced	sincronizat
+syncing…	se sincronizează…
+read-only	doar citire
+Budget updated from	Buget actualizat din
+OK	OK
+Upload to	Încarcă în
+Move to	Mută în
+Pair with mobile over Wi-Fi…	Asociază cu telefonul prin Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	Pe telefon, deschide Sincronizare Wi-Fi și scanează acest cod.
+OR	SAU
+Rose	Roz
+Gold	Auriu
+Use system language	Folosește limba sistemului
+Formats	Formate
+Saved in the budget, so every device shows amounts and dates this way.	Salvate în buget, astfel încât fiecare dispozitiv afișează sumele și datele la fel.
+Numbers	Numere
+Dates	Date
+How amounts and dates will look.	Cum vor arăta sumele și datele.
+This computer	Acest computer
+Only changes how Jolly Budget looks here.	Schimbă doar aspectul Jolly Budget aici.
+Time	Oră
+Sync	Sincronizare
+Keep this budget up to date on your other devices.	Ține bugetul la zi pe celelalte dispozitive.
+Synced with	Sincronizat cu
+Syncing now…	Se sincronizează acum…
+Last synced at	Ultima sincronizare la
+Waiting for the first sync.	Se așteaptă prima sincronizare.
+In your Dropbox folder	În dosarul tău Dropbox
+The Dropbox desktop app keeps it in sync.	Aplicația Dropbox pentru computer îl ține sincronizat.
+In iCloud Drive	În iCloud Drive
+macOS keeps it in sync.	macOS îl ține sincronizat.
+Only on this computer	Doar pe acest computer
+Upload it to sync with your phone and other computers.	Încarcă-l pentru a-l sincroniza cu telefonul și cu alte computere.
+Using the Dropbox desktop app?	Folosești aplicația Dropbox pentru computer?
+Copy to your Dropbox folder	Copiază în dosarul tău Dropbox
+Nothing has changed.	Nu s-a schimbat nimic.
+Quick Budget	Bugetare rapidă
+Amount budgeted last month	Suma bugetată luna trecută
+Outflows last month	Ieșirile de luna trecută
+Average outflows for last year	Media ieșirilor din ultimul an
+Total scheduled outflows this month	Totalul ieșirilor programate luna aceasta
+Updated {0} empty allocations.	Au fost completate {0} alocări goale.
+Average outflows for last {0} months	Media ieșirilor din ultimele {0} luni
+Average outflows for last year (only {0} months available)	Media ieșirilor din ultimul an (doar {0} luni disponibile)
+Balance to {0}	Soldul la {0}
+Load Another Version	Încarcă altă versiune
+There are no backups available yet	Încă nu există copii de rezervă
+Make a Fresh Start…	Ia-o de la capăt…
+Load the version saved on {0}?	Încarci versiunea salvată la {0}?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Mai întâi se face o copie de rezervă a bugetului actual, ca să îl poți reîncărca din acest meniu. Celelalte dispozitive încarcă versiunea aleasă la următoarea deschidere a bugetului.
+Load This Version	Încarcă această versiune
+Make a fresh start with your budget	Ia bugetul de la capăt
+Delete everything before:	Șterge tot înainte de:
+ALL DATES	TOATE DATELE
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Conturile, tranzacțiile programate și categoriile de buget vor fi păstrate, iar toate tranzacțiile și datele bugetului vor fi șterse. Astfel poți începe să bugetezi de astăzi fără să refaci toată configurarea. O copie a bugetului actual va fi salvată în caz că ai nevoie de ea mai târziu.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Soldurile conturilor vor include doar tranzacțiile păstrate. Reconciliază apoi fiecare cont pentru a-i stabili soldul.
+Make a Fresh Start	Ia-o de la capăt
+Loaded the version saved on {0}.	A fost încărcată versiunea salvată la {0}.
+Erased all transactions and budget data prior to {0}.	Au fost șterse toate tranzacțiile și datele bugetului dinainte de {0}.
+Erased all transactions and budget data.	Au fost șterse toate tranzacțiile și datele bugetului.
+A copy was saved as "{0}".	O copie a fost salvată ca „{0}”.
+Move to Group	Mută în grup
+Category moved.	Categoria a fost mutată.
+Category group moved.	Grupul de categorii a fost mutat.
+Account moved.	Contul a fost mutat.
+Transfer updated.	Transferul a fost actualizat.
+{0} transactions	Tranzacții: {0}
+Move Up	Mută în sus
+Move Down	Mută în jos
+Light	Luminos
+Dark	Întunecat
+High Contrast	Contrast ridicat
+Active budget	Bugetul activ
+Activity	Activitate
+Add Account	Adaugă un cont
+All transactions	Toate tranzacțiile
+Amount needed: {0}	Sumă necesară: {0}
+Browse for a budget snapshot	Caută un instantaneu al bugetului
+Budget name	Numele bugetului
+Changes synced.	Modificările au fost sincronizate.
+Cleared	Confirmată
+Could not enter scheduled transactions: {0}	Tranzacțiile programate nu au putut fi introduse: {0}
+Could not open or save that budget.	Bugetul nu a putut fi deschis sau salvat.
+Could not select a budget archive.	Arhiva bugetului nu a putut fi selectată.
+Cover Overspending	Acoperă depășirea
+Create a new budget	Creează un buget nou
+Delete	Șterge
+Download	Descarcă
+Dropbox Sync	Sincronizare Dropbox
+Edit	Editează
+Edit Scheduled Transfer	Editează transferul programat
+Edit budget	Editează bugetul
+End pairing	Încheie asocierea
+Enter a budget name.	Introdu un nume pentru buget.
+Enter a name for your first account.	Introdu un nume pentru primul tău cont.
+Enter due transactions	Introdu tranzacțiile scadente
+Entered scheduled transactions ({0}). They’re waiting for approval.	Au fost introduse tranzacții programate ({0}). Așteaptă aprobarea.
+Expected a YNAB 4 budget snapshot.	Se aștepta un instantaneu al unui buget YNAB 4.
+First account name	Numele primului cont
+Flag	Steguleț
+Go	Salt
+Hidden Categories	Categorii ascunse
+Hide Category	Ascunde categoria
+IP address	Adresă IP
+Needs approval	Necesită aprobare
+New Budget…	Buget nou…
+New transaction	Tranzacție nouă
+No matches	Niciun rezultat
+No matching transactions	Nicio tranzacție găsită
+No transactions this month	Nicio tranzacție luna aceasta
+No transfer	Fără transfer
+None due	Nimic scadent
+Note	Notă
+On-Budget Accounts	Conturi din buget
+Open Recent	Deschide recente
+Open a budget on this device	Deschide un buget de pe acest dispozitiv
+Open from Dropbox	Deschide din Dropbox
+Open from Google Drive	Deschide din Google Drive
+Open from iCloud Drive	Deschide din iCloud Drive
+Opened {0}.	{0} a fost deschis.
+Pair manually	Asociază manual
+Passcode	Cod de acces
+Pending sync	În așteptarea sincronizării
+Reconciled	Reconciliată
+Restore a budget from ZIP	Restaurează un buget din ZIP
+Restore budget ZIP…	Restaurează bugetul din ZIP…
+Saved budgets	Bugete salvate
+Scan desktop QR code	Scanează codul QR de pe computer
+Search transactions	Caută tranzacții
+Set allocation	Stabilește alocarea
+Set up your budget	Configurează bugetul
+Settings	Setări
+Split	Împărțire
+Start pairing	Începe asocierea
+Sync with a computer over Wi-Fi	Sincronizează cu un computer prin Wi-Fi
+System default	Implicit de sistem
+The budget file is larger than 64 MB.	Fișierul bugetului depășește 64 MB.
+Transaction	Tranzacție
+Transactions	Tranzacții
+Transfer to	Transfer către
+Try again	Încearcă din nou
+Uncleared	Neconfirmată
+Unhide Category	Afișează din nou categoria
+Upload	Încarcă
+Waiting for desktop…	Se așteaptă computerul…
+Wi-Fi Sync	Sincronizare Wi-Fi
+Amount to cover {0}	Suma pentru a acoperi {0}
+Budget refreshed from Dropbox.	Bugetul a fost actualizat din Dropbox.
+Budget refreshed from iCloud Drive.	Bugetul a fost actualizat din iCloud Drive.
+Budget refreshed.	Bugetul a fost actualizat.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Dosarul de setări al acestui computer nu a fost găsit, așa că autentificările cloud nu pot fi salvate.
+Choose a payee to rename it or combine others into it.	Alege un beneficiar pentru a-l redenumi sau pentru a combina alții cu el.
+Choose where to restore the budget	Alege unde să fie restaurat bugetul
+Close all master categories	Închide toate categoriile principale
+Cloud budgets	Bugete din cloud
+Cloud sync failed: {0}	Sincronizarea cloud a eșuat: {0}
+Combine payees	Combină beneficiarii
+Copy to Dropbox with a new name	Copiază în Dropbox cu alt nume
+Could not set up this computer’s budget identity.	Identitatea acestui computer pentru buget nu a putut fi configurată.
+Cover Overspending…	Acoperă depășirea…
+Deleted {0}.	{0} a fost șters.
+Downloading the budget from {0}…	Se descarcă bugetul din {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Autentificarea Dropbox are nevoie de cheia unei aplicații Dropbox cu acces la fișiere. Setează OB_DROPBOX_APP_KEY înainte de a porni Jolly Budget.
+Edit Account	Editează contul
+Edit Account…	Editează contul…
+End Wi-Fi pairing before opening another budget.	Încheie asocierea Wi-Fi înainte de a deschide alt buget.
+Enter details manually	Introdu detaliile manual
+Export budget and register	Exportă bugetul și registrul
+Export budget and register (CSV, QIF)…	Exportă bugetul și registrul (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Finalizează autentificarea la Dropbox în browser.
+Finish signing in to Google Drive in your web browser.	Finalizează autentificarea la Google Drive în browser.
+Looking for budgets in {0}…	Se caută bugete în {0}…
+Master category	Categorie principală
+Mobile budget synced.	Bugetul de pe telefon a fost sincronizat.
+Month note saved.	Nota lunii a fost salvată.
+New Budget	Buget nou
+No category can cover the shortfall in this view.	Nicio categorie din această vizualizare nu poate acoperi deficitul.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Pe telefon, deschide Sincronizare Wi-Fi și alege Începe asocierea.
+Only a category no transaction uses can be deleted.	Poate fi ștearsă doar o categorie care nu este folosită de nicio tranzacție.
+Only an empty master category can be deleted.	Poate fi ștearsă doar o categorie principală goală.
+Open Dropbox budget…	Deschide un buget din Dropbox…
+Open all master categories	Deschide toate categoriile principale
+Payee Settings	Setările beneficiarilor
+Phone IP address	Adresa IP a telefonului
+Phone passcode	Codul de acces al telefonului
+Rename	Redenumește
+Rename, Note or Delete…	Redenumește, notează sau șterge…
+Renamed to {0}.	Redenumit în {0}.
+Restore budget ZIP	Restaurează bugetul din ZIP
+Scan QR code	Scanează codul QR
+Sign in to {0} from the File menu to sync this budget.	Autentifică-te la {0} din meniul Fișier pentru a sincroniza acest buget.
+Signed out of {0}.	Te-ai deconectat de la {0}.
+Syncing…	Se sincronizează…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Bugetul se află acum în {0} {1}. Jolly Budget a deschis copia din cloud și o ține sincronizată. Folosește în continuare această copie; originalul de pe acest computer nu mai este actualizat.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Bugetul va fi încărcat în {0} {1} și sincronizat acolo în loc de {2}. Copia din {2} rămâne, dar nu mai primește modificările de pe acest computer. Mută și celelalte dispozitive pe noua copie, altfel cele două vor ajunge să difere.
+Undo	Anulează acțiunea
+Uploading the budget to {0}…	Se încarcă bugetul în {0}…
+Apply	Aplică
+Swap with Payees	Inversează cu beneficiarii
++ Line	+ Linie
+Close {0}?	Închizi {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Contul va trece la Conturi închise. Tranzacțiile lui rămân în buget.
+Imported and matched with a transaction you entered: approve it to accept the match	Importată și potrivită cu o tranzacție introdusă de tine: aprob-o pentru a accepta potrivirea
+Entered automatically: approve it to accept it	Introdusă automat: aprob-o pentru a o accepta
+Open from Yandex Disk	Deschide din Yandex Disk
+Open from Yandex Disk…	Deschide din Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	Finalizează autentificarea la Yandex Disk în browser.
+Sync Yandex Disk now	Sincronizează Yandex Disk acum
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Nu s-au găsit bugete YNAB în Yandex Disk /jolly-budget.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Pune dosarul .ynab4 al bugetului în Yandex Disk /jolly-budget, așteaptă să se încarce complet și încearcă din nou.
+Save a Version	Salvează o versiune
+Version saved.	Versiunea a fost salvată.
+Open as a copy	Deschide ca o copie
+Open from Dropbox account…	Deschide din contul Dropbox…
+Open from local Dropbox folder…	Deschide din dosarul Dropbox local…
+(No Category)	(Fără categorie)
+1 transaction	1 tranzacție
+Add a New Rename Rule	Adaugă o regulă nouă de redenumire
+Approve	Aprobă
+Autocomplete (all payees):	Completare automată (toți beneficiarii):
+Automatically categorize this payee as:	Pune automat acest beneficiar la categoria:
+Categorize As	Pune la categoria
+Category changed.	Categoria a fost schimbată.
+Changed the category of {0} transactions.	Tranzacții cu categoria schimbată: {0}.
+Click to rename	Clic pentru a redenumi
+Combine {0} into {1}? Their transactions will be renamed.	Combini {0} cu {1}? Tranzacțiile lor vor fi redenumite.
+Combined {0} payees.	Beneficiari combinați: {0}.
+Contains	Conține
+Ends with	Se termină cu
+For one transaction dated in the future.	Pentru o singură tranzacție cu dată viitoare.
+Imported transactions can't be renamed to a transfer.	Tranzacțiile importate nu pot fi redenumite ca transfer.
+Imported transactions named like this get this payee from now on.	De acum înainte, tranzacțiile importate cu un astfel de nume primesc acest beneficiar.
+Is	Este
+List and Autocomplete this payee	Listează și completează automat acest beneficiar
+Make recurring…	Fă-o recurentă…
+Match	Potrivește
+Matched. Approve it to accept the match.	Potrivite. Aprobă tranzacția pentru a accepta potrivirea.
+Matches: {0}	Potriviri: {0}
+Move to account	Mută în contul
+Move to scheduler…	Mută la programate…
+Moved 1 transaction.	A fost mutată 1 tranzacție.
+Moved to Scheduled Transactions.	Mutată la Tranzacții programate.
+Moved {0} transactions.	Tranzacții mutate: {0}.
+No other payee matches these rules.	Niciun alt beneficiar nu corespunde acestor reguli.
+Nothing to change.	Nimic de schimbat.
+Nothing was moved.	Nu s-a mutat nimic.
+Only the rule is added; no payee changes name.	Se adaugă doar regula; niciun beneficiar nu își schimbă numele.
+Payee saved.	Beneficiarul a fost salvat.
+Payee settings…	Setările beneficiarilor…
+Payees renamed: {0}	Beneficiari redenumiți: {0}
+Reject (Delete)	Respinge (șterge)
+Remove this rule	Elimină această regulă
+Rename Existing Payees	Redenumește beneficiarii existenți
+Rename Like Payees	Redenumește beneficiarii asemănători
+Rename imported transactions to {0} if payee:	Redenumește tranzacțiile importate în {0} dacă beneficiarul:
+Rename like payees…	Redenumește beneficiarii asemănători…
+Rename payees that	Redenumește beneficiarii care
+Rename rules saved.	Regulile de redenumire au fost salvate.
+Starts with	Începe cu
+That payee no longer exists.	Acel beneficiar nu mai există.
+Their old names become rename rules.	Vechile lor nume devin reguli de redenumire.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Bifează o tranzacție importată și una introdusă manual, din același cont și cu aceeași sumă.
+Transfer payees can't be combined.	Beneficiarii de transfer nu pot fi combinați.
+Transfers don't get a category automatically.	Transferurile nu primesc automat o categorie.
+Unmatch	Anulează potrivirea
+Unmatched.	Potrivirea a fost anulată.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Când este dezactivat, beneficiarul nu este sugerat în timp ce scrii. Tranzacțiile lui rămân neschimbate.
+Rename them to	Redenumește-i în
+(used in {0})	(folosită în {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} au rămas pe loc (reconciliate sau transferuri care nu pot fi mutate acolo).
+{0} payees will become one:	{0} beneficiari vor deveni unul singur:
+Back	Înapoi
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Verifică starea sincronizării în aplicația furnizorului de stocare și fă disponibil offline întregul buget. Detalii: {0}
+Close guide	Închide ghidul
+Cloud sync	Sincronizare cloud
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Sincronizarea cloud nu a putut porni. Verifică dosarul de setări al aplicației și autentifică-te din nou din Conturi cloud.
+Details	Detalii
+Dismiss	Închide
+Edit balance	Editează soldul
+Is {0} your starting balance?	{0} este soldul tău inițial?
+Keep zero balance	Păstrează soldul zero
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Verifică dacă te-ai autentificat în contul corect și dacă pachetul .ynab4 complet se află în dosarul jolly-budget al acestuia.
+Personal/Family	Personal/Familie
+Small Business	Firmă mică
+Start walkthrough	Începe turul
+Starting categories	Categorii de început
+Step {0} of {1}	Pasul {0} din {1}
+Take a short tour of categories, accounts, and planning your first month.	Fă un tur scurt al categoriilor, conturilor și planificării primei luni.
+The app settings folder is unavailable.	Dosarul de setări al aplicației nu este disponibil.
+You can keep this balance or go back and enter another amount.	Poți păstra acest sold sau te poți întoarce pentru a introduce altă sumă.
+Your new budget is ready	Noul tău buget este gata
+Date of Current Balance:	Data soldului curent:
+You can always change this later	Poți schimba asta oricând mai târziu
+Select an Account Type…	Alege un tip de cont…
+This account should affect my budget	Acest cont trebuie să îmi afecteze bugetul
+This account should not affect my budget	Acest cont nu trebuie să îmi afecteze bugetul
+Edit category	Editează categoria
+Hide this category	Ascunde această categorie
+Delete this category	Șterge această categorie
+Delete Note	Șterge nota
+Click to add a note here	Clic pentru a adăuga o notă aici
+Edit Payees	Editează beneficiarii
+Budget Categories	Categorii de buget
+What date do you want to reconcile against?	Față de ce dată vrei să reconciliezi?
+What is your account balance on that date?	Care este soldul contului la acea dată?
+Fill in all empty budget cells with:	Completează toate celulele goale ale bugetului cu:
+Remove Flag	Elimină stegulețul
+Create a New Account	Creează un cont nou
+Budget Account	Cont din buget
+Off-Budget	În afara bugetului
+Add Category	Adaugă o categorie
+Memorized Payees	Beneficiari memorați
+Budget values used last month	Valorile bugetate luna trecută
+Average outflows for the last {0} months	Media ieșirilor din ultimele {0} luni
+Average outflows for the last year	Media ieșirilor din ultimul an
+Name:	Nume:
+Current Balance:	Sold curent:
+Type:	Tip:
+Go to Accounts	Mergi la Conturi
+Go to Budget	Mergi la Buget
+Go to Reports	Mergi la Rapoarte
+Go to Payee Settings	Mergi la Setările beneficiarilor
+Help	Ajutor
+User Guide (English)	Ghidul utilizatorului (în engleză)
+Getting Started	Primii pași
+About {0}	Despre {0}
+Quit {0}	Închide {0}
+Hide {0}	Ascunde {0}
+Hide Others	Ascunde celelalte
+Services	Servicii
+Window	Fereastră
+Minimize	Minimizează
+Zoom	Zoom
+Meet your budget	Fă cunoștință cu bugetul tău
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Bugetat este ceea ce aloci. Ieșirile sunt ceea ce cheltuiești. Soldul este ceea ce rămâne.
+Choose your categories	Alege-ți categoriile
+Expand a group to see its categories. Use + to add a group or category.	Extinde un grup pentru a-i vedea categoriile. Folosește + pentru a adăuga un grup sau o categorie.
+Add your first account	Adaugă primul cont
+Add an on-budget account with its current balance and date to continue.	Pentru a continua, adaugă un cont din buget cu soldul curent și data acestuia.
+Check the starting balance	Verifică soldul inițial
+Check the account’s starting balance in its register.	Verifică soldul inițial al contului în registrul lui.
+Give Every Dollar a Job	Dă fiecărui leu o misiune
+Assign money in the Budgeted column, starting with what you need before payday.	Alocă bani în coloana Bugetat, începând cu ce ai nevoie până la următorul salariu.
+Save for a Rainy Day	Economisește pentru zile negre
+Set aside a little each month for future bills. Unspent amounts carry forward.	Pune deoparte puțin în fiecare lună pentru facturile viitoare. Sumele necheltuite se reportează.
+Roll with the Punches	Adaptează-te la neprevăzut
+Open an overspent category’s balance and use Cover Overspending to move money.	Deschide soldul unei categorii depășite și folosește Acoperă depășirea pentru a muta bani.
+Live on Last Month’s Income	Trăiește din venitul de luna trecută
+After covering this month’s bills, set aside what you can for next month.	După ce acoperi facturile lunii, pune deoparte cât poți pentru luna următoare.
+Next	Înainte
+Account saved.	Contul a fost salvat.
+Category saved.	Categoria a fost salvată.
+Scheduled transaction saved.	Tranzacția programată a fost salvată.
+Scheduled transaction deleted.	Tranzacția programată a fost ștearsă.
+Transaction added.	Tranzacția a fost adăugată.
+Transactions approved: {0}	Tranzacții aprobate: {0}
+Transactions updated: {0}	Tranzacții actualizate: {0}
+Transactions deleted: {0}	Tranzacții șterse: {0}
+Transactions restored: {0}	Tranzacții restaurate: {0}
+Account closed.	Contul a fost închis.
+Account reopened.	Contul a fost redeschis.
+Category hidden.	Categoria a fost ascunsă.
+Category restored.	Categoria a fost restaurată.
+Budgeted {0} in {1}.	S-au bugetat {0} în {1}.
+Covered {0} from another category.	S-au acoperit {0} din altă categorie.
+Moved {0} between categories.	S-au mutat {0} între categorii.
+Overspending will come out of next month’s Available to Budget.	Depășirea se va scădea din suma disponibilă pentru bugetare luna următoare.
+Overspending will carry forward in this category.	Depășirea se va reporta în această categorie.
+Exported to {0}.	Exportat în {0}.
+Could not export: {0}	Exportul nu a reușit: {0}
+Could not import: {0}	Importul nu a reușit: {0}
+Could not read {0}.	{0} nu a putut fi citit.
+No transactions to import in {0}.	Nu există tranzacții de importat în {0}.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget nu poate citi datele calendaristice din acest fișier. Folosește MM/DD/YYYY, DD/MM/YYYY sau YYYY/MM/DD.
+Open a budget before importing a bank file.	Deschide un buget înainte de a importa un fișier bancar.
+Transactions to import: {0}	Tranzacții de importat: {0}
+Choose an account…	Alege un cont…
+Reconciled transactions: {0}. Reconciled up to {1}.	Tranzacții reconciliate: {0}. Reconciliat până la {1}.
+A balance adjustment was added for the difference.	Pentru diferență a fost adăugată o ajustare a soldului.
+Could not restore the budget ZIP: {0}	Bugetul din ZIP nu a putut fi restaurat: {0}
+Could not create the budget: {0}	Bugetul nu a putut fi creat: {0}
+Pick an account.	Alege un cont.
+Pick the account to transfer to.	Alege contul în care transferi.
+Choose how often it repeats.	Alege cât de des se repetă.
+Enter an outflow or an inflow.	Introdu o ieșire sau o intrare.
+Enter the amount to transfer as an outflow.	Introdu suma de transferat ca ieșire.
+Enter a signed amount on each split line.	Introdu o sumă cu semn pe fiecare linie.
+Split amounts must add up to {0}.	Sumele împărțite trebuie să dea în total {0}.
+The date should look like {0}.	Data ar trebui să arate așa: {0}.
+Give the account a name.	Dă un nume contului.
+This transaction has changed. Open it again to edit it.	Această tranzacție s-a schimbat. Deschide-o din nou pentru a o edita.
+Cleared: click to mark uncleared	Confirmată: clic pentru a o marca neconfirmată
+Uncleared: click to mark cleared	Neconfirmată: clic pentru a o marca confirmată
+Edit Scheduled Transaction	Editează tranzacția programată
+Save and add another	Salvează și adaugă alta
+To account…	În contul…
+From account…	Din contul…
+Bank:	Banca:
+Yours:	Tu:
+No spending in this timeframe	Nicio cheltuială în această perioadă
+Could not save: {0}	Salvarea nu a reușit: {0}
+Saved to {0}.	Salvat în {0}.
+Could not open cloud budgets	Bugetele din cloud nu au putut fi deschise
+Could not download the budget	Bugetul nu a putut fi descărcat
+Could not upload the budget	Bugetul nu a putut fi încărcat
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Furnizorul nu a autorizat această conexiune. Autentifică-te din nou și aprobă accesul în browser.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Furnizorul a refuzat accesul. Verifică dacă ai permisiunea de a citi și scrie bugetul sau autentifică-te cu contul care îl deține.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Există deja în cloud un buget cu acest nume. Deschide copia existentă sau dă alt nume bugetului local înainte de încărcare.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Un fișier necesar nu a fost găsit. Verifică dacă pachetul .ynab4 complet este disponibil în cloud și nu a fost mutat sau șters.
+The provider has run out of storage. Free space in your cloud account, then try again.	Furnizorul nu mai are spațiu de stocare. Eliberează spațiu în contul cloud, apoi încearcă din nou.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Furnizorul este temporar indisponibil sau limitează cererile. Așteaptă puțin, apoi încearcă din nou.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget nu a putut contacta furnizorul. Verifică conexiunea la internet, apoi încearcă din nou.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Bugetul din cloud s-a schimbat în timp ce Jolly Budget lucra. Așteaptă ca celelalte dispozitive să termine sincronizarea, apoi încearcă din nou.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Browserul nu a revenit la Jolly Budget. Închide alte ferestre de autentificare și încearcă din nou. Dacă furnizorul raportează o eroare de redirecționare, trimite detaliile echipei de asistență.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget nu a putut scrie pe acest computer. Verifică spațiul liber pe disc și dreptul de scriere în dosarul bugetului sau al setărilor.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Operațiunea cloud s-a oprit neașteptat. Încearcă din nou. Dacă se repetă, trimite detaliile echipei de asistență.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Verifică dacă poți deschide bugetul în contul cloud, apoi încearcă din nou. Dacă problema persistă, trimite detaliile echipei de asistență.
+Open a cloud budget	Deschide un buget din cloud
+No budgets found	Nu s-au găsit bugete
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Încarcă bugetul din Jolly Budget și autentifică-te cu același cont Google pe fiecare dispozitiv.
+Check cloud folder	Verifică dosarul din cloud
+Move cloud budget	Mută bugetul din cloud
+Find existing budget	Găsește un buget existent
+Sign in again	Autentifică-te din nou
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Dosarul iCloud partajat Jolly Budget nu este disponibil. Activează iCloud Drive pe acest Mac și deschide Jolly Budget pe iPhone sau iPad cu același cont Apple.
+Enter the phone’s local IPv4 address.	Introdu adresa IPv4 locală a telefonului.
+Enter the eight-character passcode shown on the phone.	Introdu codul de opt caractere afișat pe telefon.
+Wi-Fi pairing expired.	Asocierea Wi-Fi a expirat.
+Could not open the user guide.	Ghidul utilizatorului nu a putut fi deschis.
+Previous topic	Subiectul precedent
+Saving…	Se salvează…
+Rename budget	Redenumește bugetul
+My budget	Bugetul meu
+This budget is read-only.	Acest buget este doar pentru citire.
+The cloud upload is still pending.	Încărcarea în cloud este încă în așteptare.
+The synced budget changed. This transaction is outside the current filter.	Bugetul sincronizat s-a schimbat. Această tranzacție nu se încadrează în filtrul curent.
+Enter at least two splits that add up to the transaction amount.	Introdu cel puțin două linii care să dea în total suma tranzacției.
+Frequency unavailable	Frecvență indisponibilă
+Getting location…	Se obține locația…
+Find nearby	Caută în apropiere
+No saved payees are nearby.	Niciun beneficiar salvat în apropiere.
+No saved payee locations for this budget.	Nicio locație de beneficiar salvată pentru acest buget.
+Location saved for {0} on this device.	Locația pentru {0} a fost salvată pe acest dispozitiv.
+Could not complete the location action. You can still choose or enter a payee.	Acțiunea privind locația nu a putut fi finalizată. Poți în continuare să alegi sau să introduci un beneficiar.
+Remove from ZIP copy	Elimină din copia ZIP
+Remove transaction from the exported copy?	Elimini tranzacția din copia exportată?
+iCloud Drive is not available.	iCloud Drive nu este disponibil.
+A different budget with the same name already exists in /jolly-budget.	Există deja un buget diferit cu același nume în /jolly-budget.
+category.MasterCategory/__PreYNABDebtMaster__	Datorii anterioare bugetului
+Turquoise	Turcoaz
+Indigo	Indigo
+Graphite	Grafit
+Sign in to {0}…	Autentificare la {0}…
+Stop syncing…	Oprește sincronizarea…
+Stop syncing this budget	Oprește sincronizarea acestui buget
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Se salvează o copie într-un dosar ales de tine și se deschide. Copia din {0} rămâne acolo, dar nu mai primește modificările de pe acest computer.
+Changes made on other devices since the last sync aren’t included.	Modificările făcute pe alte dispozitive de la ultima sincronizare nu sunt incluse.
+Signed in to {0}.	Te-ai autentificat la {0}.
+This budget is now only on this computer, in {0}.	Acest buget este acum doar pe acest computer, în {0}.
+Choose folder…	Alege dosarul…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Alege un dosar care nu este sincronizat de Dropbox sau iCloud Drive.

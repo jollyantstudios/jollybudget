@@ -1,0 +1,19 @@
+name: mobile_scanner
+description: The parts of mobile_scanner that Jolly Budget uses, reading QR codes with ZXing.
+version: 7.5.1
+publish_to: none
+
+environment:
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.jollyant.qrscanner
+        pluginClass: QrScannerPlugin
+
+dependencies:
+  flutter:
+    sdk: flutter

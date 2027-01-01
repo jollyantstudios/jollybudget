@@ -1,0 +1,25 @@
+[package]
+name = "ob-mobile"
+description = "Native budget package reader for Jolly Budget Mobile"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+wifi-client = ["dep:ureq"]
+
+[dependencies]
+ureq = { version = "3", default-features = false, optional = true }
+anyhow.workspace = true
+ob-format.workspace = true
+ob-sync.workspace = true
+ob-engine.workspace = true
+ob-model.workspace = true
+uuid.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+zip.workspace = true

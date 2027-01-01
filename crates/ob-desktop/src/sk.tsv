@@ -1,0 +1,780 @@
+File	Súbor
+Appearance	Vzhľad
+Budget	Rozpočet
+Reports	Prehľady
+All Accounts	Všetky účty
+Budget Accounts	Účty v rozpočte
+Off-Budget Accounts	Účty mimo rozpočtu
+Closed Accounts	Zatvorené účty
+Open Budget…	Otvoriť rozpočet…
+Open Budget	Otvoriť rozpočet
+Import transactions…	Importovať transakcie…
+Export budget ZIP…	Exportovať rozpočet do ZIP…
+Budget Properties…	Vlastnosti rozpočtu…
+Budget Properties	Vlastnosti rozpočtu
+Reload	Znova načítať
+Blue	Modrá
+Forest	Lesná zelená
+Plum	Slivková
+Custom accent…	Vlastná farba zvýraznenia…
+Currency	Mena
+Language	Jazyk
+Save Changes	Uložiť zmeny
+Cancel	Zrušiť
+Ready.	Pripravené.
+Budget formats saved.	Formáty rozpočtu boli uložené.
+Search currencies	Hľadať meny
+Import transactions	Importovať transakcie
+Choose statement…	Vybrať výpis…
+Skip this guide next time	Nabudúce tohto sprievodcu nezobrazovať
+Download a statement from your bank or credit card provider.	Stiahnite si výpis zo svojej banky alebo od vydavateľa kreditnej karty.
+Recommended when your bank offers either format.	Odporúčané, ak vaša banka ponúka niektorý z týchto formátov.
+Choose an account and check the date format in the import preview.	Vyberte účet a v náhľade importu skontrolujte formát dátumu.
+Edit Transactions	Upraviť transakcie
+Import	Importovať
+Hide reconciled	Skryť odsúhlasené
+All Dates	Všetky dátumy
+This Month	Tento mesiac
+Last Month	Minulý mesiac
+This Year	Tento rok
+Show	Zobraziť
+Show all	Zobraziť všetko
+Account	Účet
+Date	Dátum
+Payee	Príjemca
+Category	Kategória
+Memo	Poznámka
+Outflow	Výdaj
+Inflow	Príjem
+Done	Hotovo
+Check number	Číslo šeku
+Add a new transaction	Pridať novú transakciu
+Make a transfer	Urobiť prevod
+Scheduled Transactions	Naplánované transakcie
+Cleared Balance	Zúčtovaný zostatok
+Uncleared Transactions	Nezúčtované transakcie
+Working Balance	Aktuálny zostatok
+Reconcile Account	Odsúhlasiť účet
+Spending By Category	Výdavky podľa kategórie
+Spending By Payee	Výdavky podľa príjemcu
+Spending Trends	Vývoj výdavkov
+Income v. Expense	Príjmy a výdavky
+Net Worth	Čisté imanie
+Debts	Dlhy
+Assets	Majetok
+Month	Mesiac
+Export	Exportovať
+Timeframe:	Obdobie:
+Categories:	Kategórie:
+Payees:	Príjemcovia:
+Accounts:	Účty:
+All Categories	Všetky kategórie
+All Payees	Všetci príjemcovia
+Budgeted	V rozpočte
+Outflows	Výdaje
+Balance	Zostatok
+Categories	Kategórie
+Available to Budget	Dostupné na rozpočet
+Overbudgeted	Prekročený rozpočet
+Move money	Presunúť peniaze
+Move Money…	Presunúť peniaze…
+Save	Uložiť
+Search	Hľadať
+Add	Pridať
+Approve Transaction	Schváliť transakciu
+Calculator	Kalkulačka
+Close	Zavrieť
+Close Account…	Zatvoriť účet…
+Close account	Zatvoriť účet
+Create Account	Vytvoriť účet
+Custom accent	Vlastná farba zvýraznenia
+Dates are written as	Dátumy sa zapisujú ako
+Delete Scheduled Transaction	Odstrániť naplánovanú transakciu
+Edit Transaction…	Upraviť transakciu…
+Enter a six-digit hex color.	Zadajte šesťmiestnu hexadecimálnu farbu.
+Export edited ZIP	Exportovať upravený ZIP
+Import Preview	Náhľad importu
+Mark as Cleared	Označiť ako zúčtovanú
+Mark as Uncleared	Označiť ako nezúčtovanú
+Memos:	Poznámky:
+Name	Názov
+Reconcile	Odsúhlasiť
+Reopen Account	Znova otvoriť účet
+Take overspending from next month	Odpočítať prečerpanie z ďalšieho mesiaca
+Type	Typ
+Use amount	Použiť sumu
+Uncategorized	Bez kategórie
+Choose category	Vybrať kategóriu
+Search payees	Hľadať príjemcov
+Choose saved payee	Vybrať uloženého príjemcu
+Choose date	Vybrať dátum
+Previous month	Predchádzajúci mesiac
+Next month	Ďalší mesiac
+Calculate amount	Vypočítať sumu
+Amount	Suma
+Signed amount	Suma so znamienkom
+Split memo	Poznámka k rozdeleniu
+Remove split line	Odstrániť riadok rozdelenia
+Add split line	Pridať riadok rozdelenia
+No flag	Bez vlajky
+Red	Červená
+Orange	Oranžová
+Yellow	Žltá
+Green	Zelená
+Purple	Fialová
+Show reconciled	Zobraziť odsúhlasené
+Last Year	Minulý rok
+Custom	Vlastné
+Open all	Otvoriť všetko
+Close all	Zavrieť všetko
+Income	Príjmy
+Expenses	Výdavky
+Total	Spolu
+Choose destination	Vybrať cieľ
+Move	Presunúť
+Enter a positive amount.	Zadajte kladnú sumu.
+Enter a valid amount.	Zadajte platnú sumu.
+Enter a valid date.	Zadajte platný dátum.
+Cannot divide by zero.	Nulou sa nedá deliť.
+Enter a second amount.	Zadajte druhú sumu.
+Result is out of range.	Výsledok je mimo rozsahu.
+Enter a nonnegative amount.	Zadajte nezápornú sumu.
+Transaction saved.	Transakcia bola uložená.
+January	január
+February	február
+March	marec
+April	apríl
+May	máj
+June	jún
+July	júl
+August	august
+September	september
+October	október
+November	november
+December	december
+Jan	jan
+Feb	feb
+Mar	mar
+Apr	apr
+Jun	jún
+Jul	júl
+Aug	aug
+Sep	sep
+Oct	okt
+Nov	nov
+Dec	dec
+Latest 3 Months	Posledné 3 mesiace
+Timeframe	Obdobie
+From:	Od:
+Through:	Do:
+{0} to {1}	{0} – {1}
+Spending	Výdavky
+All Other Categories	Všetky ostatné kategórie
+All Other Payees	Všetci ostatní príjemcovia
+Total Spending	Výdavky spolu
+Select All	Vybrať všetko
+Select None	Zrušiť výber
+{0} of {1} Categories	Kategórie: {0} z {1}
+{0} of {1} Payees	Príjemcovia: {0} z {1}
+Not Budgeted in {0}	Nerozdelené ({0})
+Overspent in {0}	Prečerpané ({0})
+Income for {0}	Príjem na {0}
+Budgeted in {0}	V rozpočte ({0})
+From {0} · {1}	Z {0} · {1}
+Total Income	Príjmy spolu
+Total Expenses	Výdavky spolu
+Net Income	Čistý príjem
+Save this report as a CSV file	Uložiť tento prehľad ako súbor CSV
+Mo	po
+Tu	ut
+We	st
+Th	št
+Fr	pi
+Sa	so
+Su	ne
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	Prevod: {0}
+month.January	január
+month.February	február
+month.March	marec
+month.April	apríl
+month.May	máj
+month.June	jún
+month.July	júl
+month.August	august
+month.September	september
+month.October	október
+month.November	november
+month.December	december
+month.Jan	jan
+month.Feb	feb
+month.Mar	mar
+month.Apr	apr
+month.Jun	jún
+month.Jul	júl
+month.Aug	aug
+month.Sep	sep
+month.Oct	okt
+month.Nov	nov
+month.Dec	dec
+month.May.short	máj
+Add a Category	Pridať kategóriu
+Added {0}.	Pridané: {0}.
+Income for this month	Príjem na tento mesiac
+Income for next month	Príjem na ďalší mesiac
+This needs a category	Chýba kategória
+ Split (Multiple Categories)…	 Rozdelené (viac kategórií)…
+Category…	Kategória…
+(none)	(žiadny)
+Transfer	Prevod
+into:	do:
+(remembered)	(zapamätané)
+Negative for outflow, positive for inflow	Záporná pre výdaj, kladná pre príjem
+Add a Master Category	Pridať hlavnú kategóriu
+Add a master category	Pridať hlavnú kategóriu
+Carry overspending forward (red arrow)	Preniesť prečerpanie ďalej (červená šípka)
+Clear search	Vymazať hľadanie
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Zadajte zostatok a dátum z výpisu. Zúčtované transakcie do tohto dátumu vrátane sa označia ako odsúhlasené a prípadný rozdiel sa zadá ako vyrovnanie.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Importovať transakcie z bankového súboru (OFX, QFX, QIF alebo CSV)
+Export budget ZIP	Exportovať rozpočet do ZIP
+Import Transactions	Importovať transakcie
+Import successful	Import prebehol úspešne
+Import transactions from a bank file	Importovať transakcie z bankového súboru
+Open a YNAB 4 budget (.ynab4)	Otvoriť rozpočet YNAB 4 (.ynab4)
+Export report	Exportovať prehľad
+Schedule a new transaction	Naplánovať novú transakciu
+Schedule a transfer	Naplánovať prevod
+Search {0}	Hľadať: {0}
+Search All Accounts	Hľadať vo všetkých účtoch
+Frequency	Frekvencia
+Once	Raz
+Daily	Denne
+Weekly	Týždenne
+Every other week	Každý druhý týždeň
+Twice a month	Dvakrát mesačne
+Every 4 weeks	Každé 4 týždne
+Monthly	Mesačne
+Every other month	Každý druhý mesiac
+Every 3 months	Každé 3 mesiace
+Every 4 months	Každé 4 mesiace
+Twice a year	Dvakrát ročne
+Yearly	Ročne
+Every other year	Každý druhý rok
+Frequency…	Frekvencia…
+All Income Sources	Všetky zdroje príjmov
+category.MasterCategory/__Hidden__	Skryté kategórie
+category.A4	Dary
+category.A5	Desiatok
+category.A6	Dobročinnosť
+category.A7	Mesačné účty
+category.A8	Nájom/Hypotéka
+category.A9	Telefón
+category.A10	Internet
+category.A11	Káblová televízia
+category.A12	Elektrina
+category.A13	Voda
+category.A14	Plyn/Propán/Olej
+category.A15	Bežné výdavky
+category.A16	Potraviny
+category.A17	Palivo
+category.A18	Vreckové
+category.A19	Reštaurácie
+category.A20	Zdravie
+category.A21	Oblečenie
+category.A22	Domáce potreby
+category.A23	Peniaze na horšie časy
+category.A24	Núdzová rezerva
+category.A25	Opravy auta
+category.A26	Údržba domácnosti
+category.A27	Poistenie auta
+category.A28	Životné poistenie
+category.A29	Zdravotné poistenie
+category.A30	Narodeniny
+category.A31	Vianoce
+category.A32	Ciele sporenia
+category.A33	Nové auto
+category.A34	Dovolenka
+category.A35	Dlhy
+category.A36	Splátka auta
+category.A37	Splátka študentskej pôžičky
+category.A38	Splátka osobnej pôžičky
+Checking	Bežný účet
+Savings	Sporiaci účet
+Credit Card	Kreditná karta
+Cash	Hotovosť
+Line of Credit	Úverový rámec
+PayPal	PayPal
+Merchant Account	Obchodný účet
+Investment Account	Investičný účet
+Mortgage	Hypotéka
+Other Asset	Iný majetok
+Other Liability	Iný záväzok
+Budget account	Účet v rozpočte
+Arabic	arabčina
+Open from Google Drive…	Otvoriť z Google Drive…
+Open iCloud Drive budget…	Otvoriť rozpočet z iCloud Drive…
+Sync now	Synchronizovať teraz
+Cloud accounts	Cloudové účty
+Sign out of	Odhlásiť sa z
+synced	synchronizované
+syncing…	synchronizuje sa…
+read-only	iba na čítanie
+Budget updated from	Rozpočet aktualizovaný z
+OK	OK
+Upload to	Nahrať do
+Move to	Presunúť do
+Pair with mobile over Wi-Fi…	Spárovať s mobilom cez Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	V telefóne otvorte Synchronizáciu cez Wi-Fi a naskenujte tento kód.
+OR	ALEBO
+Rose	Ružová
+Gold	Zlatá
+Use system language	Použiť jazyk systému
+Formats	Formáty
+Saved in the budget, so every device shows amounts and dates this way.	Ukladá sa v rozpočte, takže všetky zariadenia zobrazujú sumy a dátumy rovnako.
+Numbers	Čísla
+Dates	Dátumy
+How amounts and dates will look.	Ako budú vyzerať sumy a dátumy.
+This computer	Tento počítač
+Only changes how Jolly Budget looks here.	Mení iba to, ako Jolly Budget vyzerá tu.
+Time	Čas
+Sync	Synchronizácia
+Keep this budget up to date on your other devices.	Udržiavajte tento rozpočet aktuálny na všetkých zariadeniach.
+Synced with	Synchronizované s
+Syncing now…	Synchronizuje sa…
+Last synced at	Naposledy synchronizované o
+Waiting for the first sync.	Čaká sa na prvú synchronizáciu.
+In your Dropbox folder	Vo vašom priečinku Dropbox
+The Dropbox desktop app keeps it in sync.	Synchronizuje ho počítačová aplikácia Dropbox.
+In iCloud Drive	V iCloud Drive
+macOS keeps it in sync.	Synchronizuje ho macOS.
+Only on this computer	Iba v tomto počítači
+Upload it to sync with your phone and other computers.	Nahrajte ho, aby sa synchronizoval s telefónom a inými počítačmi.
+Using the Dropbox desktop app?	Používate počítačovú aplikáciu Dropbox?
+Copy to your Dropbox folder	Kopírovať do priečinka Dropbox
+Nothing has changed.	Nič sa nezmenilo.
+Quick Budget	Rýchly rozpočet
+Amount budgeted last month	Suma v rozpočte minulý mesiac
+Outflows last month	Výdaje minulý mesiac
+Average outflows for last year	Priemerné výdaje za posledný rok
+Total scheduled outflows this month	Naplánované výdaje na tento mesiac spolu
+Updated {0} empty allocations.	Vyplnené prázdne položky: {0}.
+Average outflows for last {0} months	Priemerné výdaje za posledné mesiace ({0})
+Average outflows for last year (only {0} months available)	Priemerné výdaje za posledný rok (dostupné mesiace: {0})
+Balance to {0}	Zostatok na {0}
+Load Another Version	Načítať inú verziu
+There are no backups available yet	Zatiaľ nie sú k dispozícii žiadne zálohy
+Make a Fresh Start…	Začať odznova…
+Load the version saved on {0}?	Načítať verziu uloženú {0}?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Súčasný rozpočet sa najprv zálohuje, aby ste ho mohli z tejto ponuky znova načítať. Ostatné zariadenia načítajú zvolenú verziu pri ďalšom otvorení rozpočtu.
+Load This Version	Načítať túto verziu
+Make a fresh start with your budget	Začať s rozpočtom odznova
+Delete everything before:	Odstrániť všetko pred dátumom:
+ALL DATES	VŠETKY DÁTUMY
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Účty, naplánované transakcie a kategórie zostanú zachované, všetky transakcie a údaje rozpočtu sa odstránia. Môžete tak začať rozpočtovať od dnešného dňa bez opätovného nastavovania. Kópia súčasného rozpočtu sa uloží pre prípad, že ju budete neskôr potrebovať.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Zostatky účtov budú počítať iba s transakciami, ktoré si ponecháte. Potom každý účet odsúhlaste, aby sa nastavil jeho zostatok.
+Make a Fresh Start	Začať odznova
+Loaded the version saved on {0}.	Bola načítaná verzia uložená {0}.
+Erased all transactions and budget data prior to {0}.	Všetky transakcie a údaje rozpočtu pred dátumom {0} boli vymazané.
+Erased all transactions and budget data.	Všetky transakcie a údaje rozpočtu boli vymazané.
+A copy was saved as "{0}".	Kópia bola uložená ako „{0}“.
+Move to Group	Presunúť do skupiny
+Category moved.	Kategória bola presunutá.
+Category group moved.	Skupina kategórií bola presunutá.
+Account moved.	Účet bol presunutý.
+Transfer updated.	Prevod bol aktualizovaný.
+{0} transactions	Transakcie: {0}
+Move Up	Posunúť nahor
+Move Down	Posunúť nadol
+Light	Svetlý
+Dark	Tmavý
+High Contrast	Vysoký kontrast
+Active budget	Aktívny rozpočet
+Activity	Aktivita
+Add Account	Pridať účet
+All transactions	Všetky transakcie
+Amount needed: {0}	Potrebná suma: {0}
+Browse for a budget snapshot	Vyhľadať snímku rozpočtu
+Budget name	Názov rozpočtu
+Changes synced.	Zmeny boli synchronizované.
+Cleared	Zúčtovaná
+Could not enter scheduled transactions: {0}	Naplánované transakcie sa nepodarilo zadať: {0}
+Could not open or save that budget.	Rozpočet sa nepodarilo otvoriť ani uložiť.
+Could not select a budget archive.	Archív rozpočtu sa nepodarilo vybrať.
+Cover Overspending	Pokryť prečerpanie
+Create a new budget	Vytvoriť nový rozpočet
+Delete	Odstrániť
+Download	Stiahnuť
+Dropbox Sync	Synchronizácia Dropbox
+Edit	Upraviť
+Edit Scheduled Transfer	Upraviť naplánovaný prevod
+Edit budget	Upraviť rozpočet
+End pairing	Ukončiť párovanie
+Enter a budget name.	Zadajte názov rozpočtu.
+Enter a name for your first account.	Zadajte názov prvého účtu.
+Enter due transactions	Zadať splatné transakcie
+Entered scheduled transactions ({0}). They’re waiting for approval.	Naplánované transakcie boli zadané ({0}). Čakajú na schválenie.
+Expected a YNAB 4 budget snapshot.	Očakávala sa snímka rozpočtu YNAB 4.
+First account name	Názov prvého účtu
+Flag	Vlajka
+Go	Prejsť
+Hidden Categories	Skryté kategórie
+Hide Category	Skryť kategóriu
+IP address	IP adresa
+Needs approval	Čaká na schválenie
+New Budget…	Nový rozpočet…
+New transaction	Nová transakcia
+No matches	Žiadne zhody
+No matching transactions	Žiadne zodpovedajúce transakcie
+No transactions this month	Tento mesiac žiadne transakcie
+No transfer	Žiadny prevod
+None due	Nič splatné
+Note	Poznámka
+On-Budget Accounts	Účty v rozpočte
+Open Recent	Otvoriť nedávne
+Open a budget on this device	Otvoriť rozpočet z tohto zariadenia
+Open from Dropbox	Otvoriť z Dropboxu
+Open from Google Drive	Otvoriť z Google Drive
+Open from iCloud Drive	Otvoriť z iCloud Drive
+Opened {0}.	Otvorené: {0}.
+Pair manually	Spárovať ručne
+Passcode	Prístupový kód
+Pending sync	Čaká na synchronizáciu
+Reconciled	Odsúhlasená
+Restore a budget from ZIP	Obnoviť rozpočet zo ZIP
+Restore budget ZIP…	Obnoviť rozpočet zo ZIP…
+Saved budgets	Uložené rozpočty
+Scan desktop QR code	Naskenovať QR kód z počítača
+Search transactions	Hľadať transakcie
+Set allocation	Nastaviť pridelenú sumu
+Set up your budget	Nastavte si rozpočet
+Settings	Nastavenia
+Split	Rozdeliť
+Start pairing	Začať párovanie
+Sync with a computer over Wi-Fi	Synchronizovať s počítačom cez Wi-Fi
+System default	Podľa systému
+The budget file is larger than 64 MB.	Súbor rozpočtu je väčší ako 64 MB.
+Transaction	Transakcia
+Transactions	Transakcie
+Transfer to	Previesť na
+Try again	Skúsiť znova
+Uncleared	Nezúčtovaná
+Unhide Category	Zobraziť kategóriu
+Upload	Nahrať
+Waiting for desktop…	Čaká sa na počítač…
+Wi-Fi Sync	Synchronizácia cez Wi-Fi
+Amount to cover {0}	Suma na pokrytie: {0}
+Budget refreshed from Dropbox.	Rozpočet bol obnovený z Dropboxu.
+Budget refreshed from iCloud Drive.	Rozpočet bol obnovený z iCloud Drive.
+Budget refreshed.	Rozpočet bol obnovený.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Priečinok nastavení tohto počítača sa nenašiel, preto sa cloudové prihlásenia nedajú uložiť.
+Choose a payee to rename it or combine others into it.	Vyberte príjemcu, ktorého chcete premenovať alebo s ním zlúčiť iných.
+Choose where to restore the budget	Vyberte, kam sa má rozpočet obnoviť
+Close all master categories	Zavrieť všetky hlavné kategórie
+Cloud budgets	Rozpočty v cloude
+Cloud sync failed: {0}	Synchronizácia s cloudom zlyhala: {0}
+Combine payees	Zlúčiť príjemcov
+Copy to Dropbox with a new name	Kopírovať do Dropboxu pod novým názvom
+Could not set up this computer’s budget identity.	Identitu tohto počítača pre rozpočet sa nepodarilo nastaviť.
+Cover Overspending…	Pokryť prečerpanie…
+Deleted {0}.	Odstránené: {0}.
+Downloading the budget from {0}…	Sťahuje sa rozpočet z {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Na prihlásenie do Dropboxu je potrebný kľúč aplikácie Dropbox s prístupom k súborom. Pred spustením Jolly Budget nastavte OB_DROPBOX_APP_KEY.
+Edit Account	Upraviť účet
+Edit Account…	Upraviť účet…
+End Wi-Fi pairing before opening another budget.	Pred otvorením iného rozpočtu ukončite párovanie cez Wi-Fi.
+Enter details manually	Zadať údaje ručne
+Export budget and register	Exportovať rozpočet a register
+Export budget and register (CSV, QIF)…	Exportovať rozpočet a register (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Dokončite prihlásenie do Dropboxu v prehliadači.
+Finish signing in to Google Drive in your web browser.	Dokončite prihlásenie do Google Drive v prehliadači.
+Looking for budgets in {0}…	Hľadajú sa rozpočty v {0}…
+Master category	Hlavná kategória
+Mobile budget synced.	Mobilný rozpočet bol synchronizovaný.
+Month note saved.	Poznámka k mesiacu bola uložená.
+New Budget	Nový rozpočet
+No category can cover the shortfall in this view.	Žiadna kategória v tomto zobrazení nemôže pokryť chýbajúcu sumu.
+On your phone, open Wi-Fi Sync and choose Start pairing.	V telefóne otvorte Synchronizáciu cez Wi-Fi a vyberte Začať párovanie.
+Only a category no transaction uses can be deleted.	Odstrániť možno iba kategóriu, ktorú nepoužíva žiadna transakcia.
+Only an empty master category can be deleted.	Odstrániť možno iba prázdnu hlavnú kategóriu.
+Open Dropbox budget…	Otvoriť rozpočet z Dropboxu…
+Open all master categories	Otvoriť všetky hlavné kategórie
+Payee Settings	Nastavenia príjemcov
+Phone IP address	IP adresa telefónu
+Phone passcode	Prístupový kód telefónu
+Rename	Premenovať
+Rename, Note or Delete…	Premenovať, pridať poznámku alebo odstrániť…
+Renamed to {0}.	Premenované na {0}.
+Restore budget ZIP	Obnoviť rozpočet zo ZIP
+Scan QR code	Naskenovať QR kód
+Sign in to {0} from the File menu to sync this budget.	Ak chcete tento rozpočet synchronizovať, prihláste sa do {0} v ponuke Súbor.
+Signed out of {0}.	Odhlásené z {0}.
+Syncing…	Synchronizuje sa…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Rozpočet je teraz v {0} {1}. Jolly Budget otvoril kópiu v cloude a synchronizuje ju. Používajte ďalej túto kópiu; originál v tomto počítači sa už neaktualizuje.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Rozpočet sa nahrá do {0} {1} a bude sa synchronizovať tam namiesto {2}. Kópia v {2} zostane, ale prestane dostávať zmeny z tohto počítača. Presuňte na novú kópiu aj ostatné zariadenia, inak sa začnú líšiť.
+Undo	Vrátiť späť
+Uploading the budget to {0}…	Rozpočet sa nahráva do {0}…
+Apply	Použiť
+Swap with Payees	Vymeniť s príjemcami
++ Line	+ Riadok
+Close {0}?	Zatvoriť {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Účet sa presunie medzi Zatvorené účty. Jeho transakcie zostanú v rozpočte.
+Imported and matched with a transaction you entered: approve it to accept the match	Importovaná a spárovaná s transakciou, ktorú ste zadali: schválením prijmete spárovanie
+Entered automatically: approve it to accept it	Zadaná automaticky: prijmete ju schválením
+Open from Yandex Disk	Otvoriť z Yandex Disku
+Open from Yandex Disk…	Otvoriť z Yandex Disku…
+Finish signing in to Yandex Disk in your web browser.	Dokončite prihlásenie do Yandex Disku v prehliadači.
+Sync Yandex Disk now	Synchronizovať Yandex Disk teraz
+No YNAB budgets were found in Yandex Disk /jolly-budget.	V Yandex Disk /jolly-budget sa nenašli žiadne rozpočty YNAB.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Vložte priečinok .ynab4 svojho rozpočtu do Yandex Disk /jolly-budget, počkajte, kým sa nahrá, a skúste to znova.
+Save a Version	Uložiť verziu
+Version saved.	Verzia bola uložená.
+Open as a copy	Otvoriť ako kópiu
+Open from Dropbox account…	Otvoriť z účtu Dropbox…
+Open from local Dropbox folder…	Otvoriť z miestneho priečinka Dropbox…
+(No Category)	(Bez kategórie)
+1 transaction	1 transakcia
+Add a New Rename Rule	Pridať nové pravidlo premenovania
+Approve	Schváliť
+Autocomplete (all payees):	Automatické dopĺňanie (všetci príjemcovia):
+Automatically categorize this payee as:	Automaticky zaradiť tohto príjemcu do:
+Categorize As	Zaradiť do kategórie
+Category changed.	Kategória bola zmenená.
+Changed the category of {0} transactions.	Transakcie so zmenenou kategóriou: {0}.
+Click to rename	Kliknutím premenujete
+Combine {0} into {1}? Their transactions will be renamed.	Zlúčiť {0} do {1}? Ich transakcie sa premenujú.
+Combined {0} payees.	Zlúčení príjemcovia: {0}.
+Contains	Obsahuje
+Ends with	Končí na
+For one transaction dated in the future.	Pre jednu transakciu s budúcim dátumom.
+Imported transactions can't be renamed to a transfer.	Importované transakcie sa nedajú premenovať na prevod.
+Imported transactions named like this get this payee from now on.	Takto pomenované importované transakcie odteraz dostanú tohto príjemcu.
+Is	Je
+List and Autocomplete this payee	Zobrazovať a dopĺňať tohto príjemcu
+Make recurring…	Nastaviť opakovanie…
+Match	Spárovať
+Matched. Approve it to accept the match.	Spárované. Schválením transakcie prijmete spárovanie.
+Matches: {0}	Zhody: {0}
+Move to account	Presunúť na účet
+Move to scheduler…	Presunúť medzi naplánované…
+Moved 1 transaction.	Bola presunutá 1 transakcia.
+Moved to Scheduled Transactions.	Presunuté medzi Naplánované transakcie.
+Moved {0} transactions.	Presunuté transakcie: {0}.
+No other payee matches these rules.	Týmto pravidlám nezodpovedá žiadny iný príjemca.
+Nothing to change.	Nie je čo zmeniť.
+Nothing was moved.	Nič sa nepresunulo.
+Only the rule is added; no payee changes name.	Pridá sa iba pravidlo; žiadny príjemca nezmení názov.
+Payee saved.	Príjemca bol uložený.
+Payee settings…	Nastavenia príjemcov…
+Payees renamed: {0}	Premenovaní príjemcovia: {0}
+Reject (Delete)	Odmietnuť (odstrániť)
+Remove this rule	Odstrániť toto pravidlo
+Rename Existing Payees	Premenovať existujúcich príjemcov
+Rename Like Payees	Premenovať podobných príjemcov
+Rename imported transactions to {0} if payee:	Premenovať importované transakcie na {0}, ak príjemca:
+Rename like payees…	Premenovať podobných príjemcov…
+Rename payees that	Premenovať príjemcov, ktorých názov
+Rename rules saved.	Pravidlá premenovania boli uložené.
+Starts with	Začína na
+That payee no longer exists.	Tento príjemca už neexistuje.
+Their old names become rename rules.	Ich staré názvy sa stanú pravidlami premenovania.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Označte jednu importovanú a jednu ručne zadanú transakciu na tom istom účte a s rovnakou sumou.
+Transfer payees can't be combined.	Príjemcov prevodov nemožno zlúčiť.
+Transfers don't get a category automatically.	Prevody nedostávajú kategóriu automaticky.
+Unmatch	Zrušiť spárovanie
+Unmatched.	Spárovanie bolo zrušené.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Keď je to vypnuté, príjemca sa pri písaní nenavrhuje. Jeho transakcie sa nezmenia.
+Rename them to	Premenovať na
+(used in {0})	(použitá v {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} zostali na mieste (odsúhlasené alebo prevody, ktoré sa tam nedajú presunúť).
+{0} payees will become one:	Títo príjemcovia ({0}) sa zlúčia do jedného:
+Back	Späť
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Skontrolujte stav synchronizácie v aplikácii poskytovateľa úložiska a sprístupnite celý rozpočet offline. Podrobnosti: {0}
+Close guide	Zavrieť sprievodcu
+Cloud sync	Synchronizácia s cloudom
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Synchronizáciu s cloudom sa nepodarilo spustiť. Skontrolujte priečinok nastavení aplikácie a znova sa prihláste v ponuke Cloudové účty.
+Details	Podrobnosti
+Dismiss	Zavrieť
+Edit balance	Upraviť zostatok
+Is {0} your starting balance?	Je {0} váš počiatočný zostatok?
+Keep zero balance	Ponechať nulový zostatok
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Skontrolujte, či ste sa prihlásili do správneho účtu a či je celý balík .ynab4 v jeho priečinku jolly-budget.
+Personal/Family	Osobný/Rodinný
+Small Business	Malá firma
+Start walkthrough	Začať prehliadku
+Starting categories	Úvodné kategórie
+Step {0} of {1}	Krok {0} z {1}
+Take a short tour of categories, accounts, and planning your first month.	Pozrite si krátku prehliadku kategórií, účtov a plánovania prvého mesiaca.
+The app settings folder is unavailable.	Priečinok nastavení aplikácie nie je dostupný.
+You can keep this balance or go back and enter another amount.	Tento zostatok si môžete ponechať alebo sa vrátiť a zadať inú sumu.
+Your new budget is ready	Váš nový rozpočet je pripravený
+Date of Current Balance:	Dátum aktuálneho zostatku:
+You can always change this later	Neskôr to môžete kedykoľvek zmeniť
+Select an Account Type…	Vyberte typ účtu…
+This account should affect my budget	Tento účet má ovplyvňovať môj rozpočet
+This account should not affect my budget	Tento účet nemá ovplyvňovať môj rozpočet
+Edit category	Upraviť kategóriu
+Hide this category	Skryť túto kategóriu
+Delete this category	Odstrániť túto kategóriu
+Delete Note	Odstrániť poznámku
+Click to add a note here	Kliknutím sem pridáte poznámku
+Edit Payees	Upraviť príjemcov
+Budget Categories	Kategórie rozpočtu
+What date do you want to reconcile against?	K akému dátumu chcete účet odsúhlasiť?
+What is your account balance on that date?	Aký je zostatok na účte k tomuto dátumu?
+Fill in all empty budget cells with:	Vyplniť všetky prázdne bunky rozpočtu hodnotou:
+Remove Flag	Odstrániť vlajku
+Create a New Account	Vytvoriť nový účet
+Budget Account	Účet v rozpočte
+Off-Budget	Mimo rozpočtu
+Add Category	Pridať kategóriu
+Memorized Payees	Zapamätaní príjemcovia
+Budget values used last month	Hodnoty rozpočtu z minulého mesiaca
+Average outflows for the last {0} months	Priemerné výdaje za posledné mesiace ({0})
+Average outflows for the last year	Priemerné výdaje za posledný rok
+Name:	Názov:
+Current Balance:	Aktuálny zostatok:
+Type:	Typ:
+Go to Accounts	Prejsť na Účty
+Go to Budget	Prejsť na Rozpočet
+Go to Reports	Prejsť na Prehľady
+Go to Payee Settings	Prejsť na Nastavenia príjemcov
+Help	Pomocník
+User Guide (English)	Používateľská príručka (v angličtine)
+Getting Started	Začíname
+About {0}	O aplikácii {0}
+Quit {0}	Ukončiť {0}
+Hide {0}	Skryť {0}
+Hide Others	Skryť ostatné
+Services	Služby
+Window	Okno
+Minimize	Minimalizovať
+Zoom	Zväčšiť
+Meet your budget	Spoznajte svoj rozpočet
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	V rozpočte je to, čo pridelíte. Výdaje sú to, čo miniete. Zostatok je to, čo zostane.
+Choose your categories	Vyberte si kategórie
+Expand a group to see its categories. Use + to add a group or category.	Rozbaľte skupinu a uvidíte jej kategórie. Tlačidlom + pridáte skupinu alebo kategóriu.
+Add your first account	Pridajte prvý účet
+Add an on-budget account with its current balance and date to continue.	Ak chcete pokračovať, pridajte účet v rozpočte s aktuálnym zostatkom a dátumom.
+Check the starting balance	Skontrolujte počiatočný zostatok
+Check the account’s starting balance in its register.	Skontrolujte počiatočný zostatok účtu v jeho registri.
+Give Every Dollar a Job	Dajte každému euru úlohu
+Assign money in the Budgeted column, starting with what you need before payday.	Prideľte peniaze v stĺpci V rozpočte. Začnite tým, čo potrebujete do výplaty.
+Save for a Rainy Day	Šetrite si na horšie časy
+Set aside a little each month for future bills. Unspent amounts carry forward.	Každý mesiac si odložte trochu na budúce účty. Neminuté sumy sa prenášajú ďalej.
+Roll with the Punches	Prispôsobte sa zmenám
+Open an overspent category’s balance and use Cover Overspending to move money.	Otvorte zostatok prečerpanej kategórie a peniaze presuňte cez Pokryť prečerpanie.
+Live on Last Month’s Income	Žite z príjmu z minulého mesiaca
+After covering this month’s bills, set aside what you can for next month.	Keď pokryjete účty tohto mesiaca, odložte si, čo môžete, na ďalší.
+Next	Ďalej
+Account saved.	Účet bol uložený.
+Category saved.	Kategória bola uložená.
+Scheduled transaction saved.	Naplánovaná transakcia bola uložená.
+Scheduled transaction deleted.	Naplánovaná transakcia bola odstránená.
+Transaction added.	Transakcia bola pridaná.
+Transactions approved: {0}	Schválené transakcie: {0}
+Transactions updated: {0}	Aktualizované transakcie: {0}
+Transactions deleted: {0}	Odstránené transakcie: {0}
+Transactions restored: {0}	Obnovené transakcie: {0}
+Account closed.	Účet bol zatvorený.
+Account reopened.	Účet bol znova otvorený.
+Category hidden.	Kategória bola skrytá.
+Category restored.	Kategória bola obnovená.
+Budgeted {0} in {1}.	Do rozpočtu pridelené {0} ({1}).
+Covered {0} from another category.	{0} pokryté z inej kategórie.
+Moved {0} between categories.	{0} presunuté medzi kategóriami.
+Overspending will come out of next month’s Available to Budget.	Prečerpanie sa odpočíta zo sumy dostupnej na rozpočet v ďalšom mesiaci.
+Overspending will carry forward in this category.	Prečerpanie sa prenesie ďalej v tejto kategórii.
+Exported to {0}.	Exportované do {0}.
+Could not export: {0}	Export sa nepodaril: {0}
+Could not import: {0}	Import sa nepodaril: {0}
+Could not read {0}.	{0} sa nepodarilo prečítať.
+No transactions to import in {0}.	V {0} nie sú žiadne transakcie na import.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget nedokáže prečítať dátumy v tomto súbore. Použite MM/DD/YYYY, DD/MM/YYYY alebo YYYY/MM/DD.
+Open a budget before importing a bank file.	Pred importom bankového súboru otvorte rozpočet.
+Transactions to import: {0}	Transakcie na import: {0}
+Choose an account…	Vyberte účet…
+Reconciled transactions: {0}. Reconciled up to {1}.	Odsúhlasené transakcie: {0}. Odsúhlasené do {1}.
+A balance adjustment was added for the difference.	Na rozdiel bolo pridané vyrovnanie zostatku.
+Could not restore the budget ZIP: {0}	Rozpočet zo ZIP sa nepodarilo obnoviť: {0}
+Could not create the budget: {0}	Rozpočet sa nepodarilo vytvoriť: {0}
+Pick an account.	Vyberte účet.
+Pick the account to transfer to.	Vyberte účet, na ktorý chcete previesť peniaze.
+Choose how often it repeats.	Vyberte, ako často sa opakuje.
+Enter an outflow or an inflow.	Zadajte výdaj alebo príjem.
+Enter the amount to transfer as an outflow.	Prevádzanú sumu zadajte ako výdaj.
+Enter a signed amount on each split line.	Do každého riadka rozdelenia zadajte sumu so znamienkom.
+Split amounts must add up to {0}.	Rozdelené sumy musia spolu dať {0}.
+The date should look like {0}.	Dátum má vyzerať takto: {0}.
+Give the account a name.	Pomenujte účet.
+This transaction has changed. Open it again to edit it.	Táto transakcia sa zmenila. Ak ju chcete upraviť, otvorte ju znova.
+Cleared: click to mark uncleared	Zúčtovaná: kliknutím označíte ako nezúčtovanú
+Uncleared: click to mark cleared	Nezúčtovaná: kliknutím označíte ako zúčtovanú
+Edit Scheduled Transaction	Upraviť naplánovanú transakciu
+Save and add another	Uložiť a pridať ďalšiu
+To account…	Na účet…
+From account…	Z účtu…
+Bank:	Banka:
+Yours:	Vaša:
+No spending in this timeframe	V tomto období žiadne výdavky
+Could not save: {0}	Uloženie sa nepodarilo: {0}
+Saved to {0}.	Uložené do {0}.
+Could not open cloud budgets	Rozpočty v cloude sa nepodarilo otvoriť
+Could not download the budget	Rozpočet sa nepodarilo stiahnuť
+Could not upload the budget	Rozpočet sa nepodarilo nahrať
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Poskytovateľ toto pripojenie neautorizoval. Prihláste sa znova a v prehliadači povoľte prístup.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Poskytovateľ odmietol prístup. Skontrolujte, či máte povolenie čítať a zapisovať rozpočet, alebo sa prihláste účtom, ktorý ho vlastní.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Rozpočet s týmto názvom už v cloude je. Otvorte existujúcu kópiu alebo dajte miestnemu rozpočtu pred nahraním iný názov.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Potrebný súbor sa nenašiel. Skontrolujte, či je celý balík .ynab4 v cloude a či nebol presunutý alebo odstránený.
+The provider has run out of storage. Free space in your cloud account, then try again.	Poskytovateľovi došlo miesto. Uvoľnite miesto vo svojom cloudovom účte a skúste to znova.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Poskytovateľ je dočasne nedostupný alebo obmedzuje požiadavky. Chvíľu počkajte a skúste to znova.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget sa nespojil s poskytovateľom. Skontrolujte pripojenie na internet a skúste to znova.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Rozpočet v cloude sa zmenil, kým s ním Jolly Budget pracoval. Nechajte ostatné zariadenia dokončiť synchronizáciu a skúste to znova.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Prehliadač sa nevrátil do Jolly Budget. Zavrite ostatné prihlasovacie okná a skúste to znova. Ak poskytovateľ hlási chybu presmerovania, pošlite podrobnosti podpore.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget nemohol zapisovať v tomto počítači. Skontrolujte voľné miesto na disku a právo zápisu do priečinka rozpočtu alebo nastavení.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Cloudová operácia sa nečakane zastavila. Skúste to znova. Ak sa to zopakuje, pošlite podrobnosti podpore.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Skontrolujte, či sa rozpočet dá otvoriť vo vašom cloudovom účte, a skúste to znova. Ak problém pretrváva, pošlite podrobnosti podpore.
+Open a cloud budget	Otvoriť rozpočet z cloudu
+No budgets found	Nenašli sa žiadne rozpočty
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Nahrajte rozpočet z Jolly Budget a na každom zariadení sa prihláste tým istým účtom Google.
+Check cloud folder	Skontrolovať priečinok v cloude
+Move cloud budget	Presunúť rozpočet v cloude
+Find existing budget	Nájsť existujúci rozpočet
+Sign in again	Prihlásiť sa znova
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Zdieľaný priečinok Jolly Budget v iCloude nie je dostupný. Zapnite iCloud Drive na tomto Macu a otvorte Jolly Budget na iPhone alebo iPade s rovnakým účtom Apple.
+Enter the phone’s local IPv4 address.	Zadajte miestnu adresu IPv4 telefónu.
+Enter the eight-character passcode shown on the phone.	Zadajte osemznakový prístupový kód zobrazený v telefóne.
+Wi-Fi pairing expired.	Platnosť párovania cez Wi-Fi vypršala.
+Could not open the user guide.	Používateľskú príručku sa nepodarilo otvoriť.
+Previous topic	Predchádzajúca téma
+Saving…	Ukladá sa…
+Rename budget	Premenovať rozpočet
+My budget	Môj rozpočet
+This budget is read-only.	Tento rozpočet je iba na čítanie.
+The cloud upload is still pending.	Nahrávanie do cloudu ešte čaká.
+The synced budget changed. This transaction is outside the current filter.	Synchronizovaný rozpočet sa zmenil. Táto transakcia nezodpovedá aktuálnemu filtru.
+Enter at least two splits that add up to the transaction amount.	Zadajte aspoň dva riadky, ktorých súčet sa rovná sume transakcie.
+Frequency unavailable	Frekvencia nie je dostupná
+Getting location…	Zisťuje sa poloha…
+Find nearby	Nájsť v okolí
+No saved payees are nearby.	V okolí nie sú žiadni uložení príjemcovia.
+No saved payee locations for this budget.	Pre tento rozpočet nie sú uložené žiadne polohy príjemcov.
+Location saved for {0} on this device.	Poloha príjemcu {0} bola uložená v tomto zariadení.
+Could not complete the location action. You can still choose or enter a payee.	Akciu s polohou sa nepodarilo dokončiť. Príjemcu môžete stále vybrať alebo zadať.
+Remove from ZIP copy	Odstrániť z kópie ZIP
+Remove transaction from the exported copy?	Odstrániť transakciu z exportovanej kópie?
+iCloud Drive is not available.	iCloud Drive nie je dostupný.
+A different budget with the same name already exists in /jolly-budget.	V /jolly-budget už existuje iný rozpočet s rovnakým názvom.
+category.MasterCategory/__PreYNABDebtMaster__	Dlhy spred rozpočtu
+Turquoise	Tyrkysová
+Indigo	Indigová
+Graphite	Grafitová
+Sign in to {0}…	Prihlásiť sa do {0}…
+Stop syncing…	Ukončiť synchronizáciu…
+Stop syncing this budget	Ukončiť synchronizáciu tohto rozpočtu
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Do priečinka, ktorý vyberiete, sa uloží kópia a otvorí sa. Kópia v {0} tam zostane, ale už nebude dostávať zmeny z tohto počítača.
+Changes made on other devices since the last sync aren’t included.	Zmeny vykonané na iných zariadeniach od poslednej synchronizácie nie sú zahrnuté.
+Signed in to {0}.	Prihlásené do {0}.
+This budget is now only on this computer, in {0}.	Tento rozpočet je teraz iba v tomto počítači: {0}.
+Choose folder…	Vybrať priečinok…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Vyberte priečinok, ktorý nesynchronizuje Dropbox ani iCloud Drive.

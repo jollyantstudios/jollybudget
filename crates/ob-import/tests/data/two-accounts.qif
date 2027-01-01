@@ -1,0 +1,19 @@
+!Account
+NEveryday
+TBank
+^
+!Type:Bank
+D1/ 2'26
+T-10.00
+PA
+CX
+^
+!Account
+NVisa
+TCCard
+^
+!Type:CCard
+D01/03/26
+U-5.5
+PB
+^

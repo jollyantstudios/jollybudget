@@ -1,0 +1,92 @@
+# Sends the Android files of a GitHub release to Google Play and Huawei AppGallery. Runs only when
+# started by hand: Actions > Publish to stores. README.md, "Publishing to the stores", has the
+# one-time setup and these repository secrets:
+#   PLAY_SERVICE_ACCOUNT_JSON                 the JSON key of a Google Cloud service account
+#   HUAWEI_CLIENT_ID, HUAWEI_CLIENT_SECRET    an AppGallery Connect API client
+#
+# To require someone's approval first, add reviewers to the google-play and huawei-appgallery
+# environments under Settings > Environments.
+name: Publish to stores
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, such as mobile-v0.17.1
+        required: true
+      google_play:
+        description: Google Play track (alpha is closed testing, beta is open testing)
+        type: choice
+        options: [skip, internal, alpha, beta, production]
+        default: skip
+      google_play_status:
+        description: 'Google Play: leave a draft to check, or release it now'
+        type: choice
+        options: [draft, release]
+        default: draft
+      huawei:
+        description: 'AppGallery: upload to the draft version, or submit it for review as well'
+        type: choice
+        options: [skip, upload, submit]
+        default: skip
+      whats_new:
+        description: What's new, in English (up to 500 characters)
+        required: false
+
+# Two uploads at once would replace each other's draft.
+concurrency: publish-stores
+
+permissions:
+  # Draft releases are only visible with write access.
+  contents: write
+
+jobs:
+  google-play:
+    name: Google Play
+    if: inputs.google_play != 'skip'
+    runs-on: ubuntu-latest
+    environment: google-play
+    steps:
+      - uses: actions/checkout@v7
+      - name: Download the App Bundle
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          gh release download "$TAG" --dir dist --pattern '*-android.aab' --pattern SHA256SUMS.txt
+          cd dist && sha256sum --check --ignore-missing --strict SHA256SUMS.txt
+      - name: Upload
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          TRACK: ${{ inputs.google_play }}
+          STATUS: ${{ inputs.google_play_status }}
+          NOTES: ${{ inputs.whats_new }}
+        run: |
+          options=(--track "$TRACK" --notes "$NOTES")
+          if [[ $STATUS == release ]]; then options+=(--release); fi
+          python3 scripts/publish-google-play.py dist/*-android.aab "${options[@]}"
+
+  huawei:
+    name: Huawei AppGallery
+    if: inputs.huawei != 'skip'
+    runs-on: ubuntu-latest
+    environment: huawei-appgallery
+    steps:
+      - uses: actions/checkout@v7
+      - name: Download the APK without Google
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          gh release download "$TAG" --dir dist --pattern '*-no-google-universal.apk' --pattern SHA256SUMS.txt
+          cd dist && sha256sum --check --ignore-missing --strict SHA256SUMS.txt
+      - name: Upload
+        env:
+          HUAWEI_CLIENT_ID: ${{ secrets.HUAWEI_CLIENT_ID }}
+          HUAWEI_CLIENT_SECRET: ${{ secrets.HUAWEI_CLIENT_SECRET }}
+          ACTION: ${{ inputs.huawei }}
+          NOTES: ${{ inputs.whats_new }}
+        run: |
+          options=(--notes "$NOTES")
+          if [[ $ACTION == submit ]]; then options+=(--submit); fi
+          python3 scripts/publish-huawei.py dist/*-no-google-universal.apk "${options[@]}"

@@ -1,0 +1,195 @@
+Action	行動
+Add transaction in this category	このカテゴリーにトランザクションを追加する
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Dropboxの許可後,ここに戻って Dropboxのコードを表示します.
+Amount to move	移転する金額
+Approve	承認
+Authorization code	許可コード
+Authorization link copied	許可リンクをコピーした
+Authorize Dropbox	Dropboxへのアクセスを許可する
+Back up now	今すぐバックアップ
+Carry in this category	このカテゴリで前向きの過剰支出を保持する
+Check the desktop register	デスクトップアプリでトランザクションレジスタをチェック
+Checking Dropbox…	Dropboxの変更を確認する…
+Choose budget month	予算月を選択する
+Choose payee	受給者を選択する
+Choose the phone’s Wi-Fi address	電話のWi-Fiアドレスを選択します
+Choose {0}	{0}を選択
+Clear search and filters	検索とすべてのフィルターをリセットします
+Clear sent batch	すでに送信された取引の記録を削除する
+Cloud recovery copy saved.	クラウド復旧コピーが保存されました
+Connect this phone to Wi-Fi first.	まずこの電話をWi-Fiに接続する.
+Connected to Dropbox	Dropbox に接続された
+Copy authorization link	クリップボードに許可リンクをコピーする
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	デスクトップアプリから Dropbox に予算をコピーし, Dropbox が同期するのを待って,両方のデバイスが同じ Dropbox アカウントを使用しているか確認してください.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	パソコンのJolly Budgetに接続できませんでした Wi-Fiをチェックし 新しいコードをスキャンする
+Could not export the edited budget ZIP.	編集された予算ZIPを輸出できなかった.
+Could not import the cloud budget.	クラウド予算を輸入できなかった
+Could not link your Dropbox account.	Dropbox アカウントをリンクできなかった.
+Could not listen on Wi-Fi port {0}.	Wi-Fiポート{0}で聴けない
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Dropboxを開けられなかった 許可リンクをコピーしてブラウザで開きます.
+Could not open the budget from Dropbox.	Dropboxから予算を開けない
+Could not read saved locations.	保存された場所を読み取れませんでした
+Could not read the app lock setting.	アプリのロック設定を読み取れませんでした.
+Could not refresh the budget from Dropbox.	Dropbox年の予算を更新できませんでした
+Could not register this phone with the Dropbox budget.	Dropboxの予算でこの電話を登録できなかった
+Could not remove the saved location.	保存された位置を削除できなかった.
+Could not save the app lock setting.	アプリのロック設定を保存できませんでした.
+Could not save the appearance preference.	顔の偏見を 保存できなかった
+Could not save the cloud recovery copy. Try Back up now in Settings.	復元用コピーをクラウドに保存できませんでした。 「設定」の「今すぐバックアップ」からもう一度お試しください。
+Could not save the cloud sync preference.	クラウドシンクロレーションの優先順位を保存できませんでした
+Could not save the language preference.	言語偏好を保存できなかった.
+Could not save the transaction queue.	取引列を保存できませんでした
+Could not send the queued transactions to Dropbox.	Dropbox号に順番の取引を送れなかった
+Deduct from Available to Budget	予算に利用可能な金額から引き算
+Desktop budget received.	デスクトップ予算が届きました
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	デスクトップのWi-Fi同期が停止した 同じ予算が開いているか確認し 新しいコードをスキャンします
+Desktop did not confirm the transaction queue.	デスクトップはトランザクションキューを確認しなかった.
+Desktop did not request the transaction queue.	デスクトップはトランザクションキューを要求しなかった.
+Desktop disconnected before receiving the response.	デスクトップは応答を受け取る前に接続を断った.
+Desktop upload timed out.	コンピュータは予算をアップロードするのに時間がかかりました.
+Device authentication could not finish ({0}). Try again.	デバイス認証は完了できませんでした ({0}). もう一度やってみよう
+Device authentication was canceled.	デバイスの認証はキャンセルされました
+Disconnect Dropbox for this session	このセッションでDropboxを接続解除する
+Download a budget from Dropbox. Phone edits stay in the local queue.	Dropboxから予算をダウンロードする 電話の編集は 地元の排列に残る.
+Dropbox app key	Dropbox アプリキー
+Dropbox budget downloaded.	Dropbox 予算がダウンロードされました
+Dropbox budget synced.	Dropbox 予算の同期
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox は許可コードを受け入れませんでした. 許可を再開する
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox は Jolly Budget に戻らなかった. ブラウザがアプリ内のリンクを開けるようにしたり,手動認証コードを使用してください.
+Edit budget ZIP	予算ZIP編集
+Edit transactions in ZIP	ZIPでトランザクションを編集
+Edited budget ZIP exported.	編集された予算のZIPが輸出された.
+Enter a month in YYYY-MM format	YYYY-MM形式で月を入力する
+Enter a valid amount, including zero	0を含む有効な金額を入力する
+Enter due transactions and export ZIP	負債の取引を入力し,輸出ZIP
+Enter scheduled transactions in ZIP	ZIPで予定された取引を入力する
+Expected a multipart YNAB 4 upload.	YNAB 4からのアップロードは多部件形式を使用しなければならない.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Dropbox で認証を完了し,その後 Jolly Budget に戻る.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Dropboxからリフレッシュする前に 送信されたWi-Fiパッチのレビューを完了します
+Forget	保存された位置を削除する
+Forget this location	保存された位置を削除する
+Forget this location for {0}?	{0}の保存位置を削除する?
+From category	移動元カテゴリ
+From the last desktop snapshot. Manage schedules in the desktop application.	デスクトップの最新スナップショットの内容です。取引のスケジュールはデスクトップアプリで管理してください。
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	送信した取引が1件も届いていない場合は、再度送信待ちに追加してください。すべて届いて最新の予算のコピーに表示されている場合は、送信済み取引の一覧を消去してください。それ以外の場合は、保留のままにしてください。
+Import from Dropbox	Dropboxから輸入する
+Import from Google Drive	Google ドライブからインポート
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	YNAB 4 では,同期する前に {0} を開きます. 古いデスクトップクライアントは,そのインスタントショットをアップロードする前に,あなたの順番の取引を要求します.
+Last Dropbox download	Dropboxから最新のダウンロード
+Last Wi-Fi sync	最後のWi-Fi同期
+Left to allocate	残りの割り当て額
+Link Account	Dropboxアカウントをリンクする
+Link your Dropbox account again.	またDropboxアカウントをリンクします
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Dropbox アカウントを再連携してください。変更を送信するには Dropbox への書き込み権限が必要です。
+Manage locations saved on this device	このデバイスに保存された場所を管理する
+Month (YYYY-MM)	月 (YYYY-MM)
+Needs desktop approval	デスクトップアプリで承認を待っている
+New total budgeted	予算を全新する
+Newest first	新しい順
+Next year	翌年
+No YNAB budgets were found in Dropbox /jolly-budget.	Dropbox/jolly-budgetではYNAB予算が見つかりませんでした.
+No locations saved on this device.	このデバイスに保存された場所はありません.
+No payee	決済受給者は選ばれませんでした
+No scheduled transactions in the latest snapshot.	最新のスナップショットでは 予定された取引はありません
+No transactions	取引なし
+Oldest first	古い順
+Open Dropbox again	Dropbox を再開する
+Over-allocated	割り当てられた金額は,利用可能な額よりも多い
+Overspending treatment	予算超過の扱い
+Pairing session ended.	配合セッションが終わった
+Paste authorization code	許可コードを貼る
+Previous year	前年
+Queue again	シンkron の列に再び追加
+Queued	送信待ち
+Receiving desktop budget…	コンピューターから予算を受け取る…
+Refresh from Dropbox	Dropbox から最新の変更を入手する
+Register again	またこの電話を登録する
+Remove	削除
+Remove queued transaction?	このトランザクションを同期列から削除する?
+Removing a transfer also removes its linked entry.	移転を削除すると,リンクされたエントリも削除されます.
+Rename active budget	アクティブ予算の名称変更
+Restore cloud recovery file	クラウド復旧ファイルを復元する
+Review sent transactions	送信された取引のレビュー
+Review sent transactions before starting another Wi-Fi sync.	Wi-Fiの同期を始める前に送信された取引をレビューする.
+Save line	分断線を保存する
+Save payee location	この受付者の位置を保存する
+Scheduled transaction	予定された取引
+Search or enter a payee	報酬受給者を検索または入力する
+Select a Dropbox budget	Dropbox の予算を選択する
+Send queued transactions?	配列の取引を送る?
+Sent	送信済み
+Set up a screen lock in your device settings first.	まずデバイスの設定にスクリーンロックを設定します
+Some changes from other devices are still uploading. They will be imported on the next refresh.	他のデバイスからの変更は まだアップロードされています 次のリフレッシュで輸入されます
+Split line	分割の行
+Sync Dropbox now	Dropboxを同期する
+Sync Google Drive now	シンク Google Drive 現在
+Sync failed. Your last saved budget is still available.	シンクロは失敗した 最後の貯蓄予算は まだ利用可能だ
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Dropboxの予算は もう利用できません リストを更新するには,Dropboxからインポートを開く.
+The Wi-Fi transaction queue is too large.	Wi-Fiの取引列が大きすぎる.
+The desktop snapshot exceeds 64 MB.	デスクトップスナップショットは 64 MB を超える.
+The desktop upload has an invalid boundary.	コンピュータからのアップロードには無効な多部位境界があります.
+The desktop upload was incomplete.	デスクトップアップは不完全でした
+The exported copy will include all occurrences due through {0}.	輸出されたコピーは,{0}までのすべての事件を含みます.
+The linked Dropbox folder is missing.	リンクされたフォルダは Dropbox で見つかりませんでした.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	リンクされたDropboxフォルダが欠けている. 保存された予算を開き,Dropbox からインポートを選択して,交換を選択します. あなたの預金と待機中の取引は このデバイスに残っています
+The saved budget could not be opened.	保存済みの予算を開けませんでした。
+The upload did not contain syncFile.ynab4.	アップロードには syncFile.ynab4 がありませんでした.
+This phone is registered with the budget again.	この電話は再び予算に登録されています.
+To category	移動先カテゴリ
+Transaction export requested by desktop.	デスクトップで要求された取引輸出
+Transfer from {0}	{0}からの振替
+Transfer to {0}	{0}への振替
+Try automatic authorization	自動認証を試す
+Unlock Jolly Budget	Jolly Budget アプリをロックする
+Unlock the phone with your device PIN or password, then try again.	デバイスの PIN や パスワードで電話を開封し,もう一度試してみてください.
+Use a manual authorization code	手動認証コードを使用する
+Use previous month’s setting	過去の月の設定を使用
+Use “{0}”	使用 {0}
+Verify your identity to enable app lock	アップロックを有効にするために,あなたの身分を確認する
+Verify your identity to turn off app lock	アプリのロックをオフにするために,あなたの身分を確認
+Wi-Fi connection interrupted.	Wi-Fi接続が切れた.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloudドライブは利用できません. iCloud にログインして iCloud Drive を Jolly Budget に設定する.
+{0} (active)	{0} (アクティブ)
+{0} flag	フラグ: {0}
+Discard	破棄
+Keep editing	編集を続ける
+Discard budget changes?	予算の変更を破棄しますか?
+Discard transaction changes?	取引の変更を破棄しますか?
+{0} carries into next month	{0} は翌月に繰り越されます
+A budget write is already in progress.	予算はすでに保存中です。
+A location update is already in progress.	位置情報はすでに更新中です。
+A queued transaction has no matching account.	送信待ちの取引に一致する口座がありません。
+Allow location access in your device settings to find nearby payees.	近くの取引先を探すには、デバイスの設定で位置情報へのアクセスを許可してください。
+Budget archive is larger than 64 MB.	予算アーカイブが 64 MB を超えています。
+Choose a Jolly Budget recovery file.	Jolly Budget の復元用ファイルを選択してください。
+Cloud budget file is too large.	クラウドの予算ファイルが大きすぎます。
+Cloud package contains ambiguous file names.	クラウドのパッケージにあいまいなファイル名が含まれています。
+Cloud package is nested too deeply.	クラウドのパッケージのフォルダ階層が深すぎます。
+Could not open the cloud backup folder.	クラウドのバックアップフォルダを開けませんでした。
+Could not register this device. Try again.	このデバイスを登録できませんでした。もう一度お試しください。
+Dropbox authorization is temporarily unavailable.	Dropbox の認証は一時的に利用できません。
+Dropbox did not return a file revision.	Dropbox からファイルのリビジョンが返されませんでした。
+Enter a unique budget name.	ほかと重複しない予算名を入力してください。
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	クラウドストレージから更新する前に、Wi-Fi で送信した取引の確認を完了してください。
+Google Drive contains duplicate budget file names.	Google Drive に同じ名前の予算ファイルがあります。
+Invalid budget amount.	予算の金額が無効です。
+Invalid cursor.	カーソルが無効です。
+Invalid saved budget identifier.	保存済みの予算の ID が無効です。
+Invalid transaction date.	取引の日付が無効です。
+My Drive has more than one jolly-budget folder. Keep one and try again.	マイドライブに jolly-budget フォルダが複数あります。1 つだけ残してから、もう一度お試しください。
+Saved budget is missing.	保存済みの予算が見つかりません。
+The Dropbox file is too large.	Dropbox のファイルが大きすぎます。
+The active saved budget is missing.	使用中の保存済みの予算が見つかりません。
+The cloud budget is older or incomplete. Wait for it to finish syncing.	クラウドの予算が古いか不完全です。同期が完了するまでお待ちください。
+The cloud budget kept changing while it downloaded. Try again.	ダウンロード中にクラウドの予算が変更され続けました。もう一度お試しください。
+The edited ZIP is too large to export on mobile.	編集した ZIP が大きすぎて、モバイルではエクスポートできません。
+The incoming budget is missing an account or category used by a queued transaction.	受信した予算に、送信待ちの取引が使う口座またはカテゴリがありません。
+The recovery file is too large.	復元用ファイルが大きすぎます。
+This Dropbox budget contains unresolved changes.	この Dropbox の予算には未解決の変更があります。
+This is a different cloud budget folder.	これは別のクラウド予算のフォルダです。
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	このスナップショットは別の予算のもののようです。同期する前にスマートフォンで予算を切り替えてください。
+Turn on location services to find nearby payees.	近くの取引先を探すには、位置情報サービスをオンにしてください。
+Unexpected cloud storage URL.	予期しないクラウドストレージの URL です。
+Unknown upload mode.	不明なアップロードモードです。
+iCloud Drive did not return a revision.	iCloud Drive からリビジョンが返されませんでした。
+Theme	テーマ

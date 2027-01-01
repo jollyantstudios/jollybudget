@@ -1,0 +1,225 @@
+App lock	অ্যাপ লক
+Check number (optional)	চেক নম্বর (ঐচ্ছিক)
+Edit queued transaction	অপেক্ষমাণ লেনদেন সম্পাদনা করুন
+Edit synced budget	সিঙ্ক করা বাজেট সম্পাদনা করুন
+Import budget ZIP	ZIP থেকে বাজেট আমদানি করুন
+Import from iCloud Drive	iCloud Drive থেকে আমদানি করুন
+Light Sidebar	হালকা সাইডবার
+Nearby payees	কাছাকাছি প্রাপক
+Saved payee locations	প্রাপকদের সংরক্ষিত অবস্থান
+Select a Google Drive budget	Google Drive থেকে বাজেট নির্বাচন করুন
+Select an iCloud Drive budget	iCloud Drive থেকে বাজেট নির্বাচন করুন
+Starting…	শুরু হচ্ছে…
+Sync iCloud Drive now	এখন iCloud Drive-এর সঙ্গে সিঙ্ক করুন
+This category has no overspending.	এই বিভাগে বরাদ্দের বেশি খরচ হয়নি।
+Use last month’s allocation	গত মাসের বরাদ্দ ব্যবহার করুন
+Use last month’s net spending	গত মাসের নিট ব্যয় ব্যবহার করুন
+iCloud Drive budget synced.	iCloud Drive-এর বাজেট সিঙ্ক হয়েছে।
+Add budget	বাজেট যোগ করুন
+Camera unavailable. Allow camera access to scan the pairing code.	ক্যামেরা ব্যবহার করা যাচ্ছে না। সংযোগের কোড স্ক্যান করতে ক্যামেরা ব্যবহারের অনুমতি দিন।
+Could not confirm the cloud edit. Sync before trying again.	ক্লাউডে পরিবর্তনটি নিশ্চিত করা যায়নি। আবার চেষ্টা করার আগে সিঙ্ক করুন।
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	কম্পিউটারে Jolly Budget খুলে ফাইল → ওয়াই-ফাই দিয়ে ফোনের সঙ্গে সংযোগ করুন বেছে নিন।
+No YNAB budgets were found in Google Drive /jolly-budget.	Google Drive-এর /jolly-budget ফোল্ডারে কোনো YNAB বাজেট পাওয়া যায়নি।
+No YNAB budgets were found in iCloud Drive /jolly-budget.	iCloud Drive-এর /jolly-budget ফোল্ডারে কোনো YNAB বাজেট পাওয়া যায়নি।
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	বাজেটের .ynab4 ফোল্ডারটি iCloud Drive › Jolly Budget › jolly-budget-এ রাখুন। আপলোড শেষ হলে আবার চেষ্টা করুন।
+Remove this transaction from the synced budget?	সিঙ্ক করা বাজেট থেকে এই লেনদেনটি সরাবেন?
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	ফোনের IP ঠিকানা ও পাসকোড দেখতে সংযোগ শুরু করুন। কম্পিউটারে Jolly Budget বা YNAB 4-এ সেগুলো লিখুন।
+The source category cannot cover {0}.	উৎস বিভাগে {0} মেটানোর মতো পর্যাপ্ত অর্থ নেই।
+The synced budget changed. Reopen the editor and try again.	সিঙ্ক করা বাজেট বদলে গেছে। সম্পাদনার পর্দা আবার খুলে চেষ্টা করুন।
+{0} queued · {1} awaiting desktop snapshot	অপেক্ষমাণ: {0} · কম্পিউটার থেকে বাজেটের অনুলিপির অপেক্ষায়: {1}
+Action	কার্যক্রম
+Add transaction in this category	এই বিভাগে লেনদেন যোগ করুন
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Dropbox এ অনুমোদন দেওয়ার পরে, এখানে ফিরে আসুন এবং কোডটি পেস্ট করুন Dropbox প্রদর্শন।
+Amount to move	স্থানান্তরের জন্য অর্থের পরিমাণ
+Approve	অনুমোদন করুন
+Authorization code	অনুমোদনের কোড
+Authorization link copied	অনুমোদনের লিঙ্ক কপি করা হয়েছে
+Authorize Dropbox	Dropbox-এ অ্যাক্সেস প্রদান
+Back up now	এখনই ব্যাকআপ নিন
+Carry in this category	এই বিভাগে অতিরিক্ত ব্যয় বহন করা
+Check the desktop register	ডেস্কটপ অ্যাপে লেনদেনের রেজিস্টার চেক করুন
+Checking Dropbox…	Dropbox-এ কোন পরিবর্তন আছে কিনা তা পরীক্ষা করছি…
+Choose budget month	বাজেট মাস নির্বাচন করুন
+Choose payee	পেমেন্ট পেয়ার নির্বাচন করুন
+Choose the phone’s Wi-Fi address	ফোনের Wi-Fi ঠিকানা নির্বাচন করুন
+Choose {0}	বেছে নিন: {0}
+Clear search and filters	অনুসন্ধান এবং সমস্ত ফিল্টার রিসেট করুন
+Clear sent batch	ইতিমধ্যেই পাঠানো লেনদেনের রেকর্ড মুছে ফেলুন
+Cloud recovery copy saved.	ক্লাউড পুনরুদ্ধার কপি সংরক্ষিত.
+Connect this phone to Wi-Fi first.	এই ফোনটিকে প্রথমে ওয়াই-ফাইতে সংযুক্ত করুন।
+Connected to Dropbox	Dropbox নম্বরে সংযুক্ত
+Copy authorization link	ক্লিপবোর্ডে অনুমোদন লিঙ্কটি অনুলিপি করুন
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	ডেস্কটপ অ্যাপ থেকে আপনার বাজেটটি Dropbox এ অনুলিপি করুন, Dropbox সিঙ্ক হওয়ার জন্য অপেক্ষা করুন এবং উভয় ডিভাইস একই Dropbox অ্যাকাউন্ট ব্যবহার করে কিনা তা পরীক্ষা করুন।
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	আপনার কম্পিউটারে Jolly Budget এর সাথে সংযোগ করতে পারিনি। ওয়াই-ফাই চেক করুন এবং নতুন কোড স্ক্যান করুন।
+Could not export the edited budget ZIP.	সম্পাদিত বাজেট ZIP রপ্তানি করতে পারিনি।
+Could not import the cloud budget.	ক্লাউড বাজেট আমদানি করতে পারিনি।
+Could not link your Dropbox account.	আপনার Dropbox অ্যাকাউন্ট লিঙ্ক করতে পারলাম না।
+Could not listen on Wi-Fi port {0}.	ওয়াই-ফাই পোর্ট {0} এ শুনতে পারিনি।
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Dropbox খুলতে পারলাম না। অনুমোদন লিঙ্কটি অনুলিপি করুন এবং আপনার ব্রাউজারে এটি খুলুন।
+Could not open the budget from Dropbox.	Dropbox থেকে বাজেট খুলতে পারিনি।
+Could not read saved locations.	সংরক্ষিত অবস্থানগুলো পড়তে পারিনি।
+Could not read the app lock setting.	অ্যাপ্লিকেশন লক সেটিংস পড়তে পারিনি।
+Could not refresh the budget from Dropbox.	Dropbox থেকে বাজেট আপডেট করতে পারিনি।
+Could not register this phone with the Dropbox budget.	Dropbox-এর বাজেটের সাথে এই ফোনটি নিবন্ধন করতে পারিনি।
+Could not remove the saved location.	সংরক্ষিত অবস্থান মুছে ফেলতে পারিনি।
+Could not save the app lock setting.	অ্যাপ্লিকেশন লক সেটিংস সংরক্ষণ করতে পারিনি.
+Could not save the appearance preference.	চেহারা পছন্দ সংরক্ষণ করতে পারেনি.
+Could not save the cloud recovery copy. Try Back up now in Settings.	ক্লাউডে পুনরুদ্ধার কপি সংরক্ষণ করা যায়নি। «সেটিংস»-এ «এখনই ব্যাকআপ নিন» বেছে নিয়ে আবার চেষ্টা করুন।
+Could not save the cloud sync preference.	ক্লাউড সিঙ্ক্রোনাইজেশন পছন্দ সংরক্ষণ করতে পারিনি।
+Could not save the language preference.	ভাষা পছন্দটা সংরক্ষণ করতে পারিনি।
+Could not save the transaction queue.	লেনদেনের সারির সংরক্ষণ করতে পারিনি।
+Could not send the queued transactions to Dropbox.	আমি Dropbox নম্বরে কয়েন করা লেনদেন পাঠাতে পারিনি।
+Deduct from Available to Budget	বাজেটের জন্য উপলব্ধ পরিমাণ থেকে অবশিষ্ট
+Desktop budget received.	ডেস্কটপ বাজেট প্রাপ্ত।
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	ডেস্কটপ ওয়াই-ফাই সিঙ্ক্রোনাইজেশন ব্যর্থ হয়েছে। একই বাজেট খোলা আছে কিনা তা পরীক্ষা করে দেখুন এবং নতুন কোড স্ক্যান করুন।
+Desktop did not confirm the transaction queue.	ডেস্কটপ লেনদেনের সারির কথা নিশ্চিত করেনি।
+Desktop did not request the transaction queue.	ডেস্কটপ লেনদেনের সারির জন্য অনুরোধ করেনি।
+Desktop disconnected before receiving the response.	ডেস্কটপ রিসপন্স পাওয়ার আগে সংযোগ বিচ্ছিন্ন করা হয়েছে।
+Desktop upload timed out.	কম্পিউটারে বাজেট আপলোড করতে অনেক সময় লেগেছে।
+Device authentication could not finish ({0}). Try again.	ডিভাইস প্রমাণীকরণ সম্পন্ন করা যায়নি ({0}) । আবার চেষ্টা করো।
+Device authentication was canceled.	ডিভাইস প্রমাণীকরণ বাতিল করা হয়েছে।
+Disconnect Dropbox for this session	এই সেশনের জন্য Dropbox সংযোগ বিচ্ছিন্ন করুন
+Download a budget from Dropbox. Phone edits stay in the local queue.	Dropbox থেকে বাজেট ডাউনলোড করুন। ফোন সম্পাদনা স্থানীয় সারিতে থাকে।
+Dropbox app key	Dropbox অ্যাপ্লিকেশন কী
+Dropbox budget downloaded.	Dropbox বাজেট ডাউনলোড করা হয়েছে।
+Dropbox budget synced.	Dropbox বাজেট সমন্বয়।
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox অনুমোদনের কোড গ্রহণ করেনি। পুনরায় অনুমোদন শুরু করুন।
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox Jolly Budget-এ ফিরে আসেনি। আপনার ব্রাউজার অ্যাপ্লিকেশনগুলিতে লিঙ্কগুলি খুলতে দিন, অথবা একটি ম্যানুয়াল অনুমোদন কোড ব্যবহার করুন।
+Edit budget ZIP	বাজেট সম্পাদনা ZIP
+Edit transactions in ZIP	ZIP- এ লেনদেন সম্পাদনা করুন
+Edited budget ZIP exported.	সংশোধিত বাজেট ZIP রপ্তানি করা হয়েছে।
+Enter a month in YYYY-MM format	YYYY-MM ফরম্যাটে একটি মাস লিখুন
+Enter a valid amount, including zero	শূন্য সহ একটি বৈধ পরিমাণ লিখুন
+Enter due transactions and export ZIP	প্রযোজ্য লেনদেন প্রবেশ করান এবং রপ্তানি করুন ZIP
+Enter scheduled transactions in ZIP	ZIP-এ নির্ধারিত লেনদেন লিখুন
+Expected a multipart YNAB 4 upload.	YNAB 4 থেকে আপলোড করতে হবে মাল্টিপার্ট ফরম্যাট ব্যবহার করতে হবে।
+Finish authorizing in Dropbox, then return to Jolly Budget.	Dropbox-এ অনুমোদন শেষ করুন, তারপর Jolly Budget-এ ফিরে যান।
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Dropbox থেকে রিফ্রেশ করার আগে প্রেরিত ওয়াই-ফাই ব্যাচের পর্যালোচনা শেষ করুন।
+Forget	সংরক্ষিত অবস্থান মুছে ফেলুন
+Forget this location	সংরক্ষিত অবস্থান মুছে ফেলুন
+Forget this location for {0}?	{0} এর জন্য সংরক্ষিত অবস্থান মুছে ফেলুন?
+From category	উৎস বিভাগ
+From the last desktop snapshot. Manage schedules in the desktop application.	সর্বশেষ ডেস্কটপ স্ন্যাপশট থেকে। ডেস্কটপ অ্যাপে নির্ধারিত লেনদেন পরিচালনা করুন।
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	পাঠানো লেনদেনগুলোর একটিও না পৌঁছালে সেগুলো আবার সারিতে যোগ করুন। সব লেনদেন পৌঁছে গেলে এবং বাজেটের সর্বশেষ কপিতে দেখা গেলে পাঠানো লেনদেনের তালিকা সাফ করুন। অন্যথায় সেগুলো অপেক্ষমাণ রাখুন।
+Import from Dropbox	Dropbox থেকে আমদানি
+Import from Google Drive	Google Drive থেকে আমদানি করুন
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	YNAB 4-এ, সিঙ্ক করার আগে {0} খুলুন। পুরানো ডেস্কটপ ক্লায়েন্ট তার স্ন্যাপশট আপলোড করার আগে আপনার ক্যুড লেনদেনের অনুরোধ করে।
+Last Dropbox download	সর্বশেষ ডাউনলোড Dropbox থেকে
+Last Wi-Fi sync	সর্বশেষ Wi-Fi সিঙ্ক
+Left to allocate	বরাদ্দ করা বাকি পরিমাণ
+Link Account	আপনার ড্রপবক্স অ্যাকাউন্ট লিঙ্ক করুন
+Link your Dropbox account again.	আবার আপনার Dropbox অ্যাকাউন্ট লিঙ্ক করুন।
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	আবার আপনার Dropbox অ্যাকাউন্ট লিঙ্ক করুন। Dropbox নম্বরে লেখার জন্য পরিবর্তন পাঠানোর অনুমতি প্রয়োজন।
+Manage locations saved on this device	এই ডিভাইসে সংরক্ষিত অবস্থানগুলি পরিচালনা করুন
+Month (YYYY-MM)	মাস (YYYY-MM)
+Needs desktop approval	ডেস্কটপ অ্যাপে অনুমোদনের অপেক্ষায়
+New total budgeted	নতুন মোট বাজেট
+Newest first	সর্বশেষ আগে
+Next year	পরের বছর
+No YNAB budgets were found in Dropbox /jolly-budget.	Dropbox /jolly-budget-এ YNAB-এর কোন বাজেট পাওয়া যায়নি।
+No locations saved on this device.	এই ডিভাইসে কোন অবস্থান সংরক্ষিত নেই।
+No payee	কোন পেমেন্ট গ্রহণকারী নির্বাচিত হয়নি
+No scheduled transactions in the latest snapshot.	সর্বশেষ স্ন্যাপশটে কোন নির্ধারিত লেনদেন নেই।
+No transactions	কোন লেনদেন নেই
+Oldest first	সবচেয়ে পুরোনো আগে
+Open Dropbox again	আবার Dropbox খুলুন
+Over-allocated	উপলব্ধের চেয়ে বেশি বরাদ্দ
+Overspending treatment	অতিরিক্ত ব্যয়ের ব্যবস্থা
+Pairing session ended.	জোড়া সেশন শেষ হয়েছে।
+Paste authorization code	অনুমোদনের কোড আটকান
+Previous year	আগের বছর
+Queue again	সিঙ্ক ক্যোয়েতে আবার যোগ করুন
+Queued	সারিতে রয়েছে
+Receiving desktop budget…	কম্পিউটার থেকে বাজেট পেয়ে…
+Refresh from Dropbox	Dropbox থেকে সর্বশেষ পরিবর্তনগুলি পান
+Register again	এই ফোনটি আবার রেকর্ড করুন।
+Remove	মুছুন
+Remove queued transaction?	এই লেনদেনটি সিঙ্ক ক্যো থেকে সরিয়ে ফেলুন?
+Removing a transfer also removes its linked entry.	একটি স্থানান্তর অপসারণ করা তার লিঙ্কড এন্ট্রিও অপসারণ করে।
+Rename active budget	সক্রিয় বাজেটের নাম পরিবর্তন করা
+Restore cloud recovery file	মেঘ পুনরুদ্ধার ফাইল পুনরুদ্ধার
+Review sent transactions	প্রেরিত লেনদেন পর্যালোচনা
+Review sent transactions before starting another Wi-Fi sync.	আরেকটি ওয়াই-ফাই সিঙ্ক শুরু করার আগে পাঠানো লেনদেন পর্যালোচনা করুন।
+Save line	বিভক্ত লাইন সংরক্ষণ করুন
+Save payee location	এই পেমেন্ট পেয়ারের অবস্থান সংরক্ষণ করুন
+Scheduled transaction	নির্ধারিত লেনদেন
+Search or enter a payee	পেমেন্ট গ্রহণকারীকে অনুসন্ধান করুন বা প্রবেশ করুন
+Select a Dropbox budget	Dropbox বাজেট নির্বাচন করুন
+Send queued transactions?	কয়েন ট্রান্সক্রিপশন পাঠাতে?
+Sent	পাঠানো হয়েছে
+Set up a screen lock in your device settings first.	প্রথমে আপনার ডিভাইস সেটিংসে একটি স্ক্রিন লক সেট করুন।
+Some changes from other devices are still uploading. They will be imported on the next refresh.	অন্যান্য ডিভাইসের কিছু পরিবর্তন এখনো আপলোড হচ্ছে। পরবর্তী রিফ্রেশের পর এগুলো আমদানি করা হবে।
+Split line	ভাগের সারি
+Sync Dropbox now	সিঙ্ক Dropbox এখন
+Sync Google Drive now	সিঙ্ক Google Drive এখন
+Sync failed. Your last saved budget is still available.	সিঙ্ক ব্যর্থ হয়েছে। আপনার শেষ সংরক্ষিত বাজেট এখনও উপলব্ধ।
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	সেই Dropbox বাজেট এখন আর পাওয়া যায় না। তালিকাটি আপডেট করতে Dropbox থেকে আমদানি খুলুন।
+The Wi-Fi transaction queue is too large.	ওয়াই-ফাই লেনদেনের সারির সংখ্যা অনেক বেশি।
+The desktop snapshot exceeds 64 MB.	ডেস্কটপ স্ন্যাপশট 64 MB এর বেশি।
+The desktop upload has an invalid boundary.	কম্পিউটার থেকে আপলোডের একটি অকার্যকর মাল্টিপার্ট সীমানা আছে।
+The desktop upload was incomplete.	ডেস্কটপ আপলোডটি অসম্পূর্ণ ছিল।
+The exported copy will include all occurrences due through {0}.	{0} এর মধ্যে যেসব ঘটনা ঘটেছে, সেগুলি এই রপ্তানিকৃত অনুলিপিটিতে অন্তর্ভুক্ত থাকবে।
+The linked Dropbox folder is missing.	Dropbox-এ লিঙ্কড ফোল্ডার পাওয়া যায়নি।
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	সংযুক্ত Dropbox ফোল্ডারটি অনুপস্থিত। সঞ্চিত বাজেট খুলুন এবং একটি প্রতিস্থাপন নির্বাচন করতে Dropbox থেকে আমদানি নির্বাচন করুন। আপনার সংরক্ষিত বাজেট এবং প্রতীক্ষিত লেনদেন এখনও এই ডিভাইসে আছে।
+The saved budget could not be opened.	সংরক্ষিত বাজেট খোলা যায়নি।
+The upload did not contain syncFile.ynab4.	আপলোডের মধ্যে syncFile.ynab4টি ছিল না।
+This phone is registered with the budget again.	এই ফোনটি আবার বাজেটে নিবন্ধিত।
+To category	গন্তব্য বিভাগ
+Transaction export requested by desktop.	ডেস্কটপ দ্বারা অনুরোধ করা লেনদেনের রপ্তানি।
+Transfer from {0}	{0} থেকে স্থানান্তর
+Transfer to {0}	{0}-এ স্থানান্তর
+Try automatic authorization	স্বয়ংক্রিয় অনুমোদন চেষ্টা করুন
+Unlock Jolly Budget	Jolly Budget অ্যাপ্লিকেশনটি আনলক করুন
+Unlock the phone with your device PIN or password, then try again.	আপনার ডিভাইসের পিন বা পাসওয়ার্ড দিয়ে ফোনটি আনলক করুন, তারপর আবার চেষ্টা করুন।
+Use a manual authorization code	একটি ম্যানুয়াল অনুমোদন কোড ব্যবহার করুন
+Use previous month’s setting	পূর্ববর্তী মাসের সেটিংস ব্যবহার করুন
+Use “{0}”	ব্যবহার করুন {0}
+Verify your identity to enable app lock	অ্যাপ লক করতে আপনার পরিচয় যাচাই করুন
+Verify your identity to turn off app lock	অ্যাপ লক বন্ধ করতে আপনার পরিচয় যাচাই করুন
+Wi-Fi connection interrupted.	ওয়াই-ফাই সংযোগ বিচ্ছিন্ন।
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive পাওয়া যায় না। আইক্লাউডে লগইন করুন এবং সেটিংসে iCloud Drive এ Jolly Budget এ অ্যাক্টিভ করুন।
+{0} (active)	{0} (সক্রিয়)
+{0} flag	পতাকা: {0}
+Discard	বাতিল করুন
+Keep editing	সম্পাদনা চালিয়ে যান
+Discard budget changes?	বাজেটের পরিবর্তনগুলো বাতিল করবেন?
+Discard transaction changes?	লেনদেনের পরিবর্তনগুলো বাতিল করবেন?
+{0} carries into next month	{0} পরের মাসে যাবে
+A budget write is already in progress.	বাজেট আগে থেকেই সংরক্ষণ করা হচ্ছে।
+A location update is already in progress.	অবস্থান আগে থেকেই আপডেট হচ্ছে।
+A queued transaction has no matching account.	সারিতে থাকা একটি লেনদেনের সঙ্গে মেলে এমন কোনো হিসাব নেই।
+Allow location access in your device settings to find nearby payees.	কাছাকাছি প্রাপক খুঁজতে ডিভাইসের সেটিংসে অবস্থান অ্যাক্সেসের অনুমতি দিন।
+Budget archive is larger than 64 MB.	বাজেট আর্কাইভ 64 MB-এর চেয়ে বড়।
+Choose a Jolly Budget recovery file.	Jolly Budget-এর একটি পুনরুদ্ধার ফাইল বেছে নিন।
+Cloud budget file is too large.	ক্লাউড বাজেট ফাইলটি খুব বড়।
+Cloud package contains ambiguous file names.	ক্লাউড প্যাকেজে অস্পষ্ট ফাইলের নাম আছে।
+Cloud package is nested too deeply.	ক্লাউড প্যাকেজে খুব বেশি স্তরের ফোল্ডার আছে।
+Could not open the cloud backup folder.	ক্লাউড ব্যাকআপ ফোল্ডার খোলা যায়নি।
+Could not register this device. Try again.	এই ডিভাইসটি নিবন্ধন করা যায়নি। আবার চেষ্টা করুন।
+Dropbox authorization is temporarily unavailable.	Dropbox অনুমোদন সাময়িকভাবে উপলব্ধ নেই।
+Dropbox did not return a file revision.	Dropbox ফাইলের কোনো সংস্করণ ফেরত দেয়নি।
+Enter a unique budget name.	বাজেটের একটি অনন্য নাম লিখুন।
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	ক্লাউড স্টোরেজ থেকে রিফ্রেশ করার আগে ওয়াই-ফাইয়ে পাঠানো ব্যাচ পর্যালোচনা শেষ করুন।
+Google Drive contains duplicate budget file names.	Google Drive-এ একই নামের বাজেট ফাইল আছে।
+Invalid budget amount.	বাজেটের পরিমাণ অবৈধ।
+Invalid cursor.	কার্সর অবৈধ।
+Invalid saved budget identifier.	সংরক্ষিত বাজেটের শনাক্তকারী অবৈধ।
+Invalid transaction date.	লেনদেনের তারিখ অবৈধ।
+My Drive has more than one jolly-budget folder. Keep one and try again.	আমার ড্রাইভে একাধিক jolly-budget ফোল্ডার আছে। একটি রেখে আবার চেষ্টা করুন।
+Saved budget is missing.	সংরক্ষিত বাজেট পাওয়া যাচ্ছে না।
+The Dropbox file is too large.	Dropbox ফাইলটি খুব বড়।
+The active saved budget is missing.	সক্রিয় সংরক্ষিত বাজেট পাওয়া যাচ্ছে না।
+The cloud budget is older or incomplete. Wait for it to finish syncing.	ক্লাউড বাজেটটি পুরোনো বা অসম্পূর্ণ। সিঙ্ক শেষ হওয়া পর্যন্ত অপেক্ষা করুন।
+The cloud budget kept changing while it downloaded. Try again.	ডাউনলোডের সময় ক্লাউড বাজেট বারবার বদলেছে। আবার চেষ্টা করুন।
+The edited ZIP is too large to export on mobile.	সম্পাদিত ZIP মোবাইলে রপ্তানি করার জন্য খুব বড়।
+The incoming budget is missing an account or category used by a queued transaction.	আসা বাজেটে সারিতে থাকা একটি লেনদেনের ব্যবহৃত হিসাব বা বিভাগ নেই।
+The recovery file is too large.	পুনরুদ্ধার ফাইলটি খুব বড়।
+This Dropbox budget contains unresolved changes.	এই Dropbox বাজেটে অমীমাংসিত পরিবর্তন আছে।
+This is a different cloud budget folder.	এটি অন্য একটি ক্লাউড বাজেট ফোল্ডার।
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	এই কপিটি অন্য কোনো বাজেটের বলে মনে হচ্ছে। সিঙ্ক করার আগে ফোনে বাজেট বদলান।
+Turn on location services to find nearby payees.	কাছাকাছি প্রাপক খুঁজতে অবস্থান পরিষেবা চালু করুন।
+Unexpected cloud storage URL.	ক্লাউড স্টোরেজের অপ্রত্যাশিত URL।
+Unknown upload mode.	অজানা আপলোড মোড।
+iCloud Drive did not return a revision.	iCloud Drive কোনো সংস্করণ ফেরত দেয়নি।
+Theme	থিম
+Google Drive budget synced.	Google Drive-এর বাজেট সিঙ্ক হয়েছে।

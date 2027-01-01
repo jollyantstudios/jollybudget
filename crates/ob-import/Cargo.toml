@@ -1,0 +1,11 @@
+[package]
+name = "ob-import"
+description = "Reads bank files (OFX/QFX, QIF, CSV) for importing into a budget, as YNAB 4 does."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+ob-model.workspace = true
+thiserror.workspace = true

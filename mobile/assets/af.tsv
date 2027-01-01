@@ -1,0 +1,231 @@
+A budget write is already in progress.	Daar word reeds na die begroting geskryf.
+A location update is already in progress.	’n Ligging word reeds bygewerk.
+A queued transaction has no matching account.	’n Transaksie in die ry het geen ooreenstemmende rekening nie.
+Action	Handeling
+Add budget	Voeg begroting by
+Add transaction in this category	Voeg transaksie in hierdie kategorie by
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Nadat jy in Dropbox toestemming gegee het, kom terug en plak die kode wat Dropbox wys.
+Allow location access in your device settings to find nearby payees.	Laat liggingtoegang in jou toestelinstellings toe om begunstigdes naby te vind.
+Amount to move	Bedrag om te skuif
+App lock	Toepslot
+Authorization code	Magtigingskode
+Authorization link copied	Magtigingskakel gekopieer
+Authorize Dropbox	Magtig Dropbox
+Back up now	Rugsteun nou
+Budget archive is larger than 64 MB.	Die begrotingsargief is groter as 64 MB.
+Camera unavailable. Allow camera access to scan the pairing code.	Kamera nie beskikbaar nie. Laat kameratoegang toe om die saambindkode te skandeer.
+Carry in this category	Dra in hierdie kategorie oor
+Check number (optional)	Tjeknommer (opsioneel)
+Check the desktop register	Kontroleer die register op die rekenaar
+Checking Dropbox…	Kontroleer Dropbox…
+Choose a Jolly Budget recovery file.	Kies ’n Jolly Budget-herstellêer.
+Choose budget month	Kies begrotingsmaand
+Choose payee	Kies begunstigde
+Choose the phone’s Wi-Fi address	Kies die foon se wifi-adres
+Choose {0}	Kies {0}
+Clear search and filters	Maak soektog en filters skoon
+Clear sent batch	Maak gestuurde bondel skoon
+Cloud budget file is too large.	Die wolkbegrotingslêer is te groot.
+Cloud package contains ambiguous file names.	Die wolkpakket bevat dubbelsinnige lêername.
+Cloud package is nested too deeply.	Die wolkpakket het te veel vouervlakke.
+Cloud recovery copy saved.	Herstelkopie in die wolk gestoor.
+Cloud sync for this budget	Wolksinkronisering vir hierdie begroting
+Connect this phone to Wi-Fi first.	Koppel eers hierdie foon aan wifi.
+Connected to Dropbox	Gekoppel aan Dropbox
+Copy authorization link	Kopieer magtigingskakel
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Kopieer jou begroting vanaf die rekenaartoep na Dropbox, wag dat Dropbox sinkroniseer en maak seker albei toestelle gebruik dieselfde Dropbox-rekening.
+Could not confirm the cloud edit. Sync before trying again.	Kon nie die wolkwysiging bevestig nie. Sinkroniseer voordat jy weer probeer.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Kon nie aan Jolly Budget op jou rekenaar koppel nie. Kontroleer die wifi en skandeer ’n nuwe kode.
+Could not export the edited budget ZIP.	Kon nie die gewysigde begroting-ZIP uitvoer nie.
+Could not import the cloud budget.	Kon nie die wolkbegroting invoer nie.
+Could not link your Dropbox account.	Kon nie jou Dropbox-rekening koppel nie.
+Could not listen on Wi-Fi port {0}.	Kon nie op wifi-poort {0} luister nie.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Kon nie Dropbox oopmaak nie. Kopieer die magtigingskakel en maak dit in jou blaaier oop.
+Could not open the budget from Dropbox.	Kon nie die begroting uit Dropbox oopmaak nie.
+Could not open the cloud backup folder.	Kon nie die rugsteunvouer in die wolk oopmaak nie.
+Could not read saved locations.	Kon nie gestoorde liggings lees nie.
+Could not read the app lock setting.	Kon nie die toepslotinstelling lees nie.
+Could not refresh the budget from Dropbox.	Kon nie die begroting uit Dropbox verfris nie.
+Could not register this device. Try again.	Kon nie hierdie toestel registreer nie. Probeer weer.
+Could not register this phone with the Dropbox budget.	Kon nie hierdie foon by die Dropbox-begroting registreer nie.
+Could not remove the saved location.	Kon nie die gestoorde ligging verwyder nie.
+Could not save the app lock setting.	Kon nie die toepslotinstelling stoor nie.
+Could not save the appearance preference.	Kon nie die voorkomsvoorkeur stoor nie.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Kon nie die herstelkopie in die wolk stoor nie. Probeer Rugsteun nou in Instellings.
+Could not save the cloud sync preference.	Kon nie die wolksinkroniseervoorkeur stoor nie.
+Could not save the language preference.	Kon nie die taalvoorkeur stoor nie.
+Could not save the transaction queue.	Kon nie die transaksiery stoor nie.
+Could not send the queued transactions to Dropbox.	Kon nie die transaksies in die ry na Dropbox stuur nie.
+Deduct from Available to Budget	Trek af van Beskikbaar om te begroot
+Desktop budget received.	Rekenaarbegroting ontvang.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Die rekenaar het wifi-sinkronisering geweier. Maak seker dieselfde begroting is oop en skandeer ’n nuwe kode.
+Desktop did not confirm the transaction queue.	Die rekenaar het nie die transaksiery bevestig nie.
+Desktop did not request the transaction queue.	Die rekenaar het nie die transaksiery aangevra nie.
+Desktop disconnected before receiving the response.	Die rekenaar het ontkoppel voordat dit die antwoord ontvang het.
+Desktop upload timed out.	Die oplaai vanaf die rekenaar se tyd het verstryk.
+Device authentication could not finish ({0}). Try again.	Toestelverifikasie kon nie voltooi word nie ({0}). Probeer weer.
+Device authentication was canceled.	Toestelverifikasie is gekanselleer.
+Discard	Gooi weg
+Discard budget changes?	Gooi begrotingsveranderinge weg?
+Discard transaction changes?	Gooi transaksieveranderinge weg?
+Disconnect Dropbox for this session	Ontkoppel Dropbox vir hierdie sessie
+Download a budget from Dropbox. Phone edits stay in the local queue.	Laai ’n begroting uit Dropbox af. Foonwysigings bly in die plaaslike ry.
+Dropbox app key	Dropbox-toepsleutel
+Dropbox authorization is temporarily unavailable.	Dropbox-magtiging is tydelik nie beskikbaar nie.
+Dropbox budget downloaded.	Dropbox-begroting afgelaai.
+Dropbox budget synced.	Dropbox-begroting gesinkroniseer.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox het nie die magtigingskode aanvaar nie. Begin weer met magtiging.
+Dropbox did not return a file revision.	Dropbox het nie ’n lêerhersiening teruggestuur nie.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox het nie na Jolly Budget teruggekeer nie. Laat jou blaaier toe om skakels in toeps oop te maak, of gebruik ’n handmatige magtigingskode.
+Edit budget ZIP	Wysig begroting-ZIP
+Edit queued transaction	Wysig transaksie in ry
+Edit synced budget	Wysig gesinkroniseerde begroting
+Edit transactions in ZIP	Wysig transaksies in ZIP
+Edited budget ZIP exported.	Gewysigde begroting-ZIP uitgevoer.
+Enter a month in YYYY-MM format	Voer ’n maand in die formaat JJJJ-MM in
+Enter a unique budget name.	Voer ’n unieke begrotingsnaam in.
+Enter a valid amount, including zero	Voer ’n geldige bedrag in, nul ingesluit
+Enter due transactions and export ZIP	Voer verskuldigde transaksies in en voer ZIP uit
+Enter scheduled transactions in ZIP	Voer geskeduleerde transaksies in ZIP in
+Expected a multipart YNAB 4 upload.	’n Meerdelige YNAB 4-oplaai is verwag.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Voltooi die magtiging in Dropbox en keer dan na Jolly Budget terug.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Hersien eers die gestuurde wifi-bondel voordat jy uit Dropbox verfris.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Hersien eers die gestuurde wifi-bondel voordat jy uit die wolk verfris.
+Forget	Vergeet
+Forget this location	Vergeet hierdie ligging
+Forget this location for {0}?	Vergeet hierdie ligging vir {0}?
+From category	Uit kategorie
+From the last desktop snapshot. Manage schedules in the desktop application.	Uit die jongste rekenaarmomentopname. Bestuur skedules in die rekenaartoep.
+Google Drive budget synced.	Google Drive-begroting gesinkroniseer.
+Google Drive contains duplicate budget file names.	Google Drive bevat dubbele begrotingslêername.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	As geen van die gestuurde transaksies aangekom het nie, plaas hulle weer in die ry. As almal aangekom het en die jongste momentopname hulle reeds wys, maak die gestuurde bondel skoon. Laat dit andersins wag.
+Import a budget from this provider to pull its changes.	Voer ’n begroting van hierdie verskaffer in om sy veranderinge te haal.
+Import budget ZIP	Voer begroting uit ZIP in
+Import from Dropbox	Voer uit Dropbox in
+Import from Google Drive	Voer uit Google Drive in
+Import from iCloud Drive	Voer uit iCloud Drive in
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	Kies Lêer → Bind met foon oor wifi saam in Jolly Budget op jou rekenaar.
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	Maak “{0}” in YNAB 4 oop voordat jy sinkroniseer. Die ou rekenaartoep vra jou transaksies in die ry aan voordat dit sy momentopname oplaai.
+Invalid budget amount.	Ongeldige begrotingsbedrag.
+Invalid cursor.	Ongeldige wyser.
+Invalid saved budget identifier.	Ongeldige identifiseerder vir gestoorde begroting.
+Invalid transaction date.	Ongeldige transaksiedatum.
+Keep editing	Hou aan wysig
+Last Dropbox download	Laaste Dropbox-aflaai
+Last Wi-Fi sync	Laaste wifi-sinkronisering
+Left to allocate	Oor om toe te ken
+Light Sidebar	Ligte sybalk
+Link Account	Koppel rekening
+Link your Dropbox account again.	Koppel jou Dropbox-rekening weer.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Koppel jou Dropbox-rekening weer. Om veranderinge te stuur, is toestemming nodig om na Dropbox te skryf.
+Linked budget	Gekoppelde begroting
+Manage locations saved on this device	Bestuur liggings wat op hierdie toestel gestoor is
+Month (YYYY-MM)	Maand (JJJJ-MM)
+My Drive has more than one jolly-budget folder. Keep one and try again.	My Drive het meer as een jolly-budget-vouer. Hou een en probeer weer.
+Nearby payees	Begunstigdes naby
+Needs desktop approval	Moet op die rekenaar goedgekeur word
+New total budgeted	Nuwe totaal begroot
+Newest first	Nuutste eerste
+Next year	Volgende jaar
+No YNAB budgets were found in Dropbox /jolly-budget.	Geen YNAB-begrotings is in Dropbox /jolly-budget gevind nie.
+No YNAB budgets were found in Google Drive /jolly-budget.	Geen YNAB-begrotings is in Google Drive /jolly-budget gevind nie.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	Geen YNAB-begrotings is in iCloud Drive /jolly-budget gevind nie.
+No locations saved on this device.	Geen liggings op hierdie toestel gestoor nie.
+No payee	Geen begunstigde
+No scheduled transactions in the latest snapshot.	Geen geskeduleerde transaksies in die jongste momentopname nie.
+No transactions	Geen transaksies nie
+Oldest first	Oudste eerste
+Open Dropbox again	Maak Dropbox weer oop
+Over-allocated	Te veel toegeken
+Overspending treatment	Hantering van oorbesteding
+Pairing session ended.	Saambindsessie beëindig.
+Paste authorization code	Plak magtigingskode
+Previous year	Vorige jaar
+Pull changes	Haal veranderinge
+Push changes	Stuur veranderinge
+Push saves a recovery copy of your budget and queued transactions.	Stuur stoor ’n herstelkopie van jou begroting en transaksies in die ry.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Sit jou begroting se .ynab4-vouer in iCloud Drive › Jolly Budget › jolly-budget, wag tot dit klaar opgelaai is en probeer weer.
+Queue again	Plaas weer in ry
+Queued	In ry
+Receiving desktop budget…	Ontvang begroting van rekenaar…
+Refresh from Dropbox	Verfris uit Dropbox
+Register again	Registreer weer
+Remove	Verwyder
+Remove queued transaction?	Verwyder transaksie uit ry?
+Remove this transaction from the synced budget?	Verwyder hierdie transaksie uit die gesinkroniseerde begroting?
+Removing a transfer also removes its linked entry.	As jy ’n oorplasing verwyder, word sy gekoppelde inskrywing ook verwyder.
+Rename active budget	Hernoem aktiewe begroting
+Restore cloud recovery file	Herstel wolkherstellêer
+Review sent transactions	Hersien gestuurde transaksies
+Review sent transactions before starting another Wi-Fi sync.	Hersien gestuurde transaksies voordat jy weer oor wifi sinkroniseer.
+Save line	Stoor reël
+Save payee location	Stoor begunstigde se ligging
+Saved budget is missing.	Gestoorde begroting ontbreek.
+Saved payee locations	Gestoorde liggings van begunstigdes
+Scheduled transaction	Geskeduleerde transaksie
+Search or enter a payee	Soek of voer ’n begunstigde in
+Select a Dropbox budget	Kies ’n Dropbox-begroting
+Select a Google Drive budget	Kies ’n Google Drive-begroting
+Select an iCloud Drive budget	Kies ’n iCloud Drive-begroting
+Send queued transactions?	Stuur transaksies in die ry?
+Sent	Gestuur
+Set up a screen lock in your device settings first.	Stel eers ’n skermslot in jou toestelinstellings op.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Sommige veranderinge van ander toestelle word nog opgelaai. Hulle word by die volgende verfrissing ingevoer.
+Split line	Verdeelreël
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Begin saambind om die foon se IP-adres en toegangskode te wys. Voer dit in Jolly Budget of YNAB 4 op jou rekenaar in.
+Starting…	Begin tans…
+Sync Dropbox now	Sinkroniseer Dropbox nou
+Sync Google Drive now	Sinkroniseer Google Drive nou
+Sync failed. Your last saved budget is still available.	Sinkronisering het misluk. Jou laaste gestoorde begroting is steeds beskikbaar.
+Sync iCloud Drive now	Sinkroniseer iCloud Drive nou
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Daardie Dropbox-begroting is nie meer beskikbaar nie. Maak Voer uit Dropbox in oop om die lys te verfris.
+The Dropbox file is too large.	Die Dropbox-lêer is te groot.
+The Wi-Fi transaction queue is too large.	Die wifi-transaksiery is te groot.
+The active saved budget is missing.	Die aktiewe gestoorde begroting ontbreek.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Die wolkbegroting is ouer of onvolledig. Wag tot dit klaar gesinkroniseer het.
+The cloud budget kept changing while it downloaded. Try again.	Die wolkbegroting het aanhou verander terwyl dit afgelaai is. Probeer weer.
+The desktop snapshot exceeds 64 MB.	Die rekenaarmomentopname is groter as 64 MB.
+The desktop upload has an invalid boundary.	Die rekenaaroplaai het ’n ongeldige grens.
+The desktop upload was incomplete.	Die rekenaaroplaai was onvolledig.
+The edited ZIP is too large to export on mobile.	Die gewysigde ZIP is te groot om op die foon uit te voer.
+The exported copy will include all occurrences due through {0}.	Die uitgevoerde kopie sal alle herhalings tot en met {0} insluit.
+The incoming budget is missing an account or category used by a queued transaction.	Die inkomende begroting kort ’n rekening of kategorie wat ’n transaksie in die ry gebruik.
+The linked Dropbox folder is missing.	Die gekoppelde Dropbox-vouer ontbreek.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Die gekoppelde Dropbox-vouer ontbreek. Maak Gestoorde begrotings oop en kies Voer uit Dropbox in om ’n plaasvervanger te kies. Jou gestoorde begroting en hangende transaksies is steeds op hierdie toestel.
+The recovery file is too large.	Die herstellêer is te groot.
+The saved budget could not be opened.	Die gestoorde begroting kon nie oopgemaak word nie.
+The source category cannot cover {0}.	Die bronkategorie kan nie {0} dek nie.
+The synced budget changed. Reopen the editor and try again.	Die gesinkroniseerde begroting het verander. Maak die redigeerder weer oop en probeer weer.
+The upload did not contain syncFile.ynab4.	Die oplaai het nie syncFile.ynab4 bevat nie.
+Theme	Tema
+This Dropbox budget contains unresolved changes.	Hierdie Dropbox-begroting bevat onopgeloste veranderinge.
+This category has no overspending.	Hierdie kategorie het geen oorbesteding nie.
+This is a different cloud budget folder.	Hierdie is ’n ander wolkbegrotingsvouer.
+This phone is registered with the budget again.	Hierdie foon is weer by die begroting geregistreer.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Hierdie momentopname behoort blykbaar aan ’n ander begroting. Wissel begrotings op die foon voordat jy sinkroniseer.
+To category	Na kategorie
+Transaction export requested by desktop.	Die rekenaar het ’n transaksie-uitvoer aangevra.
+Transfer from {0}	Oorplasing van {0}
+Transfer to {0}	Oorplasing na {0}
+Try automatic authorization	Probeer outomatiese magtiging
+Turn on location services to find nearby payees.	Skakel liggingdienste aan om begunstigdes naby te vind.
+Unexpected cloud storage URL.	Onverwagte URL vir wolkberging.
+Unknown upload mode.	Onbekende oplaaimodus.
+Unlock Jolly Budget	Ontsluit Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	Ontsluit die foon met jou toestel se PIN of wagwoord en probeer weer.
+Use a manual authorization code	Gebruik ’n handmatige magtigingskode
+Use last month’s allocation	Gebruik verlede maand se toekenning
+Use last month’s net spending	Gebruik verlede maand se netto besteding
+Use previous month’s setting	Gebruik vorige maand se instelling
+Use your device screen lock or biometrics to reopen Jolly Budget.	Gebruik jou toestel se skermslot of biometrie om Jolly Budget weer oop te maak.
+Use “{0}”	Gebruik “{0}”
+Verify your identity to enable app lock	Bevestig jou identiteit om die toepslot aan te skakel
+Verify your identity to turn off app lock	Bevestig jou identiteit om die toepslot af te skakel
+Wi-Fi connection interrupted.	Wifi-verbinding onderbreek.
+iCloud Drive budget synced.	iCloud Drive-begroting gesinkroniseer.
+iCloud Drive did not return a revision.	iCloud Drive het nie ’n hersiening teruggestuur nie.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive is nie beskikbaar nie. Meld by iCloud aan en skakel iCloud Drive vir Jolly Budget in Instellings aan.
+{0} (active)	{0} (aktief)
+{0} carries into next month	{0} word na volgende maand oorgedra
+{0} flag	{0} vlag
+{0} queued · {1} awaiting desktop snapshot	{0} in ry · {1} wag vir rekenaarmomentopname

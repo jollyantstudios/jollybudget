@@ -1,0 +1,231 @@
+A budget write is already in progress.	Ja s’està escrivint al pressupost.
+A location update is already in progress.	Ja s’està actualitzant una ubicació.
+A queued transaction has no matching account.	Una transacció en cua no té cap compte corresponent.
+Action	Acció
+Add budget	Afegeix un pressupost
+Add transaction in this category	Afegeix una transacció en aquesta categoria
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Després d’autoritzar-ho a Dropbox, torna aquí i enganxa el codi que mostra Dropbox.
+Allow location access in your device settings to find nearby payees.	Permet l’accés a la ubicació a la configuració del dispositiu per trobar beneficiaris propers.
+Amount to move	Import que vols moure
+App lock	Bloqueig de l’aplicació
+Authorization code	Codi d’autorització
+Authorization link copied	S’ha copiat l’enllaç d’autorització
+Authorize Dropbox	Autoritza Dropbox
+Back up now	Fes una còpia ara
+Budget archive is larger than 64 MB.	L’arxiu del pressupost supera els 64 MB.
+Camera unavailable. Allow camera access to scan the pairing code.	La càmera no està disponible. Permet l’accés a la càmera per escanejar el codi de vinculació.
+Carry in this category	Arrossega en aquesta categoria
+Check number (optional)	Número de xec (opcional)
+Check the desktop register	Comprova el registre de l’ordinador
+Checking Dropbox…	S’està comprovant Dropbox…
+Choose a Jolly Budget recovery file.	Tria un fitxer de recuperació de Jolly Budget.
+Choose budget month	Tria el mes del pressupost
+Choose payee	Tria un beneficiari
+Choose the phone’s Wi-Fi address	Tria l’adreça Wi-Fi del telèfon
+Choose {0}	Tria {0}
+Clear search and filters	Esborra la cerca i els filtres
+Clear sent batch	Esborra el lot enviat
+Cloud budget file is too large.	El fitxer del pressupost al núvol és massa gran.
+Cloud package contains ambiguous file names.	El paquet del núvol conté noms de fitxer ambigus.
+Cloud package is nested too deeply.	El paquet del núvol té massa nivells de carpetes.
+Cloud recovery copy saved.	S’ha desat la còpia de recuperació al núvol.
+Cloud sync for this budget	Sincronització amb el núvol d’aquest pressupost
+Connect this phone to Wi-Fi first.	Primer connecta aquest telèfon a una xarxa Wi-Fi.
+Connected to Dropbox	Connectat a Dropbox
+Copy authorization link	Copia l’enllaç d’autorització
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Copia el pressupost a Dropbox des de l’aplicació d’escriptori, espera que Dropbox se sincronitzi i comprova que els dos dispositius fan servir el mateix compte de Dropbox.
+Could not confirm the cloud edit. Sync before trying again.	No s’ha pogut confirmar el canvi al núvol. Sincronitza abans de tornar-ho a provar.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	No s’ha pogut connectar amb Jolly Budget a l’ordinador. Comprova la Wi-Fi i escaneja un codi nou.
+Could not export the edited budget ZIP.	No s’ha pogut exportar el ZIP del pressupost editat.
+Could not import the cloud budget.	No s’ha pogut importar el pressupost del núvol.
+Could not link your Dropbox account.	No s’ha pogut enllaçar el compte de Dropbox.
+Could not listen on Wi-Fi port {0}.	No s’ha pogut escoltar al port Wi-Fi {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	No s’ha pogut obrir Dropbox. Copia l’enllaç d’autorització i obre’l al navegador.
+Could not open the budget from Dropbox.	No s’ha pogut obrir el pressupost de Dropbox.
+Could not open the cloud backup folder.	No s’ha pogut obrir la carpeta de còpies de seguretat al núvol.
+Could not read saved locations.	No s’han pogut llegir les ubicacions desades.
+Could not read the app lock setting.	No s’ha pogut llegir l’opció de bloqueig de l’aplicació.
+Could not refresh the budget from Dropbox.	No s’ha pogut actualitzar el pressupost des de Dropbox.
+Could not register this device. Try again.	No s’ha pogut registrar aquest dispositiu. Torna-ho a provar.
+Could not register this phone with the Dropbox budget.	No s’ha pogut registrar aquest telèfon al pressupost de Dropbox.
+Could not remove the saved location.	No s’ha pogut eliminar la ubicació desada.
+Could not save the app lock setting.	No s’ha pogut desar l’opció de bloqueig de l’aplicació.
+Could not save the appearance preference.	No s’ha pogut desar la preferència d’aparença.
+Could not save the cloud recovery copy. Try Back up now in Settings.	No s’ha pogut desar la còpia de recuperació al núvol. Prova Fes una còpia ara a Configuració.
+Could not save the cloud sync preference.	No s’ha pogut desar la preferència de sincronització amb el núvol.
+Could not save the language preference.	No s’ha pogut desar la preferència de llengua.
+Could not save the transaction queue.	No s’ha pogut desar la cua de transaccions.
+Could not send the queued transactions to Dropbox.	No s’han pogut enviar les transaccions en cua a Dropbox.
+Deduct from Available to Budget	Descompta de Disponible per pressupostar
+Desktop budget received.	S’ha rebut el pressupost de l’ordinador.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	L’ordinador ha rebutjat la sincronització per Wi-Fi. Comprova que hi ha obert el mateix pressupost i escaneja un codi nou.
+Desktop did not confirm the transaction queue.	L’ordinador no ha confirmat la cua de transaccions.
+Desktop did not request the transaction queue.	L’ordinador no ha demanat la cua de transaccions.
+Desktop disconnected before receiving the response.	L’ordinador s’ha desconnectat abans de rebre la resposta.
+Desktop upload timed out.	S’ha esgotat el temps de càrrega des de l’ordinador.
+Device authentication could not finish ({0}). Try again.	No s’ha pogut completar l’autenticació del dispositiu ({0}). Torna-ho a provar.
+Device authentication was canceled.	S’ha cancel·lat l’autenticació del dispositiu.
+Discard	Descarta
+Discard budget changes?	Vols descartar els canvis del pressupost?
+Discard transaction changes?	Vols descartar els canvis de la transacció?
+Disconnect Dropbox for this session	Desconnecta Dropbox en aquesta sessió
+Download a budget from Dropbox. Phone edits stay in the local queue.	Baixa un pressupost de Dropbox. Els canvis fets al telèfon es queden a la cua local.
+Dropbox app key	Clau de l’aplicació de Dropbox
+Dropbox authorization is temporarily unavailable.	L’autorització de Dropbox no està disponible temporalment.
+Dropbox budget downloaded.	S’ha baixat el pressupost de Dropbox.
+Dropbox budget synced.	S’ha sincronitzat el pressupost de Dropbox.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox no ha acceptat el codi d’autorització. Torna a iniciar l’autorització.
+Dropbox did not return a file revision.	Dropbox no ha retornat cap revisió del fitxer.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox no ha tornat a Jolly Budget. Permet que el navegador obri enllaços a les aplicacions o fes servir un codi d’autorització manual.
+Edit budget ZIP	Edita el ZIP del pressupost
+Edit queued transaction	Edita la transacció en cua
+Edit synced budget	Edita el pressupost sincronitzat
+Edit transactions in ZIP	Edita les transaccions del ZIP
+Edited budget ZIP exported.	S’ha exportat el ZIP del pressupost editat.
+Enter a month in YYYY-MM format	Introdueix un mes en format AAAA-MM
+Enter a unique budget name.	Introdueix un nom de pressupost únic.
+Enter a valid amount, including zero	Introdueix un import vàlid, inclòs el zero
+Enter due transactions and export ZIP	Introdueix les transaccions vençudes i exporta el ZIP
+Enter scheduled transactions in ZIP	Introdueix les transaccions programades al ZIP
+Expected a multipart YNAB 4 upload.	S’esperava una càrrega de YNAB 4 en diverses parts.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Acaba l’autorització a Dropbox i torna a Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Acaba de revisar el lot enviat per Wi-Fi abans d’actualitzar des de Dropbox.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Acaba de revisar el lot enviat per Wi-Fi abans d’actualitzar des del núvol.
+Forget	Oblida
+Forget this location	Oblida aquesta ubicació
+Forget this location for {0}?	Vols oblidar aquesta ubicació de {0}?
+From category	De la categoria
+From the last desktop snapshot. Manage schedules in the desktop application.	De l’última instantània de l’ordinador. Gestiona les programacions a l’aplicació d’escriptori.
+Google Drive budget synced.	S’ha sincronitzat el pressupost de Google Drive.
+Google Drive contains duplicate budget file names.	Google Drive conté noms de fitxers de pressupost duplicats.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Si no ha arribat cap de les transaccions enviades, torna-les a posar a la cua. Si han arribat totes i l’última instantània ja les mostra, esborra el lot enviat. Si no, deixa’l pendent.
+Import a budget from this provider to pull its changes.	Importa un pressupost d’aquest proveïdor per obtenir-ne els canvis.
+Import budget ZIP	Importa un pressupost en ZIP
+Import from Dropbox	Importa des de Dropbox
+Import from Google Drive	Importa des de Google Drive
+Import from iCloud Drive	Importa des d’iCloud Drive
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	A Jolly Budget de l’ordinador, tria Fitxer → Vincula amb el mòbil per Wi-Fi.
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	A YNAB 4, obre «{0}» abans de sincronitzar. L’aplicació antiga demana les transaccions en cua abans de pujar la seva instantània.
+Invalid budget amount.	L’import del pressupost no és vàlid.
+Invalid cursor.	El cursor no és vàlid.
+Invalid saved budget identifier.	L’identificador del pressupost desat no és vàlid.
+Invalid transaction date.	La data de la transacció no és vàlida.
+Keep editing	Continua editant
+Last Dropbox download	Última baixada de Dropbox
+Last Wi-Fi sync	Última sincronització per Wi-Fi
+Left to allocate	Pendent d’assignar
+Light Sidebar	Barra lateral clara
+Link Account	Enllaça el compte
+Link your Dropbox account again.	Torna a enllaçar el compte de Dropbox.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Torna a enllaçar el compte de Dropbox. Per enviar canvis cal permís per escriure a Dropbox.
+Linked budget	Pressupost enllaçat
+Manage locations saved on this device	Gestiona les ubicacions desades en aquest dispositiu
+Month (YYYY-MM)	Mes (AAAA-MM)
+My Drive has more than one jolly-budget folder. Keep one and try again.	La meva unitat té més d’una carpeta jolly-budget. Deixa’n només una i torna-ho a provar.
+Nearby payees	Beneficiaris propers
+Needs desktop approval	Cal aprovació a l’ordinador
+New total budgeted	Total pressupostat nou
+Newest first	Primer les més noves
+Next year	Any següent
+No YNAB budgets were found in Dropbox /jolly-budget.	No s’ha trobat cap pressupost de YNAB a Dropbox /jolly-budget.
+No YNAB budgets were found in Google Drive /jolly-budget.	No s’ha trobat cap pressupost de YNAB a Google Drive /jolly-budget.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	No s’ha trobat cap pressupost de YNAB a iCloud Drive /jolly-budget.
+No locations saved on this device.	No hi ha cap ubicació desada en aquest dispositiu.
+No payee	Sense beneficiari
+No scheduled transactions in the latest snapshot.	No hi ha transaccions programades a l’última instantània.
+No transactions	Cap transacció
+Oldest first	Primer les més antigues
+Open Dropbox again	Torna a obrir Dropbox
+Over-allocated	Assignat de més
+Overspending treatment	Tractament de l’excés de despesa
+Pairing session ended.	Ha finalitzat la sessió de vinculació.
+Paste authorization code	Enganxa el codi d’autorització
+Previous year	Any anterior
+Pull changes	Obtén els canvis
+Push changes	Envia els canvis
+Push saves a recovery copy of your budget and queued transactions.	En enviar es desa una còpia de recuperació del pressupost i de les transaccions en cua.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Posa la carpeta .ynab4 del pressupost a iCloud Drive › Jolly Budget › jolly-budget, espera que s’acabi de pujar i torna-ho a provar.
+Queue again	Torna a posar a la cua
+Queued	En cua
+Receiving desktop budget…	S’està rebent el pressupost de l’ordinador…
+Refresh from Dropbox	Actualitza des de Dropbox
+Register again	Torna a registrar
+Remove	Elimina
+Remove queued transaction?	Vols eliminar la transacció en cua?
+Remove this transaction from the synced budget?	Vols eliminar aquesta transacció del pressupost sincronitzat?
+Removing a transfer also removes its linked entry.	Si elimines una transferència, també se n’elimina l’apunt enllaçat.
+Rename active budget	Canvia el nom del pressupost actiu
+Restore cloud recovery file	Restaura un fitxer de recuperació del núvol
+Review sent transactions	Revisa les transaccions enviades
+Review sent transactions before starting another Wi-Fi sync.	Revisa les transaccions enviades abans d’iniciar una altra sincronització per Wi-Fi.
+Save line	Desa la línia
+Save payee location	Desa la ubicació del beneficiari
+Saved budget is missing.	Falta el pressupost desat.
+Saved payee locations	Ubicacions de beneficiaris desades
+Scheduled transaction	Transacció programada
+Search or enter a payee	Cerca o introdueix un beneficiari
+Select a Dropbox budget	Selecciona un pressupost de Dropbox
+Select a Google Drive budget	Selecciona un pressupost de Google Drive
+Select an iCloud Drive budget	Selecciona un pressupost d’iCloud Drive
+Send queued transactions?	Vols enviar les transaccions en cua?
+Sent	Enviada
+Set up a screen lock in your device settings first.	Primer configura un bloqueig de pantalla a la configuració del dispositiu.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Encara s’estan pujant alguns canvis d’altres dispositius. S’importaran a la propera actualització.
+Split line	Línia de la divisió
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Inicia la vinculació per mostrar l’adreça IP i el codi d’accés del telèfon. Introdueix-los a Jolly Budget o YNAB 4 a l’ordinador.
+Starting…	S’està iniciant…
+Sync Dropbox now	Sincronitza Dropbox ara
+Sync Google Drive now	Sincronitza Google Drive ara
+Sync failed. Your last saved budget is still available.	Ha fallat la sincronització. L’últim pressupost desat continua disponible.
+Sync iCloud Drive now	Sincronitza iCloud Drive ara
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Aquest pressupost de Dropbox ja no està disponible. Obre Importa des de Dropbox per actualitzar la llista.
+The Dropbox file is too large.	El fitxer de Dropbox és massa gran.
+The Wi-Fi transaction queue is too large.	La cua de transaccions per Wi-Fi és massa gran.
+The active saved budget is missing.	Falta el pressupost desat actiu.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	El pressupost del núvol és més antic o incomplet. Espera que s’acabi de sincronitzar.
+The cloud budget kept changing while it downloaded. Try again.	El pressupost del núvol ha anat canviant mentre es baixava. Torna-ho a provar.
+The desktop snapshot exceeds 64 MB.	La instantània de l’ordinador supera els 64 MB.
+The desktop upload has an invalid boundary.	La càrrega de l’ordinador té un delimitador no vàlid.
+The desktop upload was incomplete.	La càrrega de l’ordinador era incompleta.
+The edited ZIP is too large to export on mobile.	El ZIP editat és massa gran per exportar-lo al mòbil.
+The exported copy will include all occurrences due through {0}.	La còpia exportada inclourà totes les repeticions fins al {0}.
+The incoming budget is missing an account or category used by a queued transaction.	Al pressupost rebut hi falta un compte o una categoria que fa servir una transacció en cua.
+The linked Dropbox folder is missing.	Falta la carpeta de Dropbox enllaçada.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Falta la carpeta de Dropbox enllaçada. Obre Pressupostos desats i tria Importa des de Dropbox per seleccionar-ne una altra. El pressupost desat i les transaccions pendents continuen en aquest dispositiu.
+The recovery file is too large.	El fitxer de recuperació és massa gran.
+The saved budget could not be opened.	No s’ha pogut obrir el pressupost desat.
+The source category cannot cover {0}.	La categoria d’origen no pot cobrir {0}.
+The synced budget changed. Reopen the editor and try again.	El pressupost sincronitzat ha canviat. Torna a obrir l’editor i torna-ho a provar.
+The upload did not contain syncFile.ynab4.	La càrrega no contenia syncFile.ynab4.
+Theme	Tema
+This Dropbox budget contains unresolved changes.	Aquest pressupost de Dropbox conté canvis sense resoldre.
+This category has no overspending.	Aquesta categoria no té excés de despesa.
+This is a different cloud budget folder.	Aquesta és una altra carpeta de pressupost al núvol.
+This phone is registered with the budget again.	Aquest telèfon torna a estar registrat al pressupost.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Sembla que aquesta instantània és d’un altre pressupost. Canvia de pressupost al telèfon abans de sincronitzar.
+To category	A la categoria
+Transaction export requested by desktop.	L’ordinador ha demanat l’exportació de transaccions.
+Transfer from {0}	Transferència de {0}
+Transfer to {0}	Transferència a {0}
+Try automatic authorization	Prova l’autorització automàtica
+Turn on location services to find nearby payees.	Activa els serveis d’ubicació per trobar beneficiaris propers.
+Unexpected cloud storage URL.	URL d’emmagatzematge al núvol inesperat.
+Unknown upload mode.	Mode de càrrega desconegut.
+Unlock Jolly Budget	Desbloca Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	Desbloca el telèfon amb el PIN o la contrasenya i torna-ho a provar.
+Use a manual authorization code	Fes servir un codi d’autorització manual
+Use last month’s allocation	Fes servir l’assignació del mes passat
+Use last month’s net spending	Fes servir la despesa neta del mes passat
+Use previous month’s setting	Fes servir l’opció del mes anterior
+Use your device screen lock or biometrics to reopen Jolly Budget.	Fes servir el bloqueig de pantalla o les dades biomètriques del dispositiu per tornar a obrir Jolly Budget.
+Use “{0}”	Fes servir «{0}»
+Verify your identity to enable app lock	Verifica la teva identitat per activar el bloqueig de l’aplicació
+Verify your identity to turn off app lock	Verifica la teva identitat per desactivar el bloqueig de l’aplicació
+Wi-Fi connection interrupted.	S’ha interromput la connexió Wi-Fi.
+iCloud Drive budget synced.	S’ha sincronitzat el pressupost d’iCloud Drive.
+iCloud Drive did not return a revision.	iCloud Drive no ha retornat cap revisió.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive no està disponible. Inicia la sessió a iCloud i activa iCloud Drive per a Jolly Budget a Configuració.
+{0} (active)	{0} (actiu)
+{0} carries into next month	{0} passa al mes següent
+{0} flag	Bandera: {0}
+{0} queued · {1} awaiting desktop snapshot	{0} en cua · {1} esperant la instantània de l’ordinador

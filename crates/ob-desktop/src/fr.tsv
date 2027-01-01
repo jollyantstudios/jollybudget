@@ -1,0 +1,780 @@
+File	Fichier
+Appearance	Apparence
+Budget	Budget
+Reports	Rapports
+All Accounts	Tous les comptes
+Budget Accounts	Comptes budgétaires
+Off-Budget Accounts	Comptes hors budget
+Closed Accounts	Comptes clôturés
+Open Budget…	Ouvrir un budget…
+Open Budget	Ouvrir un budget
+Import transactions…	Importer des opérations…
+Export budget ZIP…	Exporter le budget en ZIP…
+Budget Properties…	Propriétés du budget…
+Budget Properties	Propriétés du budget
+Reload	Recharger
+Blue	Bleu
+Forest	Vert forêt
+Plum	Prune
+Custom accent…	Couleur d’accent personnalisée…
+Currency	Devise
+Language	Langue
+Save Changes	Enregistrer les modifications
+Cancel	Annuler
+Ready.	Prêt.
+Budget formats saved.	Formats du budget enregistrés.
+Search currencies	Rechercher une devise
+Import transactions	Importer des opérations
+Choose statement…	Choisir un relevé…
+Skip this guide next time	Ne plus afficher ce guide
+Download a statement from your bank or credit card provider.	Téléchargez un relevé auprès de votre banque ou de l’émetteur de votre carte.
+Recommended when your bank offers either format.	Recommandé si votre banque propose l’un de ces formats.
+Choose an account and check the date format in the import preview.	Choisissez un compte et vérifiez le format de date dans l’aperçu de l’importation.
+Edit Transactions	Modifier les opérations
+Import	Importer
+Hide reconciled	Masquer les opérations rapprochées
+All Dates	Toutes les dates
+This Month	Ce mois-ci
+Last Month	Mois dernier
+This Year	Cette année
+Show	Afficher
+Show all	Tout afficher
+Account	Compte
+Date	Date
+Payee	Tiers
+Category	Catégorie
+Memo	Note
+Outflow	Sortie
+Inflow	Entrée
+Done	Terminé
+Check number	Numéro de chèque
+Add a new transaction	Ajouter une opération
+Make a transfer	Effectuer un virement
+Scheduled Transactions	Opérations planifiées
+Cleared Balance	Solde pointé
+Uncleared Transactions	Opérations non pointées
+Working Balance	Solde courant
+Reconcile Account	Rapprocher le compte
+Spending By Category	Dépenses par catégorie
+Spending By Payee	Dépenses par tiers
+Spending Trends	Évolution des dépenses
+Income v. Expense	Revenus et dépenses
+Net Worth	Patrimoine net
+Debts	Dettes
+Assets	Actifs
+Month	Mois
+Export	Exporter
+Timeframe:	Période :
+Categories:	Catégories :
+Payees:	Tiers :
+Accounts:	Comptes :
+All Categories	Toutes les catégories
+All Payees	Tous les tiers
+Budgeted	Budgété
+Outflows	Sorties
+Balance	Solde
+Categories	Catégories
+Available to Budget	Disponible à budgéter
+Overbudgeted	Dépassement du budget
+Move money	Déplacer des fonds
+Move Money…	Déplacer des fonds…
+Save	Enregistrer
+Search	Rechercher
+Add	Ajouter
+Approve Transaction	Approuver l’opération
+Calculator	Calculatrice
+Close	Fermer
+Close Account…	Clôturer le compte…
+Close account	Clôturer le compte
+Create Account	Créer le compte
+Custom accent	Couleur d’accent personnalisée
+Dates are written as	Ordre des éléments de la date
+Delete Scheduled Transaction	Supprimer l’opération planifiée
+Edit Transaction…	Modifier l’opération…
+Enter a six-digit hex color.	Saisissez un code couleur hexadécimal à six caractères.
+Export edited ZIP	Exporter le ZIP modifié
+Import Preview	Aperçu de l’importation
+Mark as Cleared	Marquer comme pointée
+Mark as Uncleared	Marquer comme non pointée
+Memos:	Notes :
+Name	Nom
+Reconcile	Rapprocher
+Reopen Account	Rouvrir le compte
+Take overspending from next month	Déduire le dépassement du budget du mois suivant
+Type	Type
+Use amount	Utiliser le montant
+Uncategorized	Sans catégorie
+Choose category	Choisir une catégorie
+Search payees	Rechercher un tiers
+Choose saved payee	Choisir un tiers enregistré
+Choose date	Choisir une date
+Previous month	Mois précédent
+Next month	Mois suivant
+Calculate amount	Calculer le montant
+Amount	Montant
+Signed amount	Montant signé
+Split memo	Note de la ventilation
+Remove split line	Supprimer la ligne de ventilation
+Add split line	Ajouter une ligne de ventilation
+No flag	Sans repère
+Red	Rouge
+Orange	Orange
+Yellow	Jaune
+Green	Vert
+Purple	Violet
+Show reconciled	Afficher les opérations rapprochées
+Last Year	Année dernière
+Custom	Personnalisé
+Open all	Tout développer
+Close all	Tout replier
+Income	Revenus
+Expenses	Dépenses
+Total	Total
+Choose destination	Choisir la destination
+Move	Déplacer
+Enter a positive amount.	Saisissez un montant positif.
+Enter a valid amount.	Saisissez un montant valide.
+Enter a valid date.	Saisissez une date valide.
+Cannot divide by zero.	Impossible de diviser par zéro.
+Enter a second amount.	Saisissez un deuxième montant.
+Result is out of range.	Le résultat est hors limites.
+Enter a nonnegative amount.	Saisissez un montant positif ou nul.
+Transaction saved.	Opération enregistrée.
+January	janvier
+February	février
+March	mars
+April	avril
+May	mai
+June	juin
+July	juillet
+August	août
+September	septembre
+October	octobre
+November	novembre
+December	décembre
+Jan	janv.
+Feb	févr.
+Mar	mars
+Apr	avr.
+Jun	juin
+Jul	juil.
+Aug	août
+Sep	sept.
+Oct	oct.
+Nov	nov.
+Dec	déc.
+Latest 3 Months	Trois derniers mois
+Timeframe	Période
+From:	De :
+Through:	À :
+{0} to {1}	De {0} à {1}
+Spending	Dépenses
+All Other Categories	Toutes les autres catégories
+All Other Payees	Tous les autres tiers
+Total Spending	Total des dépenses
+Select All	Tout sélectionner
+Select None	Tout désélectionner
+{0} of {1} Categories	{0} sur {1} catégories
+{0} of {1} Payees	{0} sur {1} tiers
+Not Budgeted in {0}	Non budgété en {0}
+Overspent in {0}	Dépassement en {0}
+Income for {0}	Revenus de {0}
+Budgeted in {0}	Budgété en {0}
+From {0} · {1}	De {0} · {1}
+Total Income	Total des revenus
+Total Expenses	Total des dépenses
+Net Income	Revenu net
+Save this report as a CSV file	Enregistrer ce rapport au format CSV
+Mo	Lu
+Tu	Ma
+We	Me
+Th	Je
+Fr	Ve
+Sa	Sa
+Su	Di
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	Virement : {0}
+month.January	janvier
+month.February	février
+month.March	mars
+month.April	avril
+month.May	mai
+month.June	juin
+month.July	juillet
+month.August	août
+month.September	septembre
+month.October	octobre
+month.November	novembre
+month.December	décembre
+month.Jan	janv.
+month.Feb	févr.
+month.Mar	mars
+month.Apr	avr.
+month.Jun	juin
+month.Jul	juil.
+month.Aug	août
+month.Sep	sept.
+month.Oct	oct.
+month.Nov	nov.
+month.Dec	déc.
+month.May.short	mai
+Add a Category	Ajouter une catégorie
+Added {0}.	Ajout de {0} effectué.
+Income for this month	Revenus de ce mois-ci
+Income for next month	Revenus du mois prochain
+This needs a category	Choisissez une catégorie pour cette opération
+ Split (Multiple Categories)…	 Ventilation (plusieurs catégories)…
+Category…	Catégorie…
+(none)	(aucune)
+Transfer	Virement
+into:	vers :
+(remembered)	(mémorisé)
+Negative for outflow, positive for inflow	Négatif pour une sortie, positif pour une entrée
+Add a Master Category	Ajouter un groupe de catégories
+Add a master category	Ajouter un groupe de catégories
+Carry overspending forward (red arrow)	Reporter le dépassement au mois suivant (flèche rouge)
+Clear search	Effacer la recherche
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Saisissez le solde et la date figurant sur votre relevé. Les opérations pointées jusqu’à cette date sont rapprochées. Tout écart est enregistré comme ajustement.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Importer des opérations depuis un fichier bancaire (OFX, QFX, QIF ou CSV)
+Export budget ZIP	Exporter le budget en ZIP
+Import Transactions	Importer des opérations
+Import successful	Importation réussie
+Import transactions from a bank file	Importer des opérations depuis un fichier bancaire
+Open a YNAB 4 budget (.ynab4)	Ouvrir un budget YNAB 4 (.ynab4)
+Export report	Exporter le rapport
+Schedule a new transaction	Planifier une opération
+Schedule a transfer	Planifier un virement
+Search {0}	Rechercher dans {0}
+Search All Accounts	Rechercher dans tous les comptes
+Frequency	Fréquence
+Once	Une seule fois
+Daily	Tous les jours
+Weekly	Toutes les semaines
+Every other week	Toutes les deux semaines
+Twice a month	Deux fois par mois
+Every 4 weeks	Toutes les quatre semaines
+Monthly	Tous les mois
+Every other month	Tous les deux mois
+Every 3 months	Tous les trois mois
+Every 4 months	Tous les quatre mois
+Twice a year	Deux fois par an
+Yearly	Tous les ans
+Every other year	Tous les deux ans
+Frequency…	Fréquence…
+All Income Sources	Toutes les sources de revenus
+category.MasterCategory/__Hidden__	Catégories masquées
+category.A4	Dons
+category.A5	Dîme
+category.A6	Dons caritatifs
+category.A7	Factures mensuelles
+category.A8	Loyer ou prêt immobilier
+category.A9	Téléphone
+category.A10	Internet
+category.A11	Télévision par câble
+category.A12	Électricité
+category.A13	Eau
+category.A14	Gaz naturel, propane ou fioul
+category.A15	Dépenses courantes
+category.A16	Courses alimentaires
+category.A17	Carburant
+category.A18	Argent de poche
+category.A19	Restaurants
+category.A20	Frais médicaux
+category.A21	Vêtements
+category.A22	Articles ménagers
+category.A23	Provisions pour imprévus
+category.A24	Fonds d’urgence
+category.A25	Réparations automobiles
+category.A26	Entretien du logement
+category.A27	Assurance automobile
+category.A28	Assurance vie
+category.A29	Assurance santé
+category.A30	Anniversaires
+category.A31	Noël
+category.A32	Objectifs d’épargne
+category.A33	Remplacement du véhicule
+category.A34	Vacances
+category.A35	Dettes
+category.A36	Mensualité du prêt auto
+category.A37	Mensualité du prêt étudiant
+category.A38	Mensualité du prêt personnel
+Checking	Compte courant
+Savings	Compte d’épargne
+Credit Card	Carte de crédit
+Cash	Espèces
+Line of Credit	Ligne de crédit
+PayPal	PayPal
+Merchant Account	Compte marchand
+Investment Account	Compte de placement
+Mortgage	Prêt immobilier
+Other Asset	Autre actif
+Other Liability	Autre passif
+Budget account	Compte inclus dans le budget
+Arabic	Arabe
+Open from Google Drive…	Ouvrir depuis Google Drive…
+Open iCloud Drive budget…	Ouvrir un budget iCloud Drive…
+Sync now	Synchroniser maintenant
+Cloud accounts	Comptes cloud
+Sign out of	Se déconnecter de
+synced	synchronisé
+syncing…	synchronisation…
+read-only	lecture seule
+Budget updated from	Budget mis à jour depuis
+OK	OK
+Upload to	Envoyer vers
+Move to	Déplacer vers
+Pair with mobile over Wi-Fi…	Associer le mobile en Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	Sur le téléphone, ouvrez la synchronisation Wi-Fi et scannez ce code.
+OR	OU
+Rose	Rose
+Gold	Doré
+Use system language	Utiliser la langue du système
+Formats	Formats
+Saved in the budget, so every device shows amounts and dates this way.	Enregistré dans le budget : tous les appareils affichent ainsi les montants et les dates.
+Numbers	Nombres
+Dates	Dates
+How amounts and dates will look.	Aperçu des montants et des dates.
+This computer	Cet ordinateur
+Only changes how Jolly Budget looks here.	Ne change l’affichage de Jolly Budget que sur cet appareil.
+Time	Heure
+Sync	Synchronisation
+Keep this budget up to date on your other devices.	Gardez ce budget à jour sur vos autres appareils.
+Synced with	Synchronisé avec
+Syncing now…	Synchronisation…
+Last synced at	Dernière synchronisation à
+Waiting for the first sync.	En attente de la première synchronisation.
+In your Dropbox folder	Dans votre dossier Dropbox
+The Dropbox desktop app keeps it in sync.	L’application Dropbox pour ordinateur le synchronise.
+In iCloud Drive	Dans iCloud Drive
+macOS keeps it in sync.	macOS le synchronise.
+Only on this computer	Uniquement sur cet ordinateur
+Upload it to sync with your phone and other computers.	Envoyez-le pour le synchroniser avec votre téléphone et vos autres ordinateurs.
+Using the Dropbox desktop app?	Vous utilisez l’application Dropbox pour ordinateur ?
+Copy to your Dropbox folder	Copier dans votre dossier Dropbox
+Nothing has changed.	Rien n’a changé.
+Quick Budget	Budget rapide
+Amount budgeted last month	Montant budgété le mois dernier
+Outflows last month	Dépenses du mois dernier
+Average outflows for last year	Moyenne des dépenses de l'année passée
+Total scheduled outflows this month	Total des dépenses planifiées ce mois-ci
+Updated {0} empty allocations.	{0} allocations vides mises à jour.
+Average outflows for last {0} months	Moyenne des dépenses des {0} derniers mois
+Average outflows for last year (only {0} months available)	Moyenne des dépenses de l'année passée (seulement {0} mois disponibles)
+Balance to {0}	Solde à {0}
+Load Another Version	Charger une autre version
+There are no backups available yet	Aucune sauvegarde disponible pour l'instant
+Make a Fresh Start…	Repartir de zéro…
+Load the version saved on {0}?	Charger la version enregistrée le {0} ?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Le budget actuel est d'abord sauvegardé : vous pourrez le recharger depuis ce menu. Les autres appareils chargeront la version choisie à la prochaine ouverture du budget.
+Load This Version	Charger cette version
+Make a fresh start with your budget	Repartir de zéro avec votre budget
+Delete everything before:	Tout supprimer avant le :
+ALL DATES	TOUTES LES DATES
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Vos comptes, opérations planifiées et catégories seront conservés, et toutes les opérations et données budgétaires seront supprimées. Vous pourrez ainsi budgéter à partir d'aujourd'hui sans tout reconfigurer. Une copie de votre budget actuel sera enregistrée au cas où vous en auriez besoin.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Les soldes des comptes ne compteront que les opérations conservées. Rapprochez ensuite chaque compte pour fixer son solde.
+Make a Fresh Start	Repartir de zéro
+Loaded the version saved on {0}.	Version enregistrée le {0} chargée.
+Erased all transactions and budget data prior to {0}.	Toutes les opérations et données budgétaires antérieures au {0} ont été effacées.
+Erased all transactions and budget data.	Toutes les opérations et données budgétaires ont été effacées.
+A copy was saved as "{0}".	Copie enregistrée sous « {0} ».
+Move to Group	Déplacer vers le groupe
+Category moved.	Catégorie déplacée.
+Category group moved.	Groupe de catégories déplacé.
+Account moved.	Compte déplacé.
+Transfer updated.	Virement mis à jour.
+{0} transactions	{0} opérations
+Move Up	Monter
+Move Down	Descendre
+Light	Clair
+Dark	Sombre
+High Contrast	Contraste élevé
+Active budget	Budget actif
+Activity	Activité
+Add Account	Ajouter un compte
+All transactions	Toutes les transactions
+Amount needed: {0}	Montant nécessaire : {0}
+Browse for a budget snapshot	Rechercher une copie enregistrée du budget
+Budget name	Nom du budget
+Changes synced.	Modifications synchronisées.
+Cleared	Pointée
+Could not enter scheduled transactions: {0}	Impossible d’enregistrer les transactions planifiées : {0}
+Could not open or save that budget.	Impossible d’ouvrir ou d’enregistrer ce budget.
+Could not select a budget archive.	Impossible de sélectionner une archive de budget.
+Cover Overspending	Couvrir le dépassement
+Create a new budget	Créer un budget
+Delete	Supprimer
+Download	Télécharger
+Dropbox Sync	Synchronisation avec Dropbox
+Edit	Modifier
+Edit Scheduled Transfer	Modifier le virement planifié
+Edit budget	Modifier le budget
+End pairing	Terminer l’association
+Enter a budget name.	Saisissez un nom pour le budget.
+Enter a name for your first account.	Saisissez un nom pour votre premier compte.
+Enter due transactions	Enregistrer les transactions arrivées à échéance
+Entered scheduled transactions ({0}). They’re waiting for approval.	Les transactions planifiées ont été enregistrées ({0}). Elles sont en attente d’approbation.
+Expected a YNAB 4 budget snapshot.	Une copie enregistrée d’un budget YNAB 4 est requise.
+First account name	Nom du premier compte
+Flag	Marqueur
+Go	Aller
+Hidden Categories	Catégories masquées
+Hide Category	Masquer la catégorie
+IP address	Adresse IP
+Needs approval	En attente d’approbation
+New Budget…	Nouveau budget…
+New transaction	Nouvelle transaction
+No matches	Aucun résultat
+No matching transactions	Aucune transaction correspondante
+No transactions this month	Aucune transaction ce mois-ci
+No transfer	Aucun virement
+None due	Aucune transaction arrivée à échéance
+Note	Note
+On-Budget Accounts	Comptes inclus dans le budget
+Open Recent	Ouvrir un budget récent
+Open a budget on this device	Ouvrir un budget sur cet appareil
+Open from Dropbox	Ouvrir depuis Dropbox
+Open from Google Drive	Ouvrir depuis Google Drive
+Open from iCloud Drive	Ouvrir depuis iCloud Drive
+Opened {0}.	Budget « {0} » ouvert.
+Pair manually	Associer manuellement
+Passcode	Code d’accès
+Pending sync	En attente de synchronisation
+Reconciled	Rapprochée
+Restore a budget from ZIP	Restaurer un budget depuis un fichier ZIP
+Restore budget ZIP…	Restaurer un budget depuis un ZIP…
+Saved budgets	Budgets enregistrés
+Scan desktop QR code	Scanner le code QR affiché sur l’ordinateur
+Search transactions	Rechercher des transactions
+Set allocation	Définir le montant alloué
+Set up your budget	Configurez votre budget
+Settings	Paramètres
+Split	Ventiler
+Start pairing	Démarrer l’association
+Sync with a computer over Wi-Fi	Synchroniser avec un ordinateur par Wi-Fi
+System default	Valeur par défaut du système
+The budget file is larger than 64 MB.	Le fichier du budget dépasse 64 Mo.
+Transaction	Transaction
+Transactions	Transactions
+Transfer to	Virer vers
+Try again	Réessayer
+Uncleared	Non pointée
+Unhide Category	Afficher la catégorie
+Upload	Téléverser
+Waiting for desktop…	En attente de l’ordinateur…
+Wi-Fi Sync	Synchronisation par Wi-Fi
+Amount to cover {0}	Montant à couvrir : {0}
+Budget refreshed from Dropbox.	Budget actualisé depuis Dropbox.
+Budget refreshed from iCloud Drive.	Budget actualisé depuis iCloud Drive.
+Budget refreshed.	Budget actualisé.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Impossible de trouver le dossier de paramètres de cet ordinateur : les connexions cloud ne peuvent pas être enregistrées.
+Choose a payee to rename it or combine others into it.	Choisissez un tiers pour le renommer ou y fusionner d’autres tiers.
+Choose where to restore the budget	Choisir où restaurer le budget
+Close all master categories	Replier tous les groupes de catégories
+Cloud budgets	Budgets cloud
+Cloud sync failed: {0}	Échec de la synchronisation cloud : {0}
+Combine payees	Fusionner des tiers
+Copy to Dropbox with a new name	Copier dans Dropbox sous un nouveau nom
+Could not set up this computer’s budget identity.	Impossible de configurer l’identité budgétaire de cet ordinateur.
+Cover Overspending…	Couvrir le dépassement…
+Deleted {0}.	{0} supprimé.
+Downloading the budget from {0}…	Téléchargement du budget depuis {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	La connexion à Dropbox nécessite la clé d’une application Dropbox ayant accès aux fichiers. Définissez OB_DROPBOX_APP_KEY avant de lancer Jolly Budget.
+Edit Account	Modifier le compte
+Edit Account…	Modifier le compte…
+End Wi-Fi pairing before opening another budget.	Terminez l’association Wi-Fi avant d’ouvrir un autre budget.
+Enter details manually	Saisir les informations manuellement
+Export budget and register	Exporter le budget et le registre
+Export budget and register (CSV, QIF)…	Exporter le budget et le registre (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Terminez la connexion à Dropbox dans votre navigateur.
+Finish signing in to Google Drive in your web browser.	Terminez la connexion à Google Drive dans votre navigateur.
+Looking for budgets in {0}…	Recherche de budgets dans {0}…
+Master category	Groupe de catégories
+Mobile budget synced.	Budget mobile synchronisé.
+Month note saved.	Note du mois enregistrée.
+New Budget	Nouveau budget
+No category can cover the shortfall in this view.	Aucune catégorie ne peut couvrir le manque dans cette vue.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Sur votre téléphone, ouvrez Synchronisation par Wi-Fi et choisissez Démarrer l’association.
+Only a category no transaction uses can be deleted.	Seule une catégorie qu’aucune opération n’utilise peut être supprimée.
+Only an empty master category can be deleted.	Seul un groupe de catégories vide peut être supprimé.
+Open Dropbox budget…	Ouvrir un budget Dropbox…
+Open all master categories	Déplier tous les groupes de catégories
+Payee Settings	Paramètres des tiers
+Phone IP address	Adresse IP du téléphone
+Phone passcode	Code d’accès du téléphone
+Rename	Renommer
+Rename, Note or Delete…	Renommer, annoter ou supprimer…
+Renamed to {0}.	Renommé en {0}.
+Restore budget ZIP	Restaurer un budget depuis un ZIP
+Scan QR code	Scanner le code QR
+Sign in to {0} from the File menu to sync this budget.	Connectez-vous à {0} depuis le menu Fichier pour synchroniser ce budget.
+Signed out of {0}.	Déconnecté de {0}.
+Syncing…	Synchronisation…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Le budget se trouve maintenant dans {0} {1}. Jolly Budget a ouvert la copie cloud et la garde synchronisée. Continuez à utiliser cette copie ; l’original sur cet ordinateur n’est plus mis à jour.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Le budget sera téléversé dans {0} {1} et synchronisé là-bas au lieu de {2}. La copie dans {2} reste, mais ne reçoit plus les modifications de cet ordinateur. Passez aussi vos autres appareils sur la nouvelle copie, sinon les deux vont diverger.
+Undo	Annuler
+Uploading the budget to {0}…	Téléversement du budget vers {0}…
+Apply	Appliquer
+Swap with Payees	Échanger avec les tiers
++ Line	+ ligne
+Close {0}?	Clôturer {0} ?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Le compte passera dans Comptes clôturés. Ses opérations restent dans le budget.
+Imported and matched with a transaction you entered: approve it to accept the match	Importée et rapprochée d’une opération que vous avez saisie : approuvez-la pour accepter le rapprochement
+Entered automatically: approve it to accept it	Saisie automatiquement : approuvez-la pour l’accepter
+Open from Yandex Disk	Ouvrir depuis Yandex Disk
+Open from Yandex Disk…	Ouvrir depuis Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	Terminez la connexion à Yandex Disk dans votre navigateur.
+Sync Yandex Disk now	Synchroniser avec Yandex Disk maintenant
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Aucun budget YNAB n’a été trouvé dans Yandex Disk /jolly-budget.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Placez le dossier .ynab4 de votre budget dans Yandex Disk /jolly-budget, attendez la fin de l’envoi, puis réessayez.
+Save a Version	Enregistrer une version
+Version saved.	Version enregistrée.
+Open as a copy	Ouvrir en tant que copie
+Open from Dropbox account…	Ouvrir depuis le compte Dropbox…
+Open from local Dropbox folder…	Ouvrir depuis le dossier Dropbox local…
+(No Category)	(Aucune catégorie)
+1 transaction	1 opération
+Add a New Rename Rule	Ajouter une règle de renommage
+Approve	Approuver
+Autocomplete (all payees):	Saisie automatique (tous les tiers) :
+Automatically categorize this payee as:	Catégoriser automatiquement ce tiers comme :
+Categorize As	Catégoriser comme
+Category changed.	Catégorie modifiée.
+Changed the category of {0} transactions.	Catégorie modifiée pour {0} opérations.
+Click to rename	Cliquez pour renommer
+Combine {0} into {1}? Their transactions will be renamed.	Fusionner {0} dans {1} ? Leurs opérations seront renommées.
+Combined {0} payees.	{0} tiers fusionnés.
+Contains	Contient
+Ends with	Se termine par
+For one transaction dated in the future.	Pour une opération datée dans le futur.
+Imported transactions can't be renamed to a transfer.	Les opérations importées ne peuvent pas être renommées en virement.
+Imported transactions named like this get this payee from now on.	Les opérations importées portant un tel nom recevront désormais ce tiers.
+Is	Est
+List and Autocomplete this payee	Afficher et proposer ce tiers
+Make recurring…	Rendre récurrente…
+Match	Rapprocher
+Matched. Approve it to accept the match.	Rapprochée. Approuvez-la pour accepter le rapprochement.
+Matches: {0}	Correspond : {0}
+Move to account	Déplacer vers le compte
+Move to scheduler…	Déplacer vers les opérations planifiées…
+Moved 1 transaction.	1 opération déplacée.
+Moved to Scheduled Transactions.	Déplacée vers les opérations planifiées.
+Moved {0} transactions.	{0} opérations déplacées.
+No other payee matches these rules.	Aucun autre tiers ne correspond à ces règles.
+Nothing to change.	Rien à modifier.
+Nothing was moved.	Rien n’a été déplacé.
+Only the rule is added; no payee changes name.	Seule la règle est ajoutée ; aucun tiers n’est renommé.
+Payee saved.	Tiers enregistré.
+Payee settings…	Paramètres du tiers…
+Payees renamed: {0}	Tiers renommés : {0}
+Reject (Delete)	Rejeter (supprimer)
+Remove this rule	Supprimer cette règle
+Rename Existing Payees	Renommer les tiers existants
+Rename Like Payees	Renommer les tiers similaires
+Rename imported transactions to {0} if payee:	Renommer les opérations importées en {0} si le tiers :
+Rename like payees…	Renommer les tiers similaires…
+Rename payees that	Renommer les tiers qui
+Rename rules saved.	Règles de renommage enregistrées.
+Starts with	Commence par
+That payee no longer exists.	Ce tiers n’existe plus.
+Their old names become rename rules.	Leurs anciens noms deviennent des règles de renommage.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Cochez une opération importée et une saisie à la main, du même compte et du même montant.
+Transfer payees can't be combined.	Les tiers de virement ne peuvent pas être fusionnés.
+Transfers don't get a category automatically.	Les virements ne reçoivent pas de catégorie automatiquement.
+Unmatch	Annuler le rapprochement
+Unmatched.	Rapprochement annulé.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Désactivé, le tiers n’est plus proposé pendant la saisie. Ses opérations restent inchangées.
+Rename them to	Les renommer en
+(used in {0})	(utilisé dans {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} laissées à leur place (rapprochées, ou un virement qui ne peut pas y aller).
+{0} payees will become one:	{0} tiers n’en feront plus qu’un :
+Back	Retour
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Vérifiez l’état de synchronisation dans l’application de bureau du service de stockage et rendez le budget complet disponible hors ligne. Détails : {0}
+Close guide	Fermer le guide
+Cloud sync	Synchronisation cloud
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	La synchronisation cloud n’a pas pu démarrer. Vérifiez le dossier des paramètres de l’application et reconnectez-vous depuis Comptes cloud.
+Details	Détails
+Dismiss	Masquer
+Edit balance	Modifier le solde
+Is {0} your starting balance?	{0} est-il votre solde initial ?
+Keep zero balance	Garder un solde nul
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Vérifiez que vous êtes connecté au bon compte et que le paquet .ynab4 complet se trouve dans son dossier jolly-budget.
+Personal/Family	Personnel/Famille
+Small Business	Petite entreprise
+Start walkthrough	Commencer la visite
+Starting categories	Catégories de départ
+Step {0} of {1}	Étape {0} sur {1}
+Take a short tour of categories, accounts, and planning your first month.	Faites une courte visite des catégories, des comptes et de la planification de votre premier mois.
+The app settings folder is unavailable.	Le dossier des paramètres de l’application n’est pas disponible.
+You can keep this balance or go back and enter another amount.	Vous pouvez garder ce solde ou revenir en arrière pour saisir un autre montant.
+Your new budget is ready	Votre nouveau budget est prêt
+Date of Current Balance:	Date du solde actuel :
+You can always change this later	Vous pourrez toujours modifier cela plus tard
+Select an Account Type…	Sélectionnez un type de compte…
+This account should affect my budget	Ce compte doit influer sur mon budget
+This account should not affect my budget	Ce compte ne doit pas influer sur mon budget
+Edit category	Modifier la catégorie
+Hide this category	Masquer cette catégorie
+Delete this category	Supprimer cette catégorie
+Delete Note	Supprimer la note
+Click to add a note here	Cliquez pour ajouter une note ici
+Edit Payees	Modifier les tiers
+Budget Categories	Catégories du budget
+What date do you want to reconcile against?	À quelle date voulez-vous effectuer le rapprochement ?
+What is your account balance on that date?	Quel est le solde de votre compte à cette date ?
+Fill in all empty budget cells with:	Remplir toutes les cellules vides du budget avec :
+Remove Flag	Retirer le repère
+Create a New Account	Ajouter un compte
+Budget Account	Compte inclus dans le budget
+Off-Budget	Compte hors budget
+Add Category	Ajouter une catégorie
+Memorized Payees	Tiers enregistrés
+Budget values used last month	Montant budgété le mois dernier
+Average outflows for the last {0} months	Moyenne des dépenses des {0} derniers mois
+Average outflows for the last year	Moyenne des dépenses de l'année passée
+Name:	Nom :
+Current Balance:	Solde actuel :
+Type:	Type :
+Go to Accounts	Aller aux Comptes
+Go to Budget	Aller au Budget
+Go to Reports	Aller aux Rapports
+Go to Payee Settings	Aller aux Paramètres des tiers
+Help	Aide
+User Guide (English)	Guide de l’utilisateur (en anglais)
+Getting Started	Premiers pas
+About {0}	À propos de {0}
+Quit {0}	Quitter {0}
+Hide {0}	Masquer {0}
+Hide Others	Masquer les autres
+Services	Services
+Window	Fenêtre
+Minimize	Réduire
+Zoom	Zoom
+Meet your budget	Découvrez votre budget
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Budgété est ce que vous affectez. Sorties est ce que vous dépensez. Solde est ce qui reste.
+Choose your categories	Choisissez vos catégories
+Expand a group to see its categories. Use + to add a group or category.	Développez un groupe pour voir ses catégories. Utilisez + pour ajouter un groupe ou une catégorie.
+Add your first account	Ajoutez votre premier compte
+Add an on-budget account with its current balance and date to continue.	Pour continuer, ajoutez un compte du budget avec son solde actuel et la date.
+Check the starting balance	Vérifiez le solde initial
+Check the account’s starting balance in its register.	Vérifiez le solde initial du compte dans son registre.
+Give Every Dollar a Job	Donnez une mission à chaque euro
+Assign money in the Budgeted column, starting with what you need before payday.	Affectez de l’argent dans la colonne Budgété, en commençant par ce qu’il vous faut avant la paie.
+Save for a Rainy Day	Épargnez pour les imprévus
+Set aside a little each month for future bills. Unspent amounts carry forward.	Mettez un peu de côté chaque mois pour les factures à venir. Les montants non dépensés sont reportés.
+Roll with the Punches	Adaptez-vous aux imprévus
+Open an overspent category’s balance and use Cover Overspending to move money.	Ouvrez le solde d’une catégorie en dépassement et utilisez Couvrir le dépassement pour déplacer de l’argent.
+Live on Last Month’s Income	Vivez avec le revenu du mois dernier
+After covering this month’s bills, set aside what you can for next month.	Une fois les factures du mois couvertes, mettez de côté ce que vous pouvez pour le mois prochain.
+Next	Suivant
+Account saved.	Compte enregistré.
+Category saved.	Catégorie enregistrée.
+Scheduled transaction saved.	Opération planifiée enregistrée.
+Scheduled transaction deleted.	Opération planifiée supprimée.
+Transaction added.	Opération ajoutée.
+Transactions approved: {0}	Opérations approuvées : {0}
+Transactions updated: {0}	Opérations mises à jour : {0}
+Transactions deleted: {0}	Opérations supprimées : {0}
+Transactions restored: {0}	Opérations restaurées : {0}
+Account closed.	Compte clôturé.
+Account reopened.	Compte rouvert.
+Category hidden.	Catégorie masquée.
+Category restored.	Catégorie rétablie.
+Budgeted {0} in {1}.	{0} budgétés pour {1}.
+Covered {0} from another category.	{0} couverts par une autre catégorie.
+Moved {0} between categories.	{0} déplacés entre catégories.
+Overspending will come out of next month’s Available to Budget.	Le dépassement sera déduit du montant disponible à budgéter le mois prochain.
+Overspending will carry forward in this category.	Le dépassement sera reporté dans cette catégorie.
+Exported to {0}.	Exporté vers {0}.
+Could not export: {0}	Impossible d’exporter : {0}
+Could not import: {0}	Impossible d’importer : {0}
+Could not read {0}.	Impossible de lire {0}.
+No transactions to import in {0}.	Aucune opération à importer dans {0}.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget ne peut pas lire les dates de ce fichier. Utilisez MM/DD/YYYY, DD/MM/YYYY ou YYYY/MM/DD.
+Open a budget before importing a bank file.	Ouvrez un budget avant d’importer un fichier bancaire.
+Transactions to import: {0}	Opérations à importer : {0}
+Choose an account…	Choisir un compte…
+Reconciled transactions: {0}. Reconciled up to {1}.	Opérations rapprochées : {0}. Rapproché jusqu’au {1}.
+A balance adjustment was added for the difference.	Un ajustement de solde a été ajouté pour la différence.
+Could not restore the budget ZIP: {0}	Impossible de restaurer le budget ZIP : {0}
+Could not create the budget: {0}	Impossible de créer le budget : {0}
+Pick an account.	Choisissez un compte.
+Pick the account to transfer to.	Choisissez le compte de destination du virement.
+Choose how often it repeats.	Choisissez la fréquence de répétition.
+Enter an outflow or an inflow.	Saisissez une sortie ou une entrée.
+Enter the amount to transfer as an outflow.	Saisissez le montant à virer comme sortie.
+Enter a signed amount on each split line.	Saisissez un montant signé sur chaque ligne de répartition.
+Split amounts must add up to {0}.	Le total des montants répartis doit être de {0}.
+The date should look like {0}.	La date doit ressembler à {0}.
+Give the account a name.	Donnez un nom au compte.
+This transaction has changed. Open it again to edit it.	Cette opération a changé. Rouvrez-la pour la modifier.
+Cleared: click to mark uncleared	Pointée : cliquez pour la marquer comme non pointée
+Uncleared: click to mark cleared	Non pointée : cliquez pour la marquer comme pointée
+Edit Scheduled Transaction	Modifier l’opération planifiée
+Save and add another	Enregistrer et en ajouter une autre
+To account…	Vers le compte…
+From account…	Depuis le compte…
+Bank:	Banque :
+Yours:	La vôtre :
+No spending in this timeframe	Aucune dépense sur cette période
+Could not save: {0}	Impossible d’enregistrer : {0}
+Saved to {0}.	Enregistré dans {0}.
+Could not open cloud budgets	Impossible d’ouvrir les budgets dans le cloud
+Could not download the budget	Impossible de télécharger le budget
+Could not upload the budget	Impossible de téléverser le budget
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Le fournisseur n’a pas autorisé cette connexion. Reconnectez-vous et approuvez l’accès dans votre navigateur.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Le fournisseur a refusé l’accès. Vérifiez que vous avez le droit de lire et de modifier le budget, ou connectez-vous avec le compte qui le possède.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Un budget portant ce nom existe déjà dans le cloud. Ouvrez la copie existante ou renommez le budget local avant de le téléverser.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Un fichier nécessaire est introuvable. Vérifiez que le paquet .ynab4 complet est disponible dans le cloud et qu’il n’a pas été déplacé ou supprimé.
+The provider has run out of storage. Free space in your cloud account, then try again.	Le fournisseur n’a plus d’espace de stockage. Libérez de l’espace dans votre compte cloud, puis réessayez.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Le fournisseur est temporairement indisponible ou limite les requêtes. Patientez un instant, puis réessayez.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget n’a pas pu joindre le fournisseur. Vérifiez votre connexion internet, puis réessayez.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Le budget dans le cloud a changé pendant que Jolly Budget travaillait. Laissez les autres appareils terminer leur synchronisation, puis réessayez.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Le navigateur n’est pas revenu à Jolly Budget. Fermez les autres fenêtres de connexion et réessayez. Si le fournisseur signale une erreur de redirection, transmettez les détails à l’assistance.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget n’a pas pu écrire sur cet ordinateur. Vérifiez l’espace disque et que vous pouvez écrire dans le dossier du budget ou des réglages.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	L’opération dans le cloud s’est arrêtée de façon inattendue. Réessayez. Si cela se reproduit, transmettez les détails à l’assistance.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Vérifiez que vous pouvez ouvrir le budget dans votre compte cloud, puis réessayez. Si le problème persiste, transmettez les détails à l’assistance.
+Open a cloud budget	Ouvrir un budget dans le cloud
+No budgets found	Aucun budget trouvé
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Téléversez le budget depuis Jolly Budget et connectez-vous avec le même compte Google sur chaque appareil.
+Check cloud folder	Vérifier le dossier cloud
+Move cloud budget	Déplacer le budget cloud
+Find existing budget	Rechercher un budget existant
+Sign in again	Se reconnecter
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Le dossier iCloud partagé de Jolly Budget n’est pas disponible. Activez iCloud Drive sur ce Mac et ouvrez Jolly Budget sur votre iPhone ou iPad avec le même compte Apple.
+Enter the phone’s local IPv4 address.	Saisissez l’adresse IPv4 locale du téléphone.
+Enter the eight-character passcode shown on the phone.	Saisissez le code d’accès à huit caractères affiché sur le téléphone.
+Wi-Fi pairing expired.	L’appairage Wi-Fi a expiré.
+Could not open the user guide.	Impossible d’ouvrir le guide de l’utilisateur.
+Previous topic	Rubrique précédente
+Saving…	Enregistrement…
+Rename budget	Renommer le budget
+My budget	Mon budget
+This budget is read-only.	Ce budget est en lecture seule.
+The cloud upload is still pending.	L’envoi vers le cloud est toujours en attente.
+The synced budget changed. This transaction is outside the current filter.	Le budget synchronisé a changé. Cette opération ne correspond pas au filtre actuel.
+Enter at least two splits that add up to the transaction amount.	Saisissez au moins deux lignes dont le total égale le montant de l’opération.
+Frequency unavailable	Fréquence indisponible
+Getting location…	Localisation en cours…
+Find nearby	Rechercher à proximité
+No saved payees are nearby.	Aucun tiers enregistré à proximité.
+No saved payee locations for this budget.	Aucun emplacement de tiers enregistré pour ce budget.
+Location saved for {0} on this device.	Emplacement de {0} enregistré sur cet appareil.
+Could not complete the location action. You can still choose or enter a payee.	L’action de localisation n’a pas pu aboutir. Vous pouvez toujours choisir ou saisir un tiers.
+Remove from ZIP copy	Retirer de la copie ZIP
+Remove transaction from the exported copy?	Retirer l’opération de la copie exportée ?
+iCloud Drive is not available.	iCloud Drive n’est pas disponible.
+A different budget with the same name already exists in /jolly-budget.	Un autre budget portant le même nom existe déjà dans /jolly-budget.
+category.MasterCategory/__PreYNABDebtMaster__	Débits antérieurs à l'établissement du budget
+Turquoise	Turquoise
+Indigo	Indigo
+Graphite	Graphite
+Sign in to {0}…	Se connecter à {0}…
+Stop syncing…	Arrêter la synchronisation…
+Stop syncing this budget	Arrêter la synchronisation de ce budget
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Une copie est enregistrée dans le dossier de votre choix, puis ouverte. La copie dans {0} est conservée, mais ne reçoit plus les modifications de cet ordinateur.
+Changes made on other devices since the last sync aren’t included.	Les modifications effectuées sur d’autres appareils depuis la dernière synchronisation ne sont pas incluses.
+Signed in to {0}.	Connecté à {0}.
+This budget is now only on this computer, in {0}.	Ce budget se trouve désormais uniquement sur cet ordinateur, dans {0}.
+Choose folder…	Choisir un dossier…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Choisissez un dossier qui n’est pas synchronisé par Dropbox ou iCloud Drive.

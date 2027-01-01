@@ -1,0 +1,36 @@
+name: jolly_budget_mobile
+description: A mobile companion for YNAB 4 desktop budgets.
+publish_to: none
+version: 1.0.0+26
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  crypto: ^3.0.8
+  ffi: ^2.2.0
+  file_picker: ^13.4.1
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  geolocator: ^14.1.2
+  intl: ^0.20.3
+  local_auth: ^3.0.2
+  material_ui: ^1.1.0
+  mobile_scanner: ^7.5.0
+  path_provider: ^2.1.6
+  uuid: ^4.6.0
+  webview_flutter: ^4.14.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/help.json
+    - assets/localizations.json
+    - assets/new_budget_categories.json

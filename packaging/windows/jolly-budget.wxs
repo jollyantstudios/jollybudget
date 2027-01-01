@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The Windows installer, built by scripts/package-windows.ps1 with the WiX Toolset v6:
+
+    wix build -arch x64 -d Version=0.1.0 -d Root=<repository> -o Jolly-Budget.msi jolly-budget.wxs
+
+  Installs jolly-budget-desktop.exe and the licences into Program Files\Jolly Budget and adds a Start menu
+  shortcut. Keep UpgradeCode unchanged forever: it is how a newer installer finds and replaces an
+  older version.
+-->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package
+      Name="Jolly Budget"
+      Manufacturer="Jolly Ant team"
+      Version="$(var.Version)"
+      UpgradeCode="DAD12CCC-FCAB-4C47-8F1E-03C88F7C14A5"
+      Scope="perMachine">
+    <SummaryInformation Description="Jolly Budget installer" />
+    <MajorUpgrade DowngradeErrorMessage="A newer version of Jolly Budget is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <Icon Id="JollyBudget.ico" SourceFile="$(var.Root)\crates\ob-desktop\assets\jolly-budget.ico" />
+    <Property Id="ARPPRODUCTICON" Value="JollyBudget.ico" />
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="Jolly Budget">
+        <Component Id="Executable">
+          <File Id="JollyBudgetExe" Source="$(var.Root)\target\release\jolly-budget-desktop.exe" KeyPath="yes" />
+        </Component>
+        <Component Id="CommandLine">
+          <File Id="ObCli" Source="$(var.Root)\target\release\jb-cli.exe" KeyPath="yes" />
+        </Component>
+        <Component Id="HelpBundle">
+          <File Id="HelpArchive" Source="$(var.Root)\target\jolly-budget-help.zip" KeyPath="yes" />
+        </Component>
+        <Component Id="LicenseMitComponent">
+          <File Id="LicenseMit" Source="$(var.Root)\LICENSE-MIT" KeyPath="yes" />
+        </Component>
+        <Component Id="LicenseApacheComponent">
+          <File Id="LicenseApache" Source="$(var.Root)\LICENSE-APACHE" KeyPath="yes" />
+        </Component>
+        <Component Id="FontLicenceComponent">
+          <File Id="FontLicence" Source="$(var.Root)\crates\ob-desktop\assets\fonts\OFL.txt" KeyPath="yes" />
+        </Component>
+      </Directory>
+    </StandardDirectory>
+
+    <StandardDirectory Id="ProgramMenuFolder">
+      <Component Id="StartMenuShortcut">
+        <Shortcut
+            Id="JollyBudgetShortcut"
+            Name="Jolly Budget"
+            Description="Plan and track a budget that YNAB 4 can open"
+            Target="[INSTALLFOLDER]jolly-budget-desktop.exe"
+            WorkingDirectory="INSTALLFOLDER" />
+        <RegistryValue
+            Root="HKMU"
+            Key="Software\Jolly Ant\Jolly Budget"
+            Name="StartMenuShortcut"
+            Type="integer"
+            Value="1"
+            KeyPath="yes" />
+      </Component>
+    </StandardDirectory>
+  </Package>
+</Wix>

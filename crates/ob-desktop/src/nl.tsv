@@ -1,0 +1,780 @@
+Language	Taal
+Budget	Budget
+Reports	Rapporten
+File	Bestand
+Appearance	Weergave
+Settings	Instellingen
+All Accounts	Alle rekeningen
+Budget Accounts	Budgetrekeningen
+On-Budget Accounts	Budgetrekeningen
+Off-Budget Accounts	Rekeningen buiten het budget
+Closed Accounts	Gesloten rekeningen
+Add Account	Rekening toevoegen
+Budget Properties	Budgetinstellingen
+Budget Properties…	Budgetinstellingen…
+Budget name	Budgetnaam
+Open Budget…	Budget openen…
+Open Budget	Budget openen
+Opened {0}.	Budget ‘{0}’ geopend.
+Saved budgets	Opgeslagen budgetten
+Active budget	Actief budget
+Set up your budget	Stel je budget in
+Open a budget on this device	Open een budget op dit apparaat
+Sync with a computer over Wi-Fi	Synchroniseren met een computer via wifi
+Open from Google Drive	Openen vanuit Google Drive
+Open from Dropbox	Openen vanuit Dropbox
+Open from iCloud Drive	Openen vanuit iCloud Drive
+Restore a budget from ZIP	Een budget herstellen vanuit een zipbestand
+Create a new budget	Een nieuw budget maken
+Browse for a budget snapshot	Zoek een budgetmomentopname
+First account name	Naam van de eerste rekening
+Enter a name for your first account.	Voer een naam in voor je eerste rekening.
+Enter a budget name.	Voer een budgetnaam in.
+The budget file is larger than 64 MB.	Het budgetbestand is groter dan 64 MB.
+Expected a YNAB 4 budget snapshot.	Er werd een YNAB 4-budgetmomentopname verwacht.
+Could not select a budget archive.	Kon geen budgetarchief selecteren.
+Could not open or save that budget.	Kon dit budget niet openen of opslaan.
+Save	Opslaan
+Save Changes	Wijzigingen opslaan
+Cancel	Annuleren
+Close	Sluiten
+Delete	Verwijderen
+Edit	Bewerken
+Categories	Categorieën
+Category	Categorie
+Budgeted	Gebudgetteerd
+Outflows	Uitgaven
+Balance	Saldo
+Available to Budget	Beschikbaar om te budgetteren
+Overbudgeted	Budget overschreden
+Not Budgeted in {0}	Niet gebudgetteerd in {0}
+Overspent in {0}	Te veel uitgegeven in {0}
+Income for {0}	Inkomsten voor {0}
+Budgeted in {0}	Gebudgetteerd in {0}
+Month year	{0} {1}
+Short month year	{0} {1}
+{0} to {1}	{0} tot {1}
+Account	Rekening
+Transaction	Transactie
+Transactions	Transacties
+All transactions	Alle transacties
+New transaction	Nieuwe transactie
+Edit Transactions	Transacties bewerken
+Needs approval	Wacht op goedkeuring
+Date	Datum
+Payee	Begunstigde
+Memo	Notitie
+Amount	Bedrag
+Outflow	Uitgave
+Inflow	Inkomst
+Cleared	Verwerkt
+Uncleared	Onverwerkt
+Reconciled	Afgestemd
+No transfer	Geen overboeking
+Search transactions	Transacties zoeken
+No matching transactions	Geen overeenkomende transacties
+Scheduled Transactions	Geplande transacties
+Currency	Valuta
+System default	Systeemstandaard
+Wi-Fi Sync	Synchroniseren via wifi
+Scan desktop QR code	Scan de QR-code op de computer
+Pair manually	Handmatig koppelen
+Start pairing	Koppelen starten
+End pairing	Koppelen beëindigen
+IP address	IP-adres
+Passcode	Toegangscode
+Waiting for desktop…	Wachten op de computer…
+Pending sync	Wacht op synchronisatie
+Sync now	Nu synchroniseren
+Dropbox Sync	Dropbox-synchronisatie
+Try again	Opnieuw proberen
+Net Worth	Nettovermogen
+Income	Inkomsten
+Spending	Uitgaven
+Assets	Bezittingen
+Debts	Schulden
+Move money	Geld verplaatsen
+Cover Overspending	Overschrijding dekken
+Quick Budget	Snel budgetteren
+category.MasterCategory/__Hidden__	Verborgen categorieën
+category.A4	Donaties
+category.A5	Tienden
+category.A6	Goede doelen
+category.A7	Maandelijkse rekeningen
+category.A8	Huur of hypotheek
+category.A9	Telefoon
+category.A10	Internet
+category.A11	Kabeltelevisie
+category.A12	Elektriciteit
+category.A13	Water
+category.A14	Gas, propaan of stookolie
+category.A15	Dagelijkse uitgaven
+category.A16	Boodschappen
+category.A17	Brandstof
+category.A18	Vrij te besteden
+category.A19	Restaurants
+category.A20	Medische kosten
+category.A21	Kleding
+category.A22	Huishoudelijke artikelen
+category.A23	Reserves
+category.A24	Noodfonds
+category.A25	Autoreparaties
+category.A26	Woningonderhoud
+category.A27	Autoverzekering
+category.A28	Levensverzekering
+category.A29	Zorgverzekering
+category.A30	Verjaardagen
+category.A31	Kerstmis
+category.A32	Spaardoelen
+category.A33	Vervanging auto
+category.A34	Vakantie
+category.A35	Schulden
+category.A36	Aflossing autolening
+category.A37	Aflossing studielening
+category.A38	Aflossing persoonlijke lening
+month.Jan	jan
+month.Feb	feb
+month.Mar	mrt
+month.Apr	apr
+month.May.short	mei
+month.Jun	jun
+month.Jul	jul
+month.Aug	aug
+month.Sep	sep
+month.Oct	okt
+month.Nov	nov
+month.Dec	dec
+month.January	januari
+month.February	februari
+month.March	maart
+month.April	april
+month.May	mei
+month.June	juni
+month.July	juli
+month.August	augustus
+month.September	september
+month.October	oktober
+month.November	november
+month.December	december
+Import transactions…	Transacties importeren…
+Export budget ZIP…	Budget exporteren als ZIP…
+Reload	Opnieuw laden
+Blue	Blauw
+Forest	Bosgroen
+Plum	Pruim
+Custom accent…	Aangepaste accentkleur…
+Ready.	Gereed.
+Budget formats saved.	Budgetnotaties opgeslagen.
+Search currencies	Valuta’s zoeken
+Import transactions	Transacties importeren
+Choose statement…	Rekeningafschrift kiezen…
+Skip this guide next time	Deze handleiding de volgende keer overslaan
+Download a statement from your bank or credit card provider.	Download een afschrift bij je bank of creditcardaanbieder.
+Recommended when your bank offers either format.	Aanbevolen als je bank beide indelingen aanbiedt.
+Choose an account and check the date format in the import preview.	Kies een rekening en controleer de datumnotatie in het importvoorbeeld.
+Import	Importeren
+Hide reconciled	Afgestemde transacties verbergen
+All Dates	Alle datums
+This Month	Deze maand
+Last Month	Vorige maand
+This Year	Dit jaar
+Show	Tonen
+Show all	Alles tonen
+Done	Gereed
+Check number	Chequenummer
+Add a new transaction	Een nieuwe transactie toevoegen
+Make a transfer	Een overboeking doen
+Cleared Balance	Verwerkt saldo
+Uncleared Transactions	Onverwerkte transacties
+Working Balance	Actueel saldo
+Reconcile Account	Rekening afstemmen
+Spending By Category	Uitgaven per categorie
+Spending By Payee	Uitgaven per begunstigde
+Spending Trends	Uitgaventrends
+Income v. Expense	Inkomsten en uitgaven
+Month	Maand
+Export	Exporteren
+Timeframe:	Periode:
+Categories:	Categorieën:
+Payees:	Begunstigden:
+Accounts:	Rekeningen:
+All Categories	Alle categorieën
+All Payees	Alle begunstigden
+Move Money…	Geld verplaatsen…
+Search	Zoeken
+Add	Toevoegen
+Approve Transaction	Transactie goedkeuren
+Calculator	Rekenmachine
+Close Account…	Rekening sluiten…
+Close account	Rekening sluiten
+Create Account	Rekening aanmaken
+Custom accent	Aangepaste accentkleur
+Dates are written as	Datumnotatie
+Delete Scheduled Transaction	Geplande transactie verwijderen
+Edit Transaction…	Transactie bewerken…
+Enter a six-digit hex color.	Voer een zescijferige hexadecimale kleurcode in.
+Export edited ZIP	Gewijzigd ZIP-bestand exporteren
+Import Preview	Importvoorbeeld
+Mark as Cleared	Markeren als verwerkt
+Mark as Uncleared	Markeren als onverwerkt
+Memos:	Notities:
+Name	Naam
+Reconcile	Afstemmen
+Reopen Account	Rekening heropenen
+Take overspending from next month	Overschrijding dekken uit volgende maand
+Type	Type
+Use amount	Bedrag gebruiken
+Uncategorized	Zonder categorie
+Choose category	Categorie kiezen
+Search payees	Begunstigden zoeken
+Choose saved payee	Opgeslagen begunstigde kiezen
+Choose date	Datum kiezen
+Previous month	Vorige maand
+Next month	Volgende maand
+Calculate amount	Bedrag berekenen
+Signed amount	Bedrag met teken
+Split memo	Notitie bij splitsingsregel
+Remove split line	Splitsingsregel verwijderen
+Add split line	Splitsingsregel toevoegen
+No flag	Geen markering
+Red	Rood
+Orange	Oranje
+Yellow	Geel
+Green	Groen
+Purple	Paars
+Show reconciled	Afgestemde transacties tonen
+Last Year	Vorig jaar
+Custom	Aangepast
+Open all	Alles uitvouwen
+Close all	Alles invouwen
+Expenses	Uitgaven
+Total	Totaal
+Choose destination	Bestemming kiezen
+Move	Verplaatsen
+Enter a positive amount.	Voer een positief bedrag in.
+Enter a valid amount.	Voer een geldig bedrag in.
+Enter a valid date.	Voer een geldige datum in.
+Cannot divide by zero.	Delen door nul is niet mogelijk.
+Enter a second amount.	Voer een tweede bedrag in.
+Result is out of range.	Het resultaat valt buiten het bereik.
+Enter a nonnegative amount.	Voer een bedrag van nul of hoger in.
+Transaction saved.	Transactie opgeslagen.
+January	januari
+February	februari
+March	maart
+April	april
+May	mei
+June	juni
+July	juli
+August	augustus
+September	september
+October	oktober
+November	november
+December	december
+Jan	jan
+Feb	feb
+Mar	mrt
+Apr	apr
+Jun	jun
+Jul	jul
+Aug	aug
+Sep	sep
+Oct	okt
+Nov	nov
+Dec	dec
+Latest 3 Months	Afgelopen 3 maanden
+Timeframe	Periode
+From:	Vanaf:
+Through:	Tot en met:
+All Other Categories	Alle overige categorieën
+All Other Payees	Alle overige begunstigden
+Total Spending	Totale uitgaven
+Select All	Alles selecteren
+Select None	Alles deselecteren
+{0} of {1} Categories	Categorieën: {0} van {1}
+{0} of {1} Payees	Begunstigden: {0} van {1}
+From {0} · {1}	Vanaf {0} · {1}
+Total Income	Totale inkomsten
+Total Expenses	Totale uitgaven
+Net Income	Netto-inkomsten
+Save this report as a CSV file	Dit rapport opslaan als CSV-bestand
+Mo	Ma
+Tu	Di
+We	Wo
+Th	Do
+Fr	Vr
+Sa	Za
+Su	Zo
+Transfer : {0}	Overboeking: {0}
+Add a Category	Categorie toevoegen
+Added {0}.	Toegevoegd: {0}.
+Income for this month	Inkomsten voor deze maand
+Income for next month	Inkomsten voor volgende maand
+This needs a category	Kies een categorie
+ Split (Multiple Categories)…	 Over meerdere categorieën splitsen…
+Category…	Categorie…
+(none)	(geen)
+Transfer	Overboeking
+into:	naar:
+(remembered)	(onthouden)
+Negative for outflow, positive for inflow	Negatief voor uitgaven, positief voor inkomsten
+Add a Master Category	Categoriegroep toevoegen
+Add a master category	Categoriegroep toevoegen
+Carry overspending forward (red arrow)	Overschrijding meenemen naar volgende maand (rode pijl)
+Clear search	Zoekopdracht wissen
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Voer het saldo en de datum van het afschrift in. Verwerkte transacties tot en met die datum worden afgestemd. Een eventueel verschil wordt geboekt als correctie.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Transacties uit een bankbestand importeren (OFX, QFX, QIF of CSV)
+Export budget ZIP	Budget exporteren als ZIP
+Import Transactions	Transacties importeren
+Import successful	Import geslaagd
+Import transactions from a bank file	Transacties uit een bankbestand importeren
+Open a YNAB 4 budget (.ynab4)	Een YNAB 4-budget openen (.ynab4)
+Export report	Rapport exporteren
+Schedule a new transaction	Een nieuwe transactie plannen
+Schedule a transfer	Een overboeking plannen
+Search {0}	Zoeken in {0}
+Search All Accounts	In alle rekeningen zoeken
+Frequency	Frequentie
+Once	Eenmalig
+Daily	Dagelijks
+Weekly	Wekelijks
+Every other week	Om de week
+Twice a month	Tweemaal per maand
+Every 4 weeks	Elke 4 weken
+Monthly	Maandelijks
+Every other month	Om de maand
+Every 3 months	Elke 3 maanden
+Every 4 months	Elke 4 maanden
+Twice a year	Tweemaal per jaar
+Yearly	Jaarlijks
+Every other year	Om het jaar
+Frequency…	Frequentie…
+All Income Sources	Alle inkomstenbronnen
+Checking	Betaalrekening
+Savings	Spaarrekening
+Credit Card	Creditcard
+Cash	Contant geld
+Line of Credit	Kredietlijn
+PayPal	PayPal
+Merchant Account	Handelaarsrekening
+Investment Account	Beleggingsrekening
+Mortgage	Hypotheek
+Other Asset	Overige bezittingen
+Other Liability	Overige schulden
+Budget account	Budgetrekening
+Arabic	Arabisch
+A copy was saved as "{0}".	Een kopie is opgeslagen als ‘{0}’.
+ALL DATES	ALLE DATUMS
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	De saldi tellen alleen de behouden transacties mee. Stem daarna elke rekening af om het saldo vast te stellen.
+Account moved.	Rekening verplaatst.
+Activity	Activiteit
+Amount budgeted last month	Vorige maand gebudgetteerd
+Amount needed: {0}	Benodigd bedrag: {0}
+Average outflows for last year	Gemiddelde uitgaven over de afgelopen 12 maanden
+Average outflows for last year (only {0} months available)	Gemiddelde uitgaven over de afgelopen 12 maanden ({0} maanden beschikbaar)
+Average outflows for last {0} months	Gemiddelde uitgaven over de afgelopen {0} maanden
+Balance to {0}	Saldo tot {0}
+Budget updated from	Budget bijgewerkt vanuit
+Category group moved.	Categoriegroep verplaatst.
+Category moved.	Categorie verplaatst.
+Changes synced.	Wijzigingen gesynchroniseerd.
+Cloud accounts	Cloudaccounts
+Copy to your Dropbox folder	Naar je Dropbox-map kopiëren
+Could not enter scheduled transactions: {0}	Geplande transacties konden niet worden geboekt: {0}
+Dark	Donker
+Dates	Datums
+Delete everything before:	Alle gegevens verwijderen vóór:
+Download	Downloaden
+Edit Scheduled Transfer	Geplande overboeking bewerken
+Edit budget	Budget bewerken
+Enter due transactions	Vervallen transacties boeken
+Entered scheduled transactions ({0}). They’re waiting for approval.	Geplande transacties zijn geboekt ({0}) en wachten op goedkeuring.
+Erased all transactions and budget data prior to {0}.	Alle transacties en budgetgegevens van vóór {0} zijn verwijderd.
+Erased all transactions and budget data.	Alle transacties en budgetgegevens zijn verwijderd.
+Flag	Markering
+Formats	Notaties
+Go	Ga naar
+Gold	Goud
+Hidden Categories	Verborgen categorieën
+Hide Category	Categorie verbergen
+High Contrast	Hoog contrast
+How amounts and dates will look.	Voorbeeld van bedragen en datums.
+In iCloud Drive	In iCloud Drive
+In your Dropbox folder	In je Dropbox-map
+Keep this budget up to date on your other devices.	Houd dit budget op je andere apparaten actueel.
+Last synced at	Laatst gesynchroniseerd
+Light	Licht
+Load Another Version	Andere versie laden
+Load This Version	Deze versie laden
+Load the version saved on {0}?	De op {0} opgeslagen versie laden?
+Loaded the version saved on {0}.	De op {0} opgeslagen versie is geladen.
+Make a Fresh Start	Opnieuw beginnen
+Make a Fresh Start…	Opnieuw beginnen…
+Make a fresh start with your budget	Begin opnieuw met je budget
+Move Down	Omlaag verplaatsen
+Move Up	Omhoog verplaatsen
+Move to	Verplaatsen naar
+Move to Group	Naar groep verplaatsen
+New Budget…	Nieuw budget…
+No matches	Geen resultaten
+No transactions this month	Geen transacties deze maand
+None due	Geen vervallen transacties
+Note	Notitie
+Nothing has changed.	Er is niets gewijzigd.
+Numbers	Getallen
+OK	OK
+OR	OF
+On your phone, open Wi-Fi Sync and scan this code.	Open synchronisatie via wifi op je telefoon en scan deze code.
+Only changes how Jolly Budget looks here.	Wijzigt het uiterlijk va Jolly Budget alleen op dit apparaat.
+Only on this computer	Alleen op deze computer
+Open Recent	Recent budget openen
+Open from Google Drive…	Openen vanuit Google Drive…
+Open iCloud Drive budget…	Budget uit iCloud Drive openen…
+Outflows last month	Uitgaven van vorige maand
+Pair with mobile over Wi-Fi…	Telefoon koppelen via wifi…
+Restore budget ZIP…	Budget herstellen uit ZIP…
+Rose	Roze
+Saved in the budget, so every device shows amounts and dates this way.	De notaties worden in het budget opgeslagen, zodat bedragen en datums op alle apparaten hetzelfde worden weergegeven.
+Set allocation	Toewijzing instellen
+Sign out of	Afmelden bij
+Split	Splitsen
+Sync	Synchroniseren
+Synced with	Gesynchroniseerd met
+Syncing now…	Bezig met synchroniseren…
+The Dropbox desktop app keeps it in sync.	De Dropbox-app op de computer houdt het budget gesynchroniseerd.
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Er wordt eerst een back-up van het huidige budget gemaakt. Die kun je vanuit dit menu opnieuw laden. Andere apparaten laden de gekozen versie wanneer ze het budget opnieuw openen.
+There are no backups available yet	Er zijn nog geen back-ups beschikbaar
+This computer	Deze computer
+Time	Tijd
+Total scheduled outflows this month	Totale geplande uitgaven deze maand
+Transfer to	Overboeken naar
+Transfer updated.	Overboeking bijgewerkt.
+Unhide Category	Categorie weer tonen
+Updated {0} empty allocations.	Lege toewijzingen bijgewerkt: {0}.
+Upload	Uploaden
+Upload it to sync with your phone and other computers.	Upload het budget om het met je telefoon en andere computers te synchroniseren.
+Upload to	Uploaden naar
+Use system language	Systeemtaal gebruiken
+Using the Dropbox desktop app?	Gebruik je de Dropbox-app op de computer?
+Waiting for the first sync.	Wachten op de eerste synchronisatie.
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Rekeningen, geplande transacties en budgetcategorieën blijven behouden. De overige transacties en budgetgegevens worden verwijderd. Je kunt vanaf vandaag opnieuw beginnen met dezelfde instellingen. Voor de zekerheid wordt een kopie van het huidige budget opgeslagen.
+macOS keeps it in sync.	macOS houdt het budget gesynchroniseerd.
+read-only	alleen-lezen
+synced	gesynchroniseerd
+syncing…	synchroniseren…
+{0} transactions	Aantal transacties: {0}
+Amount to cover {0}	Te dekken bedrag: {0}
+Budget refreshed from Dropbox.	Budget vernieuwd vanuit Dropbox.
+Budget refreshed from iCloud Drive.	Budget vernieuwd vanuit iCloud Drive.
+Budget refreshed.	Budget vernieuwd.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	De instellingenmap van deze computer is niet gevonden, dus cloudaanmeldingen kunnen niet worden bewaard.
+Choose a payee to rename it or combine others into it.	Kies een begunstigde om die te hernoemen of andere ermee samen te voegen.
+Choose where to restore the budget	Kies waar het budget moet worden hersteld
+Close all master categories	Alle categoriegroepen samenvouwen
+Cloud budgets	Cloudbudgetten
+Cloud sync failed: {0}	Cloudsynchronisatie mislukt: {0}
+Combine payees	Begunstigden samenvoegen
+Copy to Dropbox with a new name	Onder een nieuwe naam naar Dropbox kopiëren
+Could not set up this computer’s budget identity.	De budgetidentiteit van deze computer kon niet worden ingesteld.
+Cover Overspending…	Overschrijding dekken…
+Deleted {0}.	{0} verwijderd.
+Downloading the budget from {0}…	Budget downloaden van {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Voor aanmelden bij Dropbox is de app-sleutel van een Dropbox-app met bestandstoegang nodig. Stel OB_DROPBOX_APP_KEY in voordat je Jolly Budget start.
+Edit Account	Rekening bewerken
+Edit Account…	Rekening bewerken…
+End Wi-Fi pairing before opening another budget.	Beëindig de wifi-koppeling voordat je een ander budget opent.
+Enter details manually	Gegevens handmatig invoeren
+Export budget and register	Budget en register exporteren
+Export budget and register (CSV, QIF)…	Budget en register exporteren (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Rond het aanmelden bij Dropbox af in je webbrowser.
+Finish signing in to Google Drive in your web browser.	Rond het aanmelden bij Google Drive af in je webbrowser.
+Looking for budgets in {0}…	Budgetten zoeken in {0}…
+Master category	Categoriegroep
+Mobile budget synced.	Mobiel budget gesynchroniseerd.
+Month note saved.	Maandnotitie bewaard.
+New Budget	Nieuw budget
+No category can cover the shortfall in this view.	In deze weergave kan geen enkele categorie het tekort dekken.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Open op je telefoon Synchroniseren via wifi en kies Koppelen starten.
+Only a category no transaction uses can be deleted.	Alleen een categorie die door geen enkele transactie wordt gebruikt, kan worden verwijderd.
+Only an empty master category can be deleted.	Alleen een lege categoriegroep kan worden verwijderd.
+Open Dropbox budget…	Dropbox-budget openen…
+Open all master categories	Alle categoriegroepen uitvouwen
+Payee Settings	Instellingen voor begunstigden
+Phone IP address	IP-adres van de telefoon
+Phone passcode	Toegangscode van de telefoon
+Rename	Naam wijzigen
+Rename, Note or Delete…	Naam wijzigen, notitie of verwijderen…
+Renamed to {0}.	Hernoemd naar {0}.
+Restore budget ZIP	Budget herstellen uit ZIP
+Scan QR code	QR-code scannen
+Sign in to {0} from the File menu to sync this budget.	Meld je aan bij {0} via het menu Bestand om dit budget te synchroniseren.
+Signed out of {0}.	Afgemeld bij {0}.
+Syncing…	Synchroniseren…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Het budget staat nu in {0} {1}. Jolly Budget heeft de cloudkopie geopend en houdt die gesynchroniseerd. Blijf deze kopie gebruiken; het origineel op deze computer wordt niet meer bijgewerkt.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Hiermee wordt het budget geüpload naar {0} {1} en daar gesynchroniseerd in plaats van in {2}. De kopie in {2} blijft bestaan, maar krijgt geen wijzigingen meer van deze computer. Zet je andere apparaten ook over op de nieuwe kopie, anders lopen de twee uiteen.
+Undo	Ongedaan maken
+Uploading the budget to {0}…	Budget uploaden naar {0}…
+Apply	Toepassen
+Swap with Payees	Omwisselen met begunstigden
++ Line	+ regel
+Close {0}?	{0} sluiten?
+The account will move to Closed Accounts. Its transactions remain in the budget.	De rekening gaat naar Gesloten rekeningen. De transacties blijven in het budget.
+Imported and matched with a transaction you entered: approve it to accept the match	Geïmporteerd en gekoppeld aan een transactie die je hebt ingevoerd: keur haar goed om de koppeling te accepteren
+Entered automatically: approve it to accept it	Automatisch ingevoerd: keur haar goed om haar te accepteren
+Open from Yandex Disk	Openen vanuit Yandex Disk
+Open from Yandex Disk…	Openen vanuit Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	Rond het aanmelden bij Yandex Disk af in je webbrowser.
+Sync Yandex Disk now	Nu synchroniseren met Yandex Disk
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Geen YNAB-budgetten gevonden in /jolly-budget op Yandex Disk.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Plaats de .ynab4-map van je budget in Yandex Disk /jolly-budget. Wacht tot het uploaden is voltooid en probeer het opnieuw.
+Save a Version	Een versie opslaan
+Version saved.	Versie opgeslagen.
+Open as a copy	Openen als kopie
+Open from Dropbox account…	Openen vanuit Dropbox-account…
+Open from local Dropbox folder…	Openen vanuit lokale Dropbox-map…
+(No Category)	(Geen categorie)
+1 transaction	Aantal transacties: 1
+Add a New Rename Rule	Hernoemregel toevoegen
+Approve	Goedkeuren
+Autocomplete (all payees):	Automatisch aanvullen (alle begunstigden):
+Automatically categorize this payee as:	Deze begunstigde automatisch categoriseren als:
+Categorize As	Categoriseren als
+Category changed.	Categorie gewijzigd.
+Changed the category of {0} transactions.	Categorie van {0} transacties gewijzigd.
+Click to rename	Klik om de naam te wijzigen
+Combine {0} into {1}? Their transactions will be renamed.	{0} samenvoegen met {1}? De namen van hun transacties worden gewijzigd.
+Combined {0} payees.	{0} begunstigden samengevoegd.
+Contains	Bevat
+Ends with	Eindigt op
+For one transaction dated in the future.	Voor één transactie met een datum in de toekomst.
+Imported transactions can't be renamed to a transfer.	Geïmporteerde transacties kunnen niet hernoemd worden tot een overboeking.
+Imported transactions named like this get this payee from now on.	Geïmporteerde transacties met zo’n naam krijgen voortaan deze begunstigde.
+Is	Is
+List and Autocomplete this payee	Deze begunstigde tonen en automatisch aanvullen
+Make recurring…	Terugkerend maken…
+Match	Koppelen
+Matched. Approve it to accept the match.	Gekoppeld. Keur de transactie goed om de koppeling te accepteren.
+Matches: {0}	Overeenkomsten: {0}
+Move to account	Verplaatsen naar rekening
+Move to scheduler…	Verplaatsen naar gepland…
+Moved 1 transaction.	1 transactie verplaatst.
+Moved to Scheduled Transactions.	Verplaatst naar geplande transacties.
+Moved {0} transactions.	{0} transacties verplaatst.
+No other payee matches these rules.	Geen andere begunstigde past bij deze regels.
+Nothing to change.	Niets te wijzigen.
+Nothing was moved.	Er is niets verplaatst.
+Only the rule is added; no payee changes name.	Alleen de regel wordt toegevoegd; geen begunstigde krijgt een andere naam.
+Payee saved.	Begunstigde opgeslagen.
+Payee settings…	Instellingen van begunstigde…
+Payees renamed: {0}	Hernoemde begunstigden: {0}
+Reject (Delete)	Weigeren (verwijderen)
+Remove this rule	Deze regel verwijderen
+Rename Existing Payees	Bestaande begunstigden hernoemen
+Rename Like Payees	Vergelijkbare begunstigden hernoemen
+Rename imported transactions to {0} if payee:	Geïmporteerde transacties hernoemen tot {0} als de begunstigde:
+Rename like payees…	Vergelijkbare begunstigden hernoemen…
+Rename payees that	Begunstigden hernoemen die
+Rename rules saved.	Hernoemregels opgeslagen.
+Starts with	Begint met
+That payee no longer exists.	Die begunstigde bestaat niet meer.
+Their old names become rename rules.	Hun oude namen worden hernoemregels.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Vink één geïmporteerde transactie en één handmatig ingevoerde aan, op dezelfde rekening en voor hetzelfde bedrag.
+Transfer payees can't be combined.	Begunstigden van overboekingen kunnen niet worden samengevoegd.
+Transfers don't get a category automatically.	Overboekingen krijgen niet automatisch een categorie.
+Unmatch	Koppeling opheffen
+Unmatched.	Koppeling opgeheven.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Als dit uit staat, wordt de begunstigde niet voorgesteld tijdens het typen. De transacties blijven ongewijzigd.
+Rename them to	Hernoemen tot
+(used in {0})	(gebruikt in {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} bleven staan (verwerkt, of een overboeking die daar niet heen kan).
+{0} payees will become one:	{0} begunstigden worden er één:
+Back	Terug
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Controleer de synchronisatiestatus in de desktop-app van de opslagdienst en maak het volledige budget offline beschikbaar. Details: {0}
+Close guide	Gids sluiten
+Cloud sync	Cloudsynchronisatie
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Cloudsynchronisatie kon niet starten. Controleer de instellingenmap van de app en log opnieuw in via Cloudaccounts.
+Details	Details
+Dismiss	Sluiten
+Edit balance	Saldo bewerken
+Is {0} your starting balance?	Is {0} je beginsaldo?
+Keep zero balance	Nulsaldo behouden
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Controleer of je bij het juiste account bent ingelogd en of het volledige .ynab4-pakket in de jolly-budget-map staat.
+Personal/Family	Persoonlijk/gezin
+Small Business	Kleine onderneming
+Start walkthrough	Rondleiding starten
+Starting categories	Startcategorieën
+Step {0} of {1}	Stap {0} van {1}
+Take a short tour of categories, accounts, and planning your first month.	Een korte rondleiding langs categorieën, rekeningen en het plannen van je eerste maand.
+The app settings folder is unavailable.	De instellingenmap van de app is niet beschikbaar.
+You can keep this balance or go back and enter another amount.	Je kunt dit saldo houden of teruggaan en een ander bedrag invullen.
+Your new budget is ready	Je nieuwe budget is klaar
+Date of Current Balance:	Datum van huidig saldo:
+You can always change this later	U kunt dit later altijd wijzigen
+Select an Account Type…	Selecteer een rekeningtype…
+This account should affect my budget	Deze rekening moet mijn budget beïnvloeden
+This account should not affect my budget	Deze rekening mag mijn budget niet beïnvloeden
+Edit category	Categorie bewerken
+Hide this category	Deze categorie verbergen
+Delete this category	Deze categorie verwijderen
+Delete Note	Notitie verwijderen
+Click to add a note here	Klik om hier een notitie toe te voegen
+Edit Payees	Begunstigden bewerken
+Budget Categories	Budgetcategorieën
+What date do you want to reconcile against?	Op welke datum wilt u afstemmen?
+What is your account balance on that date?	Wat is het saldo van uw rekening op die datum?
+Fill in all empty budget cells with:	Alle lege budgetvelden invullen met:
+Remove Flag	Markering verwijderen
+Create a New Account	Nieuwe rekening toevoegen
+Budget Account	Budgetrekening
+Off-Budget	Rekening buiten het budget
+Add Category	Categorie toevoegen
+Memorized Payees	Opgeslagen begunstigden
+Budget values used last month	Vorige maand gebudgetteerd
+Average outflows for the last {0} months	Gemiddelde uitgaven over de afgelopen {0} maanden
+Average outflows for the last year	Gemiddelde uitgaven over de afgelopen 12 maanden
+Name:	Naam:
+Current Balance:	Huidig saldo:
+Type:	Type:
+Go to Accounts	Ga naar Rekeningen
+Go to Budget	Ga naar Budget
+Go to Reports	Ga naar Rapporten
+Go to Payee Settings	Ga naar Instellingen voor begunstigden
+Help	Help
+User Guide (English)	Gebruikershandleiding (Engels)
+Getting Started	Aan de slag
+About {0}	Over {0}
+Quit {0}	Stop {0}
+Hide {0}	Verberg {0}
+Hide Others	Verberg andere
+Services	Voorzieningen
+Window	Venster
+Minimize	Minimaliseer
+Zoom	Zoom
+Meet your budget	Maak kennis met je budget
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Gebudgetteerd is wat je toewijst. Uitgaven is wat je uitgeeft. Saldo is wat er overblijft.
+Choose your categories	Kies je categorieën
+Expand a group to see its categories. Use + to add a group or category.	Klap een groep uit om de categorieën te zien. Gebruik + om een groep of categorie toe te voegen.
+Add your first account	Voeg je eerste rekening toe
+Add an on-budget account with its current balance and date to continue.	Voeg een budgetrekening met het huidige saldo en de datum toe om door te gaan.
+Check the starting balance	Controleer het beginsaldo
+Check the account’s starting balance in its register.	Controleer het beginsaldo van de rekening in het register.
+Give Every Dollar a Job	Geef elke euro een taak
+Assign money in the Budgeted column, starting with what you need before payday.	Wijs geld toe in de kolom Gebudgetteerd en begin met wat je nodig hebt tot je loon binnen is.
+Save for a Rainy Day	Spaar voor slechte tijden
+Set aside a little each month for future bills. Unspent amounts carry forward.	Zet elke maand wat opzij voor toekomstige rekeningen. Wat je niet uitgeeft, schuift door.
+Roll with the Punches	Beweeg mee met tegenvallers
+Open an overspent category’s balance and use Cover Overspending to move money.	Open het saldo van een overschreden categorie en gebruik Overschrijding dekken om geld te verplaatsen.
+Live on Last Month’s Income	Leef van het inkomen van vorige maand
+After covering this month’s bills, set aside what you can for next month.	Zijn de rekeningen van deze maand gedekt, zet dan opzij wat je kunt voor volgende maand.
+Next	Volgende
+Account saved.	Rekening opgeslagen.
+Category saved.	Categorie opgeslagen.
+Scheduled transaction saved.	Geplande transactie opgeslagen.
+Scheduled transaction deleted.	Geplande transactie verwijderd.
+Transaction added.	Transactie toegevoegd.
+Transactions approved: {0}	Goedgekeurde transacties: {0}
+Transactions updated: {0}	Bijgewerkte transacties: {0}
+Transactions deleted: {0}	Verwijderde transacties: {0}
+Transactions restored: {0}	Herstelde transacties: {0}
+Account closed.	Rekening gesloten.
+Account reopened.	Rekening heropend.
+Category hidden.	Categorie verborgen.
+Category restored.	Categorie hersteld.
+Budgeted {0} in {1}.	{0} gebudgetteerd in {1}.
+Covered {0} from another category.	{0} gedekt vanuit een andere categorie.
+Moved {0} between categories.	{0} verplaatst tussen categorieën.
+Overspending will come out of next month’s Available to Budget.	De overschrijding gaat volgende maand af van het bedrag dat beschikbaar is om te budgetteren.
+Overspending will carry forward in this category.	De overschrijding schuift door in deze categorie.
+Exported to {0}.	Geëxporteerd naar {0}.
+Could not export: {0}	Exporteren is mislukt: {0}
+Could not import: {0}	Importeren is mislukt: {0}
+Could not read {0}.	Kan {0} niet lezen.
+No transactions to import in {0}.	Geen transacties om te importeren in {0}.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget kan de datums in dit bestand niet lezen. Gebruik MM/DD/YYYY, DD/MM/YYYY of YYYY/MM/DD.
+Open a budget before importing a bank file.	Open een budget voordat je een bankbestand importeert.
+Transactions to import: {0}	Te importeren transacties: {0}
+Choose an account…	Kies een rekening…
+Reconciled transactions: {0}. Reconciled up to {1}.	Afgestemde transacties: {0}. Afgestemd tot en met {1}.
+A balance adjustment was added for the difference.	Voor het verschil is een saldocorrectie toegevoegd.
+Could not restore the budget ZIP: {0}	Kan de budget-ZIP niet herstellen: {0}
+Could not create the budget: {0}	Kan het budget niet maken: {0}
+Pick an account.	Kies een rekening.
+Pick the account to transfer to.	Kies de rekening waarnaar je overboekt.
+Choose how often it repeats.	Kies hoe vaak dit wordt herhaald.
+Enter an outflow or an inflow.	Voer een uitgave of inkomst in.
+Enter the amount to transfer as an outflow.	Voer het over te boeken bedrag in als uitgave.
+Enter a signed amount on each split line.	Voer op elke splitsregel een bedrag met plus- of minteken in.
+Split amounts must add up to {0}.	De gesplitste bedragen moeten samen {0} zijn.
+The date should look like {0}.	De datum moet eruitzien als {0}.
+Give the account a name.	Geef de rekening een naam.
+This transaction has changed. Open it again to edit it.	Deze transactie is gewijzigd. Open haar opnieuw om te bewerken.
+Cleared: click to mark uncleared	Verwerkt: klik om als onverwerkt te markeren
+Uncleared: click to mark cleared	Onverwerkt: klik om als verwerkt te markeren
+Edit Scheduled Transaction	Geplande transactie bewerken
+Save and add another	Opslaan en nog een toevoegen
+To account…	Naar rekening…
+From account…	Van rekening…
+Bank:	Bank:
+Yours:	Van jou:
+No spending in this timeframe	Geen uitgaven in deze periode
+Could not save: {0}	Opslaan is mislukt: {0}
+Saved to {0}.	Opgeslagen in {0}.
+Could not open cloud budgets	Kan de cloudbudgetten niet openen
+Could not download the budget	Kan het budget niet downloaden
+Could not upload the budget	Kan het budget niet uploaden
+The provider did not authorize this connection. Sign in again and approve access in your browser.	De aanbieder heeft deze verbinding niet toegestaan. Log opnieuw in en geef toegang in je browser.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	De aanbieder heeft de toegang geweigerd. Controleer of je het budget mag lezen en schrijven, of log in met het account waarvan het is.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Er staat al een budget met deze naam in de cloud. Open de bestaande kopie of geef het lokale budget een andere naam voordat je het uploadt.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Een benodigd bestand is niet gevonden. Controleer of het volledige .ynab4-pakket in de cloud staat en niet is verplaatst of verwijderd.
+The provider has run out of storage. Free space in your cloud account, then try again.	De opslag bij de aanbieder is vol. Maak ruimte vrij in je cloudaccount en probeer het opnieuw.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	De aanbieder is tijdelijk niet beschikbaar of beperkt het aantal verzoeken. Wacht even en probeer het opnieuw.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget kon de aanbieder niet bereiken. Controleer je internetverbinding en probeer het opnieuw.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Het cloudbudget is gewijzigd terwijl Jolly Budget bezig was. Laat andere apparaten klaar zijn met synchroniseren en probeer het opnieuw.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	De browser is niet teruggekeerd naar Jolly Budget. Sluit andere inlogvensters en probeer het opnieuw. Meldt de aanbieder een omleidingsfout, deel de details dan met support.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget kon niet op deze computer schrijven. Controleer de schijfruimte en of je in de budget- of instellingenmap kunt schrijven.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	De cloudbewerking is onverwacht gestopt. Probeer het opnieuw. Gebeurt het weer, deel de details dan met support.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Controleer of je het budget in je cloudaccount kunt openen en probeer het opnieuw. Blijft het probleem bestaan, deel de details dan met support.
+Open a cloud budget	Een cloudbudget openen
+No budgets found	Geen budgetten gevonden
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Upload het budget vanuit Jolly Budget en log op elk apparaat in met hetzelfde Google-account.
+Check cloud folder	Cloudmap controleren
+Move cloud budget	Cloudbudget verplaatsen
+Find existing budget	Bestaand budget zoeken
+Sign in again	Opnieuw inloggen
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	De gedeelde iCloud-map van Jolly Budget is niet beschikbaar. Schakel iCloud Drive in op deze Mac en open Jolly Budget op je iPhone of iPad met dezelfde Apple Account.
+Enter the phone’s local IPv4 address.	Voer het lokale IPv4-adres van de telefoon in.
+Enter the eight-character passcode shown on the phone.	Voer de toegangscode van acht tekens in die op de telefoon staat.
+Wi-Fi pairing expired.	De wifi-koppeling is verlopen.
+Could not open the user guide.	Kan de gebruikershandleiding niet openen.
+Previous topic	Vorig onderwerp
+Saving…	Opslaan…
+Rename budget	Budget hernoemen
+My budget	Mijn budget
+This budget is read-only.	Dit budget is alleen-lezen.
+The cloud upload is still pending.	Het uploaden naar de cloud is nog niet klaar.
+The synced budget changed. This transaction is outside the current filter.	Het gesynchroniseerde budget is gewijzigd. Deze transactie valt buiten het huidige filter.
+Enter at least two splits that add up to the transaction amount.	Voer minstens twee delen in die samen het transactiebedrag vormen.
+Frequency unavailable	Frequentie niet beschikbaar
+Getting location…	Locatie bepalen…
+Find nearby	Zoeken in de buurt
+No saved payees are nearby.	Geen opgeslagen begunstigden in de buurt.
+No saved payee locations for this budget.	Geen opgeslagen locaties van begunstigden voor dit budget.
+Location saved for {0} on this device.	Locatie van {0} op dit apparaat opgeslagen.
+Could not complete the location action. You can still choose or enter a payee.	De locatieactie kon niet worden voltooid. Je kunt nog steeds een begunstigde kiezen of invoeren.
+Remove from ZIP copy	Uit ZIP-kopie verwijderen
+Remove transaction from the exported copy?	Transactie uit de geëxporteerde kopie verwijderen?
+iCloud Drive is not available.	iCloud Drive is niet beschikbaar.
+A different budget with the same name already exists in /jolly-budget.	Er staat al een ander budget met dezelfde naam in /jolly-budget.
+category.MasterCategory/__PreYNABDebtMaster__	Schulden van voordat u aan de begroting begon
+Turquoise	Turquoise
+Indigo	Indigo
+Graphite	Grafiet
+Sign in to {0}…	Aanmelden bij {0}…
+Stop syncing…	Stoppen met synchroniseren…
+Stop syncing this budget	Stoppen met synchroniseren van dit budget
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Er wordt een kopie bewaard in een map die je kiest, en die kopie wordt geopend. De kopie in {0} blijft staan, maar krijgt de wijzigingen van deze computer niet meer.
+Changes made on other devices since the last sync aren’t included.	Wijzigingen die sinds de laatste synchronisatie op andere apparaten zijn gemaakt, zijn niet inbegrepen.
+Signed in to {0}.	Aangemeld bij {0}.
+This budget is now only on this computer, in {0}.	Dit budget staat nu alleen op deze computer, in {0}.
+Choose folder…	Map kiezen…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Kies een map die niet door Dropbox of iCloud Drive wordt gesynchroniseerd.

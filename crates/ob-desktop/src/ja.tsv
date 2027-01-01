@@ -1,0 +1,780 @@
+File	ファイル
+Appearance	外観
+Budget	予算
+Reports	レポート
+All Accounts	すべての口座
+Budget Accounts	予算内口座
+Off-Budget Accounts	予算外口座
+Closed Accounts	閉鎖済みの口座
+Open Budget…	予算を開く…
+Open Budget	予算を開く
+Import transactions…	取引をインポート…
+Export budget ZIP…	予算をZIPでエクスポート…
+Budget Properties…	予算の設定…
+Budget Properties	予算の設定
+Reload	再読み込み
+Blue	青
+Forest	深緑
+Plum	プラム
+Custom accent…	アクセント色を指定…
+Currency	通貨
+Language	言語
+Save Changes	変更を保存
+Cancel	キャンセル
+Ready.	準備完了。
+Budget formats saved.	予算の書式を保存しました。
+Search currencies	通貨を検索
+Import transactions	取引をインポート
+Choose statement…	取引明細を選択…
+Skip this guide next time	次回からこの案内を表示しない
+Download a statement from your bank or credit card provider.	銀行またはカード発行会社から取引明細をダウンロードしてください。
+Recommended when your bank offers either format.	金融機関がいずれかの形式に対応している場合は、その形式の使用をおすすめします。
+Choose an account and check the date format in the import preview.	口座を選択し、インポートのプレビューで日付の形式を確認してください。
+Edit Transactions	取引を編集
+Import	インポート
+Hide reconciled	照合済みの取引を非表示
+All Dates	すべての日付
+This Month	今月
+Last Month	先月
+This Year	今年
+Show	表示
+Show all	すべて表示
+Account	口座
+Date	日付
+Payee	取引先
+Category	カテゴリ
+Memo	メモ
+Outflow	出金
+Inflow	入金
+Done	完了
+Check number	小切手番号
+Add a new transaction	取引を追加
+Make a transfer	口座間で振替
+Scheduled Transactions	予定取引
+Cleared Balance	確認済み残高
+Uncleared Transactions	未確認の取引
+Working Balance	現在残高
+Reconcile Account	口座を照合
+Spending By Category	カテゴリ別の支出
+Spending By Payee	取引先別の支出
+Spending Trends	支出の推移
+Income v. Expense	収入と支出
+Net Worth	純資産
+Debts	負債
+Assets	資産
+Month	月
+Export	エクスポート
+Timeframe:	期間：
+Categories:	カテゴリ：
+Payees:	取引先：
+Accounts:	口座：
+All Categories	すべてのカテゴリ
+All Payees	すべての取引先
+Budgeted	予算配分済み
+Outflows	出金
+Balance	残高
+Categories	カテゴリ
+Available to Budget	予算に配分できる金額
+Overbudgeted	予算超過
+Move money	予算額を移動
+Move Money…	予算額を移動…
+Save	保存
+Search	検索
+Add	追加
+Approve Transaction	取引を承認
+Calculator	電卓
+Close	閉じる
+Close Account…	口座を閉鎖…
+Close account	口座を閉鎖
+Create Account	口座を作成
+Custom accent	アクセント色を指定
+Dates are written as	日付の表示順
+Delete Scheduled Transaction	予定取引を削除
+Edit Transaction…	取引を編集…
+Enter a six-digit hex color.	6桁の16進数カラーコードを入力してください。
+Export edited ZIP	編集済みのZIPをエクスポート
+Import Preview	インポートのプレビュー
+Mark as Cleared	確認済みにする
+Mark as Uncleared	未確認に戻す
+Memos:	メモ：
+Name	名前
+Reconcile	照合
+Reopen Account	口座を再開
+Take overspending from next month	支出超過額を翌月の予算から差し引く
+Type	種類
+Use amount	この金額を使用
+Uncategorized	未分類
+Choose category	カテゴリを選択
+Search payees	取引先を検索
+Choose saved payee	保存済みの取引先を選択
+Choose date	日付を選択
+Previous month	前の月
+Next month	次の月
+Calculate amount	金額を計算
+Amount	金額
+Signed amount	符号付き金額
+Split memo	分割のメモ
+Remove split line	分割行を削除
+Add split line	分割行を追加
+No flag	フラグなし
+Red	赤
+Orange	オレンジ
+Yellow	黄
+Green	緑
+Purple	紫
+Show reconciled	照合済みの取引を表示
+Last Year	昨年
+Custom	カスタム
+Open all	すべて展開
+Close all	すべて折りたたむ
+Income	収入
+Expenses	支出
+Total	合計
+Choose destination	移動先を選択
+Move	移動
+Enter a positive amount.	正の金額を入力してください。
+Enter a valid amount.	有効な金額を入力してください。
+Enter a valid date.	有効な日付を入力してください。
+Cannot divide by zero.	ゼロで割ることはできません。
+Enter a second amount.	2つ目の金額を入力してください。
+Result is out of range.	結果が範囲外です。
+Enter a nonnegative amount.	0以上の金額を入力してください。
+Transaction saved.	取引を保存しました。
+January	1月
+February	2月
+March	3月
+April	4月
+May	5月
+June	6月
+July	7月
+August	8月
+September	9月
+October	10月
+November	11月
+December	12月
+Jan	1月
+Feb	2月
+Mar	3月
+Apr	4月
+Jun	6月
+Jul	7月
+Aug	8月
+Sep	9月
+Oct	10月
+Nov	11月
+Dec	12月
+Latest 3 Months	直近3か月
+Timeframe	期間
+From:	開始：
+Through:	終了：
+{0} to {1}	{0}から{1}まで
+Spending	支出
+All Other Categories	その他すべてのカテゴリ
+All Other Payees	その他すべての取引先
+Total Spending	支出合計
+Select All	すべて選択
+Select None	選択をすべて解除
+{0} of {1} Categories	{1}件中{0}件のカテゴリ
+{0} of {1} Payees	{1}件中{0}件の取引先
+Not Budgeted in {0}	{0}の未配分額
+Overspent in {0}	{0}の支出超過額
+Income for {0}	{0}の収入
+Budgeted in {0}	{0}の予算配分額
+From {0} · {1}	移動元：{0} · {1}
+Total Income	収入合計
+Total Expenses	支出合計
+Net Income	純収入
+Save this report as a CSV file	このレポートをCSVファイルとして保存
+Mo	月
+Tu	火
+We	水
+Th	木
+Fr	金
+Sa	土
+Su	日
+Month year	{1}年{0}
+Short month year	{1} {0}
+Transfer : {0}	振替：{0}
+month.January	1月
+month.February	2月
+month.March	3月
+month.April	4月
+month.May	5月
+month.June	6月
+month.July	7月
+month.August	8月
+month.September	9月
+month.October	10月
+month.November	11月
+month.December	12月
+month.Jan	1月
+month.Feb	2月
+month.Mar	3月
+month.Apr	4月
+month.Jun	6月
+month.Jul	7月
+month.Aug	8月
+month.Sep	9月
+month.Oct	10月
+month.Nov	11月
+month.Dec	12月
+month.May.short	5月
+Add a Category	カテゴリを追加
+Added {0}.	{0}を追加しました。
+Income for this month	今月の収入
+Income for next month	翌月の収入
+This needs a category	この取引のカテゴリを選択してください
+ Split (Multiple Categories)…	 分割（複数のカテゴリ）…
+Category…	カテゴリ…
+(none)	（なし）
+Transfer	振替
+into:	移動先：
+(remembered)	（保存済み）
+Negative for outflow, positive for inflow	出金は負の金額、入金は正の金額
+Add a Master Category	カテゴリグループを追加
+Add a master category	カテゴリグループを追加
+Carry overspending forward (red arrow)	支出超過を翌月に繰り越す（赤い矢印）
+Clear search	検索をクリア
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	取引明細の残高と日付を入力してください。その日までの確認済み取引は照合済みになり、差額は調整として記録されます。
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	銀行ファイル（OFX、QFX、QIF、CSV）から取引をインポート
+Export budget ZIP	予算をZIPでエクスポート
+Import Transactions	取引をインポート
+Import successful	インポートが完了しました
+Import transactions from a bank file	銀行ファイルから取引をインポート
+Open a YNAB 4 budget (.ynab4)	YNAB 4の予算（.ynab4）を開く
+Export report	レポートをエクスポート
+Schedule a new transaction	新しい取引を予定に追加
+Schedule a transfer	振替を予定に追加
+Search {0}	{0}を検索
+Search All Accounts	すべての口座を検索
+Frequency	頻度
+Once	1回のみ
+Daily	毎日
+Weekly	毎週
+Every other week	隔週
+Twice a month	月に2回
+Every 4 weeks	4週間ごと
+Monthly	毎月
+Every other month	2か月ごと
+Every 3 months	3か月ごと
+Every 4 months	4か月ごと
+Twice a year	年に2回
+Yearly	毎年
+Every other year	2年ごと
+Frequency…	頻度…
+All Income Sources	すべての収入源
+category.MasterCategory/__Hidden__	非表示のカテゴリ
+category.A4	寄付
+category.A5	什一献金
+category.A6	慈善寄付
+category.A7	毎月の請求
+category.A8	家賃・住宅ローン
+category.A9	電話代
+category.A10	インターネット代
+category.A11	ケーブルテレビ
+category.A12	電気代
+category.A13	水道代
+category.A14	ガス・プロパン・灯油代
+category.A15	日常の支出
+category.A16	食料品
+category.A17	燃料代
+category.A18	小遣い
+category.A19	外食
+category.A20	医療費
+category.A21	衣服
+category.A22	日用品
+category.A23	不測の出費に備える資金
+category.A24	緊急予備資金
+category.A25	車の修理
+category.A26	住宅の維持費
+category.A27	自動車保険
+category.A28	生命保険
+category.A29	医療保険
+category.A30	誕生日
+category.A31	クリスマス
+category.A32	貯蓄目標
+category.A33	車の買い替え
+category.A34	休暇
+category.A35	債務
+category.A36	自動車ローンの返済
+category.A37	学生ローンの返済
+category.A38	個人ローンの返済
+Checking	決済用口座
+Savings	貯蓄口座
+Credit Card	クレジットカード
+Cash	現金
+Line of Credit	融資枠
+PayPal	PayPal
+Merchant Account	加盟店口座
+Investment Account	投資口座
+Mortgage	住宅ローン
+Other Asset	その他の資産
+Other Liability	その他の負債
+Budget account	予算内口座
+Arabic	アラビア語
+Open from Google Drive…	Google ドライブから開く…
+Open iCloud Drive budget…	iCloud Drive の予算を開く…
+Sync now	今すぐ同期
+Cloud accounts	クラウドアカウント
+Sign out of	サインアウト:
+synced	同期済み
+syncing…	同期中…
+read-only	読み取り専用
+Budget updated from	予算を更新しました:
+OK	OK
+Upload to	アップロード:
+Move to	移動:
+Pair with mobile over Wi-Fi…	Wi-Fiでスマートフォンとペアリング…
+On your phone, open Wi-Fi Sync and scan this code.	スマートフォンでWi-Fi同期を開き、このコードを読み取ります。
+OR	または
+Rose	ローズ
+Gold	ゴールド
+Use system language	システムの言語を使う
+Formats	表示形式
+Saved in the budget, so every device shows amounts and dates this way.	予算に保存され、すべてのデバイスで金額と日付がこの形式で表示されます。
+Numbers	数値
+Dates	日付
+How amounts and dates will look.	金額と日付の表示例です。
+This computer	このコンピュータ
+Only changes how Jolly Budget looks here.	このコンピュータでの Jolly Budget の表示だけが変わります。
+Time	時刻
+Sync	同期
+Keep this budget up to date on your other devices.	ほかのデバイスでもこの予算を最新に保ちます。
+Synced with	同期先:
+Syncing now…	同期中…
+Last synced at	最終同期:
+Waiting for the first sync.	最初の同期を待っています。
+In your Dropbox folder	Dropbox フォルダ内
+The Dropbox desktop app keeps it in sync.	Dropbox デスクトップアプリが同期します。
+In iCloud Drive	iCloud Drive 内
+macOS keeps it in sync.	macOS が同期します。
+Only on this computer	このコンピュータのみ
+Upload it to sync with your phone and other computers.	アップロードすると、スマートフォンやほかのコンピュータと同期できます。
+Using the Dropbox desktop app?	Dropbox デスクトップアプリを使っていますか？
+Copy to your Dropbox folder	Dropbox フォルダにコピー
+Nothing has changed.	変更はありません。
+Quick Budget	クイック予算
+Amount budgeted last month	先月の予算額
+Outflows last month	先月の支出
+Average outflows for last year	昨年の平均支出
+Total scheduled outflows this month	今月の予定支出の合計
+Updated {0} empty allocations.	{0} 件の空の割り当てを更新しました。
+Average outflows for last {0} months	直近 {0} か月の平均支出
+Average outflows for last year (only {0} months available)	昨年の平均支出（{0} か月分のみ）
+Balance to {0}	残高を {0} に
+Load Another Version	別のバージョンを読み込む
+There are no backups available yet	まだバックアップはありません
+Make a Fresh Start…	最初からやり直す…
+Load the version saved on {0}?	{0} に保存されたバージョンを読み込みますか？
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	現在の予算を先にバックアップするので、このメニューからもう一度読み込めます。他のデバイスは次に予算を開いたときに選んだバージョンを読み込みます。
+Load This Version	このバージョンを読み込む
+Make a fresh start with your budget	予算を最初からやり直す
+Delete everything before:	この日付より前をすべて削除：
+ALL DATES	すべての日付
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	口座、予定取引、予算カテゴリは保持され、すべての取引と予算データが削除されます。これにより、設定をやり直さずに今日から予算を立てられます。必要なときのために現在の予算のコピーが保存されます。
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	口座残高は残した取引だけで計算されます。その後、各口座を照合して残高を設定してください。
+Make a Fresh Start	最初からやり直す
+Loaded the version saved on {0}.	{0} に保存されたバージョンを読み込みました。
+Erased all transactions and budget data prior to {0}.	{0} より前のすべての取引と予算データを消去しました。
+Erased all transactions and budget data.	すべての取引と予算データを消去しました。
+A copy was saved as "{0}".	コピーを「{0}」として保存しました。
+Move to Group	グループへ移動
+Category moved.	カテゴリを移動しました。
+Category group moved.	カテゴリグループを移動しました。
+Account moved.	口座を移動しました。
+Transfer updated.	振替を更新しました。
+{0} transactions	{0} 件の取引
+Move Up	上へ移動
+Move Down	下へ移動
+Light	ライト
+Dark	ダーク
+High Contrast	ハイコントラスト
+Active budget	使用中の予算
+Activity	取引額
+Add Account	口座を追加
+All transactions	すべての取引
+Amount needed: {0}	必要な金額：{0}
+Browse for a budget snapshot	保存済みの予算のコピーを探す
+Budget name	予算名
+Changes synced.	変更を同期しました。
+Cleared	決済済み
+Could not enter scheduled transactions: {0}	予定取引を登録できませんでした：{0}
+Could not open or save that budget.	予算を開くか保存することができませんでした。
+Could not select a budget archive.	予算のアーカイブを選択できませんでした。
+Cover Overspending	使いすぎを補填
+Create a new budget	新しい予算を作成
+Delete	削除
+Download	ダウンロード
+Dropbox Sync	Dropbox 同期
+Edit	編集
+Edit Scheduled Transfer	予定振替を編集
+Edit budget	予算を編集
+End pairing	ペアリングを終了
+Enter a budget name.	予算名を入力してください。
+Enter a name for your first account.	最初の口座名を入力してください。
+Enter due transactions	期日が来た取引を登録
+Entered scheduled transactions ({0}). They’re waiting for approval.	予定取引を {0} 件登録しました。承認待ちです。
+Expected a YNAB 4 budget snapshot.	保存済みの YNAB 4 予算のコピーが必要です。
+First account name	最初の口座名
+Flag	フラグ
+Go	移動
+Hidden Categories	非表示のカテゴリ
+Hide Category	カテゴリを非表示にする
+IP address	IP アドレス
+Needs approval	承認待ち
+New Budget…	新しい予算…
+New transaction	新しい取引
+No matches	一致する項目がありません
+No matching transactions	一致する取引がありません
+No transactions this month	今月の取引はありません
+No transfer	振替なし
+None due	期日が来た取引はありません
+Note	メモ
+On-Budget Accounts	予算対象口座
+Open Recent	最近使った予算を開く
+Open a budget on this device	このデバイスにある予算を開く
+Open from Dropbox	Dropbox から開く
+Open from Google Drive	Google ドライブから開く
+Open from iCloud Drive	iCloud Drive から開く
+Opened {0}.	予算「{0}」を開きました。
+Pair manually	手動でペアリング
+Passcode	パスコード
+Pending sync	同期を保留中
+Reconciled	照合済み
+Restore a budget from ZIP	ZIP ファイルから予算を復元
+Restore budget ZIP…	ZIP から予算を復元…
+Saved budgets	保存済みの予算
+Scan desktop QR code	コンピューターの QR コードをスキャン
+Search transactions	取引を検索
+Set allocation	割り当て額を設定
+Set up your budget	予算を設定
+Settings	設定
+Split	分割
+Start pairing	ペアリングを開始
+Sync with a computer over Wi-Fi	Wi-Fi でコンピューターと同期
+System default	システムの既定値
+The budget file is larger than 64 MB.	予算ファイルのサイズが 64 MB を超えています。
+Transaction	取引
+Transactions	取引
+Transfer to	振替先
+Try again	再試行
+Uncleared	未決済
+Unhide Category	カテゴリを再表示
+Upload	アップロード
+Waiting for desktop…	コンピューターの接続を待っています…
+Wi-Fi Sync	Wi-Fi 同期
+Amount to cover {0}	補填する金額: {0}
+Budget refreshed from Dropbox.	Dropbox から予算を更新しました。
+Budget refreshed from iCloud Drive.	iCloud Drive から予算を更新しました。
+Budget refreshed.	予算を更新しました。
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	このコンピュータの設定フォルダが見つからないため、クラウドのサインイン情報を保存できません。
+Choose a payee to rename it or combine others into it.	名前を変更する取引先、またはほかの取引先を統合する先を選択してください。
+Choose where to restore the budget	予算の復元先を選択
+Close all master categories	すべてのカテゴリグループを折りたたむ
+Cloud budgets	クラウドの予算
+Cloud sync failed: {0}	クラウド同期に失敗しました: {0}
+Combine payees	取引先を統合
+Copy to Dropbox with a new name	新しい名前で Dropbox にコピー
+Could not set up this computer’s budget identity.	このコンピュータの予算 ID を設定できませんでした。
+Cover Overspending…	使いすぎを補填…
+Deleted {0}.	{0} を削除しました。
+Downloading the budget from {0}…	{0} から予算をダウンロードしています…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Dropbox にサインインするには、ファイルにアクセスできる Dropbox アプリのアプリキーが必要です。Jolly Budget を起動する前に OB_DROPBOX_APP_KEY を設定してください。
+Edit Account	口座を編集
+Edit Account…	口座を編集…
+End Wi-Fi pairing before opening another budget.	別の予算を開く前に Wi-Fi ペアリングを終了してください。
+Enter details manually	詳細を手動で入力
+Export budget and register	予算と取引記録をエクスポート
+Export budget and register (CSV, QIF)…	予算と取引記録をエクスポート (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Web ブラウザで Dropbox へのサインインを完了してください。
+Finish signing in to Google Drive in your web browser.	Web ブラウザで Google Drive へのサインインを完了してください。
+Looking for budgets in {0}…	{0} で予算を探しています…
+Master category	カテゴリグループ
+Mobile budget synced.	モバイルの予算を同期しました。
+Month note saved.	月のメモを保存しました。
+New Budget	新しい予算
+No category can cover the shortfall in this view.	この表示では、不足分を補填できるカテゴリがありません。
+On your phone, open Wi-Fi Sync and choose Start pairing.	スマートフォンで「Wi-Fi 同期」を開き、「ペアリングを開始」を選んでください。
+Only a category no transaction uses can be deleted.	削除できるのは、どの取引にも使われていないカテゴリだけです。
+Only an empty master category can be deleted.	削除できるのは、空のカテゴリグループだけです。
+Open Dropbox budget…	Dropbox の予算を開く…
+Open all master categories	すべてのカテゴリグループを展開
+Payee Settings	取引先の設定
+Phone IP address	スマートフォンの IP アドレス
+Phone passcode	スマートフォンのパスコード
+Rename	名前を変更
+Rename, Note or Delete…	名前変更・メモ・削除…
+Renamed to {0}.	名前を {0} に変更しました。
+Restore budget ZIP	ZIP から予算を復元
+Scan QR code	QR コードをスキャン
+Sign in to {0} from the File menu to sync this budget.	この予算を同期するには、「ファイル」メニューから {0} にサインインしてください。
+Signed out of {0}.	{0} からサインアウトしました。
+Syncing…	同期しています…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	予算は {0} {1} に移りました。Jolly Budget はクラウドのコピーを開き、同期を維持しています。今後はこのコピーを使ってください。このコンピュータの元の予算は更新されなくなります。
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	予算を {0} {1} にアップロードし、{2} ではなくそちらで同期します。{2} のコピーは残りますが、このコンピュータでの変更は反映されなくなります。ほかのデバイスも新しいコピーに切り替えてください。そうしないと、2 つのコピーの内容がずれていきます。
+Undo	元に戻す
+Uploading the budget to {0}…	{0} に予算をアップロードしています…
+Apply	適用
+Swap with Payees	取引先と入れ替える
++ Line	+ 行
+Close {0}?	{0} を閉じますか?
+The account will move to Closed Accounts. Its transactions remain in the budget.	この口座は閉じた口座に移動します。取引は予算に残ります。
+Imported and matched with a transaction you entered: approve it to accept the match	インポートされ、入力済みの取引と照合されました: 照合を受け入れるには承認してください
+Entered automatically: approve it to accept it	自動で入力されました: 受け入れるには承認してください
+Open from Yandex Disk	Yandex Diskから開く
+Open from Yandex Disk…	Yandex Diskから開く…
+Finish signing in to Yandex Disk in your web browser.	Web ブラウザで Yandex Disk へのサインインを完了してください。
+Sync Yandex Disk now	Yandex Disk と今すぐ同期
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Yandex Diskの /jolly-budget に YNAB の予算が見つかりません。
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	予算の .ynab4 フォルダを Yandex Disk /jolly-budget に入れ、アップロードが終わるまで待ってから、もう一度お試しください。
+Save a Version	バージョンを保存
+Version saved.	バージョンを保存しました。
+Open as a copy	コピーとして開く
+Open from Dropbox account…	Dropbox アカウントから開く…
+Open from local Dropbox folder…	ローカルの Dropbox フォルダーから開く…
+(No Category)	（カテゴリなし）
+1 transaction	1 件の取引
+Add a New Rename Rule	名前変更ルールを追加
+Approve	承認
+Autocomplete (all payees):	自動入力（すべての取引先）：
+Automatically categorize this payee as:	この取引先を自動的に次のカテゴリに分類：
+Categorize As	カテゴリを設定
+Category changed.	カテゴリを変更しました。
+Changed the category of {0} transactions.	{0} 件の取引のカテゴリを変更しました。
+Click to rename	クリックして名前を変更
+Combine {0} into {1}? Their transactions will be renamed.	{0} を {1} に統合しますか？それらの取引の名前が変わります。
+Combined {0} payees.	{0} 件の取引先を統合しました。
+Contains	を含む
+Ends with	で終わる
+For one transaction dated in the future.	未来の日付の取引 1 件に使えます。
+Imported transactions can't be renamed to a transfer.	インポートした取引の名前を振替に変更することはできません。
+Imported transactions named like this get this payee from now on.	今後、このような名前のインポート取引にはこの取引先が設定されます。
+Is	と一致
+List and Autocomplete this payee	この取引先を一覧に表示して自動入力する
+Make recurring…	定期取引にする…
+Match	照合
+Matched. Approve it to accept the match.	照合しました。照合を確定するには取引を承認してください。
+Matches: {0}	一致：{0}
+Move to account	口座へ移動
+Move to scheduler…	予定取引へ移動…
+Moved 1 transaction.	1 件の取引を移動しました。
+Moved to Scheduled Transactions.	予定取引へ移動しました。
+Moved {0} transactions.	{0} 件の取引を移動しました。
+No other payee matches these rules.	これらのルールに一致するほかの取引先はありません。
+Nothing to change.	変更するものはありません。
+Nothing was moved.	何も移動しませんでした。
+Only the rule is added; no payee changes name.	ルールだけが追加され、取引先の名前は変わりません。
+Payee saved.	取引先を保存しました。
+Payee settings…	取引先の設定…
+Payees renamed: {0}	名前が変わる取引先：{0}
+Reject (Delete)	却下（削除）
+Remove this rule	このルールを削除
+Rename Existing Payees	既存の取引先の名前を変更
+Rename Like Payees	類似した取引先の名前を変更
+Rename imported transactions to {0} if payee:	取引先が次の条件のとき、インポートした取引の名前を {0} に変更：
+Rename like payees…	類似した取引先の名前を変更…
+Rename payees that	名前を変更する取引先の条件
+Rename rules saved.	名前変更ルールを保存しました。
+Starts with	で始まる
+That payee no longer exists.	その取引先はもう存在しません。
+Their old names become rename rules.	以前の名前は名前変更ルールになります。
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	同じ口座で同じ金額の、インポートした取引と手入力の取引を 1 件ずつ選んでください。
+Transfer payees can't be combined.	振替の取引先は統合できません。
+Transfers don't get a category automatically.	振替にはカテゴリが自動で設定されません。
+Unmatch	照合を解除
+Unmatched.	照合を解除しました。
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	オフにすると、入力中にこの取引先が候補に出ません。取引はそのままです。
+Rename them to	新しい名前
+(used in {0})	（{0} で使用）
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} 件はそのままです（確認済み、またはそこへ移動できない振替）。
+{0} payees will become one:	{0} 件の取引先が 1 つになります：
+Back	戻る
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	ストレージサービスのデスクトップアプリで同期状態を確認し、予算全体をオフラインで使えるようにしてください。詳細：{0}
+Close guide	ガイドを閉じる
+Cloud sync	クラウド同期
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	クラウド同期を開始できませんでした。アプリの設定フォルダを確認し、クラウドアカウントからもう一度サインインしてください。
+Details	詳細
+Dismiss	閉じる
+Edit balance	残高を編集
+Is {0} your starting balance?	{0} が開始残高ですか？
+Keep zero balance	残高 0 のままにする
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	正しいアカウントにサインインしていること、.ynab4 パッケージ全体が jolly-budget フォルダにあることを確認してください。
+Personal/Family	個人/家族
+Small Business	小規模ビジネス
+Start walkthrough	ツアーを開始
+Starting categories	初期カテゴリ
+Step {0} of {1}	ステップ {0}/{1}
+Take a short tour of categories, accounts, and planning your first month.	カテゴリ、口座、最初の月の計画を簡単に紹介します。
+The app settings folder is unavailable.	アプリの設定フォルダを利用できません。
+You can keep this balance or go back and enter another amount.	この残高のままにするか、戻って別の金額を入力できます。
+Your new budget is ready	新しい予算の準備ができました
+Date of Current Balance:	現在残高の日付：
+You can always change this later	後でいつでも変更できます
+Select an Account Type…	口座の種類を選択…
+This account should affect my budget	この口座を予算に反映する
+This account should not affect my budget	この口座を予算に反映しない
+Edit category	カテゴリを編集
+Hide this category	このカテゴリを非表示にする
+Delete this category	このカテゴリを削除
+Delete Note	メモを削除
+Click to add a note here	クリックしてここにメモを追加
+Edit Payees	取引先を編集
+Budget Categories	予算カテゴリ
+What date do you want to reconcile against?	どの日付で照合しますか？
+What is your account balance on that date?	その日付の口座残高はいくらですか？
+Fill in all empty budget cells with:	空の予算欄をすべて次の値で埋める：
+Remove Flag	フラグを外す
+Create a New Account	口座を追加
+Budget Account	予算内口座
+Off-Budget	予算外口座
+Add Category	カテゴリを追加
+Memorized Payees	保存済みの取引先
+Budget values used last month	先月の予算額
+Average outflows for the last {0} months	直近 {0} か月の平均支出
+Average outflows for the last year	昨年の平均支出
+Name:	名前：
+Current Balance:	現在残高：
+Type:	種類：
+Go to Accounts	口座へ移動
+Go to Budget	予算へ移動
+Go to Reports	レポートへ移動
+Go to Payee Settings	取引先の設定へ移動
+Help	ヘルプ
+User Guide (English)	ユーザーガイド（英語）
+Getting Started	はじめに
+About {0}	{0}について
+Quit {0}	{0}を終了
+Hide {0}	{0}を隠す
+Hide Others	ほかを隠す
+Services	サービス
+Window	ウインドウ
+Minimize	しまう
+Zoom	拡大／縮小
+Meet your budget	予算の見方を知る
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	「予算配分済み」は割り当てた金額、「出金」は使った金額、「残高」は残っている金額です。
+Choose your categories	カテゴリを選ぶ
+Expand a group to see its categories. Use + to add a group or category.	グループを開くとカテゴリが表示されます。＋でグループやカテゴリを追加できます。
+Add your first account	最初の口座を追加する
+Add an on-budget account with its current balance and date to continue.	続けるには、現在の残高と日付を入れて予算内口座を追加してください。
+Check the starting balance	開始残高を確認する
+Check the account’s starting balance in its register.	口座の明細で開始残高を確認してください。
+Give Every Dollar a Job	すべてのお金に役割を与える
+Assign money in the Budgeted column, starting with what you need before payday.	「予算配分済み」の列でお金を配分します。まずは次の給料日までに必要な分から始めましょう。
+Save for a Rainy Day	もしもに備えて貯める
+Set aside a little each month for future bills. Unspent amounts carry forward.	将来の請求に備えて毎月少しずつ取り分けます。使わなかった分は翌月に繰り越されます。
+Roll with the Punches	予想外の出来事に合わせる
+Open an overspent category’s balance and use Cover Overspending to move money.	超過したカテゴリの残高を開き、「予算超過を補填」でお金を移動します。
+Live on Last Month’s Income	先月の収入で暮らす
+After covering this month’s bills, set aside what you can for next month.	今月の支払い分を確保したら、来月分をできる範囲で取り分けましょう。
+Next	次へ
+Account saved.	口座を保存しました。
+Category saved.	カテゴリを保存しました。
+Scheduled transaction saved.	予定取引を保存しました。
+Scheduled transaction deleted.	予定取引を削除しました。
+Transaction added.	取引を追加しました。
+Transactions approved: {0}	承認した取引：{0}件
+Transactions updated: {0}	更新した取引：{0}件
+Transactions deleted: {0}	削除した取引：{0}件
+Transactions restored: {0}	元に戻した取引：{0}件
+Account closed.	口座を閉じました。
+Account reopened.	口座を再開しました。
+Category hidden.	カテゴリを非表示にしました。
+Category restored.	カテゴリを元に戻しました。
+Budgeted {0} in {1}.	{1}に{0}を配分しました。
+Covered {0} from another category.	別のカテゴリから{0}を補填しました。
+Moved {0} between categories.	カテゴリ間で{0}を移動しました。
+Overspending will come out of next month’s Available to Budget.	超過分は翌月の予算に配分できる金額から差し引かれます。
+Overspending will carry forward in this category.	超過分はこのカテゴリで繰り越されます。
+Exported to {0}.	{0}に書き出しました。
+Could not export: {0}	書き出せませんでした：{0}
+Could not import: {0}	読み込めませんでした：{0}
+Could not read {0}.	{0}を読み取れませんでした。
+No transactions to import in {0}.	{0}に読み込む取引がありません。
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	このファイルの日付を読み取れません。MM/DD/YYYY、DD/MM/YYYY、YYYY/MM/DDのいずれかを使ってください。
+Open a budget before importing a bank file.	銀行ファイルを読み込む前に予算を開いてください。
+Transactions to import: {0}	読み込む取引：{0}件
+Choose an account…	口座を選択…
+Reconciled transactions: {0}. Reconciled up to {1}.	照合した取引：{0}件。{1}まで照合しました。
+A balance adjustment was added for the difference.	差額分の残高調整を追加しました。
+Could not restore the budget ZIP: {0}	予算ZIPを復元できませんでした：{0}
+Could not create the budget: {0}	予算を作成できませんでした：{0}
+Pick an account.	口座を選んでください。
+Pick the account to transfer to.	振替先の口座を選んでください。
+Choose how often it repeats.	繰り返しの頻度を選んでください。
+Enter an outflow or an inflow.	出金または入金を入力してください。
+Enter the amount to transfer as an outflow.	振替金額は出金として入力してください。
+Enter a signed amount on each split line.	分割の各行に符号付きの金額を入力してください。
+Split amounts must add up to {0}.	分割金額の合計は{0}にしてください。
+The date should look like {0}.	日付は{0}の形式で入力してください。
+Give the account a name.	口座に名前を付けてください。
+This transaction has changed. Open it again to edit it.	この取引は変更されています。編集するには開き直してください。
+Cleared: click to mark uncleared	確認済み：クリックすると未確認にします
+Uncleared: click to mark cleared	未確認：クリックすると確認済みにします
+Edit Scheduled Transaction	予定取引を編集
+Save and add another	保存して続けて追加
+To account…	振替先の口座…
+From account…	振替元の口座…
+Bank:	銀行：
+Yours:	入力分：
+No spending in this timeframe	この期間の支出はありません
+Could not save: {0}	保存できませんでした：{0}
+Saved to {0}.	{0}に保存しました。
+Could not open cloud budgets	クラウドの予算を開けませんでした
+Could not download the budget	予算をダウンロードできませんでした
+Could not upload the budget	予算をアップロードできませんでした
+The provider did not authorize this connection. Sign in again and approve access in your browser.	プロバイダがこの接続を許可しませんでした。もう一度サインインし、ブラウザでアクセスを承認してください。
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	プロバイダにアクセスを拒否されました。予算の読み書き権限があるか確認するか、予算を所有するアカウントでサインインしてください。
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	同じ名前の予算がすでにクラウドにあります。既存のコピーを開くか、このコンピュータの予算の名前を変えてからアップロードしてください。
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	必要なファイルが見つかりません。.ynab4パッケージ全体がクラウドにあり、移動や削除がされていないか確認してください。
+The provider has run out of storage. Free space in your cloud account, then try again.	プロバイダの空き容量がありません。クラウドアカウントの空きを増やしてから、もう一度お試しください。
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	プロバイダが一時的に利用できないか、要求を制限しています。しばらく待ってから、もう一度お試しください。
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	プロバイダに接続できませんでした。インターネット接続を確認して、もう一度お試しください。
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	処理中にクラウドの予算が変更されました。ほかのデバイスの同期が終わってから、もう一度お試しください。
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	ブラウザからJolly Budgetに戻りませんでした。ほかのサインイン画面を閉じて、もう一度お試しください。リダイレクトエラーが表示される場合は、詳細をサポートにお知らせください。
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	このコンピュータに書き込めませんでした。ディスクの空き容量と、予算または設定フォルダに書き込めるかを確認してください。
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	クラウドの処理が予期せず停止しました。もう一度お試しください。再び停止する場合は、詳細をサポートにお知らせください。
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	クラウドアカウントで予算を開けるか確認して、もう一度お試しください。問題が続く場合は、詳細をサポートにお知らせください。
+Open a cloud budget	クラウドの予算を開く
+No budgets found	予算が見つかりません
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Jolly Budgetから予算をアップロードし、すべてのデバイスで同じGoogleアカウントにサインインしてください。
+Check cloud folder	クラウドフォルダを確認
+Move cloud budget	クラウドの予算を移動
+Find existing budget	既存の予算を探す
+Sign in again	もう一度サインイン
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Jolly Budgetの共有iCloudフォルダを利用できません。このMacでiCloud Driveを有効にし、同じApple AccountのiPhoneまたはiPadでJolly Budgetを開いてください。
+Enter the phone’s local IPv4 address.	携帯電話のローカルIPv4アドレスを入力してください。
+Enter the eight-character passcode shown on the phone.	携帯電話に表示されている8文字のパスコードを入力してください。
+Wi-Fi pairing expired.	Wi-Fiペアリングの有効期限が切れました。
+Could not open the user guide.	ユーザーガイドを開けませんでした。
+Previous topic	前のトピック
+Saving…	保存中…
+Rename budget	予算の名前を変更
+My budget	自分の予算
+This budget is read-only.	この予算は読み取り専用です。
+The cloud upload is still pending.	クラウドへのアップロードがまだ完了していません。
+The synced budget changed. This transaction is outside the current filter.	同期済みの予算が変更されました。この取引は現在のフィルタの対象外です。
+Enter at least two splits that add up to the transaction amount.	合計が取引金額と一致する分割を2つ以上入力してください。
+Frequency unavailable	頻度を表示できません
+Getting location…	位置情報を取得中…
+Find nearby	近くを探す
+No saved payees are nearby.	近くに保存済みの取引先はありません。
+No saved payee locations for this budget.	この予算には保存済みの取引先の場所がありません。
+Location saved for {0} on this device.	{0}の場所をこのデバイスに保存しました。
+Could not complete the location action. You can still choose or enter a payee.	位置情報の操作を完了できませんでした。取引先の選択や入力は引き続きできます。
+Remove from ZIP copy	ZIPのコピーから削除
+Remove transaction from the exported copy?	書き出したコピーから取引を削除しますか？
+iCloud Drive is not available.	iCloud Driveを利用できません。
+A different budget with the same name already exists in /jolly-budget.	/jolly-budgetに同じ名前の別の予算がすでにあります。
+category.MasterCategory/__PreYNABDebtMaster__	預算を始める前の負債
+Turquoise	ターコイズ
+Indigo	インディゴ
+Graphite	グラファイト
+Sign in to {0}…	{0} にサインイン…
+Stop syncing…	同期を停止…
+Stop syncing this budget	この予算の同期を停止
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	選択したフォルダにコピーを保存し、そのコピーを開きます。{0} にあるコピーは残りますが、このコンピュータでの変更は反映されなくなります。
+Changes made on other devices since the last sync aren’t included.	前回の同期以降にほかのデバイスで行った変更は含まれません。
+Signed in to {0}.	{0} にサインインしました。
+This budget is now only on this computer, in {0}.	この予算は現在このコンピュータだけにあります: {0}
+Choose folder…	フォルダを選択…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Dropbox や iCloud Drive で同期されていないフォルダを選択してください。

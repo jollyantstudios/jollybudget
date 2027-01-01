@@ -1,0 +1,275 @@
+Active budget	目前預算
+Add budget	新增預算
+All transactions	所有交易
+Amount needed: {0}	所需金額：{0}
+App lock	應用鎖
+Browse for a budget snapshot	瀏覽並選擇預算快照
+Budget name	預算名稱
+Camera unavailable. Allow camera access to scan the pairing code.	相機不可用。請允許訪問相機以掃描配對碼。
+Changes synced.	更改已同步。
+Check number (optional)	支票號碼（選填）
+Cleared	已確認
+Could not confirm the cloud edit. Sync before trying again.	無法確認雲端更改。請先同步再重試。
+Could not open or save that budget.	無法開啟或儲存該預算。
+Could not select a budget archive.	無法選擇預算檔案。
+Cover Overspending	彌補超支
+Create a new budget	創建新預算
+Edit budget	編輯預算
+Edit queued transaction	編輯排隊的交易
+Edit synced budget	編輯已同步的預算
+End pairing	結束配對
+Enter a budget name.	請輸入預算名稱。
+Enter a name for your first account.	請輸入第一個帳戶的名稱。
+Enter due transactions	錄入到期交易
+Expected a YNAB 4 budget snapshot.	請選擇 YNAB 4 預算快照。
+First account name	第一個帳戶的名稱
+Flag	標記
+IP address	IP 地址
+Import budget ZIP	導入預算 ZIP
+Import from iCloud Drive	從 iCloud 雲盤導入
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	在電腦上的 Jolly Budget 中，選擇“檔案 → 通過 Wi-Fi 與手機配對”。
+Light Sidebar	淺色側欄
+Nearby payees	附近的交易對象
+Needs approval	待核准
+New transaction	新建交易
+No YNAB budgets were found in Google Drive /jolly-budget.	在 Google 雲端硬盤 /jolly-budget 中未找到 YNAB 預算。
+No YNAB budgets were found in iCloud Drive /jolly-budget.	在 iCloud 雲盤 /jolly-budget 中未找到 YNAB 預算。
+No matches	沒有匹配結果
+No matching transactions	沒有匹配的交易
+No transactions this month	本月沒有交易
+No transfer	不轉賬
+None due	沒有到期交易
+Open a budget on this device	開啟此裝置上的預算
+Open from Dropbox	從 Dropbox 開啟
+Open from Google Drive	從 Google 雲端硬盤開啟
+Open from iCloud Drive	從 iCloud 雲盤開啟
+Pair manually	手動配對
+Passcode	配對碼
+Pending sync	待同步
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	請將預算的 .ynab4 資料夾放入 iCloud 雲盤 › Jolly Budget › jolly-budget，等待上傳完成後重試。
+Reconciled	已對帳
+Remove this transaction from the synced budget?	從已同步的預算中刪除這筆交易？
+Restore a budget from ZIP	從 ZIP 檔案恢復預算
+Saved budgets	已儲存的預算
+Saved payee locations	已儲存的交易對象位置
+Scan desktop QR code	掃描電腦二維碼
+Search transactions	搜尋交易
+Select a Google Drive budget	選擇 Google 雲端硬盤中的預算
+Select an iCloud Drive budget	選擇 iCloud 雲盤中的預算
+Set up your budget	設定預算
+Settings	設定
+Start pairing	開始配對
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	開始配對以顯示手機的 IP 地址和配對碼，然後在電腦上的 Jolly Budget 或 YNAB 4 中輸入。
+Starting…	正在啓動…
+Sync iCloud Drive now	立即同步 iCloud 雲盤
+Sync with a computer over Wi-Fi	通過 Wi-Fi 與電腦同步
+The budget file is larger than 64 MB.	預算檔案超過 64 MB。
+The source category cannot cover {0}.	來源類別無法彌補 {0}。
+The synced budget changed. Reopen the editor and try again.	已同步的預算發生更改。請重新開啟編輯界面並重試。
+This category has no overspending.	此類別沒有超支。
+Transaction	交易
+Transfer to	轉賬至
+Try again	重試
+Uncleared	未確認
+Use last month’s allocation	使用上月分配金額
+Use last month’s net spending	使用上月淨支出
+Waiting for desktop…	正在等待桌面應用…
+Wi-Fi Sync	Wi-Fi 同步
+iCloud Drive budget synced.	iCloud 雲盤中的預算已同步。
+{0} queued · {1} awaiting desktop snapshot	排隊中：{0} · 等待桌面快照：{1}
+Action	行動
+Add transaction in this category	在此類別中添加交易
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	在Dropbox中授權後, 返回此處並粘貼Dropbox顯示的代碼.
+Amount to move	轉移的金額
+Approve	核准
+Authorization code	授權碼
+Authorization link copied	複製授權連結
+Authorize Dropbox	授權使用Dropbox
+Back up now	立即備份
+Carry in this category	在這個類別中,
+Check the desktop register	在桌面應用程式中查看交易帳號
+Checking Dropbox…	檢查 Dropbox 的變化.
+Choose budget month	選擇預算月份
+Choose payee	選擇收款人
+Choose the phone’s Wi-Fi address	選擇電話的Wi-Fi地址
+Choose {0}	選擇{0}
+Clear search and filters	請重置搜索和所有濾鏡
+Clear sent batch	取消已發送的交易記錄
+Cloud recovery copy saved.	還原版存儲.
+Connect this phone to Wi-Fi first.	這部電話先連接到Wi-Fi.
+Connected to Dropbox	聯繫到Dropbox
+Copy authorization link	複製授權連結到剪輯板上
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	在桌面應用程式上將預算複製到 Dropbox, 等待 Dropbox 同步,
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	您的電腦無法連接到 Jolly Budget 檢查Wi-Fi並掃描新的代碼.
+Could not export the edited budget ZIP.	不能出口已編輯的預算ZIP.
+Could not import the cloud budget.	還是無法進口雲端預算.
+Could not link your Dropbox account.	沒有連結你的Dropbox帳戶.
+Could not listen on Wi-Fi port {0}.	沒有能在Wi-Fi端口{0}上收聽.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	沒有打開Dropbox. 複製授權連結並在您的覽器中打開它.
+Could not open the budget from Dropbox.	沒有辦法從Dropbox開啟預算.
+Could not read saved locations.	沒有能讀取保存的位置.
+Could not read the app lock setting.	沒有閱讀應用程式鎖定設定.
+Could not refresh the budget from Dropbox.	沒有能從Dropbox刷新預算.
+Could not register this phone with the Dropbox budget.	這部手機無法在 Dropbox 預算中注冊.
+Could not remove the saved location.	沒有辦法移除保存的位置.
+Could not save the app lock setting.	沒有保存應用程式鎖定設定.
+Could not save the appearance preference.	這樣的外觀不太好.
+Could not save the cloud recovery copy. Try Back up now in Settings.	無法將復原副本儲存至雲端。 請在「設定」中嘗試選擇「立即備份」。
+Could not save the cloud sync preference.	沒有能儲存雲端同步偏好.
+Could not save the language preference.	沒有保存語言偏好.
+Could not save the transaction queue.	沒有辦法保存交易排隊.
+Could not send the queued transactions to Dropbox.	沒有能將排隊的交易送到Dropbox.
+Deduct from Available to Budget	預算可用的金額中扣除
+Desktop budget received.	台式預算收到.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	台式電腦拒絕連接Wi-Fi. 檢查相同的預算是否開放,
+Desktop did not confirm the transaction queue.	台式電腦未確認交易排隊.
+Desktop did not request the transaction queue.	沒有要求交易排隊.
+Desktop disconnected before receiving the response.	在接收回覆之前,桌面斷線.
+Desktop upload timed out.	這位部落客表示,
+Device authentication could not finish ({0}). Try again.	裝置認證無法完成 ({0}). 試下再一次.
+Device authentication was canceled.	該網站已被取消.
+Disconnect Dropbox for this session	關閉 Dropbox 這個會議
+Download a budget from Dropbox. Phone edits stay in the local queue.	在 Dropbox 上下載預算. 請在當地排隊中留下電話編輯.
+Dropbox app key	Dropbox 應用程式關鍵
+Dropbox budget downloaded.	已從 Dropbox 下載預算。
+Dropbox budget synced.	Dropbox預算同步.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox不接受授權碼. 開始重新授權.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox 授權後未返回 Jolly Budget。請允許瀏覽器在應用程式中開啟連結，或改用手動授權碼。
+Edit budget ZIP	編輯預算 ZIP
+Edit transactions in ZIP	在 ZIP 中編輯交易
+Edited budget ZIP exported.	已出口的編輯預算ZIP.
+Enter a month in YYYY-MM format	在 YYYY-MM 格式輸入一個月
+Enter a valid amount, including zero	輸入有效數量,包括零
+Enter due transactions and export ZIP	輸入負債交易和出口ZIP
+Enter scheduled transactions in ZIP	在 ZIP 列表中輸入預期交易
+Expected a multipart YNAB 4 upload.	由YNAB 4上傳的文件必須使用多部分格式.
+Finish authorizing in Dropbox, then return to Jolly Budget.	在 Dropbox 中完成授權,然後返回 Jolly Budget
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	在從Dropbox中刷新之前,
+Forget	删除保存位置
+Forget this location	删除此保存的位置
+Forget this location for {0}?	删除{0}的保存位置?
+From category	來源類別
+From the last desktop snapshot. Manage schedules in the desktop application.	來自上一次的桌面快照。請在桌面應用程式中管理排程交易。
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	如果傳送的交易一筆也沒收到，請將它們重新加入佇列。如果全數收到且已顯示在最新的預算副本中，請清除已傳送交易的清單。其他情況下請保留待處理狀態。
+Import from Dropbox	來自 Dropbox 的進口
+Import from Google Drive	從 Google 雲端硬碟匯入
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	在 YNAB 4 中,在同步之前打開{0}. 在上傳快照之前, 舊桌面客戶端要求您排列交易.
+Last Dropbox download	最新的下載從Dropbox
+Last Wi-Fi sync	最后的Wi-Fi同步
+Left to allocate	還要分配的額度
+Link Account	聯繫您的 Dropbox 帳戶
+Link your Dropbox account again.	聯繫你的Dropbox帳戶.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	聯繫你的Dropbox帳戶. 需要使用Dropbox的許可才能發送更改.
+Manage locations saved on this device	在這個裝置上儲存的位置管理
+Month (YYYY-MM)	月 (YYYY-MM)
+Needs desktop approval	在桌面應用程式中等待批准
+New total budgeted	預算的新總數
+Newest first	最新的在前
+Next year	下一年
+No YNAB budgets were found in Dropbox /jolly-budget.	在Dropbox /jolly-budget中沒有找到YNAB預算.
+No locations saved on this device.	沒有存儲於這個裝置上的位置.
+No payee	沒有獲利者選項
+No scheduled transactions in the latest snapshot.	在最新的快照中,
+No transactions	沒有交易
+Oldest first	最早的在前
+Open Dropbox again	再打開 Dropbox
+Over-allocated	分配超過可用
+Overspending treatment	超支處理方式
+Pairing session ended.	這次的聯合會已結束.
+Paste authorization code	粘贴授權碼
+Previous year	上一年
+Queue again	再加上同步排列
+Queued	等待傳送
+Receiving desktop budget…	收到預算的電腦…
+Refresh from Dropbox	請從 Dropbox 獲得最新的變更
+Register again	這部電話再次登錄.
+Remove	刪除
+Remove queued transaction?	這項交易從同步排隊中移除?
+Removing a transfer also removes its linked entry.	移除轉移也會移除其連結入口.
+Rename active budget	改名為活動預算
+Restore cloud recovery file	恢復雲端恢復檔案
+Review sent transactions	審核發送的交易
+Review sent transactions before starting another Wi-Fi sync.	在開始另一次Wi-Fi同步之前,
+Save line	保存分線
+Save payee location	保存本人所在地
+Scheduled transaction	預定交易
+Search or enter a payee	搜尋或輸入受付者
+Select a Dropbox budget	選擇 Dropbox 預算
+Send queued transactions?	發送排隊的交易?
+Sent	已傳送
+Set up a screen lock in your device settings first.	請先在裝置設定中設置屏幕鎖定.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	其他裝置仍在上傳一些變更. 他們將在下一次更新時進口.
+Split line	分拆行
+Sync Dropbox now	現在同步Dropbox
+Sync Google Drive now	現在同步 Google Drive
+Sync failed. Your last saved budget is still available.	沒有任何問題. 您的最後預算仍可供使用.
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	這項預算已經無法使用. 打開從 Dropbox 輸入,以更新列表.
+The Wi-Fi transaction queue is too large.	沒有任何樓盤符合您的搜尋結果.
+The desktop snapshot exceeds 64 MB.	桌面快照超過 64 MB.
+The desktop upload has an invalid boundary.	這項訊息是無效的.
+The desktop upload was incomplete.	沒有完整的桌面上傳.
+The exported copy will include all occurrences due through {0}.	這份出口的副本將包含到{0}期的所有事件.
+The linked Dropbox folder is missing.	在 Dropbox 中無法找到連結的文件.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	沒有連結的Dropbox文件. 打開儲存的預算,然後選擇"從 Dropbox 輸入"選取替代. 您的預算和待定交易仍存於這個裝置上.
+The saved budget could not be opened.	無法開啟已儲存的預算。
+The upload did not contain syncFile.ynab4.	這次上傳並沒有syncFile.ynab4件.
+This phone is registered with the budget again.	這部手機再次登記於預算.
+To category	目的類別
+Transaction export requested by desktop.	在桌面上要求的交易出口.
+Transfer from {0}	從{0}轉出
+Transfer to {0}	轉入{0}
+Try automatic authorization	嘗試自動授權
+Unlock Jolly Budget	解鎖Jolly Budget應用程式
+Unlock the phone with your device PIN or password, then try again.	請用您的裝置代碼或密碼開啟手機,
+Use a manual authorization code	使用手動授權碼
+Use previous month’s setting	使用過去的月設定
+Use “{0}”	使用 {0}
+Verify your identity to enable app lock	確認您的身份,才能啟用應用程式鎖定
+Verify your identity to turn off app lock	確認您的身份,然後關閉應用程式鎖定
+Wi-Fi connection interrupted.	網路連線斷線.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive無法使用. 在設定中啟動Jolly Budget的 iCloud Drive.
+{0} (active)	{0} (活動)
+{0} flag	標記：{0}
+Discard	捨棄
+Keep editing	繼續編輯
+Discard budget changes?	要捨棄對預算的變更嗎？
+Discard transaction changes?	要捨棄對交易的變更嗎？
+{0} carries into next month	{0} 結轉到下個月
+A budget write is already in progress.	已在儲存預算。
+A location update is already in progress.	已在更新位置。
+A queued transaction has no matching account.	有一筆等待傳送的交易沒有對應的帳戶。
+Allow location access in your device settings to find nearby payees.	請在裝置設定中允許存取位置，以尋找附近的交易對象。
+Budget archive is larger than 64 MB.	預算封存檔超過 64 MB。
+Choose a Jolly Budget recovery file.	請選擇一個 Jolly Budget 復原檔案。
+Cloud budget file is too large.	雲端預算檔案太大。
+Cloud package contains ambiguous file names.	雲端套件中含有容易混淆的檔案名稱。
+Cloud package is nested too deeply.	雲端套件的資料夾層級太深。
+Could not open the cloud backup folder.	無法開啟雲端備份資料夾。
+Could not register this device. Try again.	無法註冊此裝置。請再試一次。
+Dropbox authorization is temporarily unavailable.	Dropbox 授權暫時無法使用。
+Dropbox did not return a file revision.	Dropbox 未傳回檔案版本。
+Enter a unique budget name.	請輸入一個不重複的預算名稱。
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	從雲端儲存空間重新整理之前，請先檢查完透過 Wi-Fi 傳送的那批交易。
+Google Drive contains duplicate budget file names.	Google Drive 中有同名的預算檔案。
+Invalid budget amount.	預算金額無效。
+Invalid cursor.	游標無效。
+Invalid saved budget identifier.	已儲存預算的識別碼無效。
+Invalid transaction date.	交易日期無效。
+My Drive has more than one jolly-budget folder. Keep one and try again.	「我的雲端硬碟」中有多個 jolly-budget 資料夾。請只保留一個，然後再試一次。
+Saved budget is missing.	找不到已儲存的預算。
+The Dropbox file is too large.	Dropbox 檔案太大。
+The active saved budget is missing.	找不到目前使用的已儲存預算。
+The cloud budget is older or incomplete. Wait for it to finish syncing.	雲端預算較舊或不完整。請等待同步完成。
+The cloud budget kept changing while it downloaded. Try again.	雲端預算在下載期間不斷變化。請再試一次。
+The edited ZIP is too large to export on mobile.	編輯後的 ZIP 太大，無法在手機上匯出。
+The incoming budget is missing an account or category used by a queued transaction.	收到的預算缺少一筆等待傳送交易所用的帳戶或類別。
+The recovery file is too large.	復原檔案太大。
+This Dropbox budget contains unresolved changes.	此 Dropbox 預算包含尚未解決的變更。
+This is a different cloud budget folder.	這是另一個雲端預算資料夾。
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	此快照似乎屬於另一個預算。同步前請在手機上切換預算。
+Turn on location services to find nearby payees.	請開啟定位服務，以尋找附近的交易對象。
+Unexpected cloud storage URL.	雲端儲存空間 URL 異常。
+Unknown upload mode.	未知的上傳模式。
+iCloud Drive did not return a revision.	iCloud 雲碟未傳回版本。
+Theme	主題
+Google Drive budget synced.	Google 雲端硬碟中的預算已同步。

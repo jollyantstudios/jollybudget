@@ -1,0 +1,67 @@
+name: Versioned help website
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Deploy to the repository's GitHub Pages site
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: documentation-site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - run: sudo apt-get update && sudo apt-get install -y pandoc
+      - name: Build help from each published release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir site
+          python3 scripts/build-documentation.py site/development --version "dev-$GITHUB_SHA"
+          cat > site/index.html <<'HTML'
+          <!doctype html><html lang="en"><meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>Jolly Budget Help</title><link rel="stylesheet" href="development/help.css">
+          <main><h1>Jolly Budget Help</h1><ul>
+          <li><a href="development/en/index.html">Development guide</a></li>
+          HTML
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases" \
+            --jq '.[] | select(.draft == false and .prerelease == false) | .tag_name' > "$RUNNER_TEMP/help-tags"
+          while IFS= read -r tag; do
+            [[ $tag =~ ^(desktop|mobile)-v[0-9]+\.[0-9]+\.[0-9]+$ ]] || continue
+            ref="refs/tags/$tag"
+            git cat-file -e "$ref:scripts/build-documentation.py" 2>/dev/null || continue
+            source_dir=$(mktemp -d "$RUNNER_TEMP/help-source.XXXXXX")
+            git archive "$ref" documentation scripts/build-documentation.py | tar -x -C "$source_dir"
+            python3 "$source_dir/scripts/build-documentation.py" "site/$tag" --version "$tag"
+            printf '<li><a href="%s/en/index.html">%s</a></li>\n' "$tag" "$tag" >> site/index.html
+          done < "$RUNNER_TEMP/help-tags"
+          printf '</ul></main>\n' >> site/index.html
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    if: inputs.publish
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: deploy

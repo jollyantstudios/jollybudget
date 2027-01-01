@@ -1,0 +1,225 @@
+Add budget	Legg til budsjett
+App lock	Applås
+Camera unavailable. Allow camera access to scan the pairing code.	Kameraet er utilgjengelig. Gi tilgang til kameraet for å skanne sammenkoblingskoden.
+Check number (optional)	Sjekknummer (valgfritt)
+Could not confirm the cloud edit. Sync before trying again.	Kunne ikke bekrefte endringen i skyen. Synkroniser før du prøver på nytt.
+Edit queued transaction	Rediger transaksjon i kø
+Edit synced budget	Rediger synkronisert budsjett
+Import budget ZIP	Importer budsjett fra ZIP
+Import from iCloud Drive	Importer fra iCloud Drive
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	Velg Fil → Koble til telefon via Wi-Fi i Jolly Budget på datamaskinen.
+Light Sidebar	Lyst sidepanel
+Nearby payees	Betalingsmottakere i nærheten
+No YNAB budgets were found in Google Drive /jolly-budget.	Fant ingen YNAB-budsjetter i mappen /jolly-budget på Google Drive.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	Fant ingen YNAB-budsjetter i mappen /jolly-budget på iCloud Drive.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Legg budsjettets .ynab4-mappe i iCloud Drive › Jolly Budget › jolly-budget. Vent til opplastingen er ferdig, og prøv på nytt.
+Remove this transaction from the synced budget?	Fjerne transaksjonen fra det synkroniserte budsjettet?
+Saved payee locations	Lagrede steder for betalingsmottakere
+Select a Google Drive budget	Velg et budsjett fra Google Drive
+Select an iCloud Drive budget	Velg et budsjett fra iCloud Drive
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Start sammenkoblingen for å vise telefonens IP-adresse og kode. Skriv dem inn i Jolly Budget eller YNAB 4 på datamaskinen.
+Starting…	Starter…
+Sync iCloud Drive now	Synkroniser med iCloud Drive nå
+The source category cannot cover {0}.	Kildekategorien har ikke nok til å dekke {0}.
+The synced budget changed. Reopen the editor and try again.	Det synkroniserte budsjettet er endret. Åpne redigeringsvinduet igjen og prøv på nytt.
+This category has no overspending.	Det er ikke overforbruk i denne kategorien.
+Use last month’s allocation	Bruk forrige måneds tildeling
+Use last month’s net spending	Bruk forrige måneds nettoutgifter
+iCloud Drive budget synced.	Budsjettet på iCloud Drive ble synkronisert.
+{0} queued · {1} awaiting desktop snapshot	I kø: {0} · venter på budsjettkopi fra datamaskinen: {1}
+Action	Handling
+Add transaction in this category	Legg til transaksjon i denne kategorien
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Etter autorisering i Dropbox, gå tilbake her og legg inn koden Dropbox viser.
+Amount to move	Pengesummen som skal overføres
+Approve	Godkjenn
+Authorization code	Tillatelseskode
+Authorization link copied	Tillatelseslenk kopiert
+Authorize Dropbox	Gi tilgang til Dropbox
+Back up now	Sikkerhetskopier nå
+Carry in this category	Overutgifter i denne kategorien
+Check the desktop register	Sjekk transaksjonsregistret i desktop-appen
+Checking Dropbox…	Sjekk for endringer i Dropbox…
+Choose budget month	Velg budsjettmåned
+Choose payee	Velg betalende
+Choose the phone’s Wi-Fi address	Velg telefonens Wi-Fi-adresse
+Choose {0}	Velg: {0}
+Clear search and filters	Resett søket og alle filtre
+Clear sent batch	Fjern opptegnelsen på de allerede sendt transaksjonene
+Cloud recovery copy saved.	Skyen gjenoppretting kopi lagret.
+Connect this phone to Wi-Fi first.	Koble telefonen til Wi-Fi først.
+Connected to Dropbox	Koblet til Dropbox
+Copy authorization link	Kopier godkjenningslenken til klippbordet
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Kopier budsjettet ditt til Dropbox fra skrivebordsappen, vent på at Dropbox synkroniserer, og sjekk at begge enhetene bruker den samme Dropbox-kontoen.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Kan ikke koble til Jolly Budget på datamaskinen din. Sjekk Wi-Fi og skann en ny kode.
+Could not export the edited budget ZIP.	Kunne ikke eksportere den redigerte budsjett-ZIP.
+Could not import the cloud budget.	Kan ikke importere sky budsjettet.
+Could not link your Dropbox account.	Jeg kunne ikke koble din Dropbox-konto.
+Could not listen on Wi-Fi port {0}.	Kan ikke lytte på Wi-Fi-port {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Jeg kunne ikke åpne Dropbox. Kopier godkjenningslenken og åpne den i nettleseren din.
+Could not open the budget from Dropbox.	Jeg kunne ikke åpne budsjettet fra Dropbox.
+Could not read saved locations.	Jeg kunne ikke lese lagrede steder.
+Could not read the app lock setting.	Jeg kunne ikke lese innstillingen for låset.
+Could not refresh the budget from Dropbox.	Kan ikke oppdatere budsjettet fra Dropbox.
+Could not register this phone with the Dropbox budget.	Kan ikke registrere denne telefonen med Dropbox budsjett.
+Could not remove the saved location.	Kan ikke fjerne den lagre plasseringen.
+Could not save the app lock setting.	Kan ikke lagre app låsesettingen.
+Could not save the appearance preference.	Kan ikke spare utseende preferanse.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Gjenopprettingskopien kunne ikke lagres i skyen. Prøv «Sikkerhetskopier nå» under «Innstillinger».
+Could not save the cloud sync preference.	Kan ikke lagre skyen synkronisering preferanse.
+Could not save the language preference.	Kan ikke spare språket preferanse.
+Could not save the transaction queue.	Kan ikke lagre transaksjonslinjen.
+Could not send the queued transactions to Dropbox.	Kan ikke sende køtransaksjonene til Dropbox.
+Deduct from Available to Budget	Trekk fra det beløpet som er tilgjengelig for budsjettlegging
+Desktop budget received.	Bordbudsjett mottatt.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Desktop avvist Wi-Fi synkronisering. Sjekk om det samme budsjettet er åpent og skann en ny kode.
+Desktop did not confirm the transaction queue.	Desktop bekreftet ikke transaksjonslinjen.
+Desktop did not request the transaction queue.	Desktop har ikke bedt om transaksjonslinjen.
+Desktop disconnected before receiving the response.	Skrive av før du mottar svaret.
+Desktop upload timed out.	Datamaskinen tok for lang tid til å laste opp budsjettet.
+Device authentication could not finish ({0}). Try again.	Enhetsverifikasjon kunne ikke fullføres ({0}). Prøv igjen.
+Device authentication was canceled.	Enhed autentisering ble avlyst.
+Disconnect Dropbox for this session	Avkoble Dropbox for denne sesjonen
+Download a budget from Dropbox. Phone edits stay in the local queue.	Last ned et budsjett fra Dropbox. Telefonbelegg blir i den lokale køen.
+Dropbox app key	Dropbox app nøkkel
+Dropbox budget downloaded.	Dropbox budsjett lastet ned.
+Dropbox budget synced.	Dropbox budsjett synkronisert.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox aksepterte ikke autorisasjonskoden. Start godkjenning igjen.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox har ikke kommet tilbake til Jolly Budget. La nettleseren din åpne lenker i apper, eller bruk en manuell autorisasjonskode.
+Edit budget ZIP	Redigere budsjett ZIP
+Edit transactions in ZIP	Redigere transaksjoner i ZIP
+Edited budget ZIP exported.	Redigert budsjett ZIP eksportert.
+Enter a month in YYYY-MM format	Skriv inn en måned i YYYY-MM-format
+Enter a valid amount, including zero	Skriv inn et gyldig beløp, inkludert null
+Enter due transactions and export ZIP	Inngjør gjeldende transaksjoner og eksporter ZIP
+Enter scheduled transactions in ZIP	Skriv inn planlagte transaksjoner i ZIP
+Expected a multipart YNAB 4 upload.	Uploaden fra YNAB 4 må bruke flerpartformat.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Fullfør autorisering i Dropbox, og gå tilbake til Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Fullfør gjennomgang av den sendt Wi-Fi-parten før du forfriskner fra Dropbox.
+Forget	Slette lagret sted
+Forget this location	Slette dette lagre stedet
+Forget this location for {0}?	Slette den lagre plasseringen for {0}?
+From category	Fra kategori
+From the last desktop snapshot. Manage schedules in the desktop application.	Fra det siste øyeblikksbildet fra datamaskinen. Administrer planlagte transaksjoner i skrivebordsappen.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Hvis ingen av de sendte transaksjonene kom fram, legger du dem i kø på nytt. Hvis alle kom fram og vises i den nyeste budsjettkopien, tømmer du listen over sendte transaksjoner. Ellers lar du dem stå som ventende.
+Import from Dropbox	Import fra Dropbox
+Import from Google Drive	Import fra Google Drive
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	I YNAB 4 åpner {0} før synkronisering. Den gamle skrivebordsklienten ber om dine køtransaksjoner før du laster opp snapshot.
+Last Dropbox download	Den siste nedlastingen fra Dropbox
+Last Wi-Fi sync	Sist Wi-Fi synkronisering
+Left to allocate	Beløpet som gjenstår å tildele
+Link Account	Link din Dropbox konto
+Link your Dropbox account again.	Link din Dropbox konto igjen.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Link din Dropbox konto igjen. For å sende endringer må du ha tillatelse til å skrive til Dropbox.
+Manage locations saved on this device	Administrere plasseringer som er lagret på denne enheten
+Month (YYYY-MM)	Måned (YYYY-MM)
+Needs desktop approval	Venter på godkjenning i skrivebord-appen
+New total budgeted	Ny total budsjett
+Newest first	Nyeste først
+Next year	Neste år
+No YNAB budgets were found in Dropbox /jolly-budget.	Ingen YNAB-budsjett ble funnet i Dropbox /jolly-budget.
+No locations saved on this device.	Ingen plasseringer lagret på denne enheten.
+No payee	Ingen utvalgt utvinner
+No scheduled transactions in the latest snapshot.	Ingen planlagte transaksjoner i det siste øyeblikket.
+No transactions	Ingen transaksjoner
+Oldest first	Eldste først
+Open Dropbox again	Åpne Dropbox igjen
+Over-allocated	Mer tildelte enn tilgjengelig
+Overspending treatment	Håndtering av overforbruk
+Pairing session ended.	Paring sesjonen er avsluttet.
+Paste authorization code	Legg inn autorisasjonskoden
+Previous year	Forrige år
+Queue again	Legg til synkroniseringstegen igjen
+Queued	I kø
+Receiving desktop budget…	Å motta budsjettet fra datamaskinen…
+Refresh from Dropbox	Få de siste endringene fra Dropbox
+Register again	Registrer denne telefonen igjen
+Remove	Slett
+Remove queued transaction?	Å fjerne denne transaksjonen fra synkroniseringslinjen?
+Removing a transfer also removes its linked entry.	Ved å fjerne en overføring fjernes også den tilknyttede innlegget.
+Rename active budget	Omdøp på aktiv budsjett
+Restore cloud recovery file	gjenopprette skyen gjenoppretting fil
+Review sent transactions	Gjennomgang av sendt transaksjoner
+Review sent transactions before starting another Wi-Fi sync.	Se gjennom send transaksjoner før du starter en annen Wi-Fi synkronisering.
+Save line	Lagre split line
+Save payee location	Spare plasseringen av denne betalende
+Scheduled transaction	Planlagte transaksjoner
+Search or enter a payee	Søk eller skriv inn en mottaker
+Select a Dropbox budget	Velg et Dropbox- budsjett
+Send queued transactions?	Sende køtransaksjoner?
+Sent	Sendt
+Set up a screen lock in your device settings first.	Sett opp en skjermlås i enhetens innstillinger først.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Noen endringer fra andre enheter er fortsatt opplasting. De vil bli importert på neste oppfriskning.
+Split line	Delpost
+Sync Dropbox now	Synkronisere Dropbox nå
+Sync Google Drive now	Synkronisere Google Drive nå
+Sync failed. Your last saved budget is still available.	Synkronisering mislyktes. Det siste budsjettet ditt er fortsatt tilgjengelig.
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Det Dropbox budsjettet er ikke lenger tilgjengelig. Åpne Import fra Dropbox for å oppdatere listen.
+The Wi-Fi transaction queue is too large.	Wi-Fi-transaksjonslinjen er for stor.
+The desktop snapshot exceeds 64 MB.	Desktop snapshot overstiger 64 MB.
+The desktop upload has an invalid boundary.	Uploaden fra datamaskinen har en ugyldig flerpart grense.
+The desktop upload was incomplete.	Desktop opplasting var ufullstendig.
+The exported copy will include all occurrences due through {0}.	Den eksporterte kopien vil inneholde alle hendelser som skal skje gjennom {0}.
+The linked Dropbox folder is missing.	Den tilknyttede mappen kunne ikke bli funnet i Dropbox.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Den koblede Dropbox-mappen mangler. Åpne Lagrede budsjetter og velg Import fra Dropbox for å velge en erstatning. Din sparte budsjett og ventende transaksjoner er fortsatt på denne enheten.
+The saved budget could not be opened.	Det lagrede budsjettet kunne ikke åpnes.
+The upload did not contain syncFile.ynab4.	Uploaden inneholdt ikke syncFile.ynab4.
+This phone is registered with the budget again.	Denne telefonen er registrert med budsjettet igjen.
+To category	Til kategori
+Transaction export requested by desktop.	Eksport av transaksjoner på forespørsel fra skrivebordet.
+Transfer from {0}	Overføring fra {0}
+Transfer to {0}	Overføring til {0}
+Try automatic authorization	Prøv automatisk godkjenning
+Unlock Jolly Budget	Lås opp appen Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	Lås opp telefonen med enhetens PIN-nummer eller passord, og prøv igjen.
+Use a manual authorization code	Bruk en manuell autorisasjonskode
+Use previous month’s setting	Bruk tidligere måneders innstillinger
+Use “{0}”	Bruk {0}
+Verify your identity to enable app lock	Verifisere identiteten din for å aktivere app-lås
+Verify your identity to turn off app lock	Verifisere identiteten din for å slå av app lås
+Wi-Fi connection interrupted.	Wi-Fi-tilkoblingen avbrutt.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive er ikke tilgjengelig. Logg inn på iCloud og slå på iCloud Drive for Jolly Budget i innstillinger.
+{0} (active)	{0} (aktiv)
+{0} flag	Flagg: {0}
+Discard	Forkast
+Keep editing	Fortsett å redigere
+Discard budget changes?	Forkaste endringene i budsjettet?
+Discard transaction changes?	Forkaste endringene i transaksjonen?
+{0} carries into next month	{0} overføres til neste måned
+A budget write is already in progress.	Budsjettet lagres allerede.
+A location update is already in progress.	Posisjonen oppdateres allerede.
+A queued transaction has no matching account.	En transaksjon i køen har ingen tilsvarende konto.
+Allow location access in your device settings to find nearby payees.	Gi tilgang til posisjon i enhetsinnstillingene for å finne betalingsmottakere i nærheten.
+Budget archive is larger than 64 MB.	Budsjettarkivet er større enn 64 MB.
+Choose a Jolly Budget recovery file.	Velg en gjenopprettingsfil fra Jolly Budget.
+Cloud budget file is too large.	Skybudsjettfilen er for stor.
+Cloud package contains ambiguous file names.	Skypakken inneholder tvetydige filnavn.
+Cloud package is nested too deeply.	Skypakken har for mange mappenivåer.
+Could not open the cloud backup folder.	Kunne ikke åpne mappen for skysikkerhetskopier.
+Could not register this device. Try again.	Kunne ikke registrere denne enheten. Prøv igjen.
+Dropbox authorization is temporarily unavailable.	Dropbox-autorisering er midlertidig utilgjengelig.
+Dropbox did not return a file revision.	Dropbox returnerte ingen filversjon.
+Enter a unique budget name.	Skriv inn et unikt budsjettnavn.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Gå gjennom den sendte Wi-Fi-bunken før du oppdaterer fra skylagringen.
+Google Drive contains duplicate budget file names.	Google Drive inneholder like budsjettfilnavn.
+Invalid budget amount.	Ugyldig budsjettbeløp.
+Invalid cursor.	Ugyldig markør.
+Invalid saved budget identifier.	Ugyldig ID for lagret budsjett.
+Invalid transaction date.	Ugyldig transaksjonsdato.
+My Drive has more than one jolly-budget folder. Keep one and try again.	Min disk inneholder mer enn én jolly-budget-mappe. Behold én og prøv igjen.
+Saved budget is missing.	Det lagrede budsjettet mangler.
+The Dropbox file is too large.	Dropbox-filen er for stor.
+The active saved budget is missing.	Det aktive lagrede budsjettet mangler.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Skybudsjettet er eldre eller ufullstendig. Vent til synkroniseringen er ferdig.
+The cloud budget kept changing while it downloaded. Try again.	Skybudsjettet endret seg mens det ble lastet ned. Prøv igjen.
+The edited ZIP is too large to export on mobile.	Den redigerte ZIP-filen er for stor til å eksporteres på mobilen.
+The incoming budget is missing an account or category used by a queued transaction.	Det mottatte budsjettet mangler en konto eller kategori som en transaksjon i køen bruker.
+The recovery file is too large.	Gjenopprettingsfilen er for stor.
+This Dropbox budget contains unresolved changes.	Dette Dropbox-budsjettet inneholder uløste endringer.
+This is a different cloud budget folder.	Dette er en annen skybudsjettmappe.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Dette øyeblikksbildet ser ut til å høre til et annet budsjett. Bytt budsjett på telefonen før du synkroniserer.
+Turn on location services to find nearby payees.	Slå på posisjonstjenester for å finne betalingsmottakere i nærheten.
+Unexpected cloud storage URL.	Uventet URL for skylagring.
+Unknown upload mode.	Ukjent opplastingsmodus.
+iCloud Drive did not return a revision.	iCloud Drive returnerte ingen versjon.
+Theme	Tema
+Google Drive budget synced.	Budsjettet på Google Drive ble synkronisert.

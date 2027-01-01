@@ -1,0 +1,780 @@
+Language	زبان
+Budget	بودجه
+Reports	گزارش‌ها
+File	پرونده
+Appearance	ظاهر
+Settings	تنظیمات
+All Accounts	همهٔ حساب‌ها
+Budget Accounts	حساب‌های داخل بودجه
+On-Budget Accounts	حساب‌های داخل بودجه
+Off-Budget Accounts	حساب‌های خارج از بودجه
+Closed Accounts	حساب‌های بسته‌شده
+Add Account	افزودن حساب
+Budget Properties	ویژگی‌های بودجه
+Budget Properties…	ویژگی‌های بودجه…
+Budget name	نام بودجه
+Open Budget…	باز کردن بودجه…
+Open Budget	باز کردن بودجه
+Opened {0}.	بودجهٔ «{0}» باز شد.
+Saved budgets	بودجه‌های ذخیره‌شده
+Active budget	بودجهٔ فعال
+Set up your budget	راه‌اندازی بودجه
+Open a budget on this device	باز کردن بودجه از این دستگاه
+Sync with a computer over Wi-Fi	همگام‌سازی با رایانه از طریق وای‌فای
+Open from Google Drive	باز کردن از Google Drive
+Open from Dropbox	باز کردن از Dropbox
+Open from iCloud Drive	باز کردن از iCloud Drive
+Restore a budget from ZIP	بازیابی بودجه از پروندهٔ ZIP
+Create a new budget	ایجاد بودجهٔ جدید
+Browse for a budget snapshot	انتخاب نسخهٔ ذخیره‌شدهٔ بودجه
+First account name	نام اولین حساب
+Enter a name for your first account.	نام اولین حساب را وارد کنید.
+Enter a budget name.	نام بودجه را وارد کنید.
+The budget file is larger than 64 MB.	حجم پروندهٔ بودجه بیش از ۶۴ مگابایت است.
+Expected a YNAB 4 budget snapshot.	نسخهٔ ذخیره‌شدهٔ بودجهٔ YNAB 4 لازم است.
+Could not select a budget archive.	انتخاب بایگانی بودجه ممکن نبود.
+Could not open or save that budget.	باز کردن یا ذخیرهٔ این بودجه ممکن نبود.
+Save	ذخیره
+Save Changes	ذخیرهٔ تغییرات
+Cancel	لغو
+Close	بستن
+Delete	حذف
+Edit	ویرایش
+Categories	دسته‌ها
+Category	دسته
+Budgeted	تخصیص‌یافته
+Outflows	برداشت‌ها
+Balance	مانده
+Available to Budget	آمادهٔ تخصیص
+Overbudgeted	تخصیص بیش از موجودی
+Not Budgeted in {0}	تخصیص‌نیافته در {0}
+Overspent in {0}	هزینهٔ مازاد در {0}
+Income for {0}	درآمد {0}
+Budgeted in {0}	تخصیص‌یافته در {0}
+Month year	{0} {1}
+Short month year	{0} {1}
+{0} to {1}	{0} تا {1}
+Account	حساب
+Transaction	تراکنش
+Transactions	تراکنش‌ها
+All transactions	همهٔ تراکنش‌ها
+New transaction	تراکنش جدید
+Edit Transactions	ویرایش تراکنش‌ها
+Needs approval	در انتظار تأیید
+Date	تاریخ
+Payee	طرف حساب
+Memo	یادداشت
+Amount	مبلغ
+Outflow	برداشت
+Inflow	واریز
+Cleared	تسویه‌شده
+Uncleared	تسویه‌نشده
+Reconciled	تطبیق‌یافته
+No transfer	بدون انتقال
+Search transactions	جست‌وجوی تراکنش‌ها
+No matching transactions	تراکنش مطابقی پیدا نشد
+Scheduled Transactions	تراکنش‌های زمان‌بندی‌شده
+Currency	واحد پول
+System default	پیش‌فرض سیستم
+Wi-Fi Sync	همگام‌سازی وای‌فای
+Scan desktop QR code	اسکن کد QR رایانه
+Pair manually	اتصال دستی
+Start pairing	شروع اتصال
+End pairing	پایان اتصال
+IP address	نشانی IP
+Passcode	رمز اتصال
+Waiting for desktop…	در انتظار رایانه…
+Pending sync	در انتظار همگام‌سازی
+Sync now	همین حالا همگام‌سازی کن
+Dropbox Sync	همگام‌سازی Dropbox
+Try again	تلاش دوباره
+Net Worth	ثروت خالص
+Income	درآمد
+Spending	هزینه‌ها
+Assets	دارایی‌ها
+Debts	بدهی‌ها
+Move money	جابه‌جایی پول
+Cover Overspending	جبران هزینهٔ مازاد
+Quick Budget	بودجه‌بندی سریع
+category.MasterCategory/__Hidden__	دسته‌های پنهان
+category.A4	کمک‌ها
+category.A5	عشریه
+category.A6	کمک خیریه
+category.A7	قبض‌های ماهانه
+category.A8	اجاره یا وام مسکن
+category.A9	تلفن
+category.A10	اینترنت
+category.A11	تلویزیون کابلی
+category.A12	برق
+category.A13	آب
+category.A14	گاز، پروپان یا نفت گرمایشی
+category.A15	هزینه‌های روزمره
+category.A16	خواربار
+category.A17	سوخت
+category.A18	مخارج شخصی
+category.A19	رستوران
+category.A20	هزینه‌های درمانی
+category.A21	پوشاک
+category.A22	لوازم خانه
+category.A23	ذخیره برای مخارج پیش‌بینی‌نشده
+category.A24	صندوق اضطراری
+category.A25	تعمیر خودرو
+category.A26	نگهداری خانه
+category.A27	بیمهٔ خودرو
+category.A28	بیمهٔ عمر
+category.A29	بیمهٔ درمانی
+category.A30	تولدها
+category.A31	کریسمس
+category.A32	اهداف پس‌انداز
+category.A33	تعویض خودرو
+category.A34	تعطیلات
+category.A35	بدهی
+category.A36	قسط وام خودرو
+category.A37	قسط وام دانشجویی
+category.A38	قسط وام شخصی
+month.Jan	ژانویه
+month.Feb	فوریه
+month.Mar	مارس
+month.Apr	آوریل
+month.May.short	مه
+month.Jun	ژوئن
+month.Jul	ژوئیه
+month.Aug	اوت
+month.Sep	سپتامبر
+month.Oct	اکتبر
+month.Nov	نوامبر
+month.Dec	دسامبر
+month.January	ژانویه
+month.February	فوریه
+month.March	مارس
+month.April	آوریل
+month.May	مه
+month.June	ژوئن
+month.July	ژوئیه
+month.August	اوت
+month.September	سپتامبر
+month.October	اکتبر
+month.November	نوامبر
+month.December	دسامبر
+Import transactions…	وارد کردن تراکنش‌ها…
+Export budget ZIP…	خروجی بودجه به‌صورت ZIP…
+Reload	بارگیری دوباره
+Blue	آبی
+Forest	سبز جنگلی
+Plum	بنفش آلویی
+Custom accent…	رنگ تأکیدی سفارشی…
+Ready.	آماده است.
+Budget formats saved.	قالب‌های بودجه ذخیره شدند.
+Search currencies	جست‌وجوی ارزها
+Import transactions	وارد کردن تراکنش‌ها
+Choose statement…	انتخاب صورت‌حساب…
+Skip this guide next time	دفعهٔ بعد این راهنما را رد کن
+Download a statement from your bank or credit card provider.	صورت‌حساب را از بانک یا صادرکنندهٔ کارت اعتباری دریافت کنید.
+Recommended when your bank offers either format.	اگر بانک هر دو قالب را ارائه می‌دهد، این گزینه توصیه می‌شود.
+Choose an account and check the date format in the import preview.	یک حساب انتخاب کنید و قالب تاریخ را در پیش‌نمایش ورود بررسی کنید.
+Import	وارد کردن
+Hide reconciled	پنهان کردن موارد تطبیق‌یافته
+All Dates	همهٔ تاریخ‌ها
+This Month	این ماه
+Last Month	ماه گذشته
+This Year	امسال
+Show	نمایش
+Show all	نمایش همه
+Done	انجام شد
+Check number	شمارهٔ چک
+Add a new transaction	افزودن تراکنش جدید
+Make a transfer	انجام انتقال
+Cleared Balance	ماندهٔ تسویه‌شده
+Uncleared Transactions	تراکنش‌های تسویه‌نشده
+Working Balance	ماندهٔ جاری
+Reconcile Account	تطبیق حساب
+Spending By Category	هزینه‌ها بر اساس دسته
+Spending By Payee	هزینه‌ها بر اساس طرف حساب
+Spending Trends	روند هزینه‌ها
+Income v. Expense	درآمد و هزینه
+Month	ماه
+Export	خروجی گرفتن
+Timeframe:	بازهٔ زمانی:
+Categories:	دسته‌ها:
+Payees:	طرف‌های حساب:
+Accounts:	حساب‌ها:
+All Categories	همهٔ دسته‌ها
+All Payees	همهٔ طرف‌های حساب
+Move Money…	جابه‌جایی پول…
+Search	جست‌وجو
+Add	افزودن
+Approve Transaction	تأیید تراکنش
+Calculator	ماشین‌حساب
+Close Account…	بستن حساب…
+Close account	بستن حساب
+Create Account	ایجاد حساب
+Custom accent	رنگ تأکیدی سفارشی
+Dates are written as	قالب نمایش تاریخ
+Delete Scheduled Transaction	حذف تراکنش زمان‌بندی‌شده
+Edit Transaction…	ویرایش تراکنش…
+Enter a six-digit hex color.	کد هگز شش‌رقمی رنگ را وارد کنید.
+Export edited ZIP	خروجی ZIP ویرایش‌شده
+Import Preview	پیش‌نمایش ورود
+Mark as Cleared	علامت‌گذاری به‌عنوان تسویه‌شده
+Mark as Uncleared	علامت‌گذاری به‌عنوان تسویه‌نشده
+Memos:	یادداشت‌ها:
+Name	نام
+Reconcile	تطبیق
+Reopen Account	بازگشایی حساب
+Take overspending from next month	جبران هزینهٔ مازاد از ماه آینده
+Type	نوع
+Use amount	استفاده از مبلغ
+Uncategorized	بدون دسته
+Choose category	انتخاب دسته
+Search payees	جست‌وجوی طرف حساب
+Choose saved payee	انتخاب طرف حساب ذخیره‌شده
+Choose date	انتخاب تاریخ
+Previous month	ماه قبل
+Next month	ماه بعد
+Calculate amount	محاسبهٔ مبلغ
+Signed amount	مبلغ علامت‌دار
+Split memo	یادداشت بخش تراکنش
+Remove split line	حذف بخش تراکنش
+Add split line	افزودن بخش تراکنش
+No flag	بدون نشان
+Red	قرمز
+Orange	نارنجی
+Yellow	زرد
+Green	سبز
+Purple	بنفش
+Show reconciled	نمایش موارد تطبیق‌یافته
+Last Year	سال گذشته
+Custom	سفارشی
+Open all	باز کردن همه
+Close all	جمع کردن همه
+Expenses	هزینه‌ها
+Total	جمع
+Choose destination	انتخاب مقصد
+Move	انتقال
+Enter a positive amount.	مبلغی بیشتر از صفر وارد کنید.
+Enter a valid amount.	مبلغ معتبری وارد کنید.
+Enter a valid date.	تاریخ معتبری وارد کنید.
+Cannot divide by zero.	تقسیم بر صفر ممکن نیست.
+Enter a second amount.	مبلغ دوم را وارد کنید.
+Result is out of range.	نتیجه خارج از محدوده است.
+Enter a nonnegative amount.	مبلغی برابر صفر یا بیشتر وارد کنید.
+Transaction saved.	تراکنش ذخیره شد.
+January	ژانویه
+February	فوریه
+March	مارس
+April	آوریل
+May	مه
+June	ژوئن
+July	ژوئیه
+August	اوت
+September	سپتامبر
+October	اکتبر
+November	نوامبر
+December	دسامبر
+Jan	ژانویه
+Feb	فوریه
+Mar	مارس
+Apr	آوریل
+Jun	ژوئن
+Jul	ژوئیه
+Aug	اوت
+Sep	سپتامبر
+Oct	اکتبر
+Nov	نوامبر
+Dec	دسامبر
+Latest 3 Months	۳ ماه اخیر
+Timeframe	بازهٔ زمانی
+From:	از:
+Through:	تا:
+All Other Categories	همهٔ دسته‌های دیگر
+All Other Payees	همهٔ طرف‌های حساب دیگر
+Total Spending	جمع هزینه‌ها
+Select All	انتخاب همه
+Select None	لغو انتخاب همه
+{0} of {1} Categories	دسته‌ها: {0} از {1}
+{0} of {1} Payees	طرف‌های حساب: {0} از {1}
+From {0} · {1}	از {0} · {1}
+Total Income	جمع درآمد
+Total Expenses	جمع هزینه‌ها
+Net Income	درآمد خالص
+Save this report as a CSV file	این گزارش را در پروندهٔ CSV ذخیره کنید
+Mo	دو
+Tu	سه
+We	چه
+Th	پن
+Fr	جم
+Sa	شن
+Su	یک
+Transfer : {0}	انتقال: {0}
+Add a Category	افزودن دسته
+Added {0}.	افزوده شد: {0}.
+Income for this month	درآمد برای این ماه
+Income for next month	درآمد برای ماه آینده
+This needs a category	یک دسته انتخاب کنید
+ Split (Multiple Categories)…	 تقسیم میان چند دسته…
+Category…	دسته…
+(none)	(هیچ‌کدام)
+Transfer	انتقال
+into:	به:
+(remembered)	(به خاطر سپرده شد)
+Negative for outflow, positive for inflow	برای برداشت منفی و برای واریز مثبت
+Add a Master Category	افزودن گروه دسته
+Add a master category	افزودن گروه دسته
+Carry overspending forward (red arrow)	انتقال هزینهٔ مازاد به ماه آینده (پیکان قرمز)
+Clear search	پاک کردن جست‌وجو
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	مانده و تاریخ صورت‌حساب را وارد کنید. تراکنش‌های تسویه‌شده تا آن تاریخ تطبیق‌یافته علامت می‌خورند و هر اختلافی به‌صورت تعدیل ثبت می‌شود.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	ورود تراکنش‌ها از پروندهٔ بانکی (OFX، QFX، QIF یا CSV)
+Export budget ZIP	خروجی بودجه به‌صورت ZIP
+Import Transactions	وارد کردن تراکنش‌ها
+Import successful	ورود موفق بود
+Import transactions from a bank file	ورود تراکنش‌ها از پروندهٔ بانکی
+Open a YNAB 4 budget (.ynab4)	باز کردن بودجهٔ YNAB 4 (.ynab4)
+Export report	خروجی گزارش
+Schedule a new transaction	زمان‌بندی تراکنش جدید
+Schedule a transfer	زمان‌بندی انتقال
+Search {0}	جست‌وجو در {0}
+Search All Accounts	جست‌وجو در همهٔ حساب‌ها
+Frequency	تناوب
+Once	یک بار
+Daily	روزانه
+Weekly	هفتگی
+Every other week	یک هفته در میان
+Twice a month	دو بار در ماه
+Every 4 weeks	هر ۴ هفته
+Monthly	ماهانه
+Every other month	یک ماه در میان
+Every 3 months	هر ۳ ماه
+Every 4 months	هر ۴ ماه
+Twice a year	دو بار در سال
+Yearly	سالانه
+Every other year	یک سال در میان
+Frequency…	تناوب…
+All Income Sources	همهٔ منابع درآمد
+Checking	حساب جاری
+Savings	پس‌انداز
+Credit Card	کارت اعتباری
+Cash	وجه نقد
+Line of Credit	خط اعتباری
+PayPal	PayPal
+Merchant Account	حساب پذیرنده
+Investment Account	حساب سرمایه‌گذاری
+Mortgage	وام مسکن
+Other Asset	سایر دارایی‌ها
+Other Liability	سایر بدهی‌ها
+Budget account	حساب داخل بودجه
+Arabic	عربی
+A copy was saved as "{0}".	نسخه‌ای با نام «{0}» ذخیره شد.
+ALL DATES	همهٔ تاریخ‌ها
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	مانده‌ها فقط تراکنش‌های نگه‌داشته‌شده را در بر می‌گیرند. سپس هر حساب را تطبیق دهید تا ماندهٔ آن تعیین شود.
+Account moved.	حساب منتقل شد.
+Activity	فعالیت
+Amount budgeted last month	مبلغ تخصیص‌یافته در ماه گذشته
+Amount needed: {0}	مبلغ موردنیاز: {0}
+Average outflows for last year	میانگین برداشت‌های ۱۲ ماه گذشته
+Average outflows for last year (only {0} months available)	میانگین برداشت‌های ۱۲ ماه گذشته (ماه‌های موجود: {0})
+Average outflows for last {0} months	میانگین برداشت‌های {0} ماه گذشته
+Balance to {0}	مانده تا {0}
+Budget updated from	بودجه به‌روزرسانی شد از
+Category group moved.	گروه دسته‌ها منتقل شد.
+Category moved.	دسته منتقل شد.
+Changes synced.	تغییرات همگام شدند.
+Cloud accounts	حساب‌های ابری
+Copy to your Dropbox folder	کپی به پوشهٔ Dropbox
+Could not enter scheduled transactions: {0}	ثبت تراکنش‌های زمان‌بندی‌شده ممکن نبود: {0}
+Dark	تیره
+Dates	تاریخ‌ها
+Delete everything before:	حذف همهٔ داده‌های پیش از:
+Download	بارگیری
+Edit Scheduled Transfer	ویرایش انتقال زمان‌بندی‌شده
+Edit budget	ویرایش بودجه
+Enter due transactions	ثبت تراکنش‌های سررسیدشده
+Entered scheduled transactions ({0}). They’re waiting for approval.	تراکنش‌های زمان‌بندی‌شده ثبت شدند ({0}) و در انتظار تأیید هستند.
+Erased all transactions and budget data prior to {0}.	همهٔ تراکنش‌ها و داده‌های بودجهٔ پیش از {0} حذف شدند.
+Erased all transactions and budget data.	همهٔ تراکنش‌ها و داده‌های بودجه حذف شدند.
+Flag	نشان
+Formats	قالب‌ها
+Go	رفتن
+Gold	طلایی
+Hidden Categories	دسته‌های پنهان
+Hide Category	پنهان کردن دسته
+High Contrast	کنتراست بالا
+How amounts and dates will look.	پیش‌نمایش نمایش مبلغ‌ها و تاریخ‌ها.
+In iCloud Drive	در iCloud Drive
+In your Dropbox folder	در پوشهٔ Dropbox شما
+Keep this budget up to date on your other devices.	این بودجه را با دستگاه‌های دیگر همگام کنید.
+Last synced at	آخرین همگام‌سازی
+Light	روشن
+Load Another Version	بارگیری نسخهٔ دیگر
+Load This Version	بارگیری این نسخه
+Load the version saved on {0}?	نسخهٔ ذخیره‌شده در {0} بارگیری شود؟
+Loaded the version saved on {0}.	نسخهٔ ذخیره‌شده در {0} بارگیری شد.
+Make a Fresh Start	شروع تازه
+Make a Fresh Start…	شروع تازه…
+Make a fresh start with your budget	بودجه را از نو شروع کنید
+Move Down	انتقال به پایین
+Move Up	انتقال به بالا
+Move to	انتقال به
+Move to Group	انتقال به گروه
+New Budget…	بودجهٔ جدید…
+No matches	نتیجه‌ای پیدا نشد
+No transactions this month	این ماه تراکنشی وجود ندارد
+None due	تراکنش سررسیدشده‌ای وجود ندارد
+Note	یادداشت
+Nothing has changed.	تغییری رخ نداده است.
+Numbers	اعداد
+OK	تأیید
+OR	یا
+On your phone, open Wi-Fi Sync and scan this code.	در تلفن، همگام‌سازی وای‌فای را باز کنید و این کد را اسکن کنید.
+Only changes how Jolly Budget looks here.	ظاهر Jolly Budget فقط در این دستگاه تغییر می‌کند.
+Only on this computer	فقط در این رایانه
+Open Recent	باز کردن بودجهٔ اخیر
+Open from Google Drive…	باز کردن از Google Drive…
+Open iCloud Drive budget…	باز کردن بودجه از iCloud Drive…
+Outflows last month	برداشت‌های ماه گذشته
+Pair with mobile over Wi-Fi…	اتصال تلفن از طریق وای‌فای…
+Restore budget ZIP…	بازیابی بودجه از ZIP…
+Rose	صورتی
+Saved in the budget, so every device shows amounts and dates this way.	قالب‌ها در بودجه ذخیره می‌شوند تا مبلغ‌ها و تاریخ‌ها در همهٔ دستگاه‌ها یکسان نمایش داده شوند.
+Set allocation	تعیین مبلغ تخصیص
+Sign out of	خروج از
+Split	تقسیم
+Sync	همگام‌سازی
+Synced with	همگام‌شده با
+Syncing now…	در حال همگام‌سازی…
+The Dropbox desktop app keeps it in sync.	برنامهٔ رایانه‌ای Dropbox بودجه را همگام نگه می‌دارد.
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	ابتدا از بودجهٔ فعلی نسخهٔ پشتیبان گرفته می‌شود تا بتوانید دوباره آن را از این منو باز کنید. دستگاه‌های دیگر در باز کردن بعدی بودجه، نسخهٔ انتخابی را بارگیری می‌کنند.
+There are no backups available yet	هنوز نسخهٔ پشتیبانی موجود نیست
+This computer	این رایانه
+Time	زمان
+Total scheduled outflows this month	جمع برداشت‌های زمان‌بندی‌شدهٔ این ماه
+Transfer to	انتقال به
+Transfer updated.	انتقال به‌روزرسانی شد.
+Unhide Category	نمایش دوبارهٔ دسته
+Updated {0} empty allocations.	تخصیص‌های خالی به‌روزرسانی‌شده: {0}.
+Upload	بارگذاری
+Upload it to sync with your phone and other computers.	بودجه را برای همگام‌سازی با تلفن و رایانه‌های دیگر بارگذاری کنید.
+Upload to	بارگذاری در
+Use system language	استفاده از زبان سیستم
+Using the Dropbox desktop app?	از برنامهٔ رایانه‌ای Dropbox استفاده می‌کنید؟
+Waiting for the first sync.	در انتظار نخستین همگام‌سازی.
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	حساب‌ها، تراکنش‌های زمان‌بندی‌شده و دسته‌های بودجه حفظ می‌شوند. سایر تراکنش‌ها و داده‌های بودجه حذف می‌شوند. می‌توانید از امروز با همان تنظیمات دوباره شروع کنید. برای استفادهٔ احتمالی، نسخه‌ای از بودجهٔ فعلی ذخیره می‌شود.
+macOS keeps it in sync.	macOS بودجه را همگام نگه می‌دارد.
+read-only	فقط خواندنی
+synced	همگام‌شده
+syncing…	در حال همگام‌سازی…
+{0} transactions	تعداد تراکنش‌ها: {0}
+Amount to cover {0}	مبلغ جبران: {0}
+Budget refreshed from Dropbox.	بودجه از Dropbox تازه‌سازی شد.
+Budget refreshed from iCloud Drive.	بودجه از iCloud Drive تازه‌سازی شد.
+Budget refreshed.	بودجه تازه‌سازی شد.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	پوشهٔ تنظیمات این رایانه پیدا نشد، بنابراین ورودهای فضای ابری ذخیره نمی‌شوند.
+Choose a payee to rename it or combine others into it.	یک طرف حساب را انتخاب کنید تا نامش را تغییر دهید یا طرف‌های دیگر را در آن ادغام کنید.
+Choose where to restore the budget	محل بازیابی بودجه را انتخاب کنید
+Close all master categories	جمع کردن همهٔ گروه‌های دسته
+Cloud budgets	بودجه‌های ابری
+Cloud sync failed: {0}	همگام‌سازی ابری ناموفق بود: {0}
+Combine payees	ادغام طرف‌های حساب
+Copy to Dropbox with a new name	کپی در Dropbox با نامی تازه
+Could not set up this computer’s budget identity.	تنظیم هویت بودجهٔ این رایانه ممکن نشد.
+Cover Overspending…	جبران هزینهٔ مازاد…
+Deleted {0}.	{0} حذف شد.
+Downloading the budget from {0}…	در حال بارگیری بودجه از {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	ورود به Dropbox به کلید یک برنامهٔ Dropbox با دسترسی به پرونده‌ها نیاز دارد. پیش از اجرای Jolly Budget، متغیر OB_DROPBOX_APP_KEY را تنظیم کنید.
+Edit Account	ویرایش حساب
+Edit Account…	ویرایش حساب…
+End Wi-Fi pairing before opening another budget.	پیش از باز کردن بودجهٔ دیگر، اتصال وای‌فای را پایان دهید.
+Enter details manually	وارد کردن دستی جزئیات
+Export budget and register	خروجی بودجه و دفتر تراکنش‌ها
+Export budget and register (CSV, QIF)…	خروجی بودجه و دفتر تراکنش‌ها (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	ورود به Dropbox را در مرورگر وب کامل کنید.
+Finish signing in to Google Drive in your web browser.	ورود به Google Drive را در مرورگر وب کامل کنید.
+Looking for budgets in {0}…	در حال جست‌وجوی بودجه‌ها در {0}…
+Master category	گروه دسته
+Mobile budget synced.	بودجهٔ تلفن همراه همگام شد.
+Month note saved.	یادداشت ماه ذخیره شد.
+New Budget	بودجهٔ جدید
+No category can cover the shortfall in this view.	در این نما هیچ دسته‌ای نمی‌تواند کسری را جبران کند.
+On your phone, open Wi-Fi Sync and choose Start pairing.	در تلفن، همگام‌سازی وای‌فای را باز کنید و شروع اتصال را برگزینید.
+Only a category no transaction uses can be deleted.	فقط دسته‌ای را می‌توان حذف کرد که هیچ تراکنشی از آن استفاده نکند.
+Only an empty master category can be deleted.	فقط گروه دستهٔ خالی را می‌توان حذف کرد.
+Open Dropbox budget…	باز کردن بودجهٔ Dropbox…
+Open all master categories	باز کردن همهٔ گروه‌های دسته
+Payee Settings	تنظیمات طرف‌های حساب
+Phone IP address	نشانی IP تلفن
+Phone passcode	رمز اتصال تلفن
+Rename	تغییر نام
+Rename, Note or Delete…	تغییر نام، یادداشت یا حذف…
+Renamed to {0}.	نام به {0} تغییر کرد.
+Restore budget ZIP	بازیابی بودجه از ZIP
+Scan QR code	اسکن کد QR
+Sign in to {0} from the File menu to sync this budget.	برای همگام‌سازی این بودجه، از منوی پرونده وارد {0} شوید.
+Signed out of {0}.	از {0} خارج شدید.
+Syncing…	در حال همگام‌سازی…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	بودجه اکنون در {0} {1} است. Jolly Budget نسخهٔ ابری را باز کرده و آن را همگام نگه می‌دارد. از همین نسخه استفاده کنید؛ نسخهٔ اصلی روی این رایانه دیگر به‌روز نمی‌شود.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	با این کار بودجه در {0} {1} بارگذاری می‌شود و به‌جای {2} در آنجا همگام می‌شود. نسخهٔ موجود در {2} باقی می‌ماند، اما دیگر تغییرات این رایانه را دریافت نمی‌کند. دستگاه‌های دیگرتان را هم به نسخهٔ جدید منتقل کنید، وگرنه این دو نسخه از هم فاصله می‌گیرند.
+Undo	واگرد
+Uploading the budget to {0}…	در حال بارگذاری بودجه در {0}…
+Apply	اعمال
+Swap with Payees	جابه‌جایی با طرف‌های حساب
++ Line	+ سطر
+Close {0}?	{0} بسته شود؟
+The account will move to Closed Accounts. Its transactions remain in the budget.	حساب به حساب‌های بسته منتقل می‌شود. تراکنش‌های آن در بودجه می‌مانند.
+Imported and matched with a transaction you entered: approve it to accept the match	وارد شده و با تراکنشی که خودتان ثبت کرده‌اید جفت شده است: برای پذیرفتن این جفت‌شدن، آن را تأیید کنید
+Entered automatically: approve it to accept it	خودکار ثبت شده است: برای پذیرفتن آن را تأیید کنید
+Open from Yandex Disk	باز کردن از Yandex Disk
+Open from Yandex Disk…	باز کردن از Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	ورود به Yandex Disk را در مرورگر وب کامل کنید.
+Sync Yandex Disk now	همین حالا با Yandex Disk همگام‌سازی کنید
+No YNAB budgets were found in Yandex Disk /jolly-budget.	بودجهٔ YNAB در پوشهٔ /jolly-budget در Yandex Disk پیدا نشد.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	پوشهٔ .ynab4 بودجه را در Yandex Disk /jolly-budget قرار دهید. پس از پایان بارگذاری دوباره تلاش کنید.
+Save a Version	ذخیرهٔ یک نسخه
+Version saved.	نسخه ذخیره شد.
+Open as a copy	باز کردن به‌صورت کپی
+Open from Dropbox account…	باز کردن از حساب Dropbox…
+Open from local Dropbox folder…	باز کردن از پوشهٔ محلی Dropbox…
+(No Category)	(بدون دسته)
+1 transaction	۱ تراکنش
+Add a New Rename Rule	افزودن قاعدهٔ تغییر نام
+Approve	تأیید
+Autocomplete (all payees):	تکمیل خودکار (همهٔ طرف‌های حساب):
+Automatically categorize this payee as:	این طرف حساب خودکار در این دسته قرار بگیرد:
+Categorize As	دسته‌بندی به‌عنوان
+Category changed.	دسته تغییر کرد.
+Changed the category of {0} transactions.	دستهٔ تراکنش‌ها تغییر کرد: {0}.
+Click to rename	برای تغییر نام کلیک کنید
+Combine {0} into {1}? Their transactions will be renamed.	{0} در {1} ادغام شود؟ نام تراکنش‌هایشان تغییر می‌کند.
+Combined {0} payees.	تعداد طرف‌های حساب ادغام‌شده: {0}.
+Contains	شامل
+Ends with	پایان با
+For one transaction dated in the future.	برای یک تراکنش با تاریخ آینده.
+Imported transactions can't be renamed to a transfer.	نام تراکنش‌های واردشده را نمی‌توان به انتقال تغییر داد.
+Imported transactions named like this get this payee from now on.	از این پس تراکنش‌های واردشده با چنین نامی این طرف حساب را می‌گیرند.
+Is	برابر با
+List and Autocomplete this payee	نمایش و تکمیل خودکار این طرف حساب
+Make recurring…	تکرارشونده کردن…
+Match	تطبیق
+Matched. Approve it to accept the match.	تطبیق داده شد. برای پذیرفتن تطبیق، تراکنش را تأیید کنید.
+Matches: {0}	تطابق‌ها: {0}
+Move to account	انتقال به حساب
+Move to scheduler…	انتقال به زمان‌بندی‌شده‌ها…
+Moved 1 transaction.	۱ تراکنش منتقل شد.
+Moved to Scheduled Transactions.	به تراکنش‌های زمان‌بندی‌شده منتقل شد.
+Moved {0} transactions.	تعداد تراکنش‌های منتقل‌شده: {0}.
+No other payee matches these rules.	هیچ طرف حساب دیگری با این قواعد جور نیست.
+Nothing to change.	چیزی برای تغییر نیست.
+Nothing was moved.	چیزی منتقل نشد.
+Only the rule is added; no payee changes name.	فقط قاعده افزوده می‌شود؛ نام هیچ طرف حسابی تغییر نمی‌کند.
+Payee saved.	طرف حساب ذخیره شد.
+Payee settings…	تنظیمات طرف حساب…
+Payees renamed: {0}	طرف‌های حسابی که نامشان تغییر کرد: {0}
+Reject (Delete)	رد (حذف)
+Remove this rule	حذف این قاعده
+Rename Existing Payees	تغییر نام طرف‌های حساب موجود
+Rename Like Payees	تغییر نام طرف‌های حساب مشابه
+Rename imported transactions to {0} if payee:	اگر طرف حساب این‌گونه بود، نام تراکنش‌های واردشده به {0} تغییر کند:
+Rename like payees…	تغییر نام طرف‌های حساب مشابه…
+Rename payees that	تغییر نام طرف‌های حسابی که
+Rename rules saved.	قواعد تغییر نام ذخیره شد.
+Starts with	شروع با
+That payee no longer exists.	این طرف حساب دیگر وجود ندارد.
+Their old names become rename rules.	نام‌های قبلی‌شان به قواعد تغییر نام تبدیل می‌شود.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	یک تراکنش واردشده و یک تراکنش دستی را در همان حساب و با همان مبلغ علامت بزنید.
+Transfer payees can't be combined.	طرف‌های حساب انتقال را نمی‌توان ادغام کرد.
+Transfers don't get a category automatically.	انتقال‌ها خودکار دسته نمی‌گیرند.
+Unmatch	لغو تطبیق
+Unmatched.	تطبیق لغو شد.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	وقتی خاموش است، این طرف حساب هنگام تایپ پیشنهاد نمی‌شود. تراکنش‌هایش تغییری نمی‌کنند.
+Rename them to	تغییر نامشان به
+(used in {0})	(استفاده‌شده در {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	در جای خود ماند: {0} (تسویه‌شده، یا انتقالی که نمی‌تواند به آنجا برود).
+{0} payees will become one:	طرف‌های حساب ({0}) یکی می‌شوند:
+Back	بازگشت
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	وضعیت همگام‌سازی را در برنامهٔ دسکتاپ سرویس ذخیره‌سازی بررسی کنید و کل بودجه را به‌صورت آفلاین در دسترس قرار دهید. جزئیات: {0}
+Close guide	بستن راهنما
+Cloud sync	همگام‌سازی ابری
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	همگام‌سازی ابری شروع نشد. پوشهٔ تنظیمات برنامه را بررسی کنید و دوباره از حساب‌های ابری وارد شوید.
+Details	جزئیات
+Dismiss	نادیده گرفتن
+Edit balance	ویرایش مانده
+Is {0} your starting balance?	آیا {0} ماندهٔ اولیهٔ شماست؟
+Keep zero balance	نگه‌داشتن ماندهٔ صفر
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	مطمئن شوید با حساب درست وارد شده‌اید و بستهٔ کامل ‎.ynab4 در پوشهٔ jolly-budget خودش است.
+Personal/Family	شخصی/خانوادگی
+Small Business	کسب‌وکار کوچک
+Start walkthrough	شروع راهنمای گام‌به‌گام
+Starting categories	دسته‌های اولیه
+Step {0} of {1}	گام {0} از {1}
+Take a short tour of categories, accounts, and planning your first month.	گشتی کوتاه در دسته‌ها، حساب‌ها و برنامه‌ریزی نخستین ماهتان.
+The app settings folder is unavailable.	پوشهٔ تنظیمات برنامه در دسترس نیست.
+You can keep this balance or go back and enter another amount.	می‌توانید این مانده را نگه دارید یا برگردید و مبلغ دیگری وارد کنید.
+Your new budget is ready	بودجهٔ جدید شما آماده است
+Date of Current Balance:	تاریخ ماندهٔ فعلی:
+You can always change this later	بعداً هر زمان می‌توانید این را تغییر دهید
+Select an Account Type…	نوع حساب را انتخاب کنید…
+This account should affect my budget	این حساب باید بر بودجهٔ من اثر بگذارد
+This account should not affect my budget	این حساب نباید بر بودجهٔ من اثر بگذارد
+Edit category	ویرایش دسته
+Hide this category	پنهان کردن این دسته
+Delete this category	حذف این دسته
+Delete Note	حذف یادداشت
+Click to add a note here	برای افزودن یادداشت اینجا کلیک کنید
+Edit Payees	ویرایش طرف‌های حساب
+Budget Categories	دسته‌های بودجه
+What date do you want to reconcile against?	می‌خواهید با چه تاریخی تطبیق دهید؟
+What is your account balance on that date?	ماندهٔ حساب شما در آن تاریخ چقدر است؟
+Fill in all empty budget cells with:	پر کردن همهٔ خانه‌های خالی بودجه با:
+Remove Flag	برداشتن نشان
+Create a New Account	افزودن حساب جدید
+Budget Account	حساب داخل بودجه
+Off-Budget	حساب خارج از بودجه
+Add Category	افزودن دسته
+Memorized Payees	طرف‌های حساب ذخیره‌شده
+Budget values used last month	مبلغ تخصیص‌یافته در ماه گذشته
+Average outflows for the last {0} months	میانگین برداشت‌های {0} ماه گذشته
+Average outflows for the last year	میانگین برداشت‌های ۱۲ ماه گذشته
+Name:	نام:
+Current Balance:	ماندهٔ فعلی:
+Type:	نوع:
+Go to Accounts	رفتن به حساب‌ها
+Go to Budget	رفتن به بودجه
+Go to Reports	رفتن به گزارش‌ها
+Go to Payee Settings	رفتن به تنظیمات طرف‌های حساب
+Help	راهنما
+User Guide (English)	راهنمای کاربر (انگلیسی)
+Getting Started	شروع به کار
+About {0}	دربارهٔ {0}
+Quit {0}	خروج از {0}
+Hide {0}	پنهان کردن {0}
+Hide Others	پنهان کردن بقیه
+Services	سرویس‌ها
+Window	پنجره
+Minimize	کوچک کردن
+Zoom	بزرگ‌نمایی
+Meet your budget	با بودجهٔ خود آشنا شوید
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	«تخصیص‌یافته» پولی است که کنار می‌گذارید، «برداشت‌ها» پولی است که خرج می‌کنید و «مانده» پولی است که باقی می‌ماند.
+Choose your categories	دسته‌های خود را انتخاب کنید
+Expand a group to see its categories. Use + to add a group or category.	برای دیدن دسته‌های یک گروه، آن را باز کنید. با + گروه یا دسته اضافه کنید.
+Add your first account	نخستین حساب خود را اضافه کنید
+Add an on-budget account with its current balance and date to continue.	برای ادامه، یک حساب بودجه با مانده و تاریخ کنونی اضافه کنید.
+Check the starting balance	ماندهٔ اولیه را بررسی کنید
+Check the account’s starting balance in its register.	ماندهٔ اولیهٔ حساب را در دفتر آن بررسی کنید.
+Give Every Dollar a Job	به هر مبلغ کاری بسپارید
+Assign money in the Budgeted column, starting with what you need before payday.	در ستون «تخصیص‌یافته» پول اختصاص دهید و با نیازهای پیش از روز حقوق شروع کنید.
+Save for a Rainy Day	برای روز مبادا پس‌انداز کنید
+Set aside a little each month for future bills. Unspent amounts carry forward.	هر ماه کمی برای قبض‌های آینده کنار بگذارید. مبالغ خرج‌نشده به ماه بعد منتقل می‌شوند.
+Roll with the Punches	با اتفاق‌های پیش‌بینی‌نشده کنار بیایید
+Open an overspent category’s balance and use Cover Overspending to move money.	ماندهٔ دسته‌ای را که هزینهٔ مازاد دارد باز کنید و با «جبران هزینهٔ مازاد» پول جابه‌جا کنید.
+Live on Last Month’s Income	با درآمد ماه گذشته زندگی کنید
+After covering this month’s bills, set aside what you can for next month.	پس از پوشش قبض‌های این ماه، هر چه می‌توانید برای ماه بعد کنار بگذارید.
+Next	بعدی
+Account saved.	حساب ذخیره شد.
+Category saved.	دسته ذخیره شد.
+Scheduled transaction saved.	تراکنش زمان‌بندی‌شده ذخیره شد.
+Scheduled transaction deleted.	تراکنش زمان‌بندی‌شده حذف شد.
+Transaction added.	تراکنش اضافه شد.
+Transactions approved: {0}	تراکنش‌های تأییدشده: {0}
+Transactions updated: {0}	تراکنش‌های به‌روزشده: {0}
+Transactions deleted: {0}	تراکنش‌های حذف‌شده: {0}
+Transactions restored: {0}	تراکنش‌های بازیابی‌شده: {0}
+Account closed.	حساب بسته شد.
+Account reopened.	حساب دوباره باز شد.
+Category hidden.	دسته پنهان شد.
+Category restored.	دسته بازیابی شد.
+Budgeted {0} in {1}.	{0} در {1} تخصیص یافت.
+Covered {0} from another category.	{0} از دستهٔ دیگری جبران شد.
+Moved {0} between categories.	{0} بین دسته‌ها جابه‌جا شد.
+Overspending will come out of next month’s Available to Budget.	هزینهٔ مازاد از مبلغ آمادهٔ تخصیص ماه بعد کم می‌شود.
+Overspending will carry forward in this category.	هزینهٔ مازاد در این دسته به ماه بعد منتقل می‌شود.
+Exported to {0}.	در {0} برون‌بری شد.
+Could not export: {0}	برون‌بری ممکن نشد: {0}
+Could not import: {0}	درون‌ریزی ممکن نشد: {0}
+Could not read {0}.	خواندن {0} ممکن نشد.
+No transactions to import in {0}.	تراکنشی برای درون‌ریزی در {0} نیست.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget نمی‌تواند تاریخ‌های این فایل را بخواند. از MM/DD/YYYY، DD/MM/YYYY یا YYYY/MM/DD استفاده کنید.
+Open a budget before importing a bank file.	پیش از درون‌ریزی فایل بانکی، یک بودجه باز کنید.
+Transactions to import: {0}	تراکنش‌های آمادهٔ درون‌ریزی: {0}
+Choose an account…	یک حساب انتخاب کنید…
+Reconciled transactions: {0}. Reconciled up to {1}.	تراکنش‌های تطبیق‌داده‌شده: {0}. تطبیق تا {1}.
+A balance adjustment was added for the difference.	برای اختلاف، یک اصلاح مانده اضافه شد.
+Could not restore the budget ZIP: {0}	بازیابی بودجه از ZIP ممکن نشد: {0}
+Could not create the budget: {0}	ساخت بودجه ممکن نشد: {0}
+Pick an account.	یک حساب انتخاب کنید.
+Pick the account to transfer to.	حساب مقصد انتقال را انتخاب کنید.
+Choose how often it repeats.	انتخاب کنید هر چند وقت یک بار تکرار شود.
+Enter an outflow or an inflow.	یک برداشت یا واریز وارد کنید.
+Enter the amount to transfer as an outflow.	مبلغ انتقال را به‌عنوان برداشت وارد کنید.
+Enter a signed amount on each split line.	در هر سطر تقسیم، مبلغی با علامت وارد کنید.
+Split amounts must add up to {0}.	جمع مبالغ تقسیم‌شده باید {0} باشد.
+The date should look like {0}.	تاریخ باید به این شکل باشد: {0}.
+Give the account a name.	برای حساب نامی بگذارید.
+This transaction has changed. Open it again to edit it.	این تراکنش تغییر کرده است. برای ویرایش، دوباره آن را باز کنید.
+Cleared: click to mark uncleared	تسویه‌شده: برای تغییر به تسویه‌نشده کلیک کنید
+Uncleared: click to mark cleared	تسویه‌نشده: برای تغییر به تسویه‌شده کلیک کنید
+Edit Scheduled Transaction	ویرایش تراکنش زمان‌بندی‌شده
+Save and add another	ذخیره و افزودن مورد دیگر
+To account…	به حساب…
+From account…	از حساب…
+Bank:	بانک:
+Yours:	شما:
+No spending in this timeframe	در این بازه هزینه‌ای ثبت نشده است
+Could not save: {0}	ذخیره ممکن نشد: {0}
+Saved to {0}.	در {0} ذخیره شد.
+Could not open cloud budgets	باز کردن بودجه‌های ابری ممکن نشد
+Could not download the budget	دریافت بودجه ممکن نشد
+Could not upload the budget	بارگذاری بودجه ممکن نشد
+The provider did not authorize this connection. Sign in again and approve access in your browser.	ارائه‌دهنده این اتصال را تأیید نکرد. دوباره وارد شوید و دسترسی را در مرورگر تأیید کنید.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	ارائه‌دهنده دسترسی را رد کرد. مطمئن شوید اجازهٔ خواندن و نوشتن بودجه را دارید یا با حساب صاحب آن وارد شوید.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	بودجه‌ای با این نام از پیش در فضای ابری هست. نسخهٔ موجود را باز کنید یا پیش از بارگذاری، نام دیگری به بودجهٔ محلی بدهید.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	یک فایل لازم پیدا نشد. مطمئن شوید بستهٔ کامل ‎.ynab4 در فضای ابری موجود است و جابه‌جا یا حذف نشده است.
+The provider has run out of storage. Free space in your cloud account, then try again.	فضای ارائه‌دهنده پر شده است. در حساب ابری خود فضا باز کنید و دوباره امتحان کنید.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	ارائه‌دهنده موقتاً در دسترس نیست یا درخواست‌ها را محدود کرده است. کمی صبر کنید و دوباره امتحان کنید.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget نتوانست به ارائه‌دهنده وصل شود. اتصال اینترنت را بررسی و دوباره امتحان کنید.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	بودجهٔ ابری هنگام کار Jolly Budget تغییر کرد. بگذارید دستگاه‌های دیگر همگام‌سازی را تمام کنند و دوباره امتحان کنید.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	مرورگر به Jolly Budget برنگشت. پنجره‌های ورود دیگر را ببندید و دوباره امتحان کنید. اگر ارائه‌دهنده خطای تغییر مسیر گزارش داد، جزئیات را به پشتیبانی بفرستید.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget نتوانست روی این رایانه بنویسد. فضای دیسک و امکان نوشتن در پوشهٔ بودجه یا تنظیمات را بررسی کنید.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	عملیات ابری ناگهان متوقف شد. دوباره امتحان کنید. اگر تکرار شد، جزئیات را به پشتیبانی بفرستید.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	بررسی کنید که بودجه در حساب ابری شما باز می‌شود و دوباره امتحان کنید. اگر مشکل ادامه داشت، جزئیات را به پشتیبانی بفرستید.
+Open a cloud budget	باز کردن بودجهٔ ابری
+No budgets found	بودجه‌ای پیدا نشد
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	بودجه را از Jolly Budget بارگذاری کنید و در همهٔ دستگاه‌ها با همان حساب Google وارد شوید.
+Check cloud folder	بررسی پوشهٔ ابری
+Move cloud budget	انتقال بودجهٔ ابری
+Find existing budget	یافتن بودجهٔ موجود
+Sign in again	ورود دوباره
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	پوشهٔ مشترک Jolly Budget در iCloud در دسترس نیست. iCloud Drive را در این Mac فعال کنید و Jolly Budget را در iPhone یا iPad با همان حساب Apple باز کنید.
+Enter the phone’s local IPv4 address.	نشانی IPv4 محلی تلفن را وارد کنید.
+Enter the eight-character passcode shown on the phone.	رمز اتصال هشت‌نویسه‌ای نمایش‌داده‌شده در تلفن را وارد کنید.
+Wi-Fi pairing expired.	مهلت اتصال Wi-Fi به پایان رسید.
+Could not open the user guide.	باز کردن راهنمای کاربر ممکن نشد.
+Previous topic	موضوع قبلی
+Saving…	در حال ذخیره…
+Rename budget	تغییر نام بودجه
+My budget	بودجهٔ من
+This budget is read-only.	این بودجه فقط خواندنی است.
+The cloud upload is still pending.	بارگذاری ابری هنوز در انتظار است.
+The synced budget changed. This transaction is outside the current filter.	بودجهٔ همگام‌شده تغییر کرد. این تراکنش بیرون از فیلتر کنونی است.
+Enter at least two splits that add up to the transaction amount.	دست‌کم دو بخش وارد کنید که جمعشان برابر مبلغ تراکنش باشد.
+Frequency unavailable	تناوب در دسترس نیست
+Getting location…	در حال یافتن مکان…
+Find nearby	جست‌وجو در اطراف
+No saved payees are nearby.	طرف حساب ذخیره‌شده‌ای در نزدیکی نیست.
+No saved payee locations for this budget.	برای این بودجه مکانی از طرف‌های حساب ذخیره نشده است.
+Location saved for {0} on this device.	مکان {0} در این دستگاه ذخیره شد.
+Could not complete the location action. You can still choose or enter a payee.	عملیات مکان کامل نشد. همچنان می‌توانید طرف حساب را انتخاب یا وارد کنید.
+Remove from ZIP copy	حذف از نسخهٔ ZIP
+Remove transaction from the exported copy?	تراکنش از نسخهٔ برون‌بری‌شده حذف شود؟
+iCloud Drive is not available.	iCloud Drive در دسترس نیست.
+A different budget with the same name already exists in /jolly-budget.	بودجهٔ دیگری با همین نام در ‎/jolly-budget وجود دارد.
+category.MasterCategory/__PreYNABDebtMaster__	بدهی قبل از اینکه شروع به بودجه سازی کنید
+Turquoise	فیروزه‌ای
+Indigo	نیلی
+Graphite	گرافیت
+Sign in to {0}…	ورود به {0}…
+Stop syncing…	توقف همگام‌سازی…
+Stop syncing this budget	توقف همگام‌سازی این بودجه
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	نسخه‌ای در پوشه‌ای که انتخاب می‌کنید ذخیره و باز می‌شود. نسخهٔ موجود در {0} باقی می‌ماند، اما دیگر تغییرات این رایانه را دریافت نمی‌کند.
+Changes made on other devices since the last sync aren’t included.	تغییراتی که پس از آخرین همگام‌سازی در دستگاه‌های دیگر انجام شده‌اند، گنجانده نشده‌اند.
+Signed in to {0}.	وارد {0} شدید.
+This budget is now only on this computer, in {0}.	این بودجه اکنون فقط در این رایانه است، در {0}.
+Choose folder…	انتخاب پوشه…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	پوشه‌ای را انتخاب کنید که Dropbox یا iCloud Drive آن را همگام‌سازی نکند.

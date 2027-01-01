@@ -1,0 +1,780 @@
+File	Lêer
+Appearance	Voorkoms
+Budget	Begroting
+Reports	Verslae
+All Accounts	Alle rekeninge
+Budget Accounts	Begrotingsrekeninge
+Off-Budget Accounts	Rekeninge buite begroting
+Closed Accounts	Geslote rekeninge
+Open Budget…	Maak begroting oop…
+Open Budget	Maak begroting oop
+Import transactions…	Voer transaksies in…
+Export budget ZIP…	Voer begroting as ZIP uit…
+Budget Properties…	Begrotingseienskappe…
+Budget Properties	Begrotingseienskappe
+Reload	Herlaai
+Blue	Blou
+Forest	Woudgroen
+Plum	Pruim
+Custom accent…	Pasgemaakte aksentkleur…
+Currency	Geldeenheid
+Language	Taal
+Save Changes	Stoor veranderinge
+Cancel	Kanselleer
+Ready.	Gereed.
+Budget formats saved.	Begrotingsformate gestoor.
+Search currencies	Soek geldeenhede
+Import transactions	Voer transaksies in
+Choose statement…	Kies staat…
+Skip this guide next time	Moenie hierdie gids volgende keer wys nie
+Download a statement from your bank or credit card provider.	Laai ’n staat van jou bank of kredietkaartverskaffer af.
+Recommended when your bank offers either format.	Aanbeveel as jou bank een van hierdie formate bied.
+Choose an account and check the date format in the import preview.	Kies ’n rekening en kontroleer die datumformaat in die invoervoorskou.
+Edit Transactions	Wysig transaksies
+Import	Voer in
+Hide reconciled	Versteek gerekonsilieerdes
+All Dates	Alle datums
+This Month	Hierdie maand
+Last Month	Verlede maand
+This Year	Hierdie jaar
+Show	Wys
+Show all	Wys alles
+Account	Rekening
+Date	Datum
+Payee	Begunstigde
+Category	Kategorie
+Memo	Memo
+Outflow	Uitvloei
+Inflow	Invloei
+Done	Klaar
+Check number	Tjeknommer
+Add a new transaction	Voeg ’n nuwe transaksie by
+Make a transfer	Maak ’n oorplasing
+Scheduled Transactions	Geskeduleerde transaksies
+Cleared Balance	Bevestigde saldo
+Uncleared Transactions	Onbevestigde transaksies
+Working Balance	Huidige saldo
+Reconcile Account	Rekonsilieer rekening
+Spending By Category	Besteding volgens kategorie
+Spending By Payee	Besteding volgens begunstigde
+Spending Trends	Bestedingstendense
+Income v. Expense	Inkomste en uitgawes
+Net Worth	Netto waarde
+Debts	Skuld
+Assets	Bates
+Month	Maand
+Export	Voer uit
+Timeframe:	Tydperk:
+Categories:	Kategorieë:
+Payees:	Begunstigdes:
+Accounts:	Rekeninge:
+All Categories	Alle kategorieë
+All Payees	Alle begunstigdes
+Budgeted	Begroot
+Outflows	Uitvloei
+Balance	Saldo
+Categories	Kategorieë
+Available to Budget	Beskikbaar om te begroot
+Overbudgeted	Te veel begroot
+Move money	Skuif geld
+Move Money…	Skuif geld…
+Save	Stoor
+Search	Soek
+Add	Voeg by
+Approve Transaction	Keur transaksie goed
+Calculator	Sakrekenaar
+Close	Maak toe
+Close Account…	Sluit rekening…
+Close account	Sluit rekening
+Create Account	Skep rekening
+Custom accent	Pasgemaakte aksentkleur
+Dates are written as	Datums word geskryf as
+Delete Scheduled Transaction	Vee geskeduleerde transaksie uit
+Edit Transaction…	Wysig transaksie…
+Enter a six-digit hex color.	Voer ’n heksadesimale kleur van ses syfers in.
+Export edited ZIP	Voer gewysigde ZIP uit
+Import Preview	Invoervoorskou
+Mark as Cleared	Merk as bevestig
+Mark as Uncleared	Merk as onbevestig
+Memos:	Memo’s:
+Name	Naam
+Reconcile	Rekonsilieer
+Reopen Account	Heropen rekening
+Take overspending from next month	Trek oorbesteding van volgende maand af
+Type	Soort
+Use amount	Gebruik bedrag
+Uncategorized	Sonder kategorie
+Choose category	Kies kategorie
+Search payees	Soek begunstigdes
+Choose saved payee	Kies gestoorde begunstigde
+Choose date	Kies datum
+Previous month	Vorige maand
+Next month	Volgende maand
+Calculate amount	Bereken bedrag
+Amount	Bedrag
+Signed amount	Bedrag met teken
+Split memo	Memo vir verdeling
+Remove split line	Verwyder verdeelreël
+Add split line	Voeg verdeelreël by
+No flag	Geen vlag
+Red	Rooi
+Orange	Oranje
+Yellow	Geel
+Green	Groen
+Purple	Pers
+Show reconciled	Wys gerekonsilieerdes
+Last Year	Verlede jaar
+Custom	Pasgemaak
+Open all	Vou alles oop
+Close all	Vou alles toe
+Income	Inkomste
+Expenses	Uitgawes
+Total	Totaal
+Choose destination	Kies bestemming
+Move	Skuif
+Enter a positive amount.	Voer ’n positiewe bedrag in.
+Enter a valid amount.	Voer ’n geldige bedrag in.
+Enter a valid date.	Voer ’n geldige datum in.
+Cannot divide by zero.	Kan nie deur nul deel nie.
+Enter a second amount.	Voer ’n tweede bedrag in.
+Result is out of range.	Die resultaat is buite die toegelate grense.
+Enter a nonnegative amount.	Voer ’n bedrag in wat nie negatief is nie.
+Transaction saved.	Transaksie gestoor.
+January	Januarie
+February	Februarie
+March	Maart
+April	April
+May	Mei
+June	Junie
+July	Julie
+August	Augustus
+September	September
+October	Oktober
+November	November
+December	Desember
+Jan	Jan.
+Feb	Feb.
+Mar	Mrt.
+Apr	Apr.
+Jun	Jun.
+Jul	Jul.
+Aug	Aug.
+Sep	Sep.
+Oct	Okt.
+Nov	Nov.
+Dec	Des.
+Latest 3 Months	Jongste 3 maande
+Timeframe	Tydperk
+From:	Van:
+Through:	Tot:
+{0} to {1}	{0} tot {1}
+Spending	Besteding
+All Other Categories	Alle ander kategorieë
+All Other Payees	Alle ander begunstigdes
+Total Spending	Totale besteding
+Select All	Kies alles
+Select None	Kies niks
+{0} of {1} Categories	{0} van {1} kategorieë
+{0} of {1} Payees	{0} van {1} begunstigdes
+Not Budgeted in {0}	Nie begroot in {0} nie
+Overspent in {0}	Oorbestee in {0}
+Income for {0}	Inkomste vir {0}
+Budgeted in {0}	Begroot in {0}
+From {0} · {1}	Van {0} · {1}
+Total Income	Totale inkomste
+Total Expenses	Totale uitgawes
+Net Income	Netto inkomste
+Save this report as a CSV file	Stoor hierdie verslag as ’n CSV-lêer
+Mo	Ma.
+Tu	Di.
+We	Wo.
+Th	Do.
+Fr	Vr.
+Sa	Sa.
+Su	So.
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	Oorplasing: {0}
+month.January	Januarie
+month.February	Februarie
+month.March	Maart
+month.April	April
+month.May	Mei
+month.June	Junie
+month.July	Julie
+month.August	Augustus
+month.September	September
+month.October	Oktober
+month.November	November
+month.December	Desember
+month.Jan	Jan.
+month.Feb	Feb.
+month.Mar	Mrt.
+month.Apr	Apr.
+month.Jun	Jun.
+month.Jul	Jul.
+month.Aug	Aug.
+month.Sep	Sep.
+month.Oct	Okt.
+month.Nov	Nov.
+month.Dec	Des.
+month.May.short	Mei
+Add a Category	Voeg ’n kategorie by
+Added {0}.	{0} bygevoeg.
+Income for this month	Inkomste vir hierdie maand
+Income for next month	Inkomste vir volgende maand
+This needs a category	Hierdie het ’n kategorie nodig
+ Split (Multiple Categories)…	 Verdeel (verskeie kategorieë)…
+Category…	Kategorie…
+(none)	(geen)
+Transfer	Oorplasing
+into:	na:
+(remembered)	(onthou)
+Negative for outflow, positive for inflow	Negatief vir uitvloei, positief vir invloei
+Add a Master Category	Voeg ’n hoofkategorie by
+Add a master category	Voeg ’n hoofkategorie by
+Carry overspending forward (red arrow)	Dra oorbesteding oor (rooi pyl)
+Clear search	Maak soektog skoon
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Voer die saldo en datum van jou staat in. Bevestigde transaksies tot en met daardie datum word as gerekonsilieer gemerk, en enige verskil word as ’n aanpassing ingevoer.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Voer transaksies uit ’n banklêer in (OFX, QFX, QIF of CSV)
+Export budget ZIP	Voer begroting as ZIP uit
+Import Transactions	Voer transaksies in
+Import successful	Invoer geslaag
+Import transactions from a bank file	Voer transaksies uit ’n banklêer in
+Open a YNAB 4 budget (.ynab4)	Maak ’n YNAB 4-begroting oop (.ynab4)
+Export report	Voer verslag uit
+Schedule a new transaction	Skeduleer ’n nuwe transaksie
+Schedule a transfer	Skeduleer ’n oorplasing
+Search {0}	Soek {0}
+Search All Accounts	Soek alle rekeninge
+Frequency	Frekwensie
+Once	Een keer
+Daily	Daagliks
+Weekly	Weekliks
+Every other week	Elke tweede week
+Twice a month	Twee keer per maand
+Every 4 weeks	Elke 4 weke
+Monthly	Maandeliks
+Every other month	Elke tweede maand
+Every 3 months	Elke 3 maande
+Every 4 months	Elke 4 maande
+Twice a year	Twee keer per jaar
+Yearly	Jaarliks
+Every other year	Elke tweede jaar
+Frequency…	Frekwensie…
+All Income Sources	Alle inkomstebronne
+category.MasterCategory/__Hidden__	Versteekte kategorieë
+category.A4	Skenkings
+category.A5	Tiendes
+category.A6	Liefdadigheid
+category.A7	Maandelikse rekeninge
+category.A8	Huur/Verband
+category.A9	Telefoon
+category.A10	Internet
+category.A11	Kabel-TV
+category.A12	Elektrisiteit
+category.A13	Water
+category.A14	Gas/Propaan/Olie
+category.A15	Alledaagse uitgawes
+category.A16	Kruideniersware
+category.A17	Brandstof
+category.A18	Sakgeld
+category.A19	Restaurante
+category.A20	Medies
+category.A21	Klere
+category.A22	Huishoudelike goedere
+category.A23	Fondse vir slegte tye
+category.A24	Noodfonds
+category.A25	Motorherstelwerk
+category.A26	Huisinstandhouding
+category.A27	Motorversekering
+category.A28	Lewensversekering
+category.A29	Mediese versekering
+category.A30	Verjaardae
+category.A31	Kersfees
+category.A32	Spaardoelwitte
+category.A33	Motorvervanging
+category.A34	Vakansie
+category.A35	Skuld
+category.A36	Motorpaaiement
+category.A37	Studielening-paaiement
+category.A38	Persoonlike lening-paaiement
+Checking	Tjekrekening
+Savings	Spaargeld
+Credit Card	Kredietkaart
+Cash	Kontant
+Line of Credit	Kredietlyn
+PayPal	PayPal
+Merchant Account	Handelaarsrekening
+Investment Account	Beleggingsrekening
+Mortgage	Verband
+Other Asset	Ander bate
+Other Liability	Ander las
+Budget account	Begrotingsrekening
+Arabic	Arabies
+Open from Google Drive…	Maak uit Google Drive oop…
+Open iCloud Drive budget…	Maak iCloud Drive-begroting oop…
+Sync now	Sinkroniseer nou
+Cloud accounts	Wolkrekeninge
+Sign out of	Meld af by
+synced	gesinkroniseer
+syncing…	sinkroniseer tans…
+read-only	leesalleen
+Budget updated from	Begroting bygewerk uit
+OK	OK
+Upload to	Laai op na
+Move to	Skuif na
+Pair with mobile over Wi-Fi…	Bind met foon oor wifi saam…
+On your phone, open Wi-Fi Sync and scan this code.	Maak Wifi-sinkronisering op jou foon oop en skandeer hierdie kode.
+OR	OF
+Rose	Pienk
+Gold	Goud
+Use system language	Gebruik stelseltaal
+Formats	Formate
+Saved in the budget, so every device shows amounts and dates this way.	Word in die begroting gestoor, sodat elke toestel bedrae en datums eenders wys.
+Numbers	Getalle
+Dates	Datums
+How amounts and dates will look.	Hoe bedrae en datums sal lyk.
+This computer	Hierdie rekenaar
+Only changes how Jolly Budget looks here.	Verander slegs hoe Jolly Budget hier lyk.
+Time	Tyd
+Sync	Sinkronisering
+Keep this budget up to date on your other devices.	Hou hierdie begroting op jou ander toestelle op datum.
+Synced with	Gesinkroniseer met
+Syncing now…	Sinkroniseer nou…
+Last synced at	Laas gesinkroniseer om
+Waiting for the first sync.	Wag vir die eerste sinkronisering.
+In your Dropbox folder	In jou Dropbox-vouer
+The Dropbox desktop app keeps it in sync.	Die Dropbox-rekenaartoep hou dit gesinkroniseer.
+In iCloud Drive	In iCloud Drive
+macOS keeps it in sync.	macOS hou dit gesinkroniseer.
+Only on this computer	Slegs op hierdie rekenaar
+Upload it to sync with your phone and other computers.	Laai dit op om met jou foon en ander rekenaars te sinkroniseer.
+Using the Dropbox desktop app?	Gebruik jy die Dropbox-rekenaartoep?
+Copy to your Dropbox folder	Kopieer na jou Dropbox-vouer
+Nothing has changed.	Niks het verander nie.
+Quick Budget	Vinnige begroting
+Amount budgeted last month	Bedrag verlede maand begroot
+Outflows last month	Uitvloei verlede maand
+Average outflows for last year	Gemiddelde uitvloei vir die afgelope jaar
+Total scheduled outflows this month	Totale geskeduleerde uitvloei hierdie maand
+Updated {0} empty allocations.	{0} leë toekennings bygewerk.
+Average outflows for last {0} months	Gemiddelde uitvloei vir die afgelope {0} maande
+Average outflows for last year (only {0} months available)	Gemiddelde uitvloei vir die afgelope jaar (net {0} maande beskikbaar)
+Balance to {0}	Saldo tot {0}
+Load Another Version	Laai ’n ander weergawe
+There are no backups available yet	Daar is nog geen rugsteunkopieë beskikbaar nie
+Make a Fresh Start…	Begin van voor af…
+Load the version saved on {0}?	Laai die weergawe wat op {0} gestoor is?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Die huidige begroting word eers gerugsteun, sodat jy dit weer uit hierdie kieslys kan laai. Ander toestelle laai die weergawe wat jy kies wanneer hulle die begroting weer oopmaak.
+Load This Version	Laai hierdie weergawe
+Make a fresh start with your budget	Begin van voor af met jou begroting
+Delete everything before:	Vee alles uit voor:
+ALL DATES	ALLE DATUMS
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Jou rekeninge, geskeduleerde transaksies en begrotingskategorieë word behou, en alle transaksies en begrotingsdata word uitgevee. So kan jy van vandag af begroot sonder om alles weer op te stel. ’n Kopie van jou huidige begroting word gestoor ingeval jy dit later nodig het.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Rekeningsaldo’s tel net die transaksies wat jy behou. Rekonsilieer daarna elke rekening om sy saldo te stel.
+Make a Fresh Start	Begin van voor af
+Loaded the version saved on {0}.	Die weergawe wat op {0} gestoor is, is gelaai.
+Erased all transactions and budget data prior to {0}.	Alle transaksies en begrotingsdata voor {0} is uitgevee.
+Erased all transactions and budget data.	Alle transaksies en begrotingsdata is uitgevee.
+A copy was saved as "{0}".	’n Kopie is gestoor as “{0}”.
+Move to Group	Skuif na groep
+Category moved.	Kategorie geskuif.
+Category group moved.	Kategoriegroep geskuif.
+Account moved.	Rekening geskuif.
+Transfer updated.	Oorplasing bygewerk.
+{0} transactions	{0} transaksies
+Move Up	Skuif op
+Move Down	Skuif af
+Light	Lig
+Dark	Donker
+High Contrast	Hoë kontras
+Active budget	Aktiewe begroting
+Activity	Aktiwiteit
+Add Account	Voeg rekening by
+All transactions	Alle transaksies
+Amount needed: {0}	Bedrag nodig: {0}
+Browse for a budget snapshot	Blaai na ’n begrotingsmomentopname
+Budget name	Begrotingsnaam
+Changes synced.	Veranderinge gesinkroniseer.
+Cleared	Bevestig
+Could not enter scheduled transactions: {0}	Kon nie geskeduleerde transaksies invoer nie: {0}
+Could not open or save that budget.	Kon nie daardie begroting oopmaak of stoor nie.
+Could not select a budget archive.	Kon nie ’n begrotingsargief kies nie.
+Cover Overspending	Dek oorbesteding
+Create a new budget	Skep ’n nuwe begroting
+Delete	Vee uit
+Download	Laai af
+Dropbox Sync	Dropbox-sinkronisering
+Edit	Wysig
+Edit Scheduled Transfer	Wysig geskeduleerde oorplasing
+Edit budget	Wysig begroting
+End pairing	Beëindig saambinding
+Enter a budget name.	Voer ’n begrotingsnaam in.
+Enter a name for your first account.	Voer ’n naam vir jou eerste rekening in.
+Enter due transactions	Voer transaksies in wat verskuldig is
+Entered scheduled transactions ({0}). They’re waiting for approval.	Geskeduleerde transaksies ingevoer ({0}). Hulle wag vir goedkeuring.
+Expected a YNAB 4 budget snapshot.	’n YNAB 4-begrotingsmomentopname is verwag.
+First account name	Naam van eerste rekening
+Flag	Vlag
+Go	Gaan
+Hidden Categories	Versteekte kategorieë
+Hide Category	Versteek kategorie
+IP address	IP-adres
+Needs approval	Moet goedgekeur word
+New Budget…	Nuwe begroting…
+New transaction	Nuwe transaksie
+No matches	Geen treffers nie
+No matching transactions	Geen ooreenstemmende transaksies nie
+No transactions this month	Geen transaksies hierdie maand nie
+No transfer	Geen oorplasing
+None due	Niks verskuldig nie
+Note	Nota
+On-Budget Accounts	Begrotingsrekeninge
+Open Recent	Maak onlangse oop
+Open a budget on this device	Maak ’n begroting op hierdie toestel oop
+Open from Dropbox	Maak uit Dropbox oop
+Open from Google Drive	Maak uit Google Drive oop
+Open from iCloud Drive	Maak uit iCloud Drive oop
+Opened {0}.	{0} oopgemaak.
+Pair manually	Bind self saam
+Passcode	Toegangskode
+Pending sync	Wag vir sinkronisering
+Reconciled	Gerekonsilieer
+Restore a budget from ZIP	Herstel ’n begroting uit ZIP
+Restore budget ZIP…	Herstel begroting uit ZIP…
+Saved budgets	Gestoorde begrotings
+Scan desktop QR code	Skandeer QR-kode op rekenaar
+Search transactions	Soek transaksies
+Set allocation	Stel toekenning
+Set up your budget	Stel jou begroting op
+Settings	Instellings
+Split	Verdeel
+Start pairing	Begin saambind
+Sync with a computer over Wi-Fi	Sinkroniseer met ’n rekenaar oor wifi
+System default	Stelselverstek
+The budget file is larger than 64 MB.	Die begrotingslêer is groter as 64 MB.
+Transaction	Transaksie
+Transactions	Transaksies
+Transfer to	Plaas oor na
+Try again	Probeer weer
+Uncleared	Onbevestig
+Unhide Category	Wys kategorie weer
+Upload	Laai op
+Waiting for desktop…	Wag vir rekenaar…
+Wi-Fi Sync	Wifi-sinkronisering
+Amount to cover {0}	Bedrag om {0} te dek
+Budget refreshed from Dropbox.	Begroting uit Dropbox verfris.
+Budget refreshed from iCloud Drive.	Begroting uit iCloud Drive verfris.
+Budget refreshed.	Begroting verfris.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Kan nie hierdie rekenaar se instellingsvouer vind nie, dus kan wolkaanmeldings nie gestoor word nie.
+Choose a payee to rename it or combine others into it.	Kies ’n begunstigde om te hernoem of om ander daarmee saam te voeg.
+Choose where to restore the budget	Kies waar die begroting herstel moet word
+Close all master categories	Vou alle hoofkategorieë toe
+Cloud budgets	Wolkbegrotings
+Cloud sync failed: {0}	Wolksinkronisering het misluk: {0}
+Combine payees	Voeg begunstigdes saam
+Copy to Dropbox with a new name	Kopieer na Dropbox met ’n nuwe naam
+Could not set up this computer’s budget identity.	Kon nie hierdie rekenaar se begrotingsidentiteit opstel nie.
+Cover Overspending…	Dek oorbesteding…
+Deleted {0}.	{0} uitgevee.
+Downloading the budget from {0}…	Laai die begroting van {0} af…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Dropbox-aanmelding benodig die sleutel van ’n Dropbox-toep met lêertoegang. Stel OB_DROPBOX_APP_KEY voordat jy Jolly Budget begin.
+Edit Account	Wysig rekening
+Edit Account…	Wysig rekening…
+End Wi-Fi pairing before opening another budget.	Beëindig wifi-saambinding voordat jy ’n ander begroting oopmaak.
+Enter details manually	Voer besonderhede self in
+Export budget and register	Voer begroting en register uit
+Export budget and register (CSV, QIF)…	Voer begroting en register uit (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Voltooi die aanmelding by Dropbox in jou webblaaier.
+Finish signing in to Google Drive in your web browser.	Voltooi die aanmelding by Google Drive in jou webblaaier.
+Looking for budgets in {0}…	Soek begrotings in {0}…
+Master category	Hoofkategorie
+Mobile budget synced.	Foonbegroting gesinkroniseer.
+Month note saved.	Maandnota gestoor.
+New Budget	Nuwe begroting
+No category can cover the shortfall in this view.	Geen kategorie in hierdie aansig kan die tekort dek nie.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Maak Wifi-sinkronisering op jou foon oop en kies Begin saambind.
+Only a category no transaction uses can be deleted.	Slegs ’n kategorie wat geen transaksie gebruik nie, kan uitgevee word.
+Only an empty master category can be deleted.	Slegs ’n leë hoofkategorie kan uitgevee word.
+Open Dropbox budget…	Maak Dropbox-begroting oop…
+Open all master categories	Vou alle hoofkategorieë oop
+Payee Settings	Begunstigde-instellings
+Phone IP address	Foon se IP-adres
+Phone passcode	Foon se toegangskode
+Rename	Hernoem
+Rename, Note or Delete…	Hernoem, voeg nota by of vee uit…
+Renamed to {0}.	Hernoem na {0}.
+Restore budget ZIP	Herstel begroting uit ZIP
+Scan QR code	Skandeer QR-kode
+Sign in to {0} from the File menu to sync this budget.	Meld by {0} aan in die Lêer-kieslys om hierdie begroting te sinkroniseer.
+Signed out of {0}.	By {0} afgemeld.
+Syncing…	Sinkroniseer tans…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Die begroting is nou in {0} {1}. Jolly Budget het die wolkkopie oopgemaak en hou dit gesinkroniseer. Hou aan om hierdie kopie te gebruik; die oorspronklike op hierdie rekenaar word nie meer bygewerk nie.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Dit laai die begroting op na {0} {1} en sinkroniseer dit daar in plaas van {2}. Die kopie in {2} bly, maar kry nie meer hierdie rekenaar se veranderinge nie. Skuif jou ander toestelle ook na die nuwe kopie, anders sal die twee van mekaar begin verskil.
+Undo	Ontdoen
+Uploading the budget to {0}…	Laai die begroting op na {0}…
+Apply	Pas toe
+Swap with Payees	Ruil met begunstigdes om
++ Line	+ Reël
+Close {0}?	Sluit {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Die rekening skuif na Geslote rekeninge. Sy transaksies bly in die begroting.
+Imported and matched with a transaction you entered: approve it to accept the match	Ingevoer en gepas by ’n transaksie wat jy ingevoer het: keur dit goed om die passing te aanvaar
+Entered automatically: approve it to accept it	Outomaties ingevoer: keur dit goed om dit te aanvaar
+Open from Yandex Disk	Maak uit Yandex Disk oop
+Open from Yandex Disk…	Maak uit Yandex Disk oop…
+Finish signing in to Yandex Disk in your web browser.	Voltooi die aanmelding by Yandex Disk in jou webblaaier.
+Sync Yandex Disk now	Sinkroniseer Yandex Disk nou
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Geen YNAB-begrotings is in Yandex Disk /jolly-budget gevind nie.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Sit jou begroting se .ynab4-vouer in Yandex Disk /jolly-budget, wag tot dit klaar opgelaai is en probeer weer.
+Save a Version	Stoor ’n weergawe
+Version saved.	Weergawe gestoor.
+Open as a copy	Maak as kopie oop
+Open from Dropbox account…	Maak uit Dropbox-rekening oop…
+Open from local Dropbox folder…	Maak uit plaaslike Dropbox-vouer oop…
+(No Category)	(Geen kategorie)
+1 transaction	1 transaksie
+Add a New Rename Rule	Voeg ’n nuwe hernoemreël by
+Approve	Keur goed
+Autocomplete (all payees):	Voltooi outomaties (alle begunstigdes):
+Automatically categorize this payee as:	Kategoriseer hierdie begunstigde outomaties as:
+Categorize As	Kategoriseer as
+Category changed.	Kategorie verander.
+Changed the category of {0} transactions.	Die kategorie van {0} transaksies is verander.
+Click to rename	Klik om te hernoem
+Combine {0} into {1}? Their transactions will be renamed.	Voeg {0} by {1} saam? Hulle transaksies sal hernoem word.
+Combined {0} payees.	{0} begunstigdes saamgevoeg.
+Contains	Bevat
+Ends with	Eindig op
+For one transaction dated in the future.	Vir een transaksie met ’n toekomstige datum.
+Imported transactions can't be renamed to a transfer.	Ingevoerde transaksies kan nie na ’n oorplasing hernoem word nie.
+Imported transactions named like this get this payee from now on.	Ingevoerde transaksies met so ’n naam kry van nou af hierdie begunstigde.
+Is	Is
+List and Autocomplete this payee	Lys en voltooi hierdie begunstigde outomaties
+Make recurring…	Maak herhalend…
+Match	Pas
+Matched. Approve it to accept the match.	Gepas. Keur dit goed om die passing te aanvaar.
+Matches: {0}	Treffers: {0}
+Move to account	Skuif na rekening
+Move to scheduler…	Skuif na skedule…
+Moved 1 transaction.	1 transaksie geskuif.
+Moved to Scheduled Transactions.	Geskuif na Geskeduleerde transaksies.
+Moved {0} transactions.	{0} transaksies geskuif.
+No other payee matches these rules.	Geen ander begunstigde pas by hierdie reëls nie.
+Nothing to change.	Niks om te verander nie.
+Nothing was moved.	Niks is geskuif nie.
+Only the rule is added; no payee changes name.	Slegs die reël word bygevoeg; geen begunstigde verander van naam nie.
+Payee saved.	Begunstigde gestoor.
+Payee settings…	Begunstigde-instellings…
+Payees renamed: {0}	Begunstigdes hernoem: {0}
+Reject (Delete)	Verwerp (vee uit)
+Remove this rule	Verwyder hierdie reël
+Rename Existing Payees	Hernoem bestaande begunstigdes
+Rename Like Payees	Hernoem soortgelyke begunstigdes
+Rename imported transactions to {0} if payee:	Hernoem ingevoerde transaksies na {0} as die begunstigde:
+Rename like payees…	Hernoem soortgelyke begunstigdes…
+Rename payees that	Hernoem begunstigdes wat
+Rename rules saved.	Hernoemreëls gestoor.
+Starts with	Begin met
+That payee no longer exists.	Daardie begunstigde bestaan nie meer nie.
+Their old names become rename rules.	Hulle ou name word hernoemreëls.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Merk een ingevoerde transaksie en een wat jy self ingetik het, in dieselfde rekening en vir dieselfde bedrag.
+Transfer payees can't be combined.	Oorplasingsbegunstigdes kan nie saamgevoeg word nie.
+Transfers don't get a category automatically.	Oorplasings kry nie outomaties ’n kategorie nie.
+Unmatch	Ontkoppel
+Unmatched.	Ontkoppel.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Wanneer dit af is, word die begunstigde nie voorgestel terwyl jy tik nie. Sy transaksies bly soos hulle is.
+Rename them to	Hernoem hulle na
+(used in {0})	(gebruik in {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} het gebly waar hulle was (gerekonsilieer, of ’n oorplasing wat nie daarheen kan skuif nie).
+{0} payees will become one:	{0} begunstigdes sal een word:
+Back	Terug
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Kontroleer die sinkroniseerstatus in die bergingsverskaffer se rekenaartoep en maak die volledige begroting vanlyn beskikbaar. Besonderhede: {0}
+Close guide	Maak gids toe
+Cloud sync	Wolksinkronisering
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Wolksinkronisering kon nie begin nie. Kontroleer die toep se instellingsvouer en meld weer aan by Wolkrekeninge.
+Details	Besonderhede
+Dismiss	Maak toe
+Edit balance	Wysig saldo
+Is {0} your starting balance?	Is {0} jou beginsaldo?
+Keep zero balance	Hou nulsaldo
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Maak seker jy is by die regte rekening aangemeld en dat die volledige .ynab4-pakket in sy jolly-budget-vouer is.
+Personal/Family	Persoonlik/Gesin
+Small Business	Klein onderneming
+Start walkthrough	Begin toer
+Starting categories	Beginkategorieë
+Step {0} of {1}	Stap {0} van {1}
+Take a short tour of categories, accounts, and planning your first month.	Neem ’n kort toer deur kategorieë, rekeninge en die beplanning van jou eerste maand.
+The app settings folder is unavailable.	Die toep se instellingsvouer is nie beskikbaar nie.
+You can keep this balance or go back and enter another amount.	Jy kan hierdie saldo hou of teruggaan en ’n ander bedrag invoer.
+Your new budget is ready	Jou nuwe begroting is gereed
+Date of Current Balance:	Datum van huidige saldo:
+You can always change this later	Jy kan dit later altyd verander
+Select an Account Type…	Kies ’n rekeningsoort…
+This account should affect my budget	Hierdie rekening moet my begroting beïnvloed
+This account should not affect my budget	Hierdie rekening moet nie my begroting beïnvloed nie
+Edit category	Wysig kategorie
+Hide this category	Versteek hierdie kategorie
+Delete this category	Vee hierdie kategorie uit
+Delete Note	Vee nota uit
+Click to add a note here	Klik om ’n nota hier by te voeg
+Edit Payees	Wysig begunstigdes
+Budget Categories	Begrotingskategorieë
+What date do you want to reconcile against?	Teen watter datum wil jy rekonsilieer?
+What is your account balance on that date?	Wat is jou rekeningsaldo op daardie datum?
+Fill in all empty budget cells with:	Vul alle leë begrotingselle met:
+Remove Flag	Verwyder vlag
+Create a New Account	Skep ’n nuwe rekening
+Budget Account	Begrotingsrekening
+Off-Budget	Buite begroting
+Add Category	Voeg kategorie by
+Memorized Payees	Onthoude begunstigdes
+Budget values used last month	Begrotingswaardes van verlede maand
+Average outflows for the last {0} months	Gemiddelde uitvloei vir die afgelope {0} maande
+Average outflows for the last year	Gemiddelde uitvloei vir die afgelope jaar
+Name:	Naam:
+Current Balance:	Huidige saldo:
+Type:	Soort:
+Go to Accounts	Gaan na Rekeninge
+Go to Budget	Gaan na Begroting
+Go to Reports	Gaan na Verslae
+Go to Payee Settings	Gaan na Begunstigde-instellings
+Help	Hulp
+User Guide (English)	Gebruikersgids (Engels)
+Getting Started	Aan die gang kom
+About {0}	Meer oor {0}
+Quit {0}	Verlaat {0}
+Hide {0}	Versteek {0}
+Hide Others	Versteek ander
+Services	Dienste
+Window	Venster
+Minimize	Minimeer
+Zoom	Zoem
+Meet your budget	Leer jou begroting ken
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Begroot is wat jy toeken. Uitvloei is wat jy bestee. Saldo is wat oorbly.
+Choose your categories	Kies jou kategorieë
+Expand a group to see its categories. Use + to add a group or category.	Vou ’n groep oop om sy kategorieë te sien. Gebruik + om ’n groep of kategorie by te voeg.
+Add your first account	Voeg jou eerste rekening by
+Add an on-budget account with its current balance and date to continue.	Voeg ’n begrotingsrekening met sy huidige saldo en datum by om voort te gaan.
+Check the starting balance	Kontroleer die beginsaldo
+Check the account’s starting balance in its register.	Kontroleer die rekening se beginsaldo in sy register.
+Give Every Dollar a Job	Gee elke rand ’n werk
+Assign money in the Budgeted column, starting with what you need before payday.	Ken geld in die Begroot-kolom toe en begin met wat jy voor betaaldag nodig het.
+Save for a Rainy Day	Spaar vir slegte tye
+Set aside a little each month for future bills. Unspent amounts carry forward.	Sit elke maand ’n bietjie opsy vir toekomstige rekeninge. Onbestede bedrae word oorgedra.
+Roll with the Punches	Pas aan by verrassings
+Open an overspent category’s balance and use Cover Overspending to move money.	Maak ’n oorbestede kategorie se saldo oop en gebruik Dek oorbesteding om geld te skuif.
+Live on Last Month’s Income	Leef van verlede maand se inkomste
+After covering this month’s bills, set aside what you can for next month.	Nadat jy hierdie maand se rekeninge gedek het, sit opsy wat jy kan vir volgende maand.
+Next	Volgende
+Account saved.	Rekening gestoor.
+Category saved.	Kategorie gestoor.
+Scheduled transaction saved.	Geskeduleerde transaksie gestoor.
+Scheduled transaction deleted.	Geskeduleerde transaksie uitgevee.
+Transaction added.	Transaksie bygevoeg.
+Transactions approved: {0}	Transaksies goedgekeur: {0}
+Transactions updated: {0}	Transaksies bygewerk: {0}
+Transactions deleted: {0}	Transaksies uitgevee: {0}
+Transactions restored: {0}	Transaksies herstel: {0}
+Account closed.	Rekening gesluit.
+Account reopened.	Rekening heropen.
+Category hidden.	Kategorie versteek.
+Category restored.	Kategorie herstel.
+Budgeted {0} in {1}.	{0} begroot in {1}.
+Covered {0} from another category.	{0} uit ’n ander kategorie gedek.
+Moved {0} between categories.	{0} tussen kategorieë geskuif.
+Overspending will come out of next month’s Available to Budget.	Oorbesteding word afgetrek van wat volgende maand beskikbaar is om te begroot.
+Overspending will carry forward in this category.	Oorbesteding word in hierdie kategorie oorgedra.
+Exported to {0}.	Uitgevoer na {0}.
+Could not export: {0}	Kon nie uitvoer nie: {0}
+Could not import: {0}	Kon nie invoer nie: {0}
+Could not read {0}.	Kon nie {0} lees nie.
+No transactions to import in {0}.	Geen transaksies om in te voer in {0} nie.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget kan nie die datums in hierdie lêer lees nie. Gebruik MM/DD/YYYY, DD/MM/YYYY of YYYY/MM/DD.
+Open a budget before importing a bank file.	Maak ’n begroting oop voordat jy ’n banklêer invoer.
+Transactions to import: {0}	Transaksies om in te voer: {0}
+Choose an account…	Kies ’n rekening…
+Reconciled transactions: {0}. Reconciled up to {1}.	Transaksies gerekonsilieer: {0}. Gerekonsilieer tot {1}.
+A balance adjustment was added for the difference.	’n Saldo-aanpassing is vir die verskil bygevoeg.
+Could not restore the budget ZIP: {0}	Kon nie die begroting-ZIP herstel nie: {0}
+Could not create the budget: {0}	Kon nie die begroting skep nie: {0}
+Pick an account.	Kies ’n rekening.
+Pick the account to transfer to.	Kies die rekening waarheen jy oorplaas.
+Choose how often it repeats.	Kies hoe gereeld dit herhaal.
+Enter an outflow or an inflow.	Voer ’n uitvloei of ’n invloei in.
+Enter the amount to transfer as an outflow.	Voer die bedrag wat jy oorplaas as ’n uitvloei in.
+Enter a signed amount on each split line.	Voer op elke verdeelreël ’n bedrag met ’n teken in.
+Split amounts must add up to {0}.	Die verdeelde bedrae moet saam {0} wees.
+The date should look like {0}.	Die datum moet soos {0} lyk.
+Give the account a name.	Gee die rekening ’n naam.
+This transaction has changed. Open it again to edit it.	Hierdie transaksie het verander. Maak dit weer oop om dit te wysig.
+Cleared: click to mark uncleared	Bevestig: klik om dit as onbevestig te merk
+Uncleared: click to mark cleared	Onbevestig: klik om dit as bevestig te merk
+Edit Scheduled Transaction	Wysig geskeduleerde transaksie
+Save and add another	Stoor en voeg nog een by
+To account…	Na rekening…
+From account…	Van rekening…
+Bank:	Bank:
+Yours:	Joune:
+No spending in this timeframe	Geen besteding in hierdie tydperk nie
+Could not save: {0}	Kon nie stoor nie: {0}
+Saved to {0}.	Gestoor in {0}.
+Could not open cloud budgets	Kon nie wolkbegrotings oopmaak nie
+Could not download the budget	Kon nie die begroting aflaai nie
+Could not upload the budget	Kon nie die begroting oplaai nie
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Die verskaffer het nie hierdie verbinding gemagtig nie. Meld weer aan en keur toegang in jou blaaier goed.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Die verskaffer het toegang geweier. Maak seker jy het toestemming om die begroting te lees en te skryf, of meld aan met die rekening wat dit besit.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	’n Begroting met hierdie naam is reeds in die wolk. Maak die bestaande kopie oop, of gee die plaaslike begroting ’n ander naam voordat jy dit oplaai.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	’n Nodige lêer kon nie gevind word nie. Maak seker die volledige .ynab4-pakket is in die wolk beskikbaar en is nie geskuif of uitgevee nie.
+The provider has run out of storage. Free space in your cloud account, then try again.	Die verskaffer se berging is vol. Maak plek in jou wolkrekening en probeer weer.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Die verskaffer is tydelik nie beskikbaar nie of beperk versoeke. Wag ’n oomblik en probeer weer.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget kon nie die verskaffer bereik nie. Kontroleer jou internetverbinding en probeer weer.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Die wolkbegroting het verander terwyl Jolly Budget besig was. Laat ander toestelle klaar sinkroniseer en probeer weer.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Die blaaier het nie na Jolly Budget teruggekeer nie. Maak ander aanmeldvensters toe en probeer weer. As die verskaffer ’n herleidingsfout rapporteer, deel die besonderhede met ondersteuning.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget kon nie na hierdie rekenaar skryf nie. Kontroleer die skyfspasie en of jy na die begrotings- of instellingsvouer kan skryf.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Die wolkbewerking het onverwags gestop. Probeer weer. As dit weer gebeur, deel die besonderhede met ondersteuning.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Maak seker jy kan die begroting in jou wolkrekening oopmaak en probeer weer. As die probleem voortduur, deel die besonderhede met ondersteuning.
+Open a cloud budget	Maak ’n wolkbegroting oop
+No budgets found	Geen begrotings gevind nie
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Laai die begroting vanuit Jolly Budget op en meld op elke toestel met dieselfde Google-rekening aan.
+Check cloud folder	Kontroleer wolkvouer
+Move cloud budget	Skuif wolkbegroting
+Find existing budget	Soek bestaande begroting
+Sign in again	Meld weer aan
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Die gedeelde Jolly Budget-iCloud-vouer is nie beskikbaar nie. Skakel iCloud Drive op hierdie Mac aan en maak Jolly Budget op jou iPhone of iPad met dieselfde Apple-rekening oop.
+Enter the phone’s local IPv4 address.	Voer die foon se plaaslike IPv4-adres in.
+Enter the eight-character passcode shown on the phone.	Voer die toegangskode van agt karakters in wat op die foon gewys word.
+Wi-Fi pairing expired.	Wifi-saambinding het verval.
+Could not open the user guide.	Kon nie die gebruikersgids oopmaak nie.
+Previous topic	Vorige onderwerp
+Saving…	Stoor tans…
+Rename budget	Hernoem begroting
+My budget	My begroting
+This budget is read-only.	Hierdie begroting is leesalleen.
+The cloud upload is still pending.	Die oplaai na die wolk wag nog.
+The synced budget changed. This transaction is outside the current filter.	Die gesinkroniseerde begroting het verander. Hierdie transaksie val buite die huidige filter.
+Enter at least two splits that add up to the transaction amount.	Voer ten minste twee verdelings in wat saam die transaksiebedrag maak.
+Frequency unavailable	Frekwensie nie beskikbaar nie
+Getting location…	Kry tans ligging…
+Find nearby	Soek naby
+No saved payees are nearby.	Geen gestoorde begunstigdes is naby nie.
+No saved payee locations for this budget.	Geen gestoorde liggings van begunstigdes vir hierdie begroting nie.
+Location saved for {0} on this device.	Ligging vir {0} op hierdie toestel gestoor.
+Could not complete the location action. You can still choose or enter a payee.	Kon nie die liggingaksie voltooi nie. Jy kan steeds ’n begunstigde kies of invoer.
+Remove from ZIP copy	Verwyder uit ZIP-kopie
+Remove transaction from the exported copy?	Verwyder transaksie uit die uitgevoerde kopie?
+iCloud Drive is not available.	iCloud Drive is nie beskikbaar nie.
+A different budget with the same name already exists in /jolly-budget.	’n Ander begroting met dieselfde naam bestaan reeds in /jolly-budget.
+category.MasterCategory/__PreYNABDebtMaster__	Skuld van voor die begroting
+Turquoise	Turkoois
+Indigo	Indigo
+Graphite	Grafiet
+Sign in to {0}…	Meld aan by {0}…
+Stop syncing…	Stop sinkronisering…
+Stop syncing this budget	Hou op om hierdie begroting te sinkroniseer
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Dit stoor ’n kopie in ’n lêergids wat jy kies en maak dit oop. Die kopie in {0} bly daar, maar kry nie meer hierdie rekenaar se veranderinge nie.
+Changes made on other devices since the last sync aren’t included.	Veranderinge wat sedert die laaste sinkronisering op ander toestelle gemaak is, is nie ingesluit nie.
+Signed in to {0}.	By {0} aangemeld.
+This budget is now only on this computer, in {0}.	Hierdie begroting is nou slegs op hierdie rekenaar, in {0}.
+Choose folder…	Kies lêergids…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Kies ’n lêergids wat nie deur Dropbox of iCloud Drive gesinkroniseer word nie.

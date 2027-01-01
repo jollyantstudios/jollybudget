@@ -1,0 +1,24 @@
+[package]
+name = "ob-format"
+description = "Reads YNAB 4 budget packages (.ynab4): Budget.ymeta, devices, Budget.yfull snapshots and .ydiff deltas"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+zip.workspace = true
+ob-model.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+thiserror.workspace = true
+uuid.workspace = true
+ob-import.workspace = true
+sha2 = "0.11"
+base64 = "0.23"
+
+[dev-dependencies]
+ob-engine.workspace = true
+ob-import.workspace = true

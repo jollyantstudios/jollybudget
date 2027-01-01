@@ -1,0 +1,7 @@
+# Copied to mobile/pubspec_overrides.yaml by scripts/build-android.sh while it builds the Android
+# app without Google libraries. See README.md here.
+dependency_overrides:
+  geolocator_android:
+    path: ../packages/no-google/geolocator_android
+  mobile_scanner:
+    path: ../packages/no-google/mobile_scanner

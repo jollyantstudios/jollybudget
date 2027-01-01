@@ -1,0 +1,195 @@
+Action	Eylemler
+Add transaction in this category	Bu kategoride işlem ekle
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Dropbox'ta yetkilendirdikten sonra buraya dönüp Dropbox'un gösterdiği kodu yapıştırın.
+Amount to move	Depolama yapılacak para miktarı
+Approve	Onayla
+Authorization code	Yetki kodu
+Authorization link copied	İzin bağlantısı kopyalandı
+Authorize Dropbox	Dropbox'a erişim sağlama
+Back up now	Şimdi yedekle
+Carry in this category	Bu kategoride ileriye fazla harcamalar
+Check the desktop register	Masaüstü uygulamasında işlem kaydını kontrol edin
+Checking Dropbox…	Dropbox'ta değişiklikler olup olmadığını kontrol ediyorum…
+Choose budget month	Hazırlık ayını seçin
+Choose payee	Ödül alanı seçin
+Choose the phone’s Wi-Fi address	Telefonun Wi-Fi adresini seçin
+Choose {0}	Seç: {0}
+Clear search and filters	Arama ve tüm filtreleri yeniden ayarlayın
+Clear sent batch	Daha önce gönderilen işlemlerin kaydını kaldır
+Cloud recovery copy saved.	Bulut kurtarma kopyası kaydedildi.
+Connect this phone to Wi-Fi first.	Önce telefonu Wi-Fi'ye bağla.
+Connected to Dropbox	Dropbox'a Bağlantı
+Copy authorization link	İzin bağlantısını çubuğa kopyalayın
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Hesabınızı masaüstü uygulamasından Dropbox'a kopyalayın, Dropbox'un senkronize olmasını bekleyin ve her iki cihazın da aynı Dropbox hesabı kullandığını kontrol edin.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Bilgisayarınızdaki Jolly Budget'a bağlanamadım. Wi-Fi'yi kontrol et ve yeni bir kod tarat.
+Could not export the edited budget ZIP.	Düzenlenmiş bütçe ZIP'sini ihraç edemiyorum.
+Could not import the cloud budget.	Bulut bütçesini ithal edemedim.
+Could not link your Dropbox account.	Dropbox hesabını bağlayamadım.
+Could not listen on Wi-Fi port {0}.	Wi-Fi bağlantısı {0}'te dinleyemedim.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Dropbox'u açamadım. İzin bağlantısını kopyalayıp tarayıcınızda açın.
+Could not open the budget from Dropbox.	Dropbox'tan bütçeyi açamadım.
+Could not read saved locations.	Kaydedilen yerleri okuyamadım.
+Could not read the app lock setting.	Uygulama kilidini okuyamadım.
+Could not refresh the budget from Dropbox.	Dropbox'tan bütçeyi yenileyemedim.
+Could not register this phone with the Dropbox budget.	Bu telefonu Dropbox bütçesine kaydetemedim.
+Could not remove the saved location.	Kaydedilen yeri kaldıramadım.
+Could not save the app lock setting.	Uygulama kilitleme ayarını kaydetemedim.
+Could not save the appearance preference.	Görünüş tercihini saklayamadım.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Kurtarma kopyası buluta kaydedilemedi. “Ayarlar” bölümünden “Şimdi yedekle” seçeneğini deneyin.
+Could not save the cloud sync preference.	Bulut senkronizasyonu tercihini kaydetemedim.
+Could not save the language preference.	Dil tercihini saklayamadım.
+Could not save the transaction queue.	İşlem sırasını kaydetemedim.
+Could not send the queued transactions to Dropbox.	Sıradaki işlemleri Dropbox'a gönderemedim.
+Deduct from Available to Budget	Bütçeleme için mevcut olan miktardan çıkarma
+Desktop budget received.	Masaüstü bütçesi geldi.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Masaüstü Wi-Fi senkronizasyonu düştü. Aynı bütçenin açık olup olmadığını kontrol et ve yeni bir kod tarat.
+Desktop did not confirm the transaction queue.	Masaüstü işlem sırasını onaylamadı.
+Desktop did not request the transaction queue.	Masaüstü işlem sırasını istemedi.
+Desktop disconnected before receiving the response.	Yanıt almadan önce masaüstü bağlantısı kesildi.
+Desktop upload timed out.	Bilgisayar bütçeyi yüklemek için çok uzun sürdü.
+Device authentication could not finish ({0}). Try again.	Cihaz doğrulama tamamlanamadı ({0}). Tekrar deneyin.
+Device authentication was canceled.	Cihaz doğrulama iptal edildi.
+Disconnect Dropbox for this session	Bu oturum için Dropbox'u bağlayın
+Download a budget from Dropbox. Phone edits stay in the local queue.	Dropbox'tan bir bütçe indir. Telefon düzenlemeleri yerel sırada kalır.
+Dropbox app key	Dropbox uygulama anahtarı
+Dropbox budget downloaded.	Dropbox bütçesi indirildi.
+Dropbox budget synced.	Dropbox bütçesi senkronize edildi.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox yetki kodunu kabul etmedi. Tekrar izin vermeye başlayın.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox Jolly Budget'a dönmedi. Tarayıcınızın uygulamalarda bağlantıları açmasına izin verin veya manuel bir yetki kodunu kullanın.
+Edit budget ZIP	Bütçe ZIP düzenle
+Edit transactions in ZIP	ZIP'de işlemleri düzenle
+Edited budget ZIP exported.	Düzenlenmiş bütçe ZIP ihraç edildi.
+Enter a month in YYYY-MM format	YYYY-MM biçiminde bir ay girin
+Enter a valid amount, including zero	0 dahil geçerli bir miktar girin
+Enter due transactions and export ZIP	Ödenen işlemleri girmek ve ihracat ZIP
+Enter scheduled transactions in ZIP	ZIP'de düzenlenmiş işlemler gir
+Expected a multipart YNAB 4 upload.	YNAB 4'ten yüklenme, çok bölümlü biçimi kullanmalıdır.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Dropbox'ta yetkilendirmeyi bitirin, sonra Jolly Budget'a dönün.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Dropbox'tan yenileme yapmadan önce gönderilen Wi-Fi seriyi incelemeyi bitirin.
+Forget	Kaydedilen konumu sil
+Forget this location	Kaydedilen yeri sil
+Forget this location for {0}?	{0} için kaydedilen yeri silmek mi?
+From category	Kaynak kategori
+From the last desktop snapshot. Manage schedules in the desktop application.	Son masaüstü anlık görüntüsünden. Planlanmış işlemleri masaüstü uygulamasında yönetin.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Gönderilen işlemlerin hiçbiri ulaşmadıysa işlemleri yeniden sıraya alın. Tümü ulaştıysa ve en güncel bütçe kopyasında görünüyorsa gönderilen işlemler listesini temizleyin. Aksi halde işlemleri beklemede bırakın.
+Import from Dropbox	Dropbox'tan ithal
+Import from Google Drive	Google Drive'dan İçe Aktar
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	YNAB 4'te, senkronize edilmeden önce {0} açın. Eski masaüstü istemcisi, fotoğrafını yüklemeden önce sırada işlemlerinizi talep eder.
+Last Dropbox download	Dropbox'tan en son indirilen
+Last Wi-Fi sync	Son Wi-Fi senkronizasyonu
+Left to allocate	Bağlanmaya kalan miktar
+Link Account	Dropbox hesabınızı bağlayın
+Link your Dropbox account again.	Dropbox hesabını tekrar bağla.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Dropbox hesabını tekrar bağla. Değişiklikleri göndermek için Dropbox'a yazmak için izin gerekir.
+Manage locations saved on this device	Bu aygıtta kaydedilen konumları yönet
+Month (YYYY-MM)	Ay (YYYY-MM)
+Needs desktop approval	Masaüstü uygulamasında onay bekliyor
+New total budgeted	Yeni bütçe toplamı
+Newest first	En yeniden en eskiye
+Next year	Sonraki yıl
+No YNAB budgets were found in Dropbox /jolly-budget.	Dropbox /jolly-budget'te YNAB bütçeleri bulunamadı.
+No locations saved on this device.	Bu cihazda kaydedilen yer yok.
+No payee	Ödül alan seçilmedi
+No scheduled transactions in the latest snapshot.	En son görüntüsünde planlı işlem yok.
+No transactions	İşlem yok
+Oldest first	En eskiden en yeniye
+Open Dropbox again	Dropbox'u yeniden aç
+Over-allocated	Hazırlıktan fazla tahsis
+Overspending treatment	Fazla harcama davranışı
+Pairing session ended.	Çiftleşme seansı bitti.
+Paste authorization code	İzin kodu yapıştır
+Previous year	Önceki yıl
+Queue again	Senkronize sıraya tekrar ekle
+Queued	Sırada
+Receiving desktop budget…	Bilgisayarın bütçesini alıyorum…
+Refresh from Dropbox	Dropbox'tan en son değişiklikleri alın
+Register again	Bu telefonu tekrar kaydet.
+Remove	Sil
+Remove queued transaction?	Bu işlemleri senkronize sırasından kaldırmak mı?
+Removing a transfer also removes its linked entry.	Bir transferi silmek, bağlantılı işlemi de siler.
+Rename active budget	Aktif bütçeye yeniden isimlendirme
+Restore cloud recovery file	Bulut kurtarma dosyasını kurtar
+Review sent transactions	Gönderilen işlemleri gözden geçir
+Review sent transactions before starting another Wi-Fi sync.	Başka bir Wi-Fi senkronizasyonu başlamadan önce gönderilen işlemleri gözden geçirin.
+Save line	Bölünmüş çizgiyi kaydet
+Save payee location	Bu ödeme alanın yerini kaydet.
+Scheduled transaction	Gelişmiş işlem
+Search or enter a payee	Ödül alanı aramak veya girmek
+Select a Dropbox budget	Dropbox bütçesini seçin
+Send queued transactions?	Sırada işlemler mi gönderiyorsun?
+Sent	Gönderildi
+Set up a screen lock in your device settings first.	Önce cihaz ayarlarında ekran kilitlemesini ayarlayın.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Diğer cihazlardan bazı değişiklikler hala yükleniyor. Bir sonraki yenilenme sırasında ithal edilecekler.
+Split line	Bölüm satırı
+Sync Dropbox now	Dropbox şimdi senkronize
+Sync Google Drive now	Google Drive'ı şimdi senkronize et
+Sync failed. Your last saved budget is still available.	Senkronizasyon başarısız oldu. Son tasarruf ettiğin bütçe hala mevcut.
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Dropbox bütçesi artık mevcut değil. Listi yenilgiye kavuşturmak için Dropbox'tan İçebilirliği açın.
+The Wi-Fi transaction queue is too large.	Wi-Fi işlem sırası çok büyük.
+The desktop snapshot exceeds 64 MB.	Masaüstü anlık görüntüsü 64 MB'den fazla.
+The desktop upload has an invalid boundary.	Bilgisayardan yüklenmenin geçersiz bir çok bölüm sınırı vardır.
+The desktop upload was incomplete.	Masaüstü yükleme tamamlanmamıştı.
+The exported copy will include all occurrences due through {0}.	Dışarıya aktarılan kopya, {0}'e kadar olan tüm olayları içerir.
+The linked Dropbox folder is missing.	Bağlanmış klasör Dropbox'ta bulunamadı.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Bağlanmış Dropbox klasörü kayıp. Kaydedilen bütçeleri açın ve bir değiştirme seçmek için Dropbox'tan İçebilir seçin. Kaydedilen bütçeniz ve işlemleriniz hâlâ bu cihazda.
+The saved budget could not be opened.	Kaydedilen bütçe açılamadı.
+The upload did not contain syncFile.ynab4.	Yükleme syncFile.ynab4 içermiyordu.
+This phone is registered with the budget again.	Bu telefon yine bütçeye kaydedildi.
+To category	Hedef kategori
+Transaction export requested by desktop.	Masaüstü tarafından talep edilen işlem ihracatı.
+Transfer from {0}	{0} hesabından transfer
+Transfer to {0}	{0} hesabına transfer
+Try automatic authorization	Otomatik yetki kullanmayı deneyin
+Unlock Jolly Budget	Jolly Budget uygulamasını aç
+Unlock the phone with your device PIN or password, then try again.	Cihazın PIN veya şifresi ile telefonu açın, sonra tekrar deneyin.
+Use a manual authorization code	Manuel bir yetki kodunu kullan
+Use previous month’s setting	Önceki aylar ayarını kullan
+Use “{0}”	Kullanım {0}
+Verify your identity to enable app lock	Uygulama kilitlemesini etkinleştirmek için kimliğinize doğrulama
+Verify your identity to turn off app lock	Uygulama kilidini kapatmak için kimliğinizi doğrulayın
+Wi-Fi connection interrupted.	Wi-Fi bağlantısı kesildi.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive kullanılamıyor. iCloud'a giriş yapın ve Ayarlar'da iCloud Drive'ı Jolly Budget için etkinleştirin.
+{0} (active)	{0} (aktif)
+{0} flag	Bayrak: {0}
+Discard	Vazgeç
+Keep editing	Düzenlemeye devam et
+Discard budget changes?	Bütçedeki değişikliklerden vazgeçilsin mi?
+Discard transaction changes?	İşlemdeki değişikliklerden vazgeçilsin mi?
+{0} carries into next month	{0} sonraki aya devreder
+A budget write is already in progress.	Bir bütçe kaydı zaten sürüyor.
+A location update is already in progress.	Bir konum güncellemesi zaten sürüyor.
+A queued transaction has no matching account.	Sıradaki bir işlemin eşleşen hesabı yok.
+Allow location access in your device settings to find nearby payees.	Yakındaki işlem taraflarını bulmak için cihaz ayarlarından konum erişimine izin verin.
+Budget archive is larger than 64 MB.	Bütçe arşivi 64 MB’tan büyük.
+Choose a Jolly Budget recovery file.	Bir Jolly Budget kurtarma dosyası seçin.
+Cloud budget file is too large.	Bulut bütçe dosyası çok büyük.
+Cloud package contains ambiguous file names.	Bulut paketi belirsiz dosya adları içeriyor.
+Cloud package is nested too deeply.	Bulut paketinde çok fazla iç içe klasör var.
+Could not open the cloud backup folder.	Bulut yedekleme klasörü açılamadı.
+Could not register this device. Try again.	Bu cihaz kaydedilemedi. Yeniden deneyin.
+Dropbox authorization is temporarily unavailable.	Dropbox yetkilendirmesi geçici olarak kullanılamıyor.
+Dropbox did not return a file revision.	Dropbox bir dosya revizyonu döndürmedi.
+Enter a unique budget name.	Benzersiz bir bütçe adı girin.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Bulut depolamadan yenilemeden önce gönderilen Wi-Fi grubunu incelemeyi bitirin.
+Google Drive contains duplicate budget file names.	Google Drive’da aynı ada sahip bütçe dosyaları var.
+Invalid budget amount.	Geçersiz bütçe tutarı.
+Invalid cursor.	Geçersiz imleç.
+Invalid saved budget identifier.	Geçersiz kayıtlı bütçe tanımlayıcısı.
+Invalid transaction date.	Geçersiz işlem tarihi.
+My Drive has more than one jolly-budget folder. Keep one and try again.	Drive’ım içinde birden fazla jolly-budget klasörü var. Birini tutup yeniden deneyin.
+Saved budget is missing.	Kayıtlı bütçe bulunamadı.
+The Dropbox file is too large.	Dropbox dosyası çok büyük.
+The active saved budget is missing.	Etkin kayıtlı bütçe bulunamadı.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Bulut bütçesi daha eski veya eksik. Eşitlemenin bitmesini bekleyin.
+The cloud budget kept changing while it downloaded. Try again.	Bulut bütçesi indirilirken değişmeye devam etti. Yeniden deneyin.
+The edited ZIP is too large to export on mobile.	Düzenlenen ZIP, mobilde dışa aktarılamayacak kadar büyük.
+The incoming budget is missing an account or category used by a queued transaction.	Gelen bütçede, sıradaki bir işlemin kullandığı bir hesap veya kategori eksik.
+The recovery file is too large.	Kurtarma dosyası çok büyük.
+This Dropbox budget contains unresolved changes.	Bu Dropbox bütçesi çözülmemiş değişiklikler içeriyor.
+This is a different cloud budget folder.	Bu, farklı bir bulut bütçe klasörü.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Bu anlık görüntü başka bir bütçeye ait görünüyor. Eşitlemeden önce telefonda bütçeyi değiştirin.
+Turn on location services to find nearby payees.	Yakındaki işlem taraflarını bulmak için konum servislerini açın.
+Unexpected cloud storage URL.	Beklenmeyen bulut depolama URL’si.
+Unknown upload mode.	Bilinmeyen yükleme modu.
+iCloud Drive did not return a revision.	iCloud Drive bir revizyon döndürmedi.
+Theme	Tema

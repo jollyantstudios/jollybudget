@@ -1,0 +1,64 @@
+# Runs on every push to main and every pull request: the Rust tests, and the Flutter app's
+# analysis and tests against a host build of its Rust engine.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  documentation:
+    name: Offline documentation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get update && sudo apt-get install -y pandoc
+      - run: python3 scripts/build-documentation.py "${{ runner.temp }}/jolly-help" --version "dev-${{ github.sha }}"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: jolly-budget-help
+          path: ${{ runner.temp }}/jolly-help
+
+  rust:
+    name: Rust tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo test --workspace --locked
+
+  flutter:
+    name: Flutter analyze and tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Build the engine for the test host
+        run: cargo build --locked -p ob-mobile
+      - name: Translations are generated from the catalogs
+        run: python3 scripts/generate_mobile_localizations.py --check
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: Analyze
+        working-directory: mobile
+        run: |
+          flutter pub get
+          flutter analyze
+      - name: Test
+        working-directory: mobile
+        env:
+          OB_MOBILE_LIBRARY: ${{ github.workspace }}/target/debug/libob_mobile.so
+        run: flutter test

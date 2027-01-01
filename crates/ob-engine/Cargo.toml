@@ -1,0 +1,14 @@
+[package]
+name = "ob-engine"
+description = "Budget maths for YNAB 4 compatible budgets: category balances, carryover, Available to Budget, account balances"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+ob-model.workspace = true
+
+[dev-dependencies]
+ob-format.workspace = true
+serde_json.workspace = true

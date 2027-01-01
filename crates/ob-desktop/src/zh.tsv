@@ -1,0 +1,780 @@
+File	文件
+Appearance	外观
+Budget	预算
+Reports	报表
+All Accounts	所有账户
+Budget Accounts	预算内账户
+Off-Budget Accounts	预算外账户
+Closed Accounts	已关闭的账户
+Open Budget…	打开预算…
+Open Budget	打开预算
+Import transactions…	导入交易…
+Export budget ZIP…	将预算导出为 ZIP…
+Budget Properties…	预算设置…
+Budget Properties	预算设置
+Reload	重新加载
+Blue	蓝色
+Forest	森林绿
+Plum	李子紫
+Custom accent…	自定义强调色…
+Currency	货币
+Language	语言
+Save Changes	保存更改
+Cancel	取消
+Ready.	就绪。
+Budget formats saved.	预算格式已保存。
+Search currencies	搜索货币
+Import transactions	导入交易
+Choose statement…	选择对账单…
+Skip this guide next time	下次跳过此指南
+Download a statement from your bank or credit card provider.	请从银行或信用卡发卡机构下载对账单。
+Recommended when your bank offers either format.	如果银行提供这两种格式中的任意一种，建议使用。
+Choose an account and check the date format in the import preview.	请选择账户并在导入预览中检查日期格式。
+Edit Transactions	编辑交易
+Import	导入
+Hide reconciled	隐藏已对账交易
+All Dates	所有日期
+This Month	本月
+Last Month	上月
+This Year	今年
+Show	显示
+Show all	显示全部
+Account	账户
+Date	日期
+Payee	交易对象
+Category	类别
+Memo	备注
+Outflow	支出
+Inflow	收入
+Done	完成
+Check number	支票号码
+Add a new transaction	添加交易
+Make a transfer	转账
+Scheduled Transactions	定期交易
+Cleared Balance	已确认余额
+Uncleared Transactions	未确认交易
+Working Balance	当前余额
+Reconcile Account	账户对账
+Spending By Category	按类别查看支出
+Spending By Payee	按交易对象查看支出
+Spending Trends	支出趋势
+Income v. Expense	收入与支出
+Net Worth	净资产
+Debts	负债
+Assets	资产
+Month	月份
+Export	导出
+Timeframe:	时间范围：
+Categories:	类别：
+Payees:	交易对象：
+Accounts:	账户：
+All Categories	所有类别
+All Payees	所有交易对象
+Budgeted	已分配
+Outflows	支出
+Balance	余额
+Categories	类别
+Available to Budget	可分配金额
+Overbudgeted	超出预算
+Move money	调拨资金
+Move Money…	调拨资金…
+Save	保存
+Search	搜索
+Add	添加
+Approve Transaction	批准交易
+Calculator	计算器
+Close	关闭
+Close Account…	关闭账户…
+Close account	关闭账户
+Create Account	创建账户
+Custom accent	自定义强调色
+Dates are written as	日期顺序
+Delete Scheduled Transaction	删除定期交易
+Edit Transaction…	编辑交易…
+Enter a six-digit hex color.	请输入六位十六进制颜色代码。
+Export edited ZIP	导出修改后的 ZIP
+Import Preview	导入预览
+Mark as Cleared	标记为已确认
+Mark as Uncleared	标记为未确认
+Memos:	备注：
+Name	名称
+Reconcile	对账
+Reopen Account	重新开启账户
+Take overspending from next month	用下月预算抵扣超支
+Type	类型
+Use amount	使用此金额
+Uncategorized	未分类
+Choose category	选择类别
+Search payees	搜索交易对象
+Choose saved payee	选择已保存的交易对象
+Choose date	选择日期
+Previous month	上个月
+Next month	下个月
+Calculate amount	计算金额
+Amount	金额
+Signed amount	带符号的金额
+Split memo	拆分备注
+Remove split line	移除拆分项
+Add split line	添加拆分项
+No flag	无标记
+Red	红色
+Orange	橙色
+Yellow	黄色
+Green	绿色
+Purple	紫色
+Show reconciled	显示已对账交易
+Last Year	去年
+Custom	自定义
+Open all	全部展开
+Close all	全部折叠
+Income	收入
+Expenses	支出
+Total	合计
+Choose destination	选择目标
+Move	调拨
+Enter a positive amount.	请输入正数金额。
+Enter a valid amount.	请输入有效的金额。
+Enter a valid date.	请输入有效的日期。
+Cannot divide by zero.	除数不能为零。
+Enter a second amount.	请输入第二个金额。
+Result is out of range.	结果超出允许范围。
+Enter a nonnegative amount.	请输入大于或等于零的金额。
+Transaction saved.	交易已保存。
+January	1月
+February	2月
+March	3月
+April	4月
+May	5月
+June	6月
+July	7月
+August	8月
+September	9月
+October	10月
+November	11月
+December	12月
+Jan	1月
+Feb	2月
+Mar	3月
+Apr	4月
+Jun	6月
+Jul	7月
+Aug	8月
+Sep	9月
+Oct	10月
+Nov	11月
+Dec	12月
+Latest 3 Months	最近 3 个月
+Timeframe	时间范围
+From:	起始：
+Through:	截止：
+{0} to {1}	{0}至{1}
+Spending	支出
+All Other Categories	所有其他类别
+All Other Payees	所有其他交易对象
+Total Spending	总支出
+Select All	全选
+Select None	取消全选
+{0} of {1} Categories	已选 {0}/{1} 个类别
+{0} of {1} Payees	已选 {0}/{1} 个交易对象
+Not Budgeted in {0}	{0}未分配金额
+Overspent in {0}	{0}超支金额
+Income for {0}	{0}收入
+Budgeted in {0}	{0}已分配金额
+From {0} · {1}	来源：{0} · {1}
+Total Income	总收入
+Total Expenses	总支出
+Net Income	净收入
+Save this report as a CSV file	将此报表保存为 CSV 文件
+Mo	一
+Tu	二
+We	三
+Th	四
+Fr	五
+Sa	六
+Su	日
+Month year	{1}年{0}
+Short month year	{1} {0}
+Transfer : {0}	转账：{0}
+month.January	1月
+month.February	2月
+month.March	3月
+month.April	4月
+month.May	5月
+month.June	6月
+month.July	7月
+month.August	8月
+month.September	9月
+month.October	10月
+month.November	11月
+month.December	12月
+month.Jan	1月
+month.Feb	2月
+month.Mar	3月
+month.Apr	4月
+month.Jun	6月
+month.Jul	7月
+month.Aug	8月
+month.Sep	9月
+month.Oct	10月
+month.Nov	11月
+month.Dec	12月
+month.May.short	5月
+Add a Category	添加类别
+Added {0}.	已添加{0}。
+Income for this month	本月收入
+Income for next month	下月收入
+This needs a category	此交易需要指定类别
+ Split (Multiple Categories)…	 拆分（多个类别）…
+Category…	类别…
+(none)	（无）
+Transfer	转账
+into:	至：
+(remembered)	（已记住）
+Negative for outflow, positive for inflow	支出为负数，收入为正数
+Add a Master Category	添加类别组
+Add a master category	添加类别组
+Carry overspending forward (red arrow)	将超支结转至下月（红色箭头）
+Clear search	清除搜索
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	请输入对账单上的余额和日期。截至该日期的已确认交易将标记为已对账，差额将记为调整。
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	从银行文件导入交易（OFX、QFX、QIF 或 CSV）
+Export budget ZIP	将预算导出为 ZIP
+Import Transactions	导入交易
+Import successful	导入成功
+Import transactions from a bank file	从银行文件导入交易
+Open a YNAB 4 budget (.ynab4)	打开 YNAB 4 预算（.ynab4）
+Export report	导出报表
+Schedule a new transaction	安排新交易
+Schedule a transfer	安排转账
+Search {0}	搜索{0}
+Search All Accounts	搜索所有账户
+Frequency	频率
+Once	一次
+Daily	每天
+Weekly	每周
+Every other week	每两周
+Twice a month	每月两次
+Every 4 weeks	每四周
+Monthly	每月
+Every other month	每两个月
+Every 3 months	每三个月
+Every 4 months	每四个月
+Twice a year	每年两次
+Yearly	每年
+Every other year	每两年
+Frequency…	频率…
+All Income Sources	所有收入来源
+category.MasterCategory/__Hidden__	隐藏的类别
+category.A4	捐赠
+category.A5	什一奉献
+category.A6	慈善捐赠
+category.A7	每月账单
+category.A8	房租或房贷
+category.A9	电话费
+category.A10	网络费
+category.A11	有线电视
+category.A12	电费
+category.A13	水费
+category.A14	天然气、丙烷或燃油
+category.A15	日常开支
+category.A16	食品杂货
+category.A17	汽车燃油
+category.A18	个人零用
+category.A19	外出就餐
+category.A20	医疗费用
+category.A21	服装
+category.A22	家居用品
+category.A23	备用资金
+category.A24	应急基金
+category.A25	车辆维修
+category.A26	住房维护
+category.A27	汽车保险
+category.A28	人寿保险
+category.A29	医疗保险
+category.A30	生日
+category.A31	圣诞节
+category.A32	储蓄目标
+category.A33	更换车辆
+category.A34	度假
+category.A35	债务
+category.A36	车贷还款
+category.A37	助学贷款还款
+category.A38	个人贷款还款
+Checking	活期账户
+Savings	储蓄账户
+Credit Card	信用卡
+Cash	现金
+Line of Credit	信用额度
+PayPal	PayPal
+Merchant Account	商户账户
+Investment Account	投资账户
+Mortgage	抵押贷款
+Other Asset	其他资产
+Other Liability	其他负债
+Budget account	预算内账户
+Arabic	阿拉伯语
+Open from Google Drive…	从 Google 云端硬盘打开…
+Open iCloud Drive budget…	打开 iCloud 云盘中的预算…
+Sync now	立即同步
+Cloud accounts	云账户
+Sign out of	退出
+synced	已同步
+syncing…	正在同步…
+read-only	只读
+Budget updated from	已从以下位置更新预算：
+OK	确定
+Upload to	上传到
+Move to	移动到
+Pair with mobile over Wi-Fi…	通过 Wi-Fi 与手机配对…
+On your phone, open Wi-Fi Sync and scan this code.	在手机上打开 Wi-Fi 同步，然后扫描此二维码。
+OR	或
+Rose	玫瑰粉
+Gold	金色
+Use system language	使用系统语言
+Formats	格式
+Saved in the budget, so every device shows amounts and dates this way.	保存在预算中，所有设备都会这样显示金额和日期。
+Numbers	数字
+Dates	日期
+How amounts and dates will look.	金额和日期的显示效果。
+This computer	此电脑
+Only changes how Jolly Budget looks here.	只改变 Jolly Budget 在此电脑上的显示方式。
+Time	时间
+Sync	同步
+Keep this budget up to date on your other devices.	让此预算在你的其他设备上保持最新。
+Synced with	已同步到
+Syncing now…	正在同步…
+Last synced at	上次同步时间
+Waiting for the first sync.	正在等待首次同步。
+In your Dropbox folder	在你的 Dropbox 文件夹中
+The Dropbox desktop app keeps it in sync.	由 Dropbox 桌面应用保持同步。
+In iCloud Drive	在 iCloud 云盘中
+macOS keeps it in sync.	由 macOS 保持同步。
+Only on this computer	仅在此电脑上
+Upload it to sync with your phone and other computers.	上传后即可与手机和其他电脑同步。
+Using the Dropbox desktop app?	在使用 Dropbox 桌面应用？
+Copy to your Dropbox folder	复制到你的 Dropbox 文件夹
+Nothing has changed.	没有任何更改。
+Quick Budget	快速预算
+Amount budgeted last month	上月预算金额
+Outflows last month	上月支出
+Average outflows for last year	去年平均支出
+Total scheduled outflows this month	本月计划支出总额
+Updated {0} empty allocations.	已更新 {0} 项空白分配。
+Average outflows for last {0} months	最近 {0} 个月平均支出
+Average outflows for last year (only {0} months available)	去年平均支出（仅有 {0} 个月数据）
+Balance to {0}	余额归 {0}
+Load Another Version	加载其他版本
+There are no backups available yet	暂无备份
+Make a Fresh Start…	重新开始…
+Load the version saved on {0}?	加载 {0} 保存的版本？
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	会先备份当前预算，你可以从此菜单再次加载它。其他设备下次打开预算时会加载你选择的版本。
+Load This Version	加载此版本
+Make a fresh start with your budget	重新开始你的预算
+Delete everything before:	删除此日期之前的所有内容：
+ALL DATES	所有日期
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	你的账户、计划交易和预算类别将被保留，所有交易和预算数据将被删除。这样你可以从今天开始做预算，而无需重新设置。当前预算会保存一份副本，以备日后需要。
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	账户余额只计算保留的交易。之后请对每个账户进行对账以设置余额。
+Make a Fresh Start	重新开始
+Loaded the version saved on {0}.	已加载 {0} 保存的版本。
+Erased all transactions and budget data prior to {0}.	已清除 {0} 之前的所有交易和预算数据。
+Erased all transactions and budget data.	已清除所有交易和预算数据。
+A copy was saved as "{0}".	副本已保存为“{0}”。
+Move to Group	移到分组
+Category moved.	类别已移动。
+Category group moved.	类别分组已移动。
+Account moved.	账户已移动。
+Transfer updated.	转账已更新。
+{0} transactions	{0} 笔交易
+Move Up	上移
+Move Down	下移
+Light	浅色
+Dark	深色
+High Contrast	高对比度
+Active budget	当前预算
+Activity	活动
+Add Account	添加账户
+All transactions	所有交易
+Amount needed: {0}	所需金额：{0}
+Browse for a budget snapshot	查找已保存的预算副本
+Budget name	预算名称
+Changes synced.	更改已同步。
+Cleared	已入账
+Could not enter scheduled transactions: {0}	无法录入计划交易：{0}
+Could not open or save that budget.	无法打开或保存此预算。
+Could not select a budget archive.	无法选择预算存档。
+Cover Overspending	弥补超支
+Create a new budget	创建新预算
+Delete	删除
+Download	下载
+Dropbox Sync	Dropbox 同步
+Edit	编辑
+Edit Scheduled Transfer	编辑计划转账
+Edit budget	编辑预算
+End pairing	结束配对
+Enter a budget name.	请输入预算名称。
+Enter a name for your first account.	请输入第一个账户的名称。
+Enter due transactions	录入到期交易
+Entered scheduled transactions ({0}). They’re waiting for approval.	已录入计划交易（{0} 笔），正在等待批准。
+Expected a YNAB 4 budget snapshot.	需要已保存的 YNAB 4 预算副本。
+First account name	第一个账户的名称
+Flag	标记
+Go	前往
+Hidden Categories	隐藏的类别
+Hide Category	隐藏类别
+IP address	IP 地址
+Needs approval	等待批准
+New Budget…	新建预算…
+New transaction	新建交易
+No matches	没有匹配项
+No matching transactions	没有匹配的交易
+No transactions this month	本月没有交易
+No transfer	不转账
+None due	没有到期交易
+Note	备注
+On-Budget Accounts	预算内账户
+Open Recent	打开最近使用的预算
+Open a budget on this device	打开此设备上的预算
+Open from Dropbox	从 Dropbox 打开
+Open from Google Drive	从 Google 云端硬盘打开
+Open from iCloud Drive	从 iCloud 云盘打开
+Opened {0}.	已打开预算“{0}”。
+Pair manually	手动配对
+Passcode	配对码
+Pending sync	等待同步
+Reconciled	已对账
+Restore a budget from ZIP	从 ZIP 文件恢复预算
+Restore budget ZIP…	从 ZIP 文件恢复预算…
+Saved budgets	已保存的预算
+Scan desktop QR code	扫描电脑上的二维码
+Search transactions	搜索交易
+Set allocation	设置分配金额
+Set up your budget	设置预算
+Settings	设置
+Split	拆分
+Start pairing	开始配对
+Sync with a computer over Wi-Fi	通过 Wi-Fi 与电脑同步
+System default	系统默认
+The budget file is larger than 64 MB.	预算文件超过 64 MB。
+Transaction	交易
+Transactions	交易
+Transfer to	转入账户
+Try again	重试
+Uncleared	未入账
+Unhide Category	取消隐藏类别
+Upload	上传
+Waiting for desktop…	正在等待电脑连接…
+Wi-Fi Sync	Wi-Fi 同步
+Amount to cover {0}	需弥补的金额：{0}
+Budget refreshed from Dropbox.	已从 Dropbox 刷新预算。
+Budget refreshed from iCloud Drive.	已从 iCloud Drive 刷新预算。
+Budget refreshed.	预算已刷新。
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	找不到这台电脑的设置文件夹，因此无法保存云端登录信息。
+Choose a payee to rename it or combine others into it.	选择一个交易对象以重命名，或将其他交易对象合并到其中。
+Choose where to restore the budget	选择恢复预算的位置
+Close all master categories	折叠所有类别组
+Cloud budgets	云端预算
+Cloud sync failed: {0}	云同步失败：{0}
+Combine payees	合并交易对象
+Copy to Dropbox with a new name	以新名称复制到 Dropbox
+Could not set up this computer’s budget identity.	无法设置这台电脑的预算身份。
+Cover Overspending…	弥补超支…
+Deleted {0}.	已删除 {0}。
+Downloading the budget from {0}…	正在从 {0} 下载预算…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	登录 Dropbox 需要一个具有文件访问权限的 Dropbox 应用的应用密钥。请在启动 Jolly Budget 之前设置 OB_DROPBOX_APP_KEY。
+Edit Account	编辑账户
+Edit Account…	编辑账户…
+End Wi-Fi pairing before opening another budget.	请先结束 Wi-Fi 配对，再打开其他预算。
+Enter details manually	手动输入信息
+Export budget and register	导出预算和账簿
+Export budget and register (CSV, QIF)…	导出预算和账簿（CSV, QIF）…
+Finish signing in to Dropbox in your web browser.	请在网页浏览器中完成 Dropbox 登录。
+Finish signing in to Google Drive in your web browser.	请在网页浏览器中完成 Google Drive 登录。
+Looking for budgets in {0}…	正在 {0} 中查找预算…
+Master category	类别组
+Mobile budget synced.	移动端预算已同步。
+Month note saved.	月份备注已保存。
+New Budget	新建预算
+No category can cover the shortfall in this view.	在此视图中，没有类别能弥补这笔缺口。
+On your phone, open Wi-Fi Sync and choose Start pairing.	在手机上打开“Wi-Fi 同步”，然后选择“开始配对”。
+Only a category no transaction uses can be deleted.	只能删除没有任何交易使用的类别。
+Only an empty master category can be deleted.	只能删除空的类别组。
+Open Dropbox budget…	打开 Dropbox 预算…
+Open all master categories	展开所有类别组
+Payee Settings	交易对象设置
+Phone IP address	手机 IP 地址
+Phone passcode	手机配对码
+Rename	重命名
+Rename, Note or Delete…	重命名、备注或删除…
+Renamed to {0}.	已重命名为 {0}。
+Restore budget ZIP	从 ZIP 恢复预算
+Scan QR code	扫描二维码
+Sign in to {0} from the File menu to sync this budget.	请从“文件”菜单登录 {0} 以同步此预算。
+Signed out of {0}.	已退出 {0}。
+Syncing…	正在同步…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	预算现已位于 {0} {1}。Jolly Budget 已打开云端副本并保持同步。请继续使用此副本；这台电脑上的原始预算将不再更新。
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	此操作会将预算上传到 {0} {1}，并改为在那里同步，而不是在 {2}。{2} 中的副本会保留，但不再接收这台电脑的更改。请将其他设备也切换到新副本，否则两份副本会逐渐不一致。
+Undo	撤销
+Uploading the budget to {0}…	正在将预算上传到 {0}…
+Apply	应用
+Swap with Payees	与交易对象互换
++ Line	+ 行
+Close {0}?	关闭 {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	该账户将移至“已关闭账户”。其交易仍保留在预算中。
+Imported and matched with a transaction you entered: approve it to accept the match	已导入并与你输入的交易匹配：批准即可接受此匹配
+Entered automatically: approve it to accept it	自动输入：批准即可接受
+Open from Yandex Disk	从 Yandex 云盘打开
+Open from Yandex Disk…	从 Yandex 云盘打开…
+Finish signing in to Yandex Disk in your web browser.	请在网页浏览器中完成 Yandex Disk 登录。
+Sync Yandex Disk now	立即与 Yandex 云盘同步
+No YNAB budgets were found in Yandex Disk /jolly-budget.	在 Yandex 云盘 /jolly-budget 中未找到 YNAB 预算。
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	请将预算的 .ynab4 文件夹放入 Yandex 云盘 /jolly-budget，等待上传完成后重试。
+Save a Version	保存版本
+Version saved.	版本已保存。
+Open as a copy	作为副本打开
+Open from Dropbox account…	从 Dropbox 账户打开…
+Open from local Dropbox folder…	从本地 Dropbox 文件夹打开…
+(No Category)	（无类别）
+1 transaction	1 笔交易
+Add a New Rename Rule	添加重命名规则
+Approve	批准
+Autocomplete (all payees):	自动填写（所有交易对象）：
+Automatically categorize this payee as:	自动将此交易对象归类为：
+Categorize As	归类为
+Category changed.	已更改类别。
+Changed the category of {0} transactions.	已更改 {0} 笔交易的类别。
+Click to rename	点击重命名
+Combine {0} into {1}? Their transactions will be renamed.	将 {0} 合并到 {1}？它们的交易将被重命名。
+Combined {0} payees.	已合并 {0} 个交易对象。
+Contains	包含
+Ends with	结尾是
+For one transaction dated in the future.	用于一笔日期在未来的交易。
+Imported transactions can't be renamed to a transfer.	导入的交易不能重命名为转账。
+Imported transactions named like this get this payee from now on.	今后名称类似的导入交易将使用此交易对象。
+Is	是
+List and Autocomplete this payee	列出并自动填写此交易对象
+Make recurring…	设为定期…
+Match	匹配
+Matched. Approve it to accept the match.	已匹配。批准后即接受匹配。
+Matches: {0}	匹配：{0}
+Move to account	移到账户
+Move to scheduler…	移到定期交易…
+Moved 1 transaction.	已移动 1 笔交易。
+Moved to Scheduled Transactions.	已移到定期交易。
+Moved {0} transactions.	已移动 {0} 笔交易。
+No other payee matches these rules.	没有其他交易对象符合这些规则。
+Nothing to change.	没有需要更改的内容。
+Nothing was moved.	没有移动任何内容。
+Only the rule is added; no payee changes name.	只添加规则；没有交易对象改名。
+Payee saved.	已保存交易对象。
+Payee settings…	交易对象设置…
+Payees renamed: {0}	已重命名的交易对象：{0}
+Reject (Delete)	拒绝（删除）
+Remove this rule	删除此规则
+Rename Existing Payees	重命名现有交易对象
+Rename Like Payees	重命名相似交易对象
+Rename imported transactions to {0} if payee:	如果交易对象满足以下条件，将导入的交易重命名为 {0}：
+Rename like payees…	重命名相似交易对象…
+Rename payees that	重命名满足以下条件的交易对象
+Rename rules saved.	已保存重命名规则。
+Starts with	开头是
+That payee no longer exists.	该交易对象已不存在。
+Their old names become rename rules.	它们的旧名称将成为重命名规则。
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	请勾选同一账户中金额相同的一笔导入交易和一笔手动输入的交易。
+Transfer payees can't be combined.	转账交易对象不能合并。
+Transfers don't get a category automatically.	转账不会自动获得类别。
+Unmatch	取消匹配
+Unmatched.	已取消匹配。
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	关闭后，输入时不会建议此交易对象。它的交易保持不变。
+Rename them to	重命名为
+(used in {0})	（用于 {0}）
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} 笔保持原位（已对账，或无法移到该处的转账）。
+{0} payees will become one:	{0} 个交易对象将合并为一个：
+Back	返回
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	请在存储服务的桌面应用中检查同步状态，并让完整预算可离线使用。详细信息：{0}
+Close guide	关闭指南
+Cloud sync	云同步
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	云同步无法启动。请检查应用设置文件夹，并从“云账户”重新登录。
+Details	详细信息
+Dismiss	关闭
+Edit balance	修改余额
+Is {0} your starting balance?	{0} 是你的起始余额吗？
+Keep zero balance	保留零余额
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	请确认你登录的是正确的账户，并且完整的 .ynab4 文件包位于其 jolly-budget 文件夹中。
+Personal/Family	个人/家庭
+Small Business	小型企业
+Start walkthrough	开始导览
+Starting categories	初始类别
+Step {0} of {1}	第 {0} 步，共 {1} 步
+Take a short tour of categories, accounts, and planning your first month.	快速了解类别、账户以及如何规划你的第一个月。
+The app settings folder is unavailable.	应用设置文件夹不可用。
+You can keep this balance or go back and enter another amount.	你可以保留这个余额，或返回输入其他金额。
+Your new budget is ready	你的新预算已准备就绪
+Date of Current Balance:	当前余额日期：
+You can always change this later	您以后随时可以更改
+Select an Account Type…	选择账户类型…
+This account should affect my budget	此账户应影响我的预算
+This account should not affect my budget	此账户不应影响我的预算
+Edit category	编辑类别
+Hide this category	隐藏此类别
+Delete this category	删除此类别
+Delete Note	删除备注
+Click to add a note here	点击此处添加备注
+Edit Payees	编辑交易对象
+Budget Categories	预算类别
+What date do you want to reconcile against?	您要按哪个日期对账？
+What is your account balance on that date?	该日期的账户余额是多少？
+Fill in all empty budget cells with:	将所有空白预算单元格填充为：
+Remove Flag	移除标记
+Create a New Account	添加账户
+Budget Account	预算内账户
+Off-Budget	预算外账户
+Add Category	添加类别
+Memorized Payees	已保存的交易对象
+Budget values used last month	上月预算金额
+Average outflows for the last {0} months	最近 {0} 个月平均支出
+Average outflows for the last year	去年平均支出
+Name:	名称：
+Current Balance:	当前余额：
+Type:	类型：
+Go to Accounts	前往账户
+Go to Budget	前往预算
+Go to Reports	前往报表
+Go to Payee Settings	前往交易对象设置
+Help	帮助
+User Guide (English)	用户指南（英文）
+Getting Started	入门
+About {0}	关于 {0}
+Quit {0}	退出 {0}
+Hide {0}	隐藏 {0}
+Hide Others	隐藏其他
+Services	服务
+Window	窗口
+Minimize	最小化
+Zoom	缩放
+Meet your budget	认识您的预算
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	“已分配”是您安排的钱，“支出”是您花掉的钱，“余额”是剩下的钱。
+Choose your categories	选择类别
+Expand a group to see its categories. Use + to add a group or category.	展开分组即可查看其中的类别。点按 + 可添加分组或类别。
+Add your first account	添加第一个账户
+Add an on-budget account with its current balance and date to continue.	要继续，请添加一个预算内账户，并填写当前余额和日期。
+Check the starting balance	核对期初余额
+Check the account’s starting balance in its register.	在账户明细中核对期初余额。
+Give Every Dollar a Job	让每一块钱都有用处
+Assign money in the Budgeted column, starting with what you need before payday.	在“已分配”列中分配资金，先安排发工资前必需的开支。
+Save for a Rainy Day	未雨绸缪
+Set aside a little each month for future bills. Unspent amounts carry forward.	每月为将来的账单留出一些钱。未花完的金额会结转到下月。
+Roll with the Punches	随机应变
+Open an overspent category’s balance and use Cover Overspending to move money.	打开超支类别的余额，用“弥补超支”转移资金。
+Live on Last Month’s Income	用上个月的收入生活
+After covering this month’s bills, set aside what you can for next month.	付清本月账单后，尽量为下个月留出一些钱。
+Next	下一步
+Account saved.	账户已保存。
+Category saved.	类别已保存。
+Scheduled transaction saved.	定期交易已保存。
+Scheduled transaction deleted.	定期交易已删除。
+Transaction added.	交易已添加。
+Transactions approved: {0}	已批准的交易：{0}
+Transactions updated: {0}	已更新的交易：{0}
+Transactions deleted: {0}	已删除的交易：{0}
+Transactions restored: {0}	已恢复的交易：{0}
+Account closed.	账户已关闭。
+Account reopened.	账户已重新打开。
+Category hidden.	类别已隐藏。
+Category restored.	类别已恢复。
+Budgeted {0} in {1}.	已为{1}分配 {0}。
+Covered {0} from another category.	已从其他类别弥补 {0}。
+Moved {0} between categories.	已在类别间转移 {0}。
+Overspending will come out of next month’s Available to Budget.	超支将从下个月的可分配金额中扣除。
+Overspending will carry forward in this category.	超支将在此类别中结转。
+Exported to {0}.	已导出到 {0}。
+Could not export: {0}	无法导出：{0}
+Could not import: {0}	无法导入：{0}
+Could not read {0}.	无法读取 {0}。
+No transactions to import in {0}.	{0} 中没有可导入的交易。
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget 无法读取此文件中的日期。请使用 MM/DD/YYYY、DD/MM/YYYY 或 YYYY/MM/DD。
+Open a budget before importing a bank file.	请先打开预算，再导入银行文件。
+Transactions to import: {0}	要导入的交易：{0}
+Choose an account…	选择账户…
+Reconciled transactions: {0}. Reconciled up to {1}.	已对账的交易：{0}。已对账至 {1}。
+A balance adjustment was added for the difference.	已为差额添加余额调整。
+Could not restore the budget ZIP: {0}	无法恢复预算 ZIP：{0}
+Could not create the budget: {0}	无法创建预算：{0}
+Pick an account.	请选择账户。
+Pick the account to transfer to.	请选择转入账户。
+Choose how often it repeats.	请选择重复频率。
+Enter an outflow or an inflow.	请输入支出或收入。
+Enter the amount to transfer as an outflow.	请将转账金额输入为支出。
+Enter a signed amount on each split line.	请在每个拆分行输入带正负号的金额。
+Split amounts must add up to {0}.	拆分金额的总和必须为 {0}。
+The date should look like {0}.	日期应类似于 {0}。
+Give the account a name.	请为账户命名。
+This transaction has changed. Open it again to edit it.	此交易已更改。请重新打开后再编辑。
+Cleared: click to mark uncleared	已确认：点击标为未确认
+Uncleared: click to mark cleared	未确认：点击标为已确认
+Edit Scheduled Transaction	编辑定期交易
+Save and add another	保存并继续添加
+To account…	转入账户…
+From account…	转出账户…
+Bank:	银行：
+Yours:	您的：
+No spending in this timeframe	此时间段内没有支出
+Could not save: {0}	无法保存：{0}
+Saved to {0}.	已保存到 {0}。
+Could not open cloud budgets	无法打开云端预算
+Could not download the budget	无法下载预算
+Could not upload the budget	无法上传预算
+The provider did not authorize this connection. Sign in again and approve access in your browser.	服务商未授权此连接。请重新登录，并在浏览器中批准访问。
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	服务商拒绝了访问。请确认您有权读写该预算，或使用拥有该预算的账户登录。
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	云端已有同名预算。请打开现有副本，或在上传前为本地预算另取名称。
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	找不到所需文件。请确认完整的 .ynab4 包在云端，且未被移动或删除。
+The provider has run out of storage. Free space in your cloud account, then try again.	服务商的存储空间已满。请在云账户中腾出空间，然后重试。
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	服务商暂时不可用或正在限制请求。请稍候再试。
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget 无法连接服务商。请检查网络连接，然后重试。
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Jolly Budget 处理期间，云端预算发生了更改。请等其他设备同步完成后重试。
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	浏览器没有返回 Jolly Budget。请关闭其他登录窗口后重试。如果服务商报告重定向错误，请将详细信息发送给支持团队。
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget 无法写入此电脑。请检查磁盘空间，并确认您可以写入预算或设置文件夹。
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	云端操作意外停止。请重试。如果再次停止，请将详细信息发送给支持团队。
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	请确认您能在云账户中打开该预算，然后重试。如果问题仍然存在，请将详细信息发送给支持团队。
+Open a cloud budget	打开云端预算
+No budgets found	未找到预算
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	从 Jolly Budget 上传预算，并在每台设备上使用同一个 Google 账户登录。
+Check cloud folder	检查云端文件夹
+Move cloud budget	移动云端预算
+Find existing budget	查找现有预算
+Sign in again	重新登录
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Jolly Budget 的共享 iCloud 文件夹不可用。请在此 Mac 上启用 iCloud 云盘，并在使用同一 Apple 账户的 iPhone 或 iPad 上打开 Jolly Budget。
+Enter the phone’s local IPv4 address.	请输入手机的本地 IPv4 地址。
+Enter the eight-character passcode shown on the phone.	请输入手机上显示的八位配对码。
+Wi-Fi pairing expired.	Wi-Fi 配对已过期。
+Could not open the user guide.	无法打开用户指南。
+Previous topic	上一主题
+Saving…	正在保存…
+Rename budget	重命名预算
+My budget	我的预算
+This budget is read-only.	此预算为只读。
+The cloud upload is still pending.	上传到云端仍未完成。
+The synced budget changed. This transaction is outside the current filter.	已同步的预算发生了更改。此交易不在当前筛选范围内。
+Enter at least two splits that add up to the transaction amount.	请至少输入两个拆分项，且总和等于交易金额。
+Frequency unavailable	频率不可用
+Getting location…	正在获取位置…
+Find nearby	查找附近
+No saved payees are nearby.	附近没有已保存的交易对象。
+No saved payee locations for this budget.	此预算没有已保存的交易对象位置。
+Location saved for {0} on this device.	已在此设备上保存{0}的位置。
+Could not complete the location action. You can still choose or enter a payee.	无法完成位置操作。您仍可选择或输入交易对象。
+Remove from ZIP copy	从 ZIP 副本中移除
+Remove transaction from the exported copy?	要从导出的副本中移除此交易吗？
+iCloud Drive is not available.	iCloud 云盘不可用。
+A different budget with the same name already exists in /jolly-budget.	/jolly-budget 中已有另一个同名预算。
+category.MasterCategory/__PreYNABDebtMaster__	在你开始预算之前的债务
+Turquoise	绿松石
+Indigo	靛蓝
+Graphite	石墨
+Sign in to {0}…	登录 {0}…
+Stop syncing…	停止同步…
+Stop syncing this budget	停止同步此预算
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	这会将副本保存到你选择的文件夹并打开。{0} 中的副本会保留，但不再接收此电脑上的更改。
+Changes made on other devices since the last sync aren’t included.	不包括上次同步后在其他设备上所做的更改。
+Signed in to {0}.	已登录 {0}。
+This budget is now only on this computer, in {0}.	此预算现在仅在此电脑上：{0}
+Choose folder…	选择文件夹…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	请选择未由 Dropbox 或 iCloud Drive 同步的文件夹。

@@ -1,0 +1,780 @@
+File	Файл
+Edit	Редагування
+Go	Перейти
+Appearance	Оформлення
+Settings	Налаштування
+Language	Мова
+Use system language	Використовувати мову системи
+Budget	Бюджет
+Reports	Звіти
+All Accounts	Усі рахунки
+On-Budget Accounts	Рахунки в бюджеті
+Off-Budget Accounts	Рахунки поза бюджетом
+Budget Accounts	Рахунки в бюджеті
+Closed Accounts	Закриті рахунки
+Add Account	Додати рахунок
+Close Account…	Закрити рахунок…
+Reopen Account	Відкрити рахунок знову
+Account	Рахунок
+Name	Назва
+Type	Тип
+Checking	Поточний рахунок
+Savings	Ощадний рахунок
+Credit Card	Кредитна картка
+Cash	Готівка
+Mortgage	Іпотека
+Investment Account	Інвестиційний рахунок
+Line of Credit	Кредитна лінія
+Other Asset	Інший актив
+Other Liability	Інше зобов’язання
+Budget Properties	Налаштування бюджету
+Budget Properties…	Налаштування бюджету…
+Budget name	Назва бюджету
+Currency	Валюта
+Set up your budget	Налаштуйте свій бюджет
+Browse for a budget snapshot	Вибрати файл знімка бюджету
+First account name	Назва першого рахунку
+Create a new budget	Створити новий бюджет
+New Budget…	Новий бюджет…
+Open Budget…	Відкрити бюджет…
+Open Budget	Відкрити бюджет
+Open a budget on this device	Відкрити бюджет на цьому пристрої
+Open a YNAB 4 budget (.ynab4)	Відкрити бюджет YNAB 4 (.ynab4)
+Open Recent	Відкрити нещодавні
+Saved budgets	Збережені бюджети
+Active budget	Активний бюджет
+Restore a budget from ZIP	Відновити бюджет із ZIP-архіву
+Restore budget ZIP…	Відновити бюджет із ZIP-архіву…
+Export budget ZIP…	Експортувати бюджет у ZIP-архів…
+Export budget ZIP	Експортувати бюджет у ZIP-архів
+Load Another Version	Завантажити іншу версію
+Make a Fresh Start…	Почати з чистого аркуша…
+Open from Dropbox	Відкрити з Dropbox
+Open from Google Drive	Відкрити з Google Диска
+Open from iCloud Drive	Відкрити з iCloud Drive
+Cloud accounts	Хмарні облікові записи
+Sync now	Синхронізувати зараз
+Sync with a computer over Wi-Fi	Синхронізувати з комп’ютером через Wi-Fi
+Wi-Fi Sync	Синхронізація через Wi-Fi
+Pair manually	З’єднати вручну
+Passcode	Код доступу
+IP address	IP-адреса
+Start pairing	Почати з’єднання
+End pairing	Завершити з’єднання
+Scan desktop QR code	Сканувати QR-код на комп’ютері
+Waiting for desktop…	Очікування комп’ютера…
+Try again	Спробувати ще раз
+Download	Завантажити
+Upload	Вивантажити
+Budgeted	Розподілено
+Available to Budget	Доступно для розподілу
+Balance	Залишок
+Outflows	Витрати
+Inflow	Надходження
+Outflow	Витрата
+Activity	Рух коштів
+Income	Доходи
+Expenses	Витрати
+Overbudgeted	Надмірний розподіл
+Categories	Категорії
+Category	Категорія
+Category…	Категорія…
+Uncategorized	Без категорії
+Hidden Categories	Приховані категорії
+Hide Category	Приховати категорію
+Unhide Category	Показати приховану категорію
+Add a Category	Додати категорію
+Add a Master Category	Додати групу категорій
+Move Up	Перемістити вгору
+Move Down	Перемістити вниз
+Move Money…	Перерозподілити кошти…
+Cover Overspending	Покрити перевитрати
+Quick Budget	Швидке бюджетування
+Set allocation	Установити суму розподілу
+Edit budget	Редагувати бюджет
+Date	Дата
+Amount	Сума
+Payee	Контрагент
+Payees:	Контрагенти:
+Memo	Примітка
+Note	Нотатка
+Flag	Позначка
+Check number	Номер чека
+No flag	Без позначки
+Transaction	Операція
+Transactions	Операції
+New transaction	Нова операція
+Add a new transaction	Додати операцію
+Edit Transactions	Редагувати операції
+Approve Transaction	Підтвердити операцію
+Needs approval	Очікує підтвердження
+Transfer	Переказ
+Transfer to	Переказ на рахунок
+No transfer	Без переказу
+Make a transfer	Здійснити переказ
+Split	Розділити
+Add split line	Додати рядок розподілу
+Remove split line	Видалити рядок розподілу
+Cleared	Проведено банком
+Uncleared	Не проведено банком
+Cleared Balance	Залишок за проведеними операціями
+Uncleared Transactions	Непроведені операції
+Working Balance	Залишок з урахуванням непроведених операцій
+Reconciled	Звірено
+Reconcile	Звірити
+Reconcile Account	Звірити рахунок
+Hide reconciled	Приховати звірені операції
+Show reconciled	Показати звірені операції
+Search	Пошук
+Search transactions	Пошук операцій
+Search payees	Пошук контрагентів
+Search currencies	Пошук валют
+Clear search	Очистити пошук
+No matches	Збігів не знайдено
+No matching transactions	Відповідних операцій не знайдено
+No transactions this month	Цього місяця немає операцій
+All transactions	Усі операції
+Scheduled Transactions	Заплановані операції
+Schedule a new transaction	Запланувати операцію
+Schedule a transfer	Запланувати переказ
+Edit Scheduled Transfer	Редагувати запланований переказ
+Enter due transactions	Додати операції, строк яких настав
+Frequency	Періодичність
+Once	Один раз
+Daily	Щодня
+Weekly	Щотижня
+Monthly	Щомісяця
+Yearly	Щороку
+Every other week	Раз на два тижні
+Every other month	Раз на два місяці
+Twice a month	Двічі на місяць
+Previous month	Попередній місяць
+Next month	Наступний місяць
+This Month	Цей місяць
+Last Month	Минулий місяць
+This Year	Цей рік
+Last Year	Минулий рік
+All Dates	Усі дати
+Timeframe	Період
+Spending By Category	Витрати за категоріями
+Spending By Payee	Витрати за контрагентами
+Spending Trends	Динаміка витрат
+Income v. Expense	Доходи й витрати
+Net Worth	Чиста вартість активів
+Assets	Активи
+Debts	Борги
+Total	Усього
+Total Income	Загальний дохід
+Total Expenses	Загальні витрати
+Export report	Експортувати звіт
+Import	Імпорт
+Import Transactions	Імпортувати операції
+Export	Експорт
+Add	Додати
+Cancel	Скасувати
+Close	Закрити
+Done	Готово
+OK	Гаразд
+Save	Зберегти
+Save Changes	Зберегти зміни
+Delete	Видалити
+Show	Показати
+Amount needed: {0}	Потрібна сума: {0}
+Budgeted in {0}	Розподілено за {0}
+Income for {0}	Дохід за {0}
+Month year	{0} {1}
+Short month year	{0} {1}
+January	Січень
+February	Лютий
+March	Березень
+April	Квітень
+May	Травень
+June	Червень
+July	Липень
+August	Серпень
+September	Вересень
+October	Жовтень
+November	Листопад
+December	Грудень
+Jan	Січ
+Feb	Лют
+Mar	Бер
+Apr	Квіт
+Jun	Черв
+Jul	Лип
+Aug	Серп
+Sep	Вер
+Oct	Жовт
+Nov	Лист
+Dec	Груд
+category.A4	Пожертви
+category.A5	Десятина
+category.A6	Благодійність
+category.A7	Щомісячні рахунки
+category.A8	Оренда або іпотека
+category.A9	Телефон
+category.A10	Інтернет
+category.A11	Кабельне телебачення
+category.A12	Електроенергія
+category.A13	Вода
+category.A14	Газ, пропан або паливо для опалення
+category.A15	Повсякденні витрати
+category.A16	Продукти
+category.A17	Пальне
+category.A18	Особисті витрати
+category.A19	Ресторани
+category.A20	Медичні витрати
+category.A21	Одяг
+category.A22	Товари для дому
+category.A23	Заощадження на непередбачені витрати
+category.A24	Резервний фонд
+category.A25	Ремонт автомобіля
+category.A26	Утримання житла
+category.A27	Страхування автомобіля
+category.A28	Страхування життя
+category.A29	Медичне страхування
+category.A30	Дні народження
+category.A31	Різдво
+category.A32	Цілі заощаджень
+category.A33	Заміна автомобіля
+category.A34	Відпустка
+category.A35	Борги
+category.A36	Платіж за автокредитом
+category.A37	Платіж за освітнім кредитом
+category.A38	Платіж за особистим кредитом
+category.MasterCategory/__Hidden__	Приховані категорії
+Not Budgeted in {0}	Не розподілено за {0}
+Overspent in {0}	Перевитрати за {0}
+Opened {0}.	Відкрито бюджет «{0}».
+Entered scheduled transactions ({0}). They’re waiting for approval.	Внесено заплановані операції ({0}). Вони очікують підтвердження.
+Could not enter scheduled transactions: {0}	Не вдалося внести заплановані операції: {0}
+{0} to {1}	{0} — {1}
+Enter a valid amount.	Введіть коректну суму.
+Enter a valid date.	Введіть коректну дату.
+Transaction saved.	Операцію збережено.
+Budget formats saved.	Формати бюджету збережено.
+Import successful	Імпорт завершено
+Last synced at	Час останньої синхронізації
+Waiting for the first sync.	Очікування першої синхронізації.
+Syncing now…	Триває синхронізація…
+Pending sync	Очікує синхронізації
+Ready.	Готово.
+Changes synced.	Зміни синхронізовано.
+None due	Немає операцій на сьогодні
+month.Jan	січ.
+month.Feb	лют.
+month.Mar	бер.
+month.Apr	квіт.
+month.May.short	трав.
+month.Jun	черв.
+month.Jul	лип.
+month.Aug	серп.
+month.Sep	вер.
+month.Oct	жовт.
+month.Nov	лист.
+month.Dec	груд.
+month.January	січень
+month.February	лютий
+month.March	березень
+month.April	квітень
+month.May	травень
+month.June	червень
+month.July	липень
+month.August	серпень
+month.September	вересень
+month.October	жовтень
+month.November	листопад
+month.December	грудень
+Open from Google Drive…	Відкрити з Google Drive…
+Open iCloud Drive budget…	Відкрити бюджет з iCloud Drive…
+Import transactions…	Імпортувати операції…
+Import transactions	Імпорт операцій
+Import Preview	Попередній перегляд імпорту
+Choose statement…	Вибрати виписку…
+Reload	Перезавантажити
+Move to Group	Перемістити до групи
+Move money	Перемістити кошти
+Choose destination	Вибрати місце призначення
+Choose category	Вибрати категорію
+Choose date	Вибрати дату
+Create Account	Створити рахунок
+Close account	Закрити рахунок
+Mark as Cleared	Позначити як проведену
+Edit Transaction…	Редагувати операцію…
+Delete Scheduled Transaction	Видалити заплановану операцію
+Search {0}	Пошук у {0}
+Net Income	Чистий дохід
+Total Spending	Загальні витрати
+Select All	Вибрати все
+Select None	Зняти весь вибір
+Blue	Синій
+Forest	Лісовий зелений
+Plum	Сливовий
+Custom accent…	Власний колір акценту…
+Skip this guide next time	Наступного разу пропустити цей посібник
+Download a statement from your bank or credit card provider.	Завантажте виписку з банку або від емітента кредитної картки.
+Recommended when your bank offers either format.	Рекомендовано, якщо банк надає обидва формати.
+Choose an account and check the date format in the import preview.	Виберіть рахунок і перевірте формат дати в попередньому перегляді імпорту.
+Show all	Показати все
+Month	Місяць
+Timeframe:	Період:
+Categories:	Категорії:
+Accounts:	Рахунки:
+All Categories	Усі категорії
+All Payees	Усі контрагенти
+Calculator	Калькулятор
+Custom accent	Власний колір акценту
+Dates are written as	Формат запису дат
+Enter a six-digit hex color.	Введіть шестизначний шістнадцятковий код кольору.
+Export edited ZIP	Експортувати змінений архів ZIP
+Mark as Uncleared	Позначити як непроведену
+Memos:	Примітки:
+Take overspending from next month	Покрити перевитрати коштом наступного місяця
+Use amount	Використати суму
+Choose saved payee	Вибрати збереженого контрагента
+Calculate amount	Обчислити суму
+Signed amount	Сума зі знаком
+Split memo	Примітка до частини операції
+Red	Червоний
+Orange	Помаранчевий
+Yellow	Жовтий
+Green	Зелений
+Purple	Фіолетовий
+Custom	Власний
+Open all	Розгорнути все
+Close all	Згорнути все
+Move	Перемістити
+Enter a positive amount.	Введіть суму, більшу за нуль.
+Cannot divide by zero.	Ділити на нуль неможливо.
+Enter a second amount.	Введіть другу суму.
+Result is out of range.	Результат поза допустимим діапазоном.
+Enter a nonnegative amount.	Введіть суму, що дорівнює нулю або більша за нього.
+Latest 3 Months	Останні 3 місяці
+From:	Від:
+Through:	До:
+Spending	Витрати
+All Other Categories	Усі інші категорії
+All Other Payees	Усі інші контрагенти
+{0} of {1} Categories	Категорії: {0} з {1}
+{0} of {1} Payees	Контрагенти: {0} з {1}
+From {0} · {1}	Від {0} · {1}
+Save this report as a CSV file	Зберегти звіт як файл CSV
+Mo	Пн
+Tu	Вт
+We	Ср
+Th	Чт
+Fr	Пт
+Sa	Сб
+Su	Нд
+Transfer : {0}	Переказ: {0}
+Added {0}.	Додано: {0}.
+Income for this month	Дохід на цей місяць
+Income for next month	Дохід на наступний місяць
+This needs a category	Виберіть категорію
+ Split (Multiple Categories)…	 Розділити на кілька категорій…
+(none)	(немає)
+into:	до:
+(remembered)	(запам’ятовано)
+Negative for outflow, positive for inflow	Від’ємна сума для витрат, додатна для надходжень
+Add a master category	Додати групу категорій
+Carry overspending forward (red arrow)	Перенести перевитрати на наступний місяць (червона стрілка)
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Введіть залишок і дату з виписки. Проведені операції до цієї дати включно буде позначено як звірені, а різницю внесено як коригування.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Імпортувати операції з банківського файлу (OFX, QFX, QIF або CSV)
+Import transactions from a bank file	Імпортувати операції з банківського файлу
+Search All Accounts	Шукати в усіх рахунках
+Every 4 weeks	Кожні 4 тижні
+Every 3 months	Кожні 3 місяці
+Every 4 months	Кожні 4 місяці
+Twice a year	Двічі на рік
+Every other year	Раз на два роки
+Frequency…	Періодичність…
+All Income Sources	Усі джерела доходу
+PayPal	PayPal
+Merchant Account	Торговельний рахунок
+Budget account	Рахунок у бюджеті
+Arabic	Арабська
+Sign out of	Вийти з
+synced	синхронізовано
+syncing…	синхронізація…
+read-only	лише для читання
+Budget updated from	Джерело оновлення бюджету
+Upload to	Завантажити до
+Move to	Перемістити до
+Pair with mobile over Wi-Fi…	Підключити телефон через Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	Відкрийте синхронізацію через Wi-Fi на телефоні та відскануйте цей код.
+OR	АБО
+Rose	Рожевий
+Gold	Золотий
+Formats	Формати
+Saved in the budget, so every device shows amounts and dates this way.	Формати зберігаються в бюджеті, тож суми й дати відображаються однаково на всіх пристроях.
+Numbers	Числа
+Dates	Дати
+How amounts and dates will look.	Попередній перегляд сум і дат.
+This computer	Цей комп’ютер
+Only changes how Jolly Budget looks here.	Змінює вигляд Jolly Budget лише на цьому пристрої.
+Time	Час
+Sync	Синхронізувати
+Keep this budget up to date on your other devices.	Синхронізуйте цей бюджет з іншими пристроями.
+Synced with	Синхронізовано з
+In your Dropbox folder	У вашій папці Dropbox
+The Dropbox desktop app keeps it in sync.	Програма Dropbox на комп’ютері синхронізує бюджет.
+In iCloud Drive	В iCloud Drive
+macOS keeps it in sync.	macOS синхронізує бюджет.
+Only on this computer	Лише на цьому комп’ютері
+Upload it to sync with your phone and other computers.	Завантажте бюджет для синхронізації з телефоном та іншими комп’ютерами.
+Using the Dropbox desktop app?	Користуєтесь програмою Dropbox на комп’ютері?
+Copy to your Dropbox folder	Скопіювати до папки Dropbox
+Nothing has changed.	Змін немає.
+Amount budgeted last month	Сума, розподілена минулого місяця
+Outflows last month	Витрати минулого місяця
+Average outflows for last year	Середні витрати за останні 12 місяців
+Total scheduled outflows this month	Загальна сума запланованих витрат цього місяця
+Updated {0} empty allocations.	Оновлено порожні розподіли: {0}.
+Average outflows for last {0} months	Середні витрати за останні {0} міс.
+Average outflows for last year (only {0} months available)	Середні витрати за останні 12 місяців (доступно місяців: {0})
+Balance to {0}	Залишок до {0}
+There are no backups available yet	Резервних копій ще немає
+Load the version saved on {0}?	Завантажити версію, збережену {0}?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Спочатку буде створено резервну копію поточного бюджету. Її можна відкрити з цього меню. Інші пристрої відкриють вибрану версію під час наступного відкриття бюджету.
+Load This Version	Завантажити цю версію
+Make a fresh start with your budget	Почніть бюджет з чистого аркуша
+Delete everything before:	Видалити всі дані до:
+ALL DATES	УСІ ДАТИ
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Рахунки, заплановані операції та категорії буде збережено. Решту операцій і даних бюджету буде видалено. Ви зможете почати бюджет із сьогоднішнього дня зі збереженими налаштуваннями. На випадок потреби буде збережено копію поточного бюджету.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Залишки враховуватимуть лише збережені операції. Потім звірте кожен рахунок, щоб установити його залишок.
+Make a Fresh Start	Почати з чистого аркуша
+Loaded the version saved on {0}.	Завантажено версію, збережену {0}.
+Erased all transactions and budget data prior to {0}.	Видалено всі операції та дані бюджету до {0}.
+Erased all transactions and budget data.	Видалено всі операції та дані бюджету.
+A copy was saved as "{0}".	Копію збережено під назвою «{0}».
+Category moved.	Категорію переміщено.
+Category group moved.	Групу категорій переміщено.
+Account moved.	Рахунок переміщено.
+Transfer updated.	Переказ оновлено.
+{0} transactions	Кількість операцій: {0}
+Light	Світла
+Dark	Темна
+High Contrast	Високий контраст
+Could not open or save that budget.	Не вдалося відкрити або зберегти цей бюджет.
+Could not select a budget archive.	Не вдалося вибрати архів бюджету.
+Dropbox Sync	Синхронізація з Dropbox
+Enter a budget name.	Введіть назву бюджету.
+Enter a name for your first account.	Введіть назву першого рахунку.
+Expected a YNAB 4 budget snapshot.	Потрібна збережена копія бюджету YNAB 4.
+System default	Системне налаштування
+The budget file is larger than 64 MB.	Розмір файлу бюджету перевищує 64 МБ.
+Amount to cover {0}	Сума для покриття: {0}
+Budget refreshed from Dropbox.	Бюджет оновлено з Dropbox.
+Budget refreshed from iCloud Drive.	Бюджет оновлено з iCloud Drive.
+Budget refreshed.	Бюджет оновлено.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Не вдалося знайти папку налаштувань цього комп’ютера, тому входи в хмарні сервіси не можна зберегти.
+Choose a payee to rename it or combine others into it.	Виберіть контрагента, щоб перейменувати його або об’єднати з ним інших.
+Choose where to restore the budget	Виберіть, куди відновити бюджет
+Close all master categories	Згорнути всі групи категорій
+Cloud budgets	Хмарні бюджети
+Cloud sync failed: {0}	Помилка хмарної синхронізації: {0}
+Combine payees	Об’єднати контрагентів
+Copy to Dropbox with a new name	Скопіювати в Dropbox під новою назвою
+Could not set up this computer’s budget identity.	Не вдалося налаштувати бюджетну ідентичність цього комп’ютера.
+Cover Overspending…	Покрити перевитрати…
+Deleted {0}.	{0} видалено.
+Downloading the budget from {0}…	Завантаження бюджету з {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Для входу в Dropbox потрібен ключ застосунку Dropbox із доступом до файлів. Задайте OB_DROPBOX_APP_KEY перед запуском Jolly Budget.
+Edit Account	Редагувати рахунок
+Edit Account…	Редагувати рахунок…
+End Wi-Fi pairing before opening another budget.	Завершіть з’єднання через Wi-Fi, перш ніж відкривати інший бюджет.
+Enter details manually	Ввести дані вручну
+Export budget and register	Експорт бюджету й реєстру
+Export budget and register (CSV, QIF)…	Експортувати бюджет і реєстр (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Завершіть вхід у Dropbox у браузері.
+Finish signing in to Google Drive in your web browser.	Завершіть вхід у Google Диск у браузері.
+Looking for budgets in {0}…	Пошук бюджетів у {0}…
+Master category	Група категорій
+Mobile budget synced.	Мобільний бюджет синхронізовано.
+Month note saved.	Нотатку місяця збережено.
+New Budget	Новий бюджет
+No category can cover the shortfall in this view.	У цьому поданні жодна категорія не може покрити нестачу.
+On your phone, open Wi-Fi Sync and choose Start pairing.	На телефоні відкрийте «Синхронізація через Wi-Fi» і виберіть «Почати з’єднання».
+Only a category no transaction uses can be deleted.	Видалити можна лише категорію, яку не використовує жодна операція.
+Only an empty master category can be deleted.	Видалити можна лише порожню групу категорій.
+Open Dropbox budget…	Відкрити бюджет із Dropbox…
+Open all master categories	Розгорнути всі групи категорій
+Payee Settings	Налаштування контрагентів
+Phone IP address	IP-адреса телефона
+Phone passcode	Код доступу телефона
+Rename	Перейменувати
+Rename, Note or Delete…	Перейменувати, нотатка або видалити…
+Renamed to {0}.	Перейменовано на {0}.
+Restore budget ZIP	Відновлення бюджету із ZIP
+Scan QR code	Сканувати QR-код
+Sign in to {0} from the File menu to sync this budget.	Увійдіть у {0} через меню «Файл», щоб синхронізувати цей бюджет.
+Signed out of {0}.	Ви вийшли з {0}.
+Syncing…	Синхронізація…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Тепер бюджет у {0} {1}. Jolly Budget відкрив хмарну копію й підтримує її синхронізацію. Користуйтеся цією копією; оригінал на цьому комп’ютері більше не оновлюється.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Бюджет буде вивантажено в {0} {1} і синхронізовано там замість {2}. Копія в {2} залишиться, але більше не отримуватиме змін із цього комп’ютера. Переведіть на нову копію й інші пристрої, інакше копії почнуть розходитися.
+Undo	Скасувати дію
+Uploading the budget to {0}…	Вивантаження бюджету в {0}…
+Apply	Застосувати
+Swap with Payees	Поміняти місцями з контрагентами
++ Line	+ рядок
+Close {0}?	Закрити {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Рахунок перейде до закритих рахунків. Його операції залишаться в бюджеті.
+Imported and matched with a transaction you entered: approve it to accept the match	Імпортовано й зіставлено з операцією, яку ви ввели: схваліть її, щоб прийняти зіставлення
+Entered automatically: approve it to accept it	Введено автоматично: схваліть її, щоб прийняти
+Open from Yandex Disk	Відкрити з Яндекс Диска
+Open from Yandex Disk…	Відкрити з Яндекс Диска…
+Finish signing in to Yandex Disk in your web browser.	Завершіть вхід у Яндекс Диск у браузері.
+Sync Yandex Disk now	Синхронізувати з Яндекс Диском зараз
+No YNAB budgets were found in Yandex Disk /jolly-budget.	У папці /jolly-budget на Яндекс Диску не знайдено бюджетів YNAB.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Покладіть папку .ynab4 вашого бюджету в Yandex Disk /jolly-budget, дочекайтеся завантаження та спробуйте ще раз.
+Save a Version	Зберегти версію
+Version saved.	Версію збережено.
+Open as a copy	Відкрити як копію
+Open from Dropbox account…	Відкрити з облікового запису Dropbox…
+Open from local Dropbox folder…	Відкрити з локальної папки Dropbox…
+(No Category)	(Без категорії)
+1 transaction	Кількість операцій: 1
+Add a New Rename Rule	Додати правило перейменування
+Approve	Підтвердити
+Autocomplete (all payees):	Автозаповнення (усі контрагенти):
+Automatically categorize this payee as:	Автоматично призначати цьому контрагенту категорію:
+Categorize As	Призначити категорію
+Category changed.	Категорію змінено.
+Changed the category of {0} transactions.	Змінено категорію операцій: {0}.
+Click to rename	Натисніть, щоб перейменувати
+Combine {0} into {1}? Their transactions will be renamed.	Об’єднати {0} з {1}? Їхні операції буде перейменовано.
+Combined {0} payees.	Об’єднано контрагентів: {0}.
+Contains	Містить
+Ends with	Закінчується на
+For one transaction dated in the future.	Для однієї операції з майбутньою датою.
+Imported transactions can't be renamed to a transfer.	Імпортовані операції не можна перейменувати на переказ.
+Imported transactions named like this get this payee from now on.	Імпортовані операції з такою назвою відтепер отримуватимуть цього контрагента.
+Is	Дорівнює
+List and Autocomplete this payee	Показувати й підставляти цього контрагента
+Make recurring…	Зробити регулярною…
+Match	Зіставити
+Matched. Approve it to accept the match.	Зіставлено. Підтвердьте операцію, щоб прийняти зіставлення.
+Matches: {0}	Збіги: {0}
+Move to account	Перенести на рахунок
+Move to scheduler…	Перенести до запланованих…
+Moved 1 transaction.	Перенесено 1 операцію.
+Moved to Scheduled Transactions.	Перенесено до запланованих операцій.
+Moved {0} transactions.	Перенесено операцій: {0}.
+No other payee matches these rules.	Цим правилам не відповідає жоден інший контрагент.
+Nothing to change.	Нічого змінювати.
+Nothing was moved.	Нічого не перенесено.
+Only the rule is added; no payee changes name.	Додано лише правило; жодного контрагента не перейменовано.
+Payee saved.	Контрагента збережено.
+Payee settings…	Налаштування контрагента…
+Payees renamed: {0}	Перейменовано контрагентів: {0}
+Reject (Delete)	Відхилити (видалити)
+Remove this rule	Видалити це правило
+Rename Existing Payees	Перейменувати наявних контрагентів
+Rename Like Payees	Перейменувати схожих контрагентів
+Rename imported transactions to {0} if payee:	Перейменовувати імпортовані операції на {0}, якщо контрагент:
+Rename like payees…	Перейменувати схожих контрагентів…
+Rename payees that	Перейменувати контрагентів, які
+Rename rules saved.	Правила перейменування збережено.
+Starts with	Починається з
+That payee no longer exists.	Цього контрагента більше немає.
+Their old names become rename rules.	Їхні колишні назви стануть правилами перейменування.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Позначте одну імпортовану операцію й одну введену вручну — на одному рахунку й на одну суму.
+Transfer payees can't be combined.	Контрагентів переказів не можна об’єднувати.
+Transfers don't get a category automatically.	Перекази не отримують категорію автоматично.
+Unmatch	Скасувати зіставлення
+Unmatched.	Зіставлення скасовано.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Якщо вимкнено, контрагент не пропонується під час введення. Його операції не змінюються.
+Rename them to	Перейменувати на
+(used in {0})	(в операціях: {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	Залишено на місці: {0} (проведені або перекази, які не можна туди перенести).
+{0} payees will become one:	Замість {0} контрагентів буде один:
+Back	Назад
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Перевірте стан синхронізації в настільному застосунку хмарного сховища та зробіть увесь бюджет доступним офлайн. Подробиці: {0}
+Close guide	Закрити посібник
+Cloud sync	Хмарна синхронізація
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Не вдалося запустити хмарну синхронізацію. Перевірте теку налаштувань застосунку й знову увійдіть у розділі «Хмарні облікові записи».
+Details	Подробиці
+Dismiss	Сховати
+Edit balance	Змінити залишок
+Is {0} your starting balance?	{0} — ваш початковий залишок?
+Keep zero balance	Залишити нульовий залишок
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Переконайтеся, що ви увійшли в потрібний обліковий запис і що повний пакет .ynab4 лежить у своїй теці jolly-budget.
+Personal/Family	Особистий/сімейний
+Small Business	Малий бізнес
+Start walkthrough	Почати знайомство
+Starting categories	Початкові категорії
+Step {0} of {1}	Крок {0} з {1}
+Take a short tour of categories, accounts, and planning your first month.	Коротке знайомство з категоріями, рахунками й плануванням першого місяця.
+The app settings folder is unavailable.	Тека налаштувань застосунку недоступна.
+You can keep this balance or go back and enter another amount.	Можна залишити цей залишок або повернутися й ввести іншу суму.
+Your new budget is ready	Ваш новий бюджет готовий
+Date of Current Balance:	Дата поточного залишку:
+You can always change this later	Це завжди можна змінити пізніше
+Select an Account Type…	Виберіть тип рахунку…
+This account should affect my budget	Цей рахунок має впливати на мій бюджет
+This account should not affect my budget	Цей рахунок не має впливати на мій бюджет
+Edit category	Редагувати категорію
+Hide this category	Приховати цю категорію
+Delete this category	Видалити цю категорію
+Delete Note	Видалити нотатку
+Click to add a note here	Натисніть, щоб додати нотатку
+Edit Payees	Редагувати контрагентів
+Budget Categories	Категорії бюджету
+What date do you want to reconcile against?	На яку дату ви хочете звірити рахунок?
+What is your account balance on that date?	Який залишок на рахунку на цю дату?
+Fill in all empty budget cells with:	Заповнити всі порожні клітинки бюджету:
+Remove Flag	Зняти позначку
+Create a New Account	Додати новий рахунок
+Budget Account	Рахунок у бюджеті
+Off-Budget	Рахунок поза бюджетом
+Add Category	Додати категорію
+Memorized Payees	Збережені контрагенти
+Budget values used last month	Сума, розподілена минулого місяця
+Average outflows for the last {0} months	Середні витрати за останні {0} міс.
+Average outflows for the last year	Середні витрати за останні 12 місяців
+Name:	Назва:
+Current Balance:	Поточний залишок:
+Type:	Тип:
+Go to Accounts	Перейти до рахунків
+Go to Budget	Перейти до бюджету
+Go to Reports	Перейти до звітів
+Go to Payee Settings	Перейти до налаштувань контрагентів
+Help	Довідка
+User Guide (English)	Посібник користувача (англійською)
+Getting Started	Початок роботи
+About {0}	Про {0}
+Quit {0}	Завершити {0}
+Hide {0}	Сховати {0}
+Hide Others	Сховати інші
+Services	Служби
+Window	Вікно
+Minimize	Згорнути
+Zoom	Змінити масштаб
+Meet your budget	Познайомтеся зі своїм бюджетом
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	«Розподілено» — це те, що ви виділяєте. «Витрати» — те, що витрачаєте. «Залишок» — те, що лишилося.
+Choose your categories	Виберіть свої категорії
+Expand a group to see its categories. Use + to add a group or category.	Розгорніть групу, щоб побачити її категорії. Натисніть +, щоб додати групу або категорію.
+Add your first account	Додайте перший рахунок
+Add an on-budget account with its current balance and date to continue.	Щоб продовжити, додайте рахунок у бюджеті з поточним залишком і датою.
+Check the starting balance	Перевірте початковий залишок
+Check the account’s starting balance in its register.	Перевірте початковий залишок рахунку в його реєстрі.
+Give Every Dollar a Job	Дайте роботу кожній гривні
+Assign money in the Budgeted column, starting with what you need before payday.	Розподіліть гроші в стовпці «Розподілено», починаючи з того, що потрібно до зарплати.
+Save for a Rainy Day	Відкладайте на чорний день
+Set aside a little each month for future bills. Unspent amounts carry forward.	Щомісяця відкладайте трохи на майбутні рахунки. Невитрачені суми переносяться далі.
+Roll with the Punches	Пристосовуйтеся до несподіванок
+Open an overspent category’s balance and use Cover Overspending to move money.	Відкрийте залишок категорії з перевитратою та перемістіть гроші за допомогою «Покрити перевитрати».
+Live on Last Month’s Income	Живіть на дохід минулого місяця
+After covering this month’s bills, set aside what you can for next month.	Коли рахунки цього місяця покрито, відкладіть, скільки зможете, на наступний.
+Next	Далі
+Account saved.	Рахунок збережено.
+Category saved.	Категорію збережено.
+Scheduled transaction saved.	Заплановану операцію збережено.
+Scheduled transaction deleted.	Заплановану операцію видалено.
+Transaction added.	Операцію додано.
+Transactions approved: {0}	Підтверджено операцій: {0}
+Transactions updated: {0}	Оновлено операцій: {0}
+Transactions deleted: {0}	Видалено операцій: {0}
+Transactions restored: {0}	Відновлено операцій: {0}
+Account closed.	Рахунок закрито.
+Account reopened.	Рахунок знову відкрито.
+Category hidden.	Категорію приховано.
+Category restored.	Категорію відновлено.
+Budgeted {0} in {1}.	Розподілено {0} ({1}).
+Covered {0} from another category.	Покрито {0} з іншої категорії.
+Moved {0} between categories.	Переміщено {0} між категоріями.
+Overspending will come out of next month’s Available to Budget.	Перевитрату буде віднято від суми, доступної для розподілу наступного місяця.
+Overspending will carry forward in this category.	Перевитрата переноситиметься далі в цій категорії.
+Exported to {0}.	Експортовано до {0}.
+Could not export: {0}	Не вдалося експортувати: {0}
+Could not import: {0}	Не вдалося імпортувати: {0}
+Could not read {0}.	Не вдалося прочитати {0}.
+No transactions to import in {0}.	У {0} немає операцій для імпорту.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget не може прочитати дати в цьому файлі. Використовуйте MM/DD/YYYY, DD/MM/YYYY або YYYY/MM/DD.
+Open a budget before importing a bank file.	Відкрийте бюджет, перш ніж імпортувати банківський файл.
+Transactions to import: {0}	Операцій для імпорту: {0}
+Choose an account…	Виберіть рахунок…
+Reconciled transactions: {0}. Reconciled up to {1}.	Звірено операцій: {0}. Звірено до {1}.
+A balance adjustment was added for the difference.	На суму різниці додано коригування залишку.
+Could not restore the budget ZIP: {0}	Не вдалося відновити бюджет із ZIP: {0}
+Could not create the budget: {0}	Не вдалося створити бюджет: {0}
+Pick an account.	Виберіть рахунок.
+Pick the account to transfer to.	Виберіть рахунок, на який переказуєте.
+Choose how often it repeats.	Виберіть, як часто операція повторюється.
+Enter an outflow or an inflow.	Введіть витрату або надходження.
+Enter the amount to transfer as an outflow.	Введіть суму переказу як витрату.
+Enter a signed amount on each split line.	Введіть суму зі знаком у кожному рядку розподілу.
+Split amounts must add up to {0}.	Сума частин має становити {0}.
+The date should look like {0}.	Дата має виглядати так: {0}.
+Give the account a name.	Дайте рахунку назву.
+This transaction has changed. Open it again to edit it.	Ця операція змінилася. Відкрийте її знову, щоб відредагувати.
+Cleared: click to mark uncleared	Проведено банком: натисніть, щоб зняти позначку
+Uncleared: click to mark cleared	Не проведено банком: натисніть, щоб позначити як проведену
+Edit Scheduled Transaction	Редагувати заплановану операцію
+Save and add another	Зберегти й додати ще
+To account…	На рахунок…
+From account…	З рахунку…
+Bank:	Банк:
+Yours:	Ваша:
+No spending in this timeframe	За цей період витрат немає
+Could not save: {0}	Не вдалося зберегти: {0}
+Saved to {0}.	Збережено до {0}.
+Could not open cloud budgets	Не вдалося відкрити хмарні бюджети
+Could not download the budget	Не вдалося завантажити бюджет
+Could not upload the budget	Не вдалося вивантажити бюджет
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Сервіс не авторизував це з’єднання. Увійдіть знову та дозвольте доступ у браузері.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Сервіс відмовив у доступі. Перевірте, чи маєте право читати й змінювати бюджет, або увійдіть в обліковий запис, якому він належить.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Бюджет із такою назвою вже є в хмарі. Відкрийте наявну копію або перейменуйте локальний бюджет перед вивантаженням.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Не знайдено потрібний файл. Перевірте, чи весь пакет .ynab4 є в хмарі та чи його не переміщено або видалено.
+The provider has run out of storage. Free space in your cloud account, then try again.	У сховищі сервісу закінчилося місце. Звільніть місце у своєму хмарному обліковому записі й повторіть спробу.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Сервіс тимчасово недоступний або обмежує запити. Зачекайте трохи й повторіть спробу.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget не вдалося зв’язатися із сервісом. Перевірте підключення до інтернету й повторіть спробу.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Хмарний бюджет змінився, поки Jolly Budget працював. Дочекайтеся, поки інші пристрої завершать синхронізацію, і повторіть спробу.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Браузер не повернувся до Jolly Budget. Закрийте інші вікна входу й повторіть спробу. Якщо сервіс повідомляє про помилку переспрямування, передайте подробиці до служби підтримки.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget не вдалося записати дані на цей комп’ютер. Перевірте місце на диску та чи можете ви записувати до папки бюджету або налаштувань.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Операція в хмарі несподівано зупинилася. Повторіть спробу. Якщо це станеться знову, передайте подробиці до служби підтримки.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Перевірте, чи можете відкрити бюджет у своєму хмарному обліковому записі, і повторіть спробу. Якщо проблема не зникне, передайте подробиці до служби підтримки.
+Open a cloud budget	Відкрити хмарний бюджет
+No budgets found	Бюджетів не знайдено
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Вивантажте бюджет із Jolly Budget і ввійдіть у той самий обліковий запис Google на кожному пристрої.
+Check cloud folder	Перевірити хмарну папку
+Move cloud budget	Перемістити хмарний бюджет
+Find existing budget	Знайти наявний бюджет
+Sign in again	Увійти знову
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Спільна папка Jolly Budget в iCloud недоступна. Увімкніть iCloud Drive на цьому Mac і відкрийте Jolly Budget на iPhone або iPad з тим самим обліковим записом Apple.
+Enter the phone’s local IPv4 address.	Введіть локальну IPv4-адресу телефона.
+Enter the eight-character passcode shown on the phone.	Введіть восьмизначний код доступу, показаний на телефоні.
+Wi-Fi pairing expired.	Термін з’єднання через Wi-Fi минув.
+Could not open the user guide.	Не вдалося відкрити посібник користувача.
+Previous topic	Попередня тема
+Saving…	Збереження…
+Rename budget	Перейменувати бюджет
+My budget	Мій бюджет
+This budget is read-only.	Цей бюджет доступний лише для читання.
+The cloud upload is still pending.	Вивантаження в хмару ще очікує.
+The synced budget changed. This transaction is outside the current filter.	Синхронізований бюджет змінився. Ця операція не потрапляє до поточного фільтра.
+Enter at least two splits that add up to the transaction amount.	Введіть щонайменше дві частини, сума яких дорівнює сумі операції.
+Frequency unavailable	Періодичність недоступна
+Getting location…	Визначення місця розташування…
+Find nearby	Знайти поблизу
+No saved payees are nearby.	Поблизу немає збережених контрагентів.
+No saved payee locations for this budget.	Для цього бюджету немає збережених місць контрагентів.
+Location saved for {0} on this device.	Місце для {0} збережено на цьому пристрої.
+Could not complete the location action. You can still choose or enter a payee.	Не вдалося виконати дію з місцем розташування. Ви все одно можете вибрати або ввести контрагента.
+Remove from ZIP copy	Вилучити з копії ZIP
+Remove transaction from the exported copy?	Вилучити операцію з експортованої копії?
+iCloud Drive is not available.	iCloud Drive недоступний.
+A different budget with the same name already exists in /jolly-budget.	У /jolly-budget уже є інший бюджет із такою самою назвою.
+category.MasterCategory/__PreYNABDebtMaster__	Заборгованість до того, як ви розпочали бюджет
+Turquoise	Бірюзовий
+Indigo	Індиго
+Graphite	Графітовий
+Sign in to {0}…	Увійти в {0}…
+Stop syncing…	Припинити синхронізацію…
+Stop syncing this budget	Припинити синхронізацію цього бюджету
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Копію буде збережено у вибраній вами папці та відкрито. Копія в {0} залишиться, але більше не отримуватиме змін із цього комп’ютера.
+Changes made on other devices since the last sync aren’t included.	Зміни, зроблені на інших пристроях після останньої синхронізації, не включено.
+Signed in to {0}.	Ви ввійшли в {0}.
+This budget is now only on this computer, in {0}.	Тепер цей бюджет зберігається лише на цьому комп’ютері: {0}.
+Choose folder…	Вибрати папку…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Виберіть папку, яку не синхронізує Dropbox або iCloud Drive.

@@ -1,0 +1,780 @@
+File	Tệp
+Appearance	Giao diện
+Budget	Ngân sách
+Reports	Báo cáo
+All Accounts	Tất cả tài khoản
+Budget Accounts	Tài khoản trong ngân sách
+Off-Budget Accounts	Tài khoản ngoài ngân sách
+Closed Accounts	Tài khoản đã đóng
+Open Budget…	Mở ngân sách…
+Open Budget	Mở ngân sách
+Import transactions…	Nhập giao dịch…
+Export budget ZIP…	Xuất ngân sách dưới dạng ZIP…
+Budget Properties…	Cài đặt ngân sách…
+Budget Properties	Cài đặt ngân sách
+Reload	Tải lại
+Blue	Xanh dương
+Forest	Xanh lá đậm
+Plum	Tím mận
+Custom accent…	Màu nhấn tùy chỉnh…
+Currency	Tiền tệ
+Language	Ngôn ngữ
+Save Changes	Lưu thay đổi
+Cancel	Hủy
+Ready.	Sẵn sàng.
+Budget formats saved.	Đã lưu định dạng ngân sách.
+Search currencies	Tìm tiền tệ
+Import transactions	Nhập giao dịch
+Choose statement…	Chọn sao kê…
+Skip this guide next time	Lần sau bỏ qua hướng dẫn này
+Download a statement from your bank or credit card provider.	Tải sao kê từ ngân hàng hoặc tổ chức phát hành thẻ tín dụng.
+Recommended when your bank offers either format.	Nên dùng nếu ngân hàng cung cấp một trong hai định dạng.
+Choose an account and check the date format in the import preview.	Chọn tài khoản và kiểm tra định dạng ngày trong bản xem trước khi nhập.
+Edit Transactions	Chỉnh sửa giao dịch
+Import	Nhập
+Hide reconciled	Ẩn giao dịch đã đối chiếu
+All Dates	Mọi ngày
+This Month	Tháng này
+Last Month	Tháng trước
+This Year	Năm nay
+Show	Hiện
+Show all	Hiện tất cả
+Account	Tài khoản
+Date	Ngày
+Payee	Đối tác giao dịch
+Category	Danh mục
+Memo	Ghi chú
+Outflow	Tiền ra
+Inflow	Tiền vào
+Done	Xong
+Check number	Số séc
+Add a new transaction	Thêm giao dịch
+Make a transfer	Chuyển khoản
+Scheduled Transactions	Giao dịch đã lên lịch
+Cleared Balance	Số dư đã xác nhận
+Uncleared Transactions	Giao dịch chưa xác nhận
+Working Balance	Số dư hiện tại
+Reconcile Account	Đối chiếu tài khoản
+Spending By Category	Chi tiêu theo danh mục
+Spending By Payee	Chi tiêu theo đối tác
+Spending Trends	Xu hướng chi tiêu
+Income v. Expense	Thu nhập và chi phí
+Net Worth	Tài sản ròng
+Debts	Nợ
+Assets	Tài sản
+Month	Tháng
+Export	Xuất
+Timeframe:	Khoảng thời gian:
+Categories:	Danh mục:
+Payees:	Đối tác:
+Accounts:	Tài khoản:
+All Categories	Tất cả danh mục
+All Payees	Tất cả đối tác
+Budgeted	Đã phân bổ
+Outflows	Tiền ra
+Balance	Số dư
+Categories	Danh mục
+Available to Budget	Có thể phân bổ
+Overbudgeted	Vượt ngân sách
+Move money	Chuyển ngân sách
+Move Money…	Chuyển ngân sách…
+Save	Lưu
+Search	Tìm kiếm
+Add	Thêm
+Approve Transaction	Duyệt giao dịch
+Calculator	Máy tính
+Close	Đóng
+Close Account…	Đóng tài khoản…
+Close account	Đóng tài khoản
+Create Account	Tạo tài khoản
+Custom accent	Màu nhấn tùy chỉnh
+Dates are written as	Thứ tự ngày tháng
+Delete Scheduled Transaction	Xóa giao dịch đã lên lịch
+Edit Transaction…	Chỉnh sửa giao dịch…
+Enter a six-digit hex color.	Nhập mã màu thập lục phân gồm sáu ký tự.
+Export edited ZIP	Xuất ZIP đã chỉnh sửa
+Import Preview	Xem trước khi nhập
+Mark as Cleared	Đánh dấu đã xác nhận
+Mark as Uncleared	Bỏ dấu xác nhận
+Memos:	Ghi chú:
+Name	Tên
+Reconcile	Đối chiếu
+Reopen Account	Mở lại tài khoản
+Take overspending from next month	Trừ khoản chi vượt mức vào ngân sách tháng sau
+Type	Loại
+Use amount	Dùng số tiền này
+Uncategorized	Chưa phân loại
+Choose category	Chọn danh mục
+Search payees	Tìm đối tác
+Choose saved payee	Chọn đối tác đã lưu
+Choose date	Chọn ngày
+Previous month	Tháng liền trước
+Next month	Tháng tiếp theo
+Calculate amount	Tính số tiền
+Amount	Số tiền
+Signed amount	Số tiền có dấu
+Split memo	Ghi chú khoản chia
+Remove split line	Xóa dòng chia
+Add split line	Thêm dòng chia
+No flag	Không có cờ
+Red	Đỏ
+Orange	Cam
+Yellow	Vàng
+Green	Xanh lá
+Purple	Tím
+Show reconciled	Hiện giao dịch đã đối chiếu
+Last Year	Năm ngoái
+Custom	Tùy chỉnh
+Open all	Mở rộng tất cả
+Close all	Thu gọn tất cả
+Income	Thu nhập
+Expenses	Chi phí
+Total	Tổng
+Choose destination	Chọn đích
+Move	Chuyển
+Enter a positive amount.	Nhập số tiền dương.
+Enter a valid amount.	Nhập số tiền hợp lệ.
+Enter a valid date.	Nhập ngày hợp lệ.
+Cannot divide by zero.	Không thể chia cho số không.
+Enter a second amount.	Nhập số tiền thứ hai.
+Result is out of range.	Kết quả nằm ngoài phạm vi cho phép.
+Enter a nonnegative amount.	Nhập số tiền không âm.
+Transaction saved.	Đã lưu giao dịch.
+January	tháng 1
+February	tháng 2
+March	tháng 3
+April	tháng 4
+May	tháng 5
+June	tháng 6
+July	tháng 7
+August	tháng 8
+September	tháng 9
+October	tháng 10
+November	tháng 11
+December	tháng 12
+Jan	T1
+Feb	T2
+Mar	T3
+Apr	T4
+Jun	T6
+Jul	T7
+Aug	T8
+Sep	T9
+Oct	T10
+Nov	T11
+Dec	T12
+Latest 3 Months	3 tháng gần đây
+Timeframe	Khoảng thời gian
+From:	Từ:
+Through:	Đến:
+{0} to {1}	Từ {0} đến {1}
+Spending	Chi tiêu
+All Other Categories	Tất cả danh mục khác
+All Other Payees	Tất cả đối tác khác
+Total Spending	Tổng chi tiêu
+Select All	Chọn tất cả
+Select None	Bỏ chọn tất cả
+{0} of {1} Categories	{0} trên {1} danh mục
+{0} of {1} Payees	{0} trên {1} đối tác
+Not Budgeted in {0}	Chưa phân bổ trong {0}
+Overspent in {0}	Chi vượt mức trong {0}
+Income for {0}	Thu nhập của {0}
+Budgeted in {0}	Đã phân bổ trong {0}
+From {0} · {1}	Từ {0} · {1}
+Total Income	Tổng thu nhập
+Total Expenses	Tổng chi phí
+Net Income	Thu nhập ròng
+Save this report as a CSV file	Lưu báo cáo này dưới dạng tệp CSV
+Mo	T2
+Tu	T3
+We	T4
+Th	T5
+Fr	T6
+Sa	T7
+Su	CN
+Month year	{0} năm {1}
+Short month year	{0} {1}
+Transfer : {0}	Chuyển khoản: {0}
+month.January	tháng 1
+month.February	tháng 2
+month.March	tháng 3
+month.April	tháng 4
+month.May	tháng 5
+month.June	tháng 6
+month.July	tháng 7
+month.August	tháng 8
+month.September	tháng 9
+month.October	tháng 10
+month.November	tháng 11
+month.December	tháng 12
+month.Jan	T1
+month.Feb	T2
+month.Mar	T3
+month.Apr	T4
+month.Jun	T6
+month.Jul	T7
+month.Aug	T8
+month.Sep	T9
+month.Oct	T10
+month.Nov	T11
+month.Dec	T12
+month.May.short	T5
+Add a Category	Thêm danh mục
+Added {0}.	Đã thêm {0}.
+Income for this month	Thu nhập tháng này
+Income for next month	Thu nhập tháng sau
+This needs a category	Hãy chọn danh mục cho giao dịch này
+ Split (Multiple Categories)…	 Chia giao dịch (nhiều danh mục)…
+Category…	Danh mục…
+(none)	(không có)
+Transfer	Chuyển khoản
+into:	đến:
+(remembered)	(đã ghi nhớ)
+Negative for outflow, positive for inflow	Số âm cho tiền ra, số dương cho tiền vào
+Add a Master Category	Thêm nhóm danh mục
+Add a master category	Thêm nhóm danh mục
+Carry overspending forward (red arrow)	Chuyển khoản chi vượt mức sang tháng sau (mũi tên đỏ)
+Clear search	Xóa tìm kiếm
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Nhập số dư và ngày trên sao kê. Các giao dịch đã xác nhận tính đến ngày đó sẽ được đánh dấu đã đối chiếu và phần chênh lệch được ghi thành khoản điều chỉnh.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Nhập giao dịch từ tệp ngân hàng (OFX, QFX, QIF hoặc CSV)
+Export budget ZIP	Xuất ngân sách dưới dạng ZIP
+Import Transactions	Nhập giao dịch
+Import successful	Đã nhập thành công
+Import transactions from a bank file	Nhập giao dịch từ tệp ngân hàng
+Open a YNAB 4 budget (.ynab4)	Mở ngân sách YNAB 4 (.ynab4)
+Export report	Xuất báo cáo
+Schedule a new transaction	Lên lịch giao dịch mới
+Schedule a transfer	Lên lịch chuyển khoản
+Search {0}	Tìm trong {0}
+Search All Accounts	Tìm trong tất cả tài khoản
+Frequency	Tần suất
+Once	Một lần
+Daily	Hằng ngày
+Weekly	Hằng tuần
+Every other week	Hai tuần một lần
+Twice a month	Hai lần một tháng
+Every 4 weeks	Bốn tuần một lần
+Monthly	Hằng tháng
+Every other month	Hai tháng một lần
+Every 3 months	Ba tháng một lần
+Every 4 months	Bốn tháng một lần
+Twice a year	Hai lần một năm
+Yearly	Hằng năm
+Every other year	Hai năm một lần
+Frequency…	Tần suất…
+All Income Sources	Tất cả nguồn thu nhập
+category.MasterCategory/__Hidden__	Danh mục ẩn
+category.A4	Quyên góp
+category.A5	Dâng một phần mười
+category.A6	Từ thiện
+category.A7	Hóa đơn hằng tháng
+category.A8	Tiền thuê nhà hoặc trả góp mua nhà
+category.A9	Điện thoại
+category.A10	Internet
+category.A11	Truyền hình cáp
+category.A12	Tiền điện
+category.A13	Tiền nước
+category.A14	Khí đốt, propan hoặc dầu
+category.A15	Chi phí hằng ngày
+category.A16	Thực phẩm
+category.A17	Nhiên liệu
+category.A18	Chi tiêu cá nhân
+category.A19	Ăn ngoài
+category.A20	Chi phí y tế
+category.A21	Quần áo
+category.A22	Đồ gia dụng
+category.A23	Quỹ dự phòng
+category.A24	Quỹ khẩn cấp
+category.A25	Sửa xe
+category.A26	Bảo trì nhà
+category.A27	Bảo hiểm xe
+category.A28	Bảo hiểm nhân thọ
+category.A29	Bảo hiểm sức khỏe
+category.A30	Sinh nhật
+category.A31	Giáng sinh
+category.A32	Mục tiêu tiết kiệm
+category.A33	Đổi xe
+category.A34	Kỳ nghỉ
+category.A35	Nợ
+category.A36	Trả góp xe
+category.A37	Trả khoản vay sinh viên
+category.A38	Trả khoản vay cá nhân
+Checking	Tài khoản thanh toán
+Savings	Tài khoản tiết kiệm
+Credit Card	Thẻ tín dụng
+Cash	Tiền mặt
+Line of Credit	Hạn mức tín dụng
+PayPal	PayPal
+Merchant Account	Tài khoản nhận thanh toán
+Investment Account	Tài khoản đầu tư
+Mortgage	Khoản vay thế chấp
+Other Asset	Tài sản khác
+Other Liability	Nợ phải trả khác
+Budget account	Tài khoản trong ngân sách
+Arabic	Tiếng Ả Rập
+Open from Google Drive…	Mở từ Google Drive…
+Open iCloud Drive budget…	Mở ngân sách trên iCloud Drive…
+Sync now	Đồng bộ ngay
+Cloud accounts	Tài khoản đám mây
+Sign out of	Đăng xuất khỏi
+synced	đã đồng bộ
+syncing…	đang đồng bộ…
+read-only	chỉ đọc
+Budget updated from	Đã cập nhật ngân sách từ
+OK	OK
+Upload to	Tải lên
+Move to	Chuyển sang
+Pair with mobile over Wi-Fi…	Ghép nối điện thoại qua Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	Trên điện thoại, mở Đồng bộ Wi-Fi rồi quét mã này.
+OR	HOẶC
+Rose	Hồng
+Gold	Vàng kim
+Use system language	Dùng ngôn ngữ hệ thống
+Formats	Định dạng
+Saved in the budget, so every device shows amounts and dates this way.	Được lưu trong ngân sách, nên mọi thiết bị hiển thị số tiền và ngày theo cách này.
+Numbers	Số
+Dates	Ngày
+How amounts and dates will look.	Số tiền và ngày sẽ hiển thị như thế này.
+This computer	Máy tính này
+Only changes how Jolly Budget looks here.	Chỉ thay đổi cách Jolly Budget hiển thị ở đây.
+Time	Giờ
+Sync	Đồng bộ
+Keep this budget up to date on your other devices.	Giữ ngân sách này luôn cập nhật trên các thiết bị khác.
+Synced with	Đồng bộ với
+Syncing now…	Đang đồng bộ…
+Last synced at	Đồng bộ lần cuối lúc
+Waiting for the first sync.	Đang chờ lần đồng bộ đầu tiên.
+In your Dropbox folder	Trong thư mục Dropbox
+The Dropbox desktop app keeps it in sync.	Ứng dụng Dropbox trên máy tính giữ nó luôn đồng bộ.
+In iCloud Drive	Trong iCloud Drive
+macOS keeps it in sync.	macOS giữ nó luôn đồng bộ.
+Only on this computer	Chỉ trên máy tính này
+Upload it to sync with your phone and other computers.	Tải lên để đồng bộ với điện thoại và các máy tính khác.
+Using the Dropbox desktop app?	Đang dùng ứng dụng Dropbox trên máy tính?
+Copy to your Dropbox folder	Sao chép vào thư mục Dropbox
+Nothing has changed.	Không có gì thay đổi.
+Quick Budget	Ngân sách nhanh
+Amount budgeted last month	Số tiền đã lập ngân sách tháng trước
+Outflows last month	Chi tiêu tháng trước
+Average outflows for last year	Chi tiêu trung bình năm qua
+Total scheduled outflows this month	Tổng chi tiêu đã lên lịch tháng này
+Updated {0} empty allocations.	Đã cập nhật {0} khoản phân bổ trống.
+Average outflows for last {0} months	Chi tiêu trung bình {0} tháng gần nhất
+Average outflows for last year (only {0} months available)	Chi tiêu trung bình năm qua (chỉ có {0} tháng)
+Balance to {0}	Số dư về {0}
+Load Another Version	Tải phiên bản khác
+There are no backups available yet	Chưa có bản sao lưu nào
+Make a Fresh Start…	Bắt đầu lại từ đầu…
+Load the version saved on {0}?	Tải phiên bản đã lưu vào {0}?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Ngân sách hiện tại được sao lưu trước, để bạn có thể tải lại từ menu này. Các thiết bị khác sẽ tải phiên bản bạn chọn vào lần mở ngân sách tiếp theo.
+Load This Version	Tải phiên bản này
+Make a fresh start with your budget	Bắt đầu lại ngân sách của bạn
+Delete everything before:	Xóa mọi thứ trước:
+ALL DATES	TẤT CẢ NGÀY
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Tài khoản, giao dịch theo lịch và danh mục ngân sách sẽ được giữ lại, còn tất cả giao dịch và dữ liệu ngân sách sẽ bị xóa. Nhờ vậy bạn có thể lập ngân sách từ hôm nay mà không phải thiết lập lại. Một bản sao ngân sách hiện tại sẽ được lưu phòng khi bạn cần sau này.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Số dư tài khoản chỉ tính các giao dịch được giữ lại. Hãy đối chiếu từng tài khoản sau đó để đặt số dư.
+Make a Fresh Start	Bắt đầu lại từ đầu
+Loaded the version saved on {0}.	Đã tải phiên bản lưu vào {0}.
+Erased all transactions and budget data prior to {0}.	Đã xóa mọi giao dịch và dữ liệu ngân sách trước {0}.
+Erased all transactions and budget data.	Đã xóa mọi giao dịch và dữ liệu ngân sách.
+A copy was saved as "{0}".	Đã lưu bản sao với tên "{0}".
+Move to Group	Chuyển sang nhóm
+Category moved.	Đã chuyển danh mục.
+Category group moved.	Đã chuyển nhóm danh mục.
+Account moved.	Đã chuyển tài khoản.
+Transfer updated.	Đã cập nhật chuyển khoản.
+{0} transactions	{0} giao dịch
+Move Up	Di chuyển lên
+Move Down	Di chuyển xuống
+Light	Sáng
+Dark	Tối
+High Contrast	Tương phản cao
+Active budget	Ngân sách đang dùng
+Activity	Hoạt động
+Add Account	Thêm tài khoản
+All transactions	Tất cả giao dịch
+Amount needed: {0}	Số tiền cần: {0}
+Browse for a budget snapshot	Tìm bản sao ngân sách đã lưu
+Budget name	Tên ngân sách
+Changes synced.	Đã đồng bộ thay đổi.
+Cleared	Đã ghi sổ
+Could not enter scheduled transactions: {0}	Không thể ghi các giao dịch đã lên lịch: {0}
+Could not open or save that budget.	Không thể mở hoặc lưu ngân sách này.
+Could not select a budget archive.	Không thể chọn tệp lưu trữ ngân sách.
+Cover Overspending	Bù chi tiêu vượt mức
+Create a new budget	Tạo ngân sách mới
+Delete	Xóa
+Download	Tải xuống
+Dropbox Sync	Đồng bộ với Dropbox
+Edit	Chỉnh sửa
+Edit Scheduled Transfer	Chỉnh sửa chuyển khoản đã lên lịch
+Edit budget	Chỉnh sửa ngân sách
+End pairing	Kết thúc ghép nối
+Enter a budget name.	Nhập tên ngân sách.
+Enter a name for your first account.	Nhập tên cho tài khoản đầu tiên.
+Enter due transactions	Ghi các giao dịch đến hạn
+Entered scheduled transactions ({0}). They’re waiting for approval.	Đã ghi giao dịch theo lịch ({0}). Các giao dịch đang chờ phê duyệt.
+Expected a YNAB 4 budget snapshot.	Cần bản sao đã lưu của ngân sách YNAB 4.
+First account name	Tên tài khoản đầu tiên
+Flag	Cờ
+Go	Đi tới
+Hidden Categories	Danh mục ẩn
+Hide Category	Ẩn danh mục
+IP address	Địa chỉ IP
+Needs approval	Chờ phê duyệt
+New Budget…	Ngân sách mới…
+New transaction	Giao dịch mới
+No matches	Không có kết quả
+No matching transactions	Không có giao dịch phù hợp
+No transactions this month	Không có giao dịch trong tháng này
+No transfer	Không chuyển khoản
+None due	Không có giao dịch đến hạn
+Note	Ghi chú
+On-Budget Accounts	Tài khoản trong ngân sách
+Open Recent	Mở ngân sách gần đây
+Open a budget on this device	Mở ngân sách trên thiết bị này
+Open from Dropbox	Mở từ Dropbox
+Open from Google Drive	Mở từ Google Drive
+Open from iCloud Drive	Mở từ iCloud Drive
+Opened {0}.	Đã mở ngân sách “{0}”.
+Pair manually	Ghép nối thủ công
+Passcode	Mã truy cập
+Pending sync	Chờ đồng bộ
+Reconciled	Đã đối soát
+Restore a budget from ZIP	Khôi phục ngân sách từ tệp ZIP
+Restore budget ZIP…	Khôi phục ngân sách từ ZIP…
+Saved budgets	Ngân sách đã lưu
+Scan desktop QR code	Quét mã QR trên máy tính
+Search transactions	Tìm giao dịch
+Set allocation	Đặt số tiền phân bổ
+Set up your budget	Thiết lập ngân sách của bạn
+Settings	Cài đặt
+Split	Chia
+Start pairing	Bắt đầu ghép nối
+Sync with a computer over Wi-Fi	Đồng bộ với máy tính qua Wi-Fi
+System default	Mặc định của hệ thống
+The budget file is larger than 64 MB.	Tệp ngân sách lớn hơn 64 MB.
+Transaction	Giao dịch
+Transactions	Các giao dịch
+Transfer to	Chuyển đến
+Try again	Thử lại
+Uncleared	Chưa ghi sổ
+Unhide Category	Hiện lại danh mục
+Upload	Tải lên
+Waiting for desktop…	Đang chờ máy tính…
+Wi-Fi Sync	Đồng bộ qua Wi-Fi
+Amount to cover {0}	Số tiền cần bù: {0}
+Budget refreshed from Dropbox.	Đã làm mới ngân sách từ Dropbox.
+Budget refreshed from iCloud Drive.	Đã làm mới ngân sách từ iCloud Drive.
+Budget refreshed.	Đã làm mới ngân sách.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Không tìm thấy thư mục cài đặt của máy tính này, nên không thể lưu thông tin đăng nhập đám mây.
+Choose a payee to rename it or combine others into it.	Chọn một đối tác để đổi tên hoặc gộp các đối tác khác vào đó.
+Choose where to restore the budget	Chọn nơi khôi phục ngân sách
+Close all master categories	Thu gọn tất cả nhóm danh mục
+Cloud budgets	Ngân sách trên đám mây
+Cloud sync failed: {0}	Đồng bộ đám mây thất bại: {0}
+Combine payees	Gộp đối tác
+Copy to Dropbox with a new name	Sao chép vào Dropbox với tên mới
+Could not set up this computer’s budget identity.	Không thể thiết lập danh tính ngân sách của máy tính này.
+Cover Overspending…	Bù chi tiêu vượt mức…
+Deleted {0}.	Đã xóa {0}.
+Downloading the budget from {0}…	Đang tải ngân sách xuống từ {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Đăng nhập Dropbox cần khóa ứng dụng của một ứng dụng Dropbox có quyền truy cập tệp. Hãy đặt OB_DROPBOX_APP_KEY trước khi khởi động Jolly Budget.
+Edit Account	Chỉnh sửa tài khoản
+Edit Account…	Chỉnh sửa tài khoản…
+End Wi-Fi pairing before opening another budget.	Kết thúc ghép nối Wi-Fi trước khi mở ngân sách khác.
+Enter details manually	Nhập thông tin thủ công
+Export budget and register	Xuất ngân sách và sổ giao dịch
+Export budget and register (CSV, QIF)…	Xuất ngân sách và sổ giao dịch (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Hoàn tất đăng nhập Dropbox trong trình duyệt web.
+Finish signing in to Google Drive in your web browser.	Hoàn tất đăng nhập Google Drive trong trình duyệt web.
+Looking for budgets in {0}…	Đang tìm ngân sách trong {0}…
+Master category	Nhóm danh mục
+Mobile budget synced.	Đã đồng bộ ngân sách di động.
+Month note saved.	Đã lưu ghi chú tháng.
+New Budget	Ngân sách mới
+No category can cover the shortfall in this view.	Trong chế độ xem này, không danh mục nào có thể bù phần thiếu hụt.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Trên điện thoại, mở Đồng bộ qua Wi-Fi và chọn Bắt đầu ghép nối.
+Only a category no transaction uses can be deleted.	Chỉ có thể xóa danh mục không được giao dịch nào sử dụng.
+Only an empty master category can be deleted.	Chỉ có thể xóa nhóm danh mục trống.
+Open Dropbox budget…	Mở ngân sách Dropbox…
+Open all master categories	Mở rộng tất cả nhóm danh mục
+Payee Settings	Cài đặt đối tác
+Phone IP address	Địa chỉ IP của điện thoại
+Phone passcode	Mã truy cập của điện thoại
+Rename	Đổi tên
+Rename, Note or Delete…	Đổi tên, ghi chú hoặc xóa…
+Renamed to {0}.	Đã đổi tên thành {0}.
+Restore budget ZIP	Khôi phục ngân sách từ ZIP
+Scan QR code	Quét mã QR
+Sign in to {0} from the File menu to sync this budget.	Đăng nhập {0} từ menu Tệp để đồng bộ ngân sách này.
+Signed out of {0}.	Đã đăng xuất khỏi {0}.
+Syncing…	Đang đồng bộ…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Ngân sách hiện nằm trong {0} {1}. Jolly Budget đã mở bản sao trên đám mây và giữ cho nó luôn đồng bộ. Hãy tiếp tục dùng bản sao này; bản gốc trên máy tính này sẽ không được cập nhật nữa.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Ngân sách sẽ được tải lên {0} {1} và đồng bộ ở đó thay vì {2}. Bản sao trong {2} vẫn còn, nhưng không còn nhận thay đổi từ máy tính này. Hãy chuyển cả các thiết bị khác sang bản sao mới, nếu không hai bản sẽ ngày càng khác nhau.
+Undo	Hoàn tác
+Uploading the budget to {0}…	Đang tải ngân sách lên {0}…
+Apply	Áp dụng
+Swap with Payees	Hoán đổi với đối tác
++ Line	+ dòng
+Close {0}?	Đóng {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Tài khoản sẽ chuyển sang Tài khoản đã đóng. Các giao dịch của nó vẫn ở trong ngân sách.
+Imported and matched with a transaction you entered: approve it to accept the match	Đã nhập và khớp với một giao dịch bạn đã nhập: phê duyệt để chấp nhận việc khớp
+Entered automatically: approve it to accept it	Được nhập tự động: phê duyệt để chấp nhận
+Open from Yandex Disk	Mở từ Yandex Disk
+Open from Yandex Disk…	Mở từ Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	Hoàn tất đăng nhập Yandex Disk trong trình duyệt web.
+Sync Yandex Disk now	Đồng bộ với Yandex Disk ngay
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Không tìm thấy ngân sách YNAB trong Yandex Disk /jolly-budget.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Đặt thư mục .ynab4 của ngân sách vào Yandex Disk /jolly-budget, đợi tải lên xong rồi thử lại.
+Save a Version	Lưu một phiên bản
+Version saved.	Đã lưu phiên bản.
+Open as a copy	Mở dưới dạng bản sao
+Open from Dropbox account…	Mở từ tài khoản Dropbox…
+Open from local Dropbox folder…	Mở từ thư mục Dropbox trên máy…
+(No Category)	(Không có danh mục)
+1 transaction	1 giao dịch
+Add a New Rename Rule	Thêm quy tắc đổi tên
+Approve	Duyệt
+Autocomplete (all payees):	Tự động điền (mọi đối tác):
+Automatically categorize this payee as:	Tự động xếp đối tác này vào danh mục:
+Categorize As	Xếp vào danh mục
+Category changed.	Đã đổi danh mục.
+Changed the category of {0} transactions.	Đã đổi danh mục của {0} giao dịch.
+Click to rename	Bấm để đổi tên
+Combine {0} into {1}? Their transactions will be renamed.	Gộp {0} vào {1}? Các giao dịch của họ sẽ được đổi tên.
+Combined {0} payees.	Đã gộp {0} đối tác.
+Contains	Chứa
+Ends with	Kết thúc bằng
+For one transaction dated in the future.	Dành cho một giao dịch có ngày trong tương lai.
+Imported transactions can't be renamed to a transfer.	Không thể đổi tên giao dịch đã nhập thành chuyển khoản.
+Imported transactions named like this get this payee from now on.	Từ nay, giao dịch đã nhập có tên như vậy sẽ nhận đối tác này.
+Is	Là
+List and Autocomplete this payee	Hiển thị và tự động điền đối tác này
+Make recurring…	Đặt lặp lại…
+Match	Khớp
+Matched. Approve it to accept the match.	Đã khớp. Duyệt giao dịch để chấp nhận việc khớp.
+Matches: {0}	Khớp: {0}
+Move to account	Chuyển sang tài khoản
+Move to scheduler…	Chuyển sang giao dịch đã lên lịch…
+Moved 1 transaction.	Đã chuyển 1 giao dịch.
+Moved to Scheduled Transactions.	Đã chuyển sang Giao dịch đã lên lịch.
+Moved {0} transactions.	Đã chuyển {0} giao dịch.
+No other payee matches these rules.	Không có đối tác nào khác khớp với các quy tắc này.
+Nothing to change.	Không có gì để thay đổi.
+Nothing was moved.	Không có gì được chuyển.
+Only the rule is added; no payee changes name.	Chỉ thêm quy tắc; không đối tác nào đổi tên.
+Payee saved.	Đã lưu đối tác.
+Payee settings…	Cài đặt đối tác…
+Payees renamed: {0}	Đối tác đã đổi tên: {0}
+Reject (Delete)	Từ chối (xóa)
+Remove this rule	Xóa quy tắc này
+Rename Existing Payees	Đổi tên các đối tác hiện có
+Rename Like Payees	Đổi tên các đối tác tương tự
+Rename imported transactions to {0} if payee:	Đổi tên giao dịch đã nhập thành {0} nếu đối tác:
+Rename like payees…	Đổi tên các đối tác tương tự…
+Rename payees that	Đổi tên các đối tác có tên
+Rename rules saved.	Đã lưu quy tắc đổi tên.
+Starts with	Bắt đầu bằng
+That payee no longer exists.	Đối tác đó không còn nữa.
+Their old names become rename rules.	Tên cũ của họ trở thành quy tắc đổi tên.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Đánh dấu một giao dịch đã nhập và một giao dịch nhập tay, cùng tài khoản và cùng số tiền.
+Transfer payees can't be combined.	Không thể gộp đối tác chuyển khoản.
+Transfers don't get a category automatically.	Chuyển khoản không tự động có danh mục.
+Unmatch	Bỏ khớp
+Unmatched.	Đã bỏ khớp.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Khi tắt, đối tác này không được gợi ý khi bạn gõ. Các giao dịch của nó vẫn giữ nguyên.
+Rename them to	Đổi tên thành
+(used in {0})	(dùng trong {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} giữ nguyên chỗ cũ (đã đối chiếu, hoặc chuyển khoản không thể chuyển sang đó).
+{0} payees will become one:	{0} đối tác sẽ gộp thành một:
+Back	Quay lại
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Kiểm tra trạng thái đồng bộ trong ứng dụng máy tính của dịch vụ lưu trữ và đặt toàn bộ ngân sách ở chế độ dùng ngoại tuyến. Chi tiết: {0}
+Close guide	Đóng hướng dẫn
+Cloud sync	Đồng bộ đám mây
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Không thể bắt đầu đồng bộ đám mây. Hãy kiểm tra thư mục cài đặt của ứng dụng và đăng nhập lại từ Tài khoản đám mây.
+Details	Chi tiết
+Dismiss	Bỏ qua
+Edit balance	Sửa số dư
+Is {0} your starting balance?	{0} có phải là số dư ban đầu của bạn không?
+Keep zero balance	Giữ số dư bằng 0
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Hãy chắc rằng bạn đã đăng nhập đúng tài khoản và toàn bộ gói .ynab4 nằm trong thư mục jolly-budget của nó.
+Personal/Family	Cá nhân/Gia đình
+Small Business	Doanh nghiệp nhỏ
+Start walkthrough	Bắt đầu tham quan
+Starting categories	Danh mục ban đầu
+Step {0} of {1}	Bước {0}/{1}
+Take a short tour of categories, accounts, and planning your first month.	Tham quan nhanh danh mục, tài khoản và cách lập kế hoạch cho tháng đầu tiên.
+The app settings folder is unavailable.	Thư mục cài đặt của ứng dụng không khả dụng.
+You can keep this balance or go back and enter another amount.	Bạn có thể giữ số dư này hoặc quay lại nhập số tiền khác.
+Your new budget is ready	Ngân sách mới của bạn đã sẵn sàng
+Date of Current Balance:	Ngày của số dư hiện tại:
+You can always change this later	Bạn luôn có thể thay đổi sau
+Select an Account Type…	Chọn loại tài khoản…
+This account should affect my budget	Tài khoản này ảnh hưởng đến ngân sách của tôi
+This account should not affect my budget	Tài khoản này không ảnh hưởng đến ngân sách của tôi
+Edit category	Chỉnh sửa danh mục
+Hide this category	Ẩn danh mục này
+Delete this category	Xóa danh mục này
+Delete Note	Xóa ghi chú
+Click to add a note here	Nhấp để thêm ghi chú tại đây
+Edit Payees	Chỉnh sửa đối tác
+Budget Categories	Danh mục ngân sách
+What date do you want to reconcile against?	Bạn muốn đối chiếu theo ngày nào?
+What is your account balance on that date?	Số dư tài khoản vào ngày đó là bao nhiêu?
+Fill in all empty budget cells with:	Điền tất cả ô ngân sách trống bằng:
+Remove Flag	Gỡ cờ
+Create a New Account	Thêm tài khoản mới
+Budget Account	Tài khoản trong ngân sách
+Off-Budget	Tài khoản ngoài ngân sách
+Add Category	Thêm danh mục
+Memorized Payees	Đối tác đã lưu
+Budget values used last month	Số tiền đã lập ngân sách tháng trước
+Average outflows for the last {0} months	Chi tiêu trung bình {0} tháng gần nhất
+Average outflows for the last year	Chi tiêu trung bình năm qua
+Name:	Tên:
+Current Balance:	Số dư hiện tại:
+Type:	Loại:
+Go to Accounts	Đi tới Tài khoản
+Go to Budget	Đi tới Ngân sách
+Go to Reports	Đi tới Báo cáo
+Go to Payee Settings	Đi tới Cài đặt đối tác
+Help	Trợ giúp
+User Guide (English)	Hướng dẫn sử dụng (tiếng Anh)
+Getting Started	Bắt đầu
+About {0}	Giới thiệu về {0}
+Quit {0}	Thoát {0}
+Hide {0}	Ẩn {0}
+Hide Others	Ẩn ứng dụng khác
+Services	Dịch vụ
+Window	Cửa sổ
+Minimize	Thu nhỏ
+Zoom	Thu phóng
+Meet your budget	Làm quen với ngân sách của bạn
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	“Đã phân bổ” là số tiền bạn dành ra. “Tiền ra” là số tiền bạn chi. “Số dư” là số tiền còn lại.
+Choose your categories	Chọn danh mục của bạn
+Expand a group to see its categories. Use + to add a group or category.	Mở rộng một nhóm để xem các danh mục. Dùng + để thêm nhóm hoặc danh mục.
+Add your first account	Thêm tài khoản đầu tiên
+Add an on-budget account with its current balance and date to continue.	Để tiếp tục, hãy thêm một tài khoản trong ngân sách với số dư hiện tại và ngày.
+Check the starting balance	Kiểm tra số dư ban đầu
+Check the account’s starting balance in its register.	Kiểm tra số dư ban đầu của tài khoản trong sổ của tài khoản đó.
+Give Every Dollar a Job	Giao việc cho từng đồng tiền
+Assign money in the Budgeted column, starting with what you need before payday.	Phân bổ tiền ở cột “Đã phân bổ”, bắt đầu với những khoản bạn cần trước ngày nhận lương.
+Save for a Rainy Day	Tiết kiệm phòng khi khó khăn
+Set aside a little each month for future bills. Unspent amounts carry forward.	Mỗi tháng để dành một ít cho các hóa đơn sau này. Số tiền chưa dùng sẽ được chuyển tiếp.
+Roll with the Punches	Linh hoạt trước bất ngờ
+Open an overspent category’s balance and use Cover Overspending to move money.	Mở số dư của danh mục chi vượt mức và dùng “Bù khoản chi vượt mức” để chuyển tiền.
+Live on Last Month’s Income	Sống bằng thu nhập tháng trước
+After covering this month’s bills, set aside what you can for next month.	Sau khi lo đủ hóa đơn tháng này, hãy để dành những gì có thể cho tháng sau.
+Next	Tiếp
+Account saved.	Đã lưu tài khoản.
+Category saved.	Đã lưu danh mục.
+Scheduled transaction saved.	Đã lưu giao dịch đã lên lịch.
+Scheduled transaction deleted.	Đã xóa giao dịch đã lên lịch.
+Transaction added.	Đã thêm giao dịch.
+Transactions approved: {0}	Số giao dịch đã duyệt: {0}
+Transactions updated: {0}	Số giao dịch đã cập nhật: {0}
+Transactions deleted: {0}	Số giao dịch đã xóa: {0}
+Transactions restored: {0}	Số giao dịch đã khôi phục: {0}
+Account closed.	Đã đóng tài khoản.
+Account reopened.	Đã mở lại tài khoản.
+Category hidden.	Đã ẩn danh mục.
+Category restored.	Đã khôi phục danh mục.
+Budgeted {0} in {1}.	Đã phân bổ {0} cho {1}.
+Covered {0} from another category.	Đã bù {0} từ danh mục khác.
+Moved {0} between categories.	Đã chuyển {0} giữa các danh mục.
+Overspending will come out of next month’s Available to Budget.	Khoản chi vượt mức sẽ được trừ vào số tiền có thể phân bổ của tháng sau.
+Overspending will carry forward in this category.	Khoản chi vượt mức sẽ được chuyển tiếp trong danh mục này.
+Exported to {0}.	Đã xuất ra {0}.
+Could not export: {0}	Không thể xuất: {0}
+Could not import: {0}	Không thể nhập: {0}
+Could not read {0}.	Không thể đọc {0}.
+No transactions to import in {0}.	Không có giao dịch nào để nhập trong {0}.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget không đọc được ngày trong tệp này. Hãy dùng MM/DD/YYYY, DD/MM/YYYY hoặc YYYY/MM/DD.
+Open a budget before importing a bank file.	Hãy mở ngân sách trước khi nhập tệp ngân hàng.
+Transactions to import: {0}	Số giao dịch sẽ nhập: {0}
+Choose an account…	Chọn tài khoản…
+Reconciled transactions: {0}. Reconciled up to {1}.	Số giao dịch đã đối chiếu: {0}. Đã đối chiếu đến {1}.
+A balance adjustment was added for the difference.	Đã thêm khoản điều chỉnh số dư cho phần chênh lệch.
+Could not restore the budget ZIP: {0}	Không thể khôi phục ngân sách từ ZIP: {0}
+Could not create the budget: {0}	Không thể tạo ngân sách: {0}
+Pick an account.	Hãy chọn một tài khoản.
+Pick the account to transfer to.	Hãy chọn tài khoản nhận tiền chuyển.
+Choose how often it repeats.	Hãy chọn tần suất lặp lại.
+Enter an outflow or an inflow.	Hãy nhập tiền ra hoặc tiền vào.
+Enter the amount to transfer as an outflow.	Hãy nhập số tiền cần chuyển dưới dạng tiền ra.
+Enter a signed amount on each split line.	Hãy nhập số tiền có dấu ở mỗi dòng chia tách.
+Split amounts must add up to {0}.	Tổng các khoản chia tách phải bằng {0}.
+The date should look like {0}.	Ngày phải có dạng {0}.
+Give the account a name.	Hãy đặt tên cho tài khoản.
+This transaction has changed. Open it again to edit it.	Giao dịch này đã thay đổi. Hãy mở lại để chỉnh sửa.
+Cleared: click to mark uncleared	Đã xác nhận: nhấp để đánh dấu chưa xác nhận
+Uncleared: click to mark cleared	Chưa xác nhận: nhấp để đánh dấu đã xác nhận
+Edit Scheduled Transaction	Sửa giao dịch đã lên lịch
+Save and add another	Lưu và thêm giao dịch khác
+To account…	Đến tài khoản…
+From account…	Từ tài khoản…
+Bank:	Ngân hàng:
+Yours:	Của bạn:
+No spending in this timeframe	Không có khoản chi nào trong khoảng thời gian này
+Could not save: {0}	Không thể lưu: {0}
+Saved to {0}.	Đã lưu vào {0}.
+Could not open cloud budgets	Không thể mở các ngân sách trên đám mây
+Could not download the budget	Không thể tải ngân sách xuống
+Could not upload the budget	Không thể tải ngân sách lên
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Nhà cung cấp không cho phép kết nối này. Hãy đăng nhập lại và chấp thuận quyền truy cập trong trình duyệt.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Nhà cung cấp từ chối truy cập. Hãy kiểm tra xem bạn có quyền đọc và ghi ngân sách không, hoặc đăng nhập bằng tài khoản sở hữu ngân sách đó.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Trên đám mây đã có ngân sách trùng tên. Hãy mở bản sao hiện có hoặc đổi tên ngân sách trên máy trước khi tải lên.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Không tìm thấy một tệp cần thiết. Hãy kiểm tra xem gói .ynab4 đầy đủ có trên đám mây và chưa bị di chuyển hay xóa.
+The provider has run out of storage. Free space in your cloud account, then try again.	Nhà cung cấp đã hết dung lượng. Hãy giải phóng dung lượng trong tài khoản đám mây rồi thử lại.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Nhà cung cấp tạm thời không khả dụng hoặc đang giới hạn yêu cầu. Hãy chờ một lát rồi thử lại.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget không kết nối được với nhà cung cấp. Hãy kiểm tra kết nối internet rồi thử lại.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Ngân sách trên đám mây đã thay đổi khi Jolly Budget đang xử lý. Hãy để các thiết bị khác đồng bộ xong rồi thử lại.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Trình duyệt không quay lại Jolly Budget. Hãy đóng các cửa sổ đăng nhập khác rồi thử lại. Nếu nhà cung cấp báo lỗi chuyển hướng, hãy gửi chi tiết cho bộ phận hỗ trợ.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget không thể ghi vào máy tính này. Hãy kiểm tra dung lượng ổ đĩa và quyền ghi vào thư mục ngân sách hoặc cài đặt.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Thao tác trên đám mây dừng đột ngột. Hãy thử lại. Nếu lại xảy ra, hãy gửi chi tiết cho bộ phận hỗ trợ.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Hãy kiểm tra xem bạn có mở được ngân sách trong tài khoản đám mây không rồi thử lại. Nếu vẫn gặp sự cố, hãy gửi chi tiết cho bộ phận hỗ trợ.
+Open a cloud budget	Mở ngân sách trên đám mây
+No budgets found	Không tìm thấy ngân sách nào
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Tải ngân sách lên từ Jolly Budget và đăng nhập cùng một tài khoản Google trên mọi thiết bị.
+Check cloud folder	Kiểm tra thư mục đám mây
+Move cloud budget	Di chuyển ngân sách trên đám mây
+Find existing budget	Tìm ngân sách hiện có
+Sign in again	Đăng nhập lại
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Thư mục iCloud dùng chung của Jolly Budget không khả dụng. Hãy bật iCloud Drive trên máy Mac này và mở Jolly Budget trên iPhone hoặc iPad bằng cùng Tài khoản Apple.
+Enter the phone’s local IPv4 address.	Nhập địa chỉ IPv4 cục bộ của điện thoại.
+Enter the eight-character passcode shown on the phone.	Nhập mã truy cập tám ký tự hiển thị trên điện thoại.
+Wi-Fi pairing expired.	Ghép nối Wi-Fi đã hết hạn.
+Could not open the user guide.	Không thể mở hướng dẫn sử dụng.
+Previous topic	Chủ đề trước
+Saving…	Đang lưu…
+Rename budget	Đổi tên ngân sách
+My budget	Ngân sách của tôi
+This budget is read-only.	Ngân sách này chỉ đọc.
+The cloud upload is still pending.	Việc tải lên đám mây vẫn đang chờ.
+The synced budget changed. This transaction is outside the current filter.	Ngân sách đã đồng bộ vừa thay đổi. Giao dịch này nằm ngoài bộ lọc hiện tại.
+Enter at least two splits that add up to the transaction amount.	Nhập ít nhất hai phần có tổng bằng số tiền giao dịch.
+Frequency unavailable	Không có thông tin tần suất
+Getting location…	Đang lấy vị trí…
+Find nearby	Tìm gần đây
+No saved payees are nearby.	Không có đối tác đã lưu nào ở gần.
+No saved payee locations for this budget.	Chưa lưu vị trí đối tác nào cho ngân sách này.
+Location saved for {0} on this device.	Đã lưu vị trí của {0} trên thiết bị này.
+Could not complete the location action. You can still choose or enter a payee.	Không thể hoàn tất thao tác vị trí. Bạn vẫn có thể chọn hoặc nhập đối tác.
+Remove from ZIP copy	Xóa khỏi bản sao ZIP
+Remove transaction from the exported copy?	Xóa giao dịch khỏi bản sao đã xuất?
+iCloud Drive is not available.	iCloud Drive không khả dụng.
+A different budget with the same name already exists in /jolly-budget.	Trong /jolly-budget đã có một ngân sách khác trùng tên.
+category.MasterCategory/__PreYNABDebtMaster__	nợ từ trước khi bạn bắt đầu lập ngân sách
+Turquoise	Ngọc lam
+Indigo	Chàm
+Graphite	Than chì
+Sign in to {0}…	Đăng nhập {0}…
+Stop syncing…	Ngừng đồng bộ…
+Stop syncing this budget	Ngừng đồng bộ ngân sách này
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Một bản sao sẽ được lưu vào thư mục bạn chọn rồi được mở. Bản sao trong {0} vẫn ở đó nhưng không còn nhận các thay đổi từ máy tính này.
+Changes made on other devices since the last sync aren’t included.	Không bao gồm các thay đổi trên thiết bị khác kể từ lần đồng bộ gần nhất.
+Signed in to {0}.	Đã đăng nhập {0}.
+This budget is now only on this computer, in {0}.	Ngân sách này hiện chỉ có trên máy tính này, tại {0}.
+Choose folder…	Chọn thư mục…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Hãy chọn thư mục không được Dropbox hoặc iCloud Drive đồng bộ.

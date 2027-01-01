@@ -1,0 +1,225 @@
+Add budget	הוספת תקציב
+App lock	נעילת האפליקציה
+Camera unavailable. Allow camera access to scan the pairing code.	המצלמה אינה זמינה. יש לאפשר גישה למצלמה כדי לסרוק את קוד הצימוד.
+Check number (optional)	מספר המחאה (לא חובה)
+Could not confirm the cloud edit. Sync before trying again.	לא ניתן לאמת את השינוי בענן. יש לסנכרן לפני שמנסים שוב.
+Edit queued transaction	עריכת עסקה שממתינה לסנכרון
+Edit synced budget	עריכת תקציב מסונכרן
+Import budget ZIP	ייבוא תקציב מקובץ ZIP
+Import from iCloud Drive	ייבוא מ־iCloud Drive
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	ב־Jolly Budget במחשב, יש לבחור קובץ ← צימוד לטלפון דרך Wi-Fi.
+Light Sidebar	סרגל צד בהיר
+Nearby payees	מוטבים בסביבה
+No YNAB budgets were found in Google Drive /jolly-budget.	לא נמצאו תקציבי YNAB בתיקיית ‎/jolly-budget ב־Google Drive.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	לא נמצאו תקציבי YNAB בתיקיית ‎/jolly-budget ב־iCloud Drive.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	יש למקם את תיקיית ‎.ynab4 של התקציב ב־iCloud Drive › Jolly Budget › jolly-budget, להמתין לסיום ההעלאה ולנסות שוב.
+Remove this transaction from the synced budget?	להסיר את העסקה מהתקציב המסונכרן?
+Saved payee locations	מיקומים שמורים של מוטבים
+Select a Google Drive budget	בחירת תקציב מ־Google Drive
+Select an iCloud Drive budget	בחירת תקציב מ־iCloud Drive
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	יש להתחיל את הצימוד כדי להציג את כתובת ה־IP וקוד הגישה של הטלפון. הזינו אותם ב־Jolly Budget או ב־YNAB 4 במחשב.
+Starting…	מתחיל…
+Sync iCloud Drive now	סנכרון עם iCloud Drive עכשיו
+The source category cannot cover {0}.	אין מספיק כסף בקטגוריית המקור כדי לכסות {0}.
+The synced budget changed. Reopen the editor and try again.	התקציב המסונכרן השתנה. יש לפתוח מחדש את מסך העריכה ולנסות שוב.
+This category has no overspending.	אין הוצאות עודפות בקטגוריה הזאת.
+Use last month’s allocation	שימוש בהקצאת החודש שעבר
+Use last month’s net spending	שימוש בהוצאות נטו מהחודש שעבר
+iCloud Drive budget synced.	התקציב ב־iCloud Drive סונכרן.
+{0} queued · {1} awaiting desktop snapshot	בתור: {0} · בהמתנה לעותק תקציב מהמחשב: {1}
+Action	פעולה
+Add transaction in this category	הוספת עסקאות בקבוצה זו
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	לאחר הסכמתך ב- Dropbox, תחזור לכאן ותדביק את הקוד ש- Dropbox מראה.
+Amount to move	סכום כספים להעביר
+Approve	אישור
+Authorization code	קוד הרשאה
+Authorization link copied	קישור הרשאה עותק
+Authorize Dropbox	תורם גישה ל-Dropbox
+Back up now	גיבוי עכשיו
+Carry in this category	תוצאות מוגזמות לקדם בקטגוריה זו
+Check the desktop register	בדוק את רישום העסקאות באפליקציה של שולחן העבודה
+Checking Dropbox…	בודקים שינויים ב-Dropbox…
+Choose budget month	בחר חודש תקציב
+Choose payee	בחר את המקבל
+Choose the phone’s Wi-Fi address	בחר את הכתובת Wi-Fi של הטלפון
+Choose {0}	בחירה: {0}
+Clear search and filters	תחזרי את החיפוש ואת כל הגלויים
+Clear sent batch	להסיר את רישום העסקאות ששלחו כבר
+Cloud recovery copy saved.	עותק התאוששות ענן נשמר.
+Connect this phone to Wi-Fi first.	תתחבר את הטלפון הזה ל-Wi-Fi קודם.
+Connected to Dropbox	מחובר ל-Dropbox
+Copy authorization link	העתק את הקישור לאישור אל לוח הקליפ
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	כותב את התקציב שלך ל-Dropbox מתוך אפליקציית שולחן העבודה, לחכות ל-Dropbox להתקשר, ולבדוק אם שני המכשירים משתמשים באותו חשבון Dropbox.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	לא הצלחתי להתחבר ל-Jolly Budget במחשב שלך. בדוק את Wi-Fi וסורק קוד חדש.
+Could not export the edited budget ZIP.	לא יכולתי לייצא את ה-ZIP של התקציב המתוקן.
+Could not import the cloud budget.	לא יכולתי לייבא את תקציב הענן.
+Could not link your Dropbox account.	לא הצלחתי לקשר את החשבון שלך Dropbox.
+Could not listen on Wi-Fi port {0}.	לא יכולתי להקשיב על נמל Wi-Fi {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	לא יכולתי לפתוח את Dropbox. עותק את קישור הרשאה ופתח אותו בדפדפן שלך.
+Could not open the budget from Dropbox.	לא יכולתי לפתוח את התקציב מ-Dropbox.
+Could not read saved locations.	לא יכולתי לקרוא את המקומות הנשמרים.
+Could not read the app lock setting.	לא הצלחתי לקרוא את הגדרת נעילה של האפליקציה.
+Could not refresh the budget from Dropbox.	לא הצלחתי לעדכן את התקציב מ-Dropbox.
+Could not register this phone with the Dropbox budget.	לא יכולתי להירשם את הטלפון הזה עם התקציב Dropbox.
+Could not remove the saved location.	לא הצלחתי להסיר את המיקום שנשמר.
+Could not save the app lock setting.	לא הצלחתי להציל את הגדרת נעילה של האפליקציה.
+Could not save the appearance preference.	לא יכולנו לשמור על העדפות המראה.
+Could not save the cloud recovery copy. Try Back up now in Settings.	לא היה אפשר לשמור את עותק השחזור בענן. יש לנסות את ״גיבוי עכשיו״ תחת ״הגדרות״.
+Could not save the cloud sync preference.	לא הצלחתי לשמור את העדפות העדכון ענן.
+Could not save the language preference.	לא הצלחתי להציל את העדיפות השפה.
+Could not save the transaction queue.	לא הצלחתי להציל את קו העסקות.
+Could not send the queued transactions to Dropbox.	לא יכולתי לשלוח את העסקאות במתיבנות ל-Dropbox.
+Deduct from Available to Budget	חיסול מהסכום הזמין לתקציב
+Desktop budget received.	התקציב של שולחן העבודה התקבל.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	הדייסקטופ סירב סינכרון Wi-Fi. בדוק אם אותו התקציב פתוח וסורק קוד חדש.
+Desktop did not confirm the transaction queue.	דעסקטופ לא אישר את קו העסקה.
+Desktop did not request the transaction queue.	דעסקטופ לא ביקש את קו העסקה.
+Desktop disconnected before receiving the response.	שולחן העבודה מתנתק לפני שקיבלו את התשובה.
+Desktop upload timed out.	למחשב לקח יותר מדי זמן להעלות את התקציב.
+Device authentication could not finish ({0}). Try again.	לא ניתן לסיים את אימות המכשיר ({0}). נסה שוב.
+Device authentication was canceled.	אימות המכשיר נבטל.
+Disconnect Dropbox for this session	להתנתק Dropbox עבור הפגישה הזאת.
+Download a budget from Dropbox. Phone edits stay in the local queue.	תוריד תקציב מ-Dropbox. תיקונים טלפונים נשארים בשורה המקומית.
+Dropbox app key	Dropbox מפתח אפליקציה
+Dropbox budget downloaded.	תקציב Dropbox הורד.
+Dropbox budget synced.	Dropbox תקציב סינכר.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox לא קיבלה את קוד הרשיון. התחל שוב את הסמכות.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox לא חזר ל-Jolly Budget. הרשה לאתר הדפדפן שלך לפתוח קישורים באפליקציות, או להשתמש בקוד אישור ידני.
+Edit budget ZIP	עורך תקציב ZIP
+Edit transactions in ZIP	עורך עסקאות ב- ZIP
+Edited budget ZIP exported.	תקציב מסודר ZIP ייצא.
+Enter a month in YYYY-MM format	הכנס חודש בפורמט YYYY-MM
+Enter a valid amount, including zero	הכניס סכום תקף, כולל אפס
+Enter due transactions and export ZIP	כניסת עסקאות חובות והיצוא ZIP
+Enter scheduled transactions in ZIP	כניסה של עסקאות קבועות ב-ZIP
+Expected a multipart YNAB 4 upload.	ההשפעה מ-YNAB 4 חייבת להשתמש בצורת חלקים רבים.
+Finish authorizing in Dropbox, then return to Jolly Budget.	לסיים לאישור ב-Dropbox, ואז תחזור ל-Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	לסיים את ביקורת החבילה של Wi-Fi שלחו לפני הרענון מ-Dropbox.
+Forget	למחוק אתר שמור
+Forget this location	למחוק את המיקום החוסך
+Forget this location for {0}?	למחוק את המיקום המאוחסן ל-{0}?
+From category	מקטגוריה
+From the last desktop snapshot. Manage schedules in the desktop application.	מתמונת המצב האחרונה מהמחשב. אפשר לנהל עסקאות מתוזמנות ביישום למחשב.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	אם אף אחת מהפעולות שנשלחו לא התקבלה, יש להחזיר אותן לתור. אם כולן התקבלו ומופיעות בעותק האחרון של התקציב, יש לנקות את רשימת הפעולות שנשלחו. אחרת, יש להשאיר אותן בהמתנה.
+Import from Dropbox	ייבוא מ-Dropbox
+Import from Google Drive	ייבוא מ- Google Drive
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	ב- YNAB 4, לפתוח {0} לפני סינכרון. הלקוח העתיק של שולחן העבודה מבקש את העסקאות המורכבות שלך לפני שתעלה את התמונה.
+Last Dropbox download	הורדה האחרונה מ-Dropbox
+Last Wi-Fi sync	סינכרון Wi-Fi האחרון
+Left to allocate	סכום שנותר לחיזוק
+Link Account	קישור חשבון דראפבוקס שלך
+Link your Dropbox account again.	קישור את החשבון שלך Dropbox שוב.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	חיבור את חשבון דראפבוקס שלך שוב. כדי לשלוח שינויים צריך אישור לכתוב ל-Dropbox.
+Manage locations saved on this device	ניהול מיקומים שנשמרו במכשיר זה
+Month (YYYY-MM)	חודש (YYYY-MM)
+Needs desktop approval	מחכה לאישור באפליקציה של שולחן העבודה
+New total budgeted	סכום תקציב חדש
+Newest first	החדשות ביותר תחילה
+Next year	השנה הבאה
+No YNAB budgets were found in Dropbox /jolly-budget.	לא נמצאו תקציבים של YNAB ב-Dropbox /jolly-budget.
+No locations saved on this device.	אין מקומות שמוצאים במכשיר הזה.
+No payee	לא נבחרו משתתפים
+No scheduled transactions in the latest snapshot.	אין עסקאות מתוכננות בתמונה האחרונה.
+No transactions	אין עסקאות
+Oldest first	הישנות ביותר תחילה
+Open Dropbox again	פתח שוב את Dropbox
+Over-allocated	מיועד יותר ממה שיש
+Overspending treatment	טיפול בחריגה
+Pairing session ended.	הפגישה של הזוג הסתיימה.
+Paste authorization code	דביק את הקוד של הרשיון
+Previous year	השנה הקודמת
+Queue again	הוסף לשורה של סינכרון שוב
+Queued	בתור
+Receiving desktop budget…	מקבלת את התקציב מהמחשב…
+Refresh from Dropbox	לקבל את השינויים האחרונים מ-Dropbox
+Register again	רשום את הטלפון הזה שוב.
+Remove	מחיקה
+Remove queued transaction?	להסיר את העסקה הזאת מהצורה של סינכרון?
+Removing a transfer also removes its linked entry.	מחיקת העברה תמחק גם את הפעולה המקושרת אליה.
+Rename active budget	שינוי תקציב פעיל
+Restore cloud recovery file	לשחזר קובץ התאוששות ענן
+Review sent transactions	ביקורת על עסקאות שנשלחו
+Review sent transactions before starting another Wi-Fi sync.	בדוק את העסקאות המשלחות לפני שתתחיל סינכרון Wi-Fi נוסף.
+Save line	שמור קו חלקי
+Save payee location	שמור את מיקומו של המקבל
+Scheduled transaction	עסקה מתוכננת
+Search or enter a payee	חיפוש או הכניסה למקבלת התשלום
+Select a Dropbox budget	בחר תקציב Dropbox
+Send queued transactions?	לשלוח עסקאות בתור?
+Sent	נשלח
+Set up a screen lock in your device settings first.	תקין מנעול מסך בהגדרות המכשיר שלך קודם.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	כמה שינויים ממכשירים אחרים עדיין מעלה. הם ייבואו עם העדכון הבא.
+Split line	שורת פיצול
+Sync Dropbox now	סינכרון Dropbox עכשיו
+Sync Google Drive now	סינכרון Google Drive עכשיו
+Sync failed. Your last saved budget is still available.	סינכרון נכשל. התקציב האחרון שלך עדיין זמין.
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	התקציב הזה Dropbox כבר לא זמין. פתח את ההנחה מ-Dropbox כדי לעדכן את הרשימה.
+The Wi-Fi transaction queue is too large.	השורה של עסקאות Wi-Fi גדולה מדי.
+The desktop snapshot exceeds 64 MB.	צילום מייד של שולחן העבודה עולה על 64 MB.
+The desktop upload has an invalid boundary.	הפרישה מהמוחשב יש גבול רב-חלק לא חוקי.
+The desktop upload was incomplete.	הפעלה של שולחן העבודה לא הייתה מלאה.
+The exported copy will include all occurrences due through {0}.	העותק המוציא יכלול את כל האירועים הנדרשים עד {0}.
+The linked Dropbox folder is missing.	תיק המקושר לא ניתן למצוא ב- Dropbox.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	תיק דראפבוקס המקושר חסר. פתח תקציבים מאוחסנים ולחליט להקיף מ-Dropbox כדי לבחור תחליף. התקציב הנחסך שלך והמעשי המתוקפים שלך עדיין על המכשיר הזה.
+The saved budget could not be opened.	לא היה אפשר לפתוח את התקציב השמור.
+The upload did not contain syncFile.ynab4.	הפרישה לא מכילה syncFile.ynab4.
+This phone is registered with the budget again.	הטלפון הזה רשום שוב בחשבון התקציב.
+To category	לקטגוריה
+Transaction export requested by desktop.	ייצוא עסקאות מבקשת על ידי שולחן העבודה.
+Transfer from {0}	העברה מ־{0}
+Transfer to {0}	העברה אל {0}
+Try automatic authorization	נסה אישור אוטומטי
+Unlock Jolly Budget	פתח את האפליקציה Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	לפתוח את הטלפון עם סימן הסיסמה או הסיסמה של המכשיר, ואז לנסות שוב.
+Use a manual authorization code	השתמש בקוד הרשאה ידני
+Use previous month’s setting	השתמשו בהגדרת החודשים הקודמים
+Use “{0}”	השתמש {0}
+Verify your identity to enable app lock	אושר את זהותך כדי להפעיל נעול אפליקציה
+Verify your identity to turn off app lock	אוודא את זהותך כדי לכבות את נעילה האפליקציה
+Wi-Fi connection interrupted.	חיבור Wi-Fi נפרץ.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive לא זמין. כנסו ל- iCloud ופעילו את iCloud Drive ל-Jolly Budget בהגדרות.
+{0} (active)	{0} (פעיל)
+{0} flag	דגל: {0}
+Discard	ביטול השינויים
+Keep editing	המשך עריכה
+Discard budget changes?	לבטל את השינויים בתקציב?
+Discard transaction changes?	לבטל את השינויים בעסקה?
+{0} carries into next month	{0} עובר לחודש הבא
+A budget write is already in progress.	התקציב כבר נשמר.
+A location update is already in progress.	המיקום כבר מתעדכן.
+A queued transaction has no matching account.	לעסקה בתור אין חשבון תואם.
+Allow location access in your device settings to find nearby payees.	כדי למצוא מוטבים בסביבה, יש לאפשר גישה למיקום בהגדרות המכשיר.
+Budget archive is larger than 64 MB.	ארכיון התקציב גדול מ־64MB.
+Choose a Jolly Budget recovery file.	יש לבחור קובץ שחזור של Jolly Budget.
+Cloud budget file is too large.	קובץ התקציב בענן גדול מדי.
+Cloud package contains ambiguous file names.	חבילת הענן מכילה שמות קבצים דו־משמעיים.
+Cloud package is nested too deeply.	בחבילת הענן יש יותר מדי תיקיות מקוננות.
+Could not open the cloud backup folder.	לא ניתן לפתוח את תיקיית הגיבויים בענן.
+Could not register this device. Try again.	לא ניתן לרשום את המכשיר הזה. יש לנסות שוב.
+Dropbox authorization is temporarily unavailable.	ההרשאה של Dropbox אינה זמינה כרגע.
+Dropbox did not return a file revision.	Dropbox לא החזיר גרסה של הקובץ.
+Enter a unique budget name.	יש להזין שם תקציב ייחודי.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	יש לסיים לבדוק את המנה שנשלחה דרך Wi-Fi לפני רענון מאחסון הענן.
+Google Drive contains duplicate budget file names.	ב־Google Drive יש קובצי תקציב עם שמות כפולים.
+Invalid budget amount.	סכום תקציב לא חוקי.
+Invalid cursor.	סמן לא חוקי.
+Invalid saved budget identifier.	מזהה תקציב שמור לא חוקי.
+Invalid transaction date.	תאריך עסקה לא חוקי.
+My Drive has more than one jolly-budget folder. Keep one and try again.	ב״האחסון שלי״ יש יותר מתיקיית jolly-budget אחת. יש להשאיר אחת ולנסות שוב.
+Saved budget is missing.	התקציב השמור חסר.
+The Dropbox file is too large.	קובץ ה־Dropbox גדול מדי.
+The active saved budget is missing.	התקציב השמור הפעיל חסר.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	התקציב בענן ישן יותר או חלקי. יש להמתין לסיום הסנכרון.
+The cloud budget kept changing while it downloaded. Try again.	התקציב בענן המשיך להשתנות במהלך ההורדה. יש לנסות שוב.
+The edited ZIP is too large to export on mobile.	קובץ ה־ZIP הערוך גדול מדי לייצוא בנייד.
+The incoming budget is missing an account or category used by a queued transaction.	בתקציב שהתקבל חסר חשבון או קטגוריה שעסקה בתור משתמשת בהם.
+The recovery file is too large.	קובץ השחזור גדול מדי.
+This Dropbox budget contains unresolved changes.	תקציב ה־Dropbox הזה מכיל שינויים שלא נפתרו.
+This is a different cloud budget folder.	זו תיקיית תקציב אחרת בענן.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	נראה שהעותק הזה שייך לתקציב אחר. יש להחליף תקציב בטלפון לפני הסנכרון.
+Turn on location services to find nearby payees.	כדי למצוא מוטבים בסביבה, יש להפעיל את שירותי המיקום.
+Unexpected cloud storage URL.	כתובת URL לא צפויה של אחסון בענן.
+Unknown upload mode.	מצב העלאה לא ידוע.
+iCloud Drive did not return a revision.	iCloud Drive לא החזיר גרסה.
+Theme	ערכת נושא
+Google Drive budget synced.	התקציב ב־Google Drive סונכרן.

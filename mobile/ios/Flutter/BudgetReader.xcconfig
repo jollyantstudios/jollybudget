@@ -1,0 +1,1 @@
+OTHER_LDFLAGS = $(inherited) "$(DERIVED_FILE_DIR)/libob_mobile.a" -Wl,-u,_ob_mobile_read_archive -Wl,-u,_ob_mobile_write_budget_edit -Wl,-u,_ob_mobile_account_totals -Wl,-u,_ob_mobile_month_summary_with_queue -Wl,-u,_ob_mobile_free -Wl,-export_dynamic -liconv

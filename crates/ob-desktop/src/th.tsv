@@ -1,0 +1,780 @@
+File	ไฟล์
+Appearance	ลักษณะที่แสดง
+Budget	งบประมาณ
+Reports	รายงาน
+All Accounts	บัญชีทั้งหมด
+Budget Accounts	บัญชีในงบประมาณ
+Off-Budget Accounts	บัญชีนอกงบประมาณ
+Closed Accounts	บัญชีที่ปิดแล้ว
+Open Budget…	เปิดงบประมาณ…
+Open Budget	เปิดงบประมาณ
+Import transactions…	นำเข้ารายการ…
+Export budget ZIP…	ส่งออกงบประมาณเป็น ZIP…
+Budget Properties…	คุณสมบัติของงบประมาณ…
+Budget Properties	คุณสมบัติของงบประมาณ
+Reload	โหลดใหม่
+Blue	สีน้ำเงิน
+Forest	เขียวป่า
+Plum	สีพลัม
+Custom accent…	สีเน้นที่กำหนดเอง…
+Currency	สกุลเงิน
+Language	ภาษา
+Save Changes	บันทึกการเปลี่ยนแปลง
+Cancel	ยกเลิก
+Ready.	พร้อม
+Budget formats saved.	บันทึกรูปแบบงบประมาณแล้ว
+Search currencies	ค้นหาสกุลเงิน
+Import transactions	นำเข้ารายการ
+Choose statement…	เลือกใบแจ้งยอด…
+Skip this guide next time	ข้ามคำแนะนำนี้ในครั้งถัดไป
+Download a statement from your bank or credit card provider.	ดาวน์โหลดใบแจ้งยอดจากธนาคารหรือผู้ให้บริการบัตรเครดิต
+Recommended when your bank offers either format.	แนะนำเมื่อธนาคารมีให้เลือกทั้งสองรูปแบบ
+Choose an account and check the date format in the import preview.	เลือกบัญชีและตรวจสอบรูปแบบวันที่ในตัวอย่างการนำเข้า
+Edit Transactions	แก้ไขรายการ
+Import	นำเข้า
+Hide reconciled	ซ่อนรายการที่กระทบยอดแล้ว
+All Dates	ทุกวันที่
+This Month	เดือนนี้
+Last Month	เดือนที่แล้ว
+This Year	ปีนี้
+Show	แสดง
+Show all	แสดงทั้งหมด
+Account	บัญชี
+Date	วันที่
+Payee	ผู้รับเงิน
+Category	หมวดหมู่
+Memo	หมายเหตุ
+Outflow	เงินออก
+Inflow	เงินเข้า
+Done	เสร็จสิ้น
+Check number	หมายเลขเช็ค
+Add a new transaction	เพิ่มรายการใหม่
+Make a transfer	โอนเงิน
+Scheduled Transactions	รายการตามกำหนด
+Cleared Balance	ยอดที่ผ่านบัญชีแล้ว
+Uncleared Transactions	รายการที่ยังไม่ผ่านบัญชี
+Working Balance	ยอดคงเหลือรวมรายการค้าง
+Reconcile Account	กระทบยอดบัญชี
+Spending By Category	การใช้จ่ายตามหมวดหมู่
+Spending By Payee	การใช้จ่ายตามผู้รับเงิน
+Spending Trends	แนวโน้มการใช้จ่าย
+Income v. Expense	รายได้และค่าใช้จ่าย
+Net Worth	มูลค่าสุทธิ
+Debts	หนี้สิน
+Assets	สินทรัพย์
+Month	เดือน
+Export	ส่งออก
+Timeframe:	ช่วงเวลา:
+Categories:	หมวดหมู่:
+Payees:	ผู้รับเงิน:
+Accounts:	บัญชี:
+All Categories	ทุกหมวดหมู่
+All Payees	ผู้รับเงินทั้งหมด
+Budgeted	จัดสรรแล้ว
+Outflows	เงินออก
+Balance	ยอดคงเหลือ
+Categories	หมวดหมู่
+Available to Budget	เงินที่จัดสรรได้
+Overbudgeted	จัดสรรเกินเงินที่มี
+Move money	ย้ายเงินระหว่างหมวดหมู่
+Move Money…	ย้ายเงิน…
+Save	บันทึก
+Search	ค้นหา
+Add	เพิ่ม
+Approve Transaction	อนุมัติรายการ
+Calculator	เครื่องคิดเลข
+Close	ปิด
+Close Account…	ปิดบัญชี…
+Close account	ปิดบัญชี
+Create Account	สร้างบัญชี
+Custom accent	สีเน้นที่กำหนดเอง
+Dates are written as	รูปแบบการแสดงวันที่
+Delete Scheduled Transaction	ลบรายการตามกำหนด
+Edit Transaction…	แก้ไขรายการ…
+Enter a six-digit hex color.	ป้อนรหัสสีฐานสิบหก 6 หลัก
+Export edited ZIP	ส่งออก ZIP ที่แก้ไขแล้ว
+Import Preview	ตัวอย่างการนำเข้า
+Mark as Cleared	ทำเครื่องหมายว่าผ่านบัญชีแล้ว
+Mark as Uncleared	ทำเครื่องหมายว่ายังไม่ผ่านบัญชี
+Memos:	หมายเหตุ:
+Name	ชื่อ
+Reconcile	กระทบยอด
+Reopen Account	เปิดบัญชีอีกครั้ง
+Take overspending from next month	ชดเชยยอดใช้จ่ายเกินจากงบของเดือนถัดไป
+Type	ประเภท
+Use amount	ใช้จำนวนเงินนี้
+Uncategorized	ไม่มีหมวดหมู่
+Choose category	เลือกหมวดหมู่
+Search payees	ค้นหาผู้รับเงิน
+Choose saved payee	เลือกผู้รับเงินที่บันทึกไว้
+Choose date	เลือกวันที่
+Previous month	เดือนก่อนหน้า
+Next month	เดือนถัดไป
+Calculate amount	คำนวณจำนวนเงิน
+Amount	จำนวนเงิน
+Signed amount	จำนวนเงินพร้อมเครื่องหมายบวกหรือลบ
+Split memo	หมายเหตุของรายการย่อย
+Remove split line	ลบบรรทัดแยกรายการ
+Add split line	เพิ่มบรรทัดแยกรายการ
+No flag	ไม่มีธง
+Red	สีแดง
+Orange	สีส้ม
+Yellow	สีเหลือง
+Green	สีเขียว
+Purple	สีม่วง
+Show reconciled	แสดงรายการที่กระทบยอดแล้ว
+Last Year	ปีที่แล้ว
+Custom	กำหนดเอง
+Open all	ขยายทั้งหมด
+Close all	ยุบทั้งหมด
+Income	รายได้
+Expenses	ค่าใช้จ่าย
+Total	รวม
+Choose destination	เลือกปลายทาง
+Move	ย้าย
+Enter a positive amount.	ป้อนจำนวนเงินมากกว่าศูนย์
+Enter a valid amount.	ป้อนจำนวนเงินที่ถูกต้อง
+Enter a valid date.	ป้อนวันที่ที่ถูกต้อง
+Cannot divide by zero.	หารด้วยศูนย์ไม่ได้
+Enter a second amount.	ป้อนจำนวนเงินที่สอง
+Result is out of range.	ผลลัพธ์อยู่นอกช่วงที่กำหนด
+Enter a nonnegative amount.	ป้อนจำนวนเงินตั้งแต่ศูนย์ขึ้นไป
+Transaction saved.	บันทึกรายการแล้ว
+January	มกราคม
+February	กุมภาพันธ์
+March	มีนาคม
+April	เมษายน
+May	พ.ค.
+June	มิถุนายน
+July	กรกฎาคม
+August	สิงหาคม
+September	กันยายน
+October	ตุลาคม
+November	พฤศจิกายน
+December	ธันวาคม
+Jan	ม.ค.
+Feb	ก.พ.
+Mar	มี.ค.
+Apr	เม.ย.
+Jun	มิ.ย.
+Jul	ก.ค.
+Aug	ส.ค.
+Sep	ก.ย.
+Oct	ต.ค.
+Nov	พ.ย.
+Dec	ธ.ค.
+Latest 3 Months	3 เดือนล่าสุด
+Timeframe	ช่วงเวลา
+From:	จาก:
+Through:	ถึง:
+{0} to {1}	{0} ถึง {1}
+Spending	การใช้จ่าย
+All Other Categories	หมวดหมู่อื่นทั้งหมด
+All Other Payees	ผู้รับเงินอื่นทั้งหมด
+Total Spending	ยอดใช้จ่ายรวม
+Select All	เลือกทั้งหมด
+Select None	ยกเลิกการเลือกทั้งหมด
+{0} of {1} Categories	หมวดหมู่: {0} จาก {1}
+{0} of {1} Payees	ผู้รับเงิน: {0} จาก {1}
+Not Budgeted in {0}	ไม่ได้จัดสรรใน {0}
+Overspent in {0}	ใช้จ่ายเกินใน {0}
+Income for {0}	รายได้สำหรับ {0}
+Budgeted in {0}	จัดสรรใน {0}
+From {0} · {1}	จาก {0} · {1}
+Total Income	รายได้รวม
+Total Expenses	ค่าใช้จ่ายรวม
+Net Income	รายได้สุทธิ
+Save this report as a CSV file	บันทึกรายงานนี้เป็นไฟล์ CSV
+Mo	จ.
+Tu	อ.
+We	พ.
+Th	พฤ.
+Fr	ศ.
+Sa	ส.
+Su	อา.
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	การโอน: {0}
+month.January	มกราคม
+month.February	กุมภาพันธ์
+month.March	มีนาคม
+month.April	เมษายน
+month.May	พฤษภาคม
+month.June	มิถุนายน
+month.July	กรกฎาคม
+month.August	สิงหาคม
+month.September	กันยายน
+month.October	ตุลาคม
+month.November	พฤศจิกายน
+month.December	ธันวาคม
+month.Jan	ม.ค.
+month.Feb	ก.พ.
+month.Mar	มี.ค.
+month.Apr	เม.ย.
+month.Jun	มิ.ย.
+month.Jul	ก.ค.
+month.Aug	ส.ค.
+month.Sep	ก.ย.
+month.Oct	ต.ค.
+month.Nov	พ.ย.
+month.Dec	ธ.ค.
+month.May.short	พ.ค.
+Add a Category	เพิ่มหมวดหมู่
+Added {0}.	เพิ่ม {0} แล้ว
+Income for this month	รายได้สำหรับเดือนนี้
+Income for next month	รายได้สำหรับเดือนถัดไป
+This needs a category	เลือกหมวดหมู่
+ Split (Multiple Categories)…	 แยกเป็นหลายหมวดหมู่…
+Category…	หมวดหมู่…
+(none)	(ไม่มี)
+Transfer	การโอน
+into:	ไปยัง:
+(remembered)	(จดจำแล้ว)
+Negative for outflow, positive for inflow	ใช้ค่าลบสำหรับเงินออกและค่าบวกสำหรับเงินเข้า
+Add a Master Category	เพิ่มกลุ่มหมวดหมู่
+Add a master category	เพิ่มกลุ่มหมวดหมู่
+Carry overspending forward (red arrow)	ยกยอดใช้จ่ายเกินไปเดือนถัดไป (ลูกศรสีแดง)
+Clear search	ล้างการค้นหา
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	ป้อนยอดคงเหลือและวันที่ตามใบแจ้งยอด รายการที่ผ่านบัญชีแล้วจนถึงวันดังกล่าวจะถูกทำเครื่องหมายว่ากระทบยอดแล้ว และส่วนต่างจะบันทึกเป็นรายการปรับปรุง
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	นำเข้ารายการจากไฟล์ธนาคาร (OFX, QFX, QIF หรือ CSV)
+Export budget ZIP	ส่งออกงบประมาณเป็น ZIP
+Import Transactions	นำเข้ารายการ
+Import successful	นำเข้าสำเร็จ
+Import transactions from a bank file	นำเข้ารายการจากไฟล์ธนาคาร
+Open a YNAB 4 budget (.ynab4)	เปิดงบประมาณ YNAB 4 (.ynab4)
+Export report	ส่งออกรายงาน
+Schedule a new transaction	กำหนดเวลารายการใหม่
+Schedule a transfer	กำหนดเวลาการโอน
+Search {0}	ค้นหาใน {0}
+Search All Accounts	ค้นหาทุกบัญชี
+Frequency	ความถี่
+Once	ครั้งเดียว
+Daily	ทุกวัน
+Weekly	ทุกสัปดาห์
+Every other week	ทุกสองสัปดาห์
+Twice a month	เดือนละสองครั้ง
+Every 4 weeks	ทุก 4 สัปดาห์
+Monthly	ทุกเดือน
+Every other month	ทุกสองเดือน
+Every 3 months	ทุก 3 เดือน
+Every 4 months	ทุก 4 เดือน
+Twice a year	ปีละสองครั้ง
+Yearly	ทุกปี
+Every other year	ทุกสองปี
+Frequency…	ความถี่…
+All Income Sources	แหล่งรายได้ทั้งหมด
+category.MasterCategory/__Hidden__	หมวดหมู่ที่ซ่อนอยู่
+category.A4	เงินบริจาค
+category.A5	เงินถวายหนึ่งในสิบ
+category.A6	การกุศล
+category.A7	บิลรายเดือน
+category.A8	ค่าเช่าหรือสินเชื่อบ้าน
+category.A9	ค่าโทรศัพท์
+category.A10	ค่าอินเทอร์เน็ต
+category.A11	ค่าเคเบิลทีวี
+category.A12	ค่าไฟฟ้า
+category.A13	ค่าน้ำ
+category.A14	ค่าก๊าซธรรมชาติ โพรเพน หรือน้ำมันทำความร้อน
+category.A15	ค่าใช้จ่ายประจำวัน
+category.A16	ของกินของใช้
+category.A17	ค่าน้ำมันเชื้อเพลิง
+category.A18	ค่าใช้จ่ายส่วนตัว
+category.A19	ค่าอาหารนอกบ้าน
+category.A20	ค่ารักษาพยาบาล
+category.A21	เสื้อผ้า
+category.A22	ของใช้ในบ้าน
+category.A23	เงินสำรองสำหรับค่าใช้จ่ายไม่คาดคิด
+category.A24	เงินสำรองฉุกเฉิน
+category.A25	ค่าซ่อมรถ
+category.A26	ค่าบำรุงรักษาบ้าน
+category.A27	ประกันรถยนต์
+category.A28	ประกันชีวิต
+category.A29	ประกันสุขภาพ
+category.A30	วันเกิด
+category.A31	คริสต์มาส
+category.A32	เป้าหมายการออม
+category.A33	เงินออมสำหรับรถคันใหม่
+category.A34	วันหยุดพักผ่อน
+category.A35	หนี้สิน
+category.A36	ค่างวดรถ
+category.A37	ค่างวดเงินกู้เพื่อการศึกษา
+category.A38	ค่างวดสินเชื่อส่วนบุคคล
+Checking	บัญชีกระแสรายวัน
+Savings	เงินออม
+Credit Card	บัตรเครดิต
+Cash	เงินสด
+Line of Credit	วงเงินสินเชื่อ
+PayPal	PayPal
+Merchant Account	บัญชีร้านค้า
+Investment Account	บัญชีลงทุน
+Mortgage	สินเชื่อบ้าน
+Other Asset	สินทรัพย์อื่น
+Other Liability	หนี้สินอื่น
+Budget account	บัญชีในงบประมาณ
+Arabic	อาหรับ
+Open from Google Drive…	เปิดจาก Google Drive…
+Open iCloud Drive budget…	เปิดงบประมาณจาก iCloud Drive…
+Sync now	ซิงค์ตอนนี้
+Cloud accounts	บัญชีคลาวด์
+Sign out of	ออกจากระบบ
+synced	ซิงค์แล้ว
+syncing…	กำลังซิงค์…
+read-only	อ่านอย่างเดียว
+Budget updated from	แหล่งที่ใช้อัปเดตงบประมาณ
+OK	ตกลง
+Upload to	อัปโหลดไปที่
+Move to	ย้ายไปที่
+Pair with mobile over Wi-Fi…	จับคู่กับมือถือผ่าน Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	เปิดการซิงค์ผ่าน Wi-Fi บนโทรศัพท์แล้วสแกนรหัสนี้
+OR	หรือ
+Rose	สีชมพูกุหลาบ
+Gold	สีทอง
+Use system language	ใช้ภาษาของระบบ
+Formats	รูปแบบ
+Saved in the budget, so every device shows amounts and dates this way.	บันทึกรูปแบบในงบประมาณเพื่อให้ทุกอุปกรณ์แสดงจำนวนเงินและวันที่เหมือนกัน
+Numbers	ตัวเลข
+Dates	วันที่
+How amounts and dates will look.	ตัวอย่างการแสดงจำนวนเงินและวันที่
+This computer	คอมพิวเตอร์เครื่องนี้
+Only changes how Jolly Budget looks here.	เปลี่ยนรูปลักษณ์ของ Jolly Budget เฉพาะบนอุปกรณ์นี้
+Time	เวลา
+Sync	ซิงค์
+Keep this budget up to date on your other devices.	ซิงค์งบประมาณนี้กับอุปกรณ์อื่นของคุณ
+Synced with	ซิงค์กับ
+Syncing now…	กำลังซิงค์…
+Last synced at	ซิงค์ล่าสุดเมื่อ
+Waiting for the first sync.	กำลังรอการซิงค์ครั้งแรก
+In your Dropbox folder	ในโฟลเดอร์ Dropbox ของคุณ
+The Dropbox desktop app keeps it in sync.	แอป Dropbox บนคอมพิวเตอร์จะซิงค์งบประมาณนี้
+In iCloud Drive	ใน iCloud Drive
+macOS keeps it in sync.	macOS จะซิงค์งบประมาณนี้
+Only on this computer	เฉพาะบนคอมพิวเตอร์เครื่องนี้
+Upload it to sync with your phone and other computers.	อัปโหลดงบประมาณเพื่อซิงค์กับโทรศัพท์และคอมพิวเตอร์เครื่องอื่น
+Using the Dropbox desktop app?	คุณใช้แอป Dropbox บนคอมพิวเตอร์หรือไม่
+Copy to your Dropbox folder	คัดลอกไปยังโฟลเดอร์ Dropbox ของคุณ
+Nothing has changed.	ไม่มีการเปลี่ยนแปลง
+Quick Budget	จัดงบประมาณด่วน
+Amount budgeted last month	ยอดจัดสรรของเดือนที่แล้ว
+Outflows last month	เงินออกของเดือนที่แล้ว
+Average outflows for last year	เงินออกเฉลี่ยใน 12 เดือนล่าสุด
+Total scheduled outflows this month	เงินออกตามกำหนดรวมในเดือนนี้
+Updated {0} empty allocations.	อัปเดตยอดจัดสรรที่ว่าง {0} รายการ
+Average outflows for last {0} months	เงินออกเฉลี่ยใน {0} เดือนล่าสุด
+Average outflows for last year (only {0} months available)	เงินออกเฉลี่ยใน 12 เดือนล่าสุด (มีข้อมูลเพียง {0} เดือน)
+Balance to {0}	ยอดคงเหลือถึง {0}
+Load Another Version	โหลดเวอร์ชันอื่น
+There are no backups available yet	ยังไม่มีข้อมูลสำรอง
+Make a Fresh Start…	เริ่มต้นใหม่…
+Load the version saved on {0}?	โหลดเวอร์ชันที่บันทึกเมื่อ {0} หรือไม่
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	ระบบจะสำรองงบประมาณปัจจุบันก่อน เพื่อให้คุณโหลดกลับได้จากเมนูนี้ อุปกรณ์อื่นจะโหลดเวอร์ชันที่เลือกเมื่อเปิดงบประมาณครั้งถัดไป
+Load This Version	โหลดเวอร์ชันนี้
+Make a fresh start with your budget	เริ่มงบประมาณของคุณใหม่
+Delete everything before:	ลบข้อมูลทั้งหมดก่อนวันที่:
+ALL DATES	ทุกวันที่
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	บัญชี รายการตามกำหนด และหมวดหมู่งบประมาณจะถูกเก็บไว้ ส่วนรายการอื่นและข้อมูลงบประมาณจะถูกลบ คุณเริ่มต้นใหม่ได้ตั้งแต่วันนี้โดยใช้การตั้งค่าเดิม ระบบจะบันทึกสำเนางบประมาณปัจจุบันเผื่อไว้ใช้ภายหลัง
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	ยอดคงเหลือจะนับเฉพาะรายการที่เก็บไว้ จากนั้นกระทบยอดแต่ละบัญชีเพื่อกำหนดยอดคงเหลือ
+Make a Fresh Start	เริ่มต้นใหม่
+Loaded the version saved on {0}.	โหลดเวอร์ชันที่บันทึกเมื่อ {0} แล้ว
+Erased all transactions and budget data prior to {0}.	ลบรายการและข้อมูลงบประมาณทั้งหมดก่อน {0} แล้ว
+Erased all transactions and budget data.	ลบรายการและข้อมูลงบประมาณทั้งหมดแล้ว
+A copy was saved as "{0}".	บันทึกสำเนาเป็น «{0}» แล้ว
+Move to Group	ย้ายเข้ากลุ่ม
+Category moved.	ย้ายหมวดหมู่แล้ว
+Category group moved.	ย้ายกลุ่มหมวดหมู่แล้ว
+Account moved.	ย้ายบัญชีแล้ว
+Transfer updated.	อัปเดตการโอนแล้ว
+{0} transactions	{0} รายการ
+Move Up	ย้ายขึ้น
+Move Down	ย้ายลง
+Light	สว่าง
+Dark	มืด
+High Contrast	คอนทราสต์สูง
+Active budget	งบประมาณที่ใช้งานอยู่
+Activity	ความเคลื่อนไหว
+Add Account	เพิ่มบัญชี
+All transactions	รายการทั้งหมด
+Amount needed: {0}	จำนวนเงินที่ต้องใช้: {0}
+Browse for a budget snapshot	ค้นหาสำเนางบประมาณที่บันทึกไว้
+Budget name	ชื่องบประมาณ
+Changes synced.	ซิงค์การเปลี่ยนแปลงแล้ว
+Cleared	ผ่านบัญชีแล้ว
+Could not enter scheduled transactions: {0}	บันทึกรายการตามกำหนดไม่ได้: {0}
+Could not open or save that budget.	ไม่สามารถเปิดหรือบันทึกงบประมาณนี้ได้
+Could not select a budget archive.	ไม่สามารถเลือกไฟล์เก็บถาวรของงบประมาณได้
+Cover Overspending	ชดเชยยอดใช้จ่ายเกิน
+Create a new budget	สร้างงบประมาณใหม่
+Delete	ลบ
+Download	ดาวน์โหลด
+Dropbox Sync	ซิงค์กับ Dropbox
+Edit	แก้ไข
+Edit Scheduled Transfer	แก้ไขการโอนตามกำหนด
+Edit budget	แก้ไขงบประมาณ
+End pairing	สิ้นสุดการจับคู่
+Enter a budget name.	กรอกชื่องบประมาณ
+Enter a name for your first account.	กรอกชื่อบัญชีแรกของคุณ
+Enter due transactions	บันทึกรายการที่ถึงกำหนด
+Entered scheduled transactions ({0}). They’re waiting for approval.	บันทึกรายการตามกำหนดแล้ว ({0}) และกำลังรอการอนุมัติ
+Expected a YNAB 4 budget snapshot.	ต้องใช้สำเนางบประมาณที่บันทึกจาก YNAB 4
+First account name	ชื่อบัญชีแรก
+Flag	ธง
+Go	ไปที่
+Hidden Categories	หมวดหมู่ที่ซ่อนอยู่
+Hide Category	ซ่อนหมวดหมู่
+IP address	ที่อยู่ IP
+Needs approval	รอการอนุมัติ
+New Budget…	งบประมาณใหม่…
+New transaction	รายการใหม่
+No matches	ไม่พบผลลัพธ์ที่ตรงกัน
+No matching transactions	ไม่พบรายการที่ตรงกัน
+No transactions this month	ไม่มีรายการในเดือนนี้
+No transfer	ไม่มีการโอน
+None due	ไม่มีรายการที่ถึงกำหนด
+Note	หมายเหตุ
+On-Budget Accounts	บัญชีในงบประมาณ
+Open Recent	เปิดงบประมาณล่าสุด
+Open a budget on this device	เปิดงบประมาณบนอุปกรณ์นี้
+Open from Dropbox	เปิดจาก Dropbox
+Open from Google Drive	เปิดจาก Google Drive
+Open from iCloud Drive	เปิดจาก iCloud Drive
+Opened {0}.	เปิดงบประมาณ «{0}» แล้ว
+Pair manually	จับคู่ด้วยตนเอง
+Passcode	รหัสสำหรับจับคู่
+Pending sync	รอการซิงค์
+Reconciled	กระทบยอดแล้ว
+Restore a budget from ZIP	กู้คืนงบประมาณจากไฟล์ ZIP
+Restore budget ZIP…	กู้คืนงบประมาณจาก ZIP…
+Saved budgets	งบประมาณที่บันทึกไว้
+Scan desktop QR code	สแกนคิวอาร์โค้ดบนคอมพิวเตอร์
+Search transactions	ค้นหารายการ
+Set allocation	กำหนดยอดจัดสรร
+Set up your budget	ตั้งค่างบประมาณของคุณ
+Settings	การตั้งค่า
+Split	แยกรายการ
+Start pairing	เริ่มจับคู่
+Sync with a computer over Wi-Fi	ซิงค์กับคอมพิวเตอร์ผ่าน Wi-Fi
+System default	ค่าเริ่มต้นของระบบ
+The budget file is larger than 64 MB.	ไฟล์งบประมาณมีขนาดเกิน 64 MB
+Transaction	รายการ
+Transactions	รายการ
+Transfer to	โอนไปยัง
+Try again	ลองอีกครั้ง
+Uncleared	ยังไม่ผ่านบัญชี
+Unhide Category	เลิกซ่อนหมวดหมู่
+Upload	อัปโหลด
+Waiting for desktop…	กำลังรอคอมพิวเตอร์…
+Wi-Fi Sync	ซิงค์ผ่าน Wi-Fi
+Amount to cover {0}	จำนวนเงินที่ต้องชดเชย: {0}
+Budget refreshed from Dropbox.	รีเฟรชงบประมาณจาก Dropbox แล้ว
+Budget refreshed from iCloud Drive.	รีเฟรชงบประมาณจาก iCloud Drive แล้ว
+Budget refreshed.	รีเฟรชงบประมาณแล้ว
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	ไม่พบโฟลเดอร์การตั้งค่าของคอมพิวเตอร์เครื่องนี้ จึงบันทึกการลงชื่อเข้าใช้คลาวด์ไม่ได้
+Choose a payee to rename it or combine others into it.	เลือกผู้รับเงินเพื่อเปลี่ยนชื่อ หรือรวมผู้รับเงินรายอื่นเข้าด้วยกัน
+Choose where to restore the budget	เลือกตำแหน่งที่จะกู้คืนงบประมาณ
+Close all master categories	ยุบกลุ่มหมวดหมู่ทั้งหมด
+Cloud budgets	งบประมาณบนคลาวด์
+Cloud sync failed: {0}	การซิงค์คลาวด์ล้มเหลว: {0}
+Combine payees	รวมผู้รับเงิน
+Copy to Dropbox with a new name	คัดลอกไปยัง Dropbox ด้วยชื่อใหม่
+Could not set up this computer’s budget identity.	ตั้งค่าข้อมูลประจำตัวงบประมาณของคอมพิวเตอร์เครื่องนี้ไม่ได้
+Cover Overspending…	ชดเชยยอดใช้จ่ายเกิน…
+Deleted {0}.	ลบ {0} แล้ว
+Downloading the budget from {0}…	กำลังดาวน์โหลดงบประมาณจาก {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	การลงชื่อเข้าใช้ Dropbox ต้องใช้คีย์แอปของแอป Dropbox ที่เข้าถึงไฟล์ได้ ให้ตั้งค่า OB_DROPBOX_APP_KEY ก่อนเปิด Jolly Budget
+Edit Account	แก้ไขบัญชี
+Edit Account…	แก้ไขบัญชี…
+End Wi-Fi pairing before opening another budget.	สิ้นสุดการจับคู่ผ่าน Wi-Fi ก่อนเปิดงบประมาณอื่น
+Enter details manually	ป้อนรายละเอียดด้วยตนเอง
+Export budget and register	ส่งออกงบประมาณและสมุดบัญชี
+Export budget and register (CSV, QIF)…	ส่งออกงบประมาณและสมุดบัญชี (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	ลงชื่อเข้าใช้ Dropbox ในเว็บเบราว์เซอร์ให้เสร็จ
+Finish signing in to Google Drive in your web browser.	ลงชื่อเข้าใช้ Google Drive ในเว็บเบราว์เซอร์ให้เสร็จ
+Looking for budgets in {0}…	กำลังค้นหางบประมาณใน {0}…
+Master category	กลุ่มหมวดหมู่
+Mobile budget synced.	ซิงค์งบประมาณบนมือถือแล้ว
+Month note saved.	บันทึกหมายเหตุประจำเดือนแล้ว
+New Budget	งบประมาณใหม่
+No category can cover the shortfall in this view.	ในมุมมองนี้ไม่มีหมวดหมู่ใดชดเชยส่วนที่ขาดได้
+On your phone, open Wi-Fi Sync and choose Start pairing.	บนโทรศัพท์ ให้เปิด ซิงค์ผ่าน Wi-Fi แล้วเลือก เริ่มจับคู่
+Only a category no transaction uses can be deleted.	ลบได้เฉพาะหมวดหมู่ที่ไม่มีรายการใดใช้อยู่
+Only an empty master category can be deleted.	ลบได้เฉพาะกลุ่มหมวดหมู่ที่ว่างเปล่า
+Open Dropbox budget…	เปิดงบประมาณจาก Dropbox…
+Open all master categories	ขยายกลุ่มหมวดหมู่ทั้งหมด
+Payee Settings	การตั้งค่าผู้รับเงิน
+Phone IP address	ที่อยู่ IP ของโทรศัพท์
+Phone passcode	รหัสสำหรับจับคู่ของโทรศัพท์
+Rename	เปลี่ยนชื่อ
+Rename, Note or Delete…	เปลี่ยนชื่อ หมายเหตุ หรือลบ…
+Renamed to {0}.	เปลี่ยนชื่อเป็น {0} แล้ว
+Restore budget ZIP	กู้คืนงบประมาณจาก ZIP
+Scan QR code	สแกนคิวอาร์โค้ด
+Sign in to {0} from the File menu to sync this budget.	ลงชื่อเข้าใช้ {0} จากเมนูไฟล์เพื่อซิงค์งบประมาณนี้
+Signed out of {0}.	ออกจากระบบ {0} แล้ว
+Syncing…	กำลังซิงค์…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	ตอนนี้งบประมาณอยู่ใน {0} {1} แล้ว Jolly Budget เปิดสำเนาบนคลาวด์และซิงค์ไว้ให้เป็นปัจจุบัน ใช้สำเนานี้ต่อไป ต้นฉบับบนคอมพิวเตอร์เครื่องนี้จะไม่มีการอัปเดตอีก
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	งบประมาณจะถูกอัปโหลดไปยัง {0} {1} และซิงค์ที่นั่นแทน {2} สำเนาใน {2} ยังอยู่ แต่จะไม่ได้รับการเปลี่ยนแปลงจากคอมพิวเตอร์เครื่องนี้อีก ย้ายอุปกรณ์อื่นของคุณไปใช้สำเนาใหม่ด้วย ไม่เช่นนั้นสองสำเนาจะไม่ตรงกัน
+Undo	เลิกทำ
+Uploading the budget to {0}…	กำลังอัปโหลดงบประมาณไปยัง {0}…
+Apply	นำไปใช้
+Swap with Payees	สลับกับผู้รับเงิน
++ Line	+ บรรทัด
+Close {0}?	ปิด {0} หรือไม่
+The account will move to Closed Accounts. Its transactions remain in the budget.	บัญชีจะย้ายไปอยู่ในบัญชีที่ปิดแล้ว รายการของบัญชียังคงอยู่ในงบประมาณ
+Imported and matched with a transaction you entered: approve it to accept the match	นำเข้าและจับคู่กับรายการที่คุณป้อนไว้แล้ว อนุมัติเพื่อยอมรับการจับคู่
+Entered automatically: approve it to accept it	ป้อนโดยอัตโนมัติ อนุมัติเพื่อยอมรับรายการนี้
+Open from Yandex Disk	เปิดจาก Yandex Disk
+Open from Yandex Disk…	เปิดจาก Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	ลงชื่อเข้าใช้ Yandex Disk ในเว็บเบราว์เซอร์ให้เสร็จ
+Sync Yandex Disk now	ซิงค์กับ Yandex Disk ตอนนี้
+No YNAB budgets were found in Yandex Disk /jolly-budget.	ไม่พบงบประมาณ YNAB ในโฟลเดอร์ /jolly-budget บน Yandex Disk
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	วางโฟลเดอร์ .ynab4 ของงบประมาณไว้ใน Yandex Disk /jolly-budget รอให้อัปโหลดเสร็จแล้วลองอีกครั้ง
+Save a Version	บันทึกเวอร์ชัน
+Version saved.	บันทึกเวอร์ชันแล้ว
+Open as a copy	เปิดเป็นสำเนา
+Open from Dropbox account…	เปิดจากบัญชี Dropbox…
+Open from local Dropbox folder…	เปิดจากโฟลเดอร์ Dropbox ในเครื่อง…
+(No Category)	(ไม่มีหมวดหมู่)
+1 transaction	1 รายการ
+Add a New Rename Rule	เพิ่มกฎการเปลี่ยนชื่อ
+Approve	อนุมัติ
+Autocomplete (all payees):	เติมอัตโนมัติ (ผู้รับเงินทั้งหมด):
+Automatically categorize this payee as:	จัดผู้รับเงินนี้เข้าหมวดหมู่โดยอัตโนมัติ:
+Categorize As	จัดเข้าหมวดหมู่
+Category changed.	เปลี่ยนหมวดหมู่แล้ว
+Changed the category of {0} transactions.	เปลี่ยนหมวดหมู่ของ {0} รายการแล้ว
+Click to rename	คลิกเพื่อเปลี่ยนชื่อ
+Combine {0} into {1}? Their transactions will be renamed.	รวม {0} เข้ากับ {1} หรือไม่ รายการของผู้รับเงินเหล่านั้นจะถูกเปลี่ยนชื่อ
+Combined {0} payees.	รวมผู้รับเงิน {0} รายแล้ว
+Contains	มีคำว่า
+Ends with	ลงท้ายด้วย
+For one transaction dated in the future.	สำหรับรายการเดียวที่ลงวันที่ในอนาคต
+Imported transactions can't be renamed to a transfer.	ไม่สามารถเปลี่ยนชื่อรายการที่นำเข้าเป็นการโอนได้
+Imported transactions named like this get this payee from now on.	จากนี้ไป รายการที่นำเข้าซึ่งมีชื่อแบบนี้จะได้รับผู้รับเงินนี้
+Is	ตรงกับ
+List and Autocomplete this payee	แสดงและเติมผู้รับเงินนี้อัตโนมัติ
+Make recurring…	ตั้งเป็นรายการประจำ…
+Match	จับคู่
+Matched. Approve it to accept the match.	จับคู่แล้ว อนุมัติรายการเพื่อยอมรับการจับคู่
+Matches: {0}	ตรงกัน: {0}
+Move to account	ย้ายไปบัญชี
+Move to scheduler…	ย้ายไปรายการตามกำหนด…
+Moved 1 transaction.	ย้าย 1 รายการแล้ว
+Moved to Scheduled Transactions.	ย้ายไปรายการตามกำหนดแล้ว
+Moved {0} transactions.	ย้าย {0} รายการแล้ว
+No other payee matches these rules.	ไม่มีผู้รับเงินรายอื่นที่ตรงกับกฎเหล่านี้
+Nothing to change.	ไม่มีอะไรต้องเปลี่ยน
+Nothing was moved.	ไม่มีอะไรถูกย้าย
+Only the rule is added; no payee changes name.	เพิ่มเฉพาะกฎ ไม่มีผู้รับเงินรายใดเปลี่ยนชื่อ
+Payee saved.	บันทึกผู้รับเงินแล้ว
+Payee settings…	การตั้งค่าผู้รับเงิน…
+Payees renamed: {0}	ผู้รับเงินที่เปลี่ยนชื่อ: {0}
+Reject (Delete)	ปฏิเสธ (ลบ)
+Remove this rule	นำกฎนี้ออก
+Rename Existing Payees	เปลี่ยนชื่อผู้รับเงินที่มีอยู่
+Rename Like Payees	เปลี่ยนชื่อผู้รับเงินที่คล้ายกัน
+Rename imported transactions to {0} if payee:	เปลี่ยนชื่อรายการที่นำเข้าเป็น {0} หากผู้รับเงิน:
+Rename like payees…	เปลี่ยนชื่อผู้รับเงินที่คล้ายกัน…
+Rename payees that	เปลี่ยนชื่อผู้รับเงินที่
+Rename rules saved.	บันทึกกฎการเปลี่ยนชื่อแล้ว
+Starts with	ขึ้นต้นด้วย
+That payee no longer exists.	ผู้รับเงินนี้ไม่มีอยู่แล้ว
+Their old names become rename rules.	ชื่อเดิมจะกลายเป็นกฎการเปลี่ยนชื่อ
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	เลือกรายการที่นำเข้าหนึ่งรายการและรายการที่ป้อนเองหนึ่งรายการ ในบัญชีเดียวกันและจำนวนเงินเท่ากัน
+Transfer payees can't be combined.	ไม่สามารถรวมผู้รับเงินของการโอนได้
+Transfers don't get a category automatically.	การโอนจะไม่ได้รับหมวดหมู่โดยอัตโนมัติ
+Unmatch	ยกเลิกการจับคู่
+Unmatched.	ยกเลิกการจับคู่แล้ว
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	เมื่อปิด ผู้รับเงินนี้จะไม่ถูกแนะนำขณะพิมพ์ รายการของผู้รับเงินนี้ยังคงเดิม
+Rename them to	เปลี่ยนชื่อเป็น
+(used in {0})	(ใช้ใน {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} รายการอยู่ที่เดิม (ผ่านบัญชีแล้ว หรือเป็นการโอนที่ย้ายไปที่นั่นไม่ได้)
+{0} payees will become one:	ผู้รับเงิน {0} รายจะรวมเป็นหนึ่ง:
+Back	ย้อนกลับ
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	ตรวจสอบสถานะการซิงค์ในแอปเดสก์ท็อปของผู้ให้บริการพื้นที่เก็บข้อมูล และทำให้งบประมาณทั้งหมดใช้งานแบบออฟไลน์ได้ รายละเอียด: {0}
+Close guide	ปิดคู่มือ
+Cloud sync	ซิงค์คลาวด์
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	ไม่สามารถเริ่มซิงค์คลาวด์ได้ ตรวจสอบโฟลเดอร์การตั้งค่าของแอป แล้วลงชื่อเข้าใช้อีกครั้งจากบัญชีคลาวด์
+Details	รายละเอียด
+Dismiss	ปิด
+Edit balance	แก้ไขยอดคงเหลือ
+Is {0} your starting balance?	{0} คือยอดยกมาของคุณใช่ไหม
+Keep zero balance	คงยอดเป็นศูนย์
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	ตรวจสอบว่าคุณลงชื่อเข้าใช้บัญชีที่ถูกต้อง และแพ็กเกจ .ynab4 ทั้งชุดอยู่ในโฟลเดอร์ jolly-budget ของตัวเอง
+Personal/Family	ส่วนตัว/ครอบครัว
+Small Business	ธุรกิจขนาดเล็ก
+Start walkthrough	เริ่มทัวร์
+Starting categories	หมวดหมู่เริ่มต้น
+Step {0} of {1}	ขั้นที่ {0} จาก {1}
+Take a short tour of categories, accounts, and planning your first month.	ทัวร์สั้น ๆ เกี่ยวกับหมวดหมู่ บัญชี และการวางแผนเดือนแรกของคุณ
+The app settings folder is unavailable.	โฟลเดอร์การตั้งค่าของแอปไม่พร้อมใช้งาน
+You can keep this balance or go back and enter another amount.	คุณจะคงยอดนี้ไว้ หรือย้อนกลับไปใส่จำนวนอื่นก็ได้
+Your new budget is ready	งบประมาณใหม่ของคุณพร้อมแล้ว
+Date of Current Balance:	วันที่ของยอดคงเหลือปัจจุบัน:
+You can always change this later	คุณเปลี่ยนค่านี้ภายหลังได้เสมอ
+Select an Account Type…	เลือกประเภทบัญชี…
+This account should affect my budget	บัญชีนี้มีผลต่องบประมาณของฉัน
+This account should not affect my budget	บัญชีนี้ไม่มีผลต่องบประมาณของฉัน
+Edit category	แก้ไขหมวดหมู่
+Hide this category	ซ่อนหมวดหมู่นี้
+Delete this category	ลบหมวดหมู่นี้
+Delete Note	ลบหมายเหตุ
+Click to add a note here	คลิกเพื่อเพิ่มหมายเหตุที่นี่
+Edit Payees	แก้ไขผู้รับเงิน
+Budget Categories	หมวดหมู่งบประมาณ
+What date do you want to reconcile against?	คุณต้องการกระทบยอด ณ วันที่ใด?
+What is your account balance on that date?	ยอดคงเหลือในบัญชี ณ วันนั้นเป็นเท่าใด?
+Fill in all empty budget cells with:	เติมช่องงบประมาณที่ว่างทั้งหมดด้วย:
+Remove Flag	เอาธงออก
+Create a New Account	เพิ่มบัญชีใหม่
+Budget Account	บัญชีในงบประมาณ
+Off-Budget	บัญชีนอกงบประมาณ
+Add Category	เพิ่มหมวดหมู่
+Memorized Payees	ผู้รับเงินที่บันทึกไว้
+Budget values used last month	ยอดจัดสรรของเดือนที่แล้ว
+Average outflows for the last {0} months	เงินออกเฉลี่ยใน {0} เดือนล่าสุด
+Average outflows for the last year	เงินออกเฉลี่ยใน 12 เดือนล่าสุด
+Name:	ชื่อ:
+Current Balance:	ยอดคงเหลือปัจจุบัน:
+Type:	ประเภท:
+Go to Accounts	ไปที่บัญชี
+Go to Budget	ไปที่งบประมาณ
+Go to Reports	ไปที่รายงาน
+Go to Payee Settings	ไปที่การตั้งค่าผู้รับเงิน
+Help	ช่วยเหลือ
+User Guide (English)	คู่มือผู้ใช้ (ภาษาอังกฤษ)
+Getting Started	เริ่มต้นใช้งาน
+About {0}	เกี่ยวกับ {0}
+Quit {0}	ออกจาก {0}
+Hide {0}	ซ่อน {0}
+Hide Others	ซ่อนรายการอื่น
+Services	บริการ
+Window	หน้าต่าง
+Minimize	ย่อหน้าต่าง
+Zoom	ซูม
+Meet your budget	ทำความรู้จักงบประมาณของคุณ
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	“จัดสรรแล้ว” คือเงินที่คุณจัดสรร “เงินออก” คือเงินที่คุณใช้ และ “ยอดคงเหลือ” คือเงินที่เหลืออยู่
+Choose your categories	เลือกหมวดหมู่ของคุณ
+Expand a group to see its categories. Use + to add a group or category.	ขยายกลุ่มเพื่อดูหมวดหมู่ และใช้ + เพื่อเพิ่มกลุ่มหรือหมวดหมู่
+Add your first account	เพิ่มบัญชีแรกของคุณ
+Add an on-budget account with its current balance and date to continue.	เพิ่มบัญชีในงบประมาณพร้อมยอดปัจจุบันและวันที่เพื่อดำเนินการต่อ
+Check the starting balance	ตรวจสอบยอดเริ่มต้น
+Check the account’s starting balance in its register.	ตรวจสอบยอดเริ่มต้นของบัญชีในทะเบียนรายการ
+Give Every Dollar a Job	มอบหน้าที่ให้เงินทุกบาท
+Assign money in the Budgeted column, starting with what you need before payday.	จัดสรรเงินในคอลัมน์ “จัดสรรแล้ว” โดยเริ่มจากสิ่งที่จำเป็นก่อนวันเงินเดือนออก
+Save for a Rainy Day	ออมไว้ยามจำเป็น
+Set aside a little each month for future bills. Unspent amounts carry forward.	กันเงินไว้เล็กน้อยทุกเดือนสำหรับบิลในอนาคต เงินที่ไม่ได้ใช้จะยกยอดไป
+Roll with the Punches	ปรับตัวตามสถานการณ์
+Open an overspent category’s balance and use Cover Overspending to move money.	เปิดยอดคงเหลือของหมวดหมู่ที่ใช้เกิน แล้วใช้ “ชดเชยยอดใช้จ่ายเกิน” เพื่อย้ายเงิน
+Live on Last Month’s Income	ใช้ชีวิตด้วยรายได้ของเดือนที่แล้ว
+After covering this month’s bills, set aside what you can for next month.	เมื่อจ่ายบิลเดือนนี้ครบแล้ว ให้กันเงินเท่าที่ทำได้ไว้สำหรับเดือนถัดไป
+Next	ถัดไป
+Account saved.	บันทึกบัญชีแล้ว
+Category saved.	บันทึกหมวดหมู่แล้ว
+Scheduled transaction saved.	บันทึกรายการตามกำหนดแล้ว
+Scheduled transaction deleted.	ลบรายการตามกำหนดแล้ว
+Transaction added.	เพิ่มรายการแล้ว
+Transactions approved: {0}	รายการที่อนุมัติ: {0}
+Transactions updated: {0}	รายการที่อัปเดต: {0}
+Transactions deleted: {0}	รายการที่ลบ: {0}
+Transactions restored: {0}	รายการที่กู้คืน: {0}
+Account closed.	ปิดบัญชีแล้ว
+Account reopened.	เปิดบัญชีอีกครั้งแล้ว
+Category hidden.	ซ่อนหมวดหมู่แล้ว
+Category restored.	กู้คืนหมวดหมู่แล้ว
+Budgeted {0} in {1}.	จัดสรร {0} สำหรับ {1} แล้ว
+Covered {0} from another category.	ชดเชย {0} จากหมวดหมู่อื่นแล้ว
+Moved {0} between categories.	ย้าย {0} ระหว่างหมวดหมู่แล้ว
+Overspending will come out of next month’s Available to Budget.	ยอดใช้จ่ายเกินจะหักจากเงินที่จัดสรรได้ในเดือนถัดไป
+Overspending will carry forward in this category.	ยอดใช้จ่ายเกินจะยกไปในหมวดหมู่นี้
+Exported to {0}.	ส่งออกไปยัง {0} แล้ว
+Could not export: {0}	ส่งออกไม่ได้: {0}
+Could not import: {0}	นำเข้าไม่ได้: {0}
+Could not read {0}.	อ่าน {0} ไม่ได้
+No transactions to import in {0}.	ไม่มีรายการให้นำเข้าใน {0}
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget อ่านวันที่ในไฟล์นี้ไม่ได้ โปรดใช้ MM/DD/YYYY, DD/MM/YYYY หรือ YYYY/MM/DD
+Open a budget before importing a bank file.	เปิดงบประมาณก่อนนำเข้าไฟล์ธนาคาร
+Transactions to import: {0}	รายการที่จะนำเข้า: {0}
+Choose an account…	เลือกบัญชี…
+Reconciled transactions: {0}. Reconciled up to {1}.	รายการที่กระทบยอดแล้ว: {0} กระทบยอดถึง {1}
+A balance adjustment was added for the difference.	เพิ่มรายการปรับยอดสำหรับส่วนต่างแล้ว
+Could not restore the budget ZIP: {0}	กู้คืนงบประมาณจาก ZIP ไม่ได้: {0}
+Could not create the budget: {0}	สร้างงบประมาณไม่ได้: {0}
+Pick an account.	โปรดเลือกบัญชี
+Pick the account to transfer to.	โปรดเลือกบัญชีที่จะโอนไป
+Choose how often it repeats.	โปรดเลือกความถี่ในการทำซ้ำ
+Enter an outflow or an inflow.	โปรดใส่เงินออกหรือเงินเข้า
+Enter the amount to transfer as an outflow.	โปรดใส่จำนวนเงินที่จะโอนเป็นเงินออก
+Enter a signed amount on each split line.	โปรดใส่จำนวนเงินพร้อมเครื่องหมายในทุกแถวที่แบ่ง
+Split amounts must add up to {0}.	จำนวนเงินที่แบ่งต้องรวมกันได้ {0}
+The date should look like {0}.	วันที่ควรมีรูปแบบ {0}
+Give the account a name.	โปรดตั้งชื่อบัญชี
+This transaction has changed. Open it again to edit it.	รายการนี้เปลี่ยนไปแล้ว โปรดเปิดอีกครั้งเพื่อแก้ไข
+Cleared: click to mark uncleared	ผ่านบัญชีแล้ว: คลิกเพื่อทำเครื่องหมายว่ายังไม่ผ่านบัญชี
+Uncleared: click to mark cleared	ยังไม่ผ่านบัญชี: คลิกเพื่อทำเครื่องหมายว่าผ่านบัญชีแล้ว
+Edit Scheduled Transaction	แก้ไขรายการตามกำหนด
+Save and add another	บันทึกและเพิ่มอีกรายการ
+To account…	ไปยังบัญชี…
+From account…	จากบัญชี…
+Bank:	ธนาคาร:
+Yours:	ของคุณ:
+No spending in this timeframe	ไม่มีการใช้จ่ายในช่วงเวลานี้
+Could not save: {0}	บันทึกไม่ได้: {0}
+Saved to {0}.	บันทึกไปยัง {0} แล้ว
+Could not open cloud budgets	เปิดงบประมาณบนคลาวด์ไม่ได้
+Could not download the budget	ดาวน์โหลดงบประมาณไม่ได้
+Could not upload the budget	อัปโหลดงบประมาณไม่ได้
+The provider did not authorize this connection. Sign in again and approve access in your browser.	ผู้ให้บริการไม่อนุญาตการเชื่อมต่อนี้ โปรดลงชื่อเข้าใช้อีกครั้งและอนุมัติการเข้าถึงในเบราว์เซอร์
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	ผู้ให้บริการปฏิเสธการเข้าถึง โปรดตรวจสอบว่าคุณมีสิทธิ์อ่านและเขียนงบประมาณ หรือลงชื่อเข้าใช้ด้วยบัญชีที่เป็นเจ้าของ
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	มีงบประมาณชื่อนี้บนคลาวด์อยู่แล้ว โปรดเปิดสำเนาที่มีอยู่ หรือตั้งชื่ออื่นให้งบประมาณในเครื่องก่อนอัปโหลด
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	ไม่พบไฟล์ที่จำเป็น โปรดตรวจสอบว่าแพ็กเกจ .ynab4 ครบถ้วนอยู่บนคลาวด์และไม่ได้ถูกย้ายหรือลบ
+The provider has run out of storage. Free space in your cloud account, then try again.	พื้นที่จัดเก็บของผู้ให้บริการเต็ม โปรดเพิ่มพื้นที่ว่างในบัญชีคลาวด์แล้วลองอีกครั้ง
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	ผู้ให้บริการไม่พร้อมใช้งานชั่วคราวหรือกำลังจำกัดคำขอ โปรดรอสักครู่แล้วลองอีกครั้ง
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget ติดต่อผู้ให้บริการไม่ได้ โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	งบประมาณบนคลาวด์เปลี่ยนไปขณะที่ Jolly Budget กำลังทำงาน โปรดรอให้อุปกรณ์อื่นซิงค์เสร็จแล้วลองอีกครั้ง
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	เบราว์เซอร์ไม่ได้กลับมาที่ Jolly Budget โปรดปิดหน้าต่างลงชื่อเข้าใช้อื่นแล้วลองอีกครั้ง หากผู้ให้บริการแจ้งข้อผิดพลาดการเปลี่ยนเส้นทาง โปรดส่งรายละเอียดให้ฝ่ายสนับสนุน
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget เขียนลงคอมพิวเตอร์นี้ไม่ได้ โปรดตรวจสอบพื้นที่ดิสก์และสิทธิ์เขียนในโฟลเดอร์งบประมาณหรือการตั้งค่า
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	การทำงานบนคลาวด์หยุดโดยไม่คาดคิด โปรดลองอีกครั้ง หากหยุดอีก โปรดส่งรายละเอียดให้ฝ่ายสนับสนุน
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	โปรดตรวจสอบว่าคุณเปิดงบประมาณในบัญชีคลาวด์ได้แล้วลองอีกครั้ง หากยังมีปัญหา โปรดส่งรายละเอียดให้ฝ่ายสนับสนุน
+Open a cloud budget	เปิดงบประมาณบนคลาวด์
+No budgets found	ไม่พบงบประมาณ
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	อัปโหลดงบประมาณจาก Jolly Budget และลงชื่อเข้าใช้ด้วยบัญชี Google เดียวกันในทุกอุปกรณ์
+Check cloud folder	ตรวจสอบโฟลเดอร์คลาวด์
+Move cloud budget	ย้ายงบประมาณบนคลาวด์
+Find existing budget	ค้นหางบประมาณที่มีอยู่
+Sign in again	ลงชื่อเข้าใช้อีกครั้ง
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	โฟลเดอร์ iCloud ที่แชร์ของ Jolly Budget ไม่พร้อมใช้งาน โปรดเปิดใช้ iCloud Drive บน Mac เครื่องนี้ แล้วเปิด Jolly Budget บน iPhone หรือ iPad ด้วยบัญชี Apple เดียวกัน
+Enter the phone’s local IPv4 address.	ใส่ที่อยู่ IPv4 ภายในของโทรศัพท์
+Enter the eight-character passcode shown on the phone.	ใส่รหัสสำหรับจับคู่แปดตัวอักษรที่แสดงบนโทรศัพท์
+Wi-Fi pairing expired.	การจับคู่ Wi-Fi หมดอายุแล้ว
+Could not open the user guide.	เปิดคู่มือผู้ใช้ไม่ได้
+Previous topic	หัวข้อก่อนหน้า
+Saving…	กำลังบันทึก…
+Rename budget	เปลี่ยนชื่องบประมาณ
+My budget	งบประมาณของฉัน
+This budget is read-only.	งบประมาณนี้อ่านได้อย่างเดียว
+The cloud upload is still pending.	การอัปโหลดไปยังคลาวด์ยังค้างอยู่
+The synced budget changed. This transaction is outside the current filter.	งบประมาณที่ซิงค์เปลี่ยนไปแล้ว รายการนี้อยู่นอกตัวกรองปัจจุบัน
+Enter at least two splits that add up to the transaction amount.	ใส่อย่างน้อยสองส่วนที่รวมกันเท่ากับจำนวนเงินของรายการ
+Frequency unavailable	ไม่มีข้อมูลความถี่
+Getting location…	กำลังหาตำแหน่ง…
+Find nearby	ค้นหาใกล้เคียง
+No saved payees are nearby.	ไม่มีผู้รับเงินที่บันทึกไว้ใกล้เคียง
+No saved payee locations for this budget.	ไม่มีตำแหน่งผู้รับเงินที่บันทึกไว้สำหรับงบประมาณนี้
+Location saved for {0} on this device.	บันทึกตำแหน่งของ {0} ในอุปกรณ์นี้แล้ว
+Could not complete the location action. You can still choose or enter a payee.	ดำเนินการเกี่ยวกับตำแหน่งไม่สำเร็จ คุณยังเลือกหรือใส่ผู้รับเงินได้
+Remove from ZIP copy	นำออกจากสำเนา ZIP
+Remove transaction from the exported copy?	นำรายการออกจากสำเนาที่ส่งออกหรือไม่
+iCloud Drive is not available.	iCloud Drive ไม่พร้อมใช้งาน
+A different budget with the same name already exists in /jolly-budget.	มีงบประมาณอื่นชื่อเดียวกันอยู่แล้วใน /jolly-budget
+category.MasterCategory/__PreYNABDebtMaster__	ภาษี ก่อนที่คุณจะเริ่มทํางบประมาณ
+Turquoise	เทอร์ควอยซ์
+Indigo	คราม
+Graphite	กราไฟต์
+Sign in to {0}…	ลงชื่อเข้าใช้ {0}…
+Stop syncing…	หยุดซิงค์…
+Stop syncing this budget	หยุดซิงค์งบประมาณนี้
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	ระบบจะบันทึกสำเนาไว้ในโฟลเดอร์ที่คุณเลือกแล้วเปิดสำเนานั้น สำเนาใน {0} จะยังอยู่ แต่จะไม่ได้รับการเปลี่ยนแปลงจากคอมพิวเตอร์เครื่องนี้อีก
+Changes made on other devices since the last sync aren’t included.	ไม่รวมการเปลี่ยนแปลงที่ทำบนอุปกรณ์อื่นหลังจากการซิงค์ครั้งล่าสุด
+Signed in to {0}.	ลงชื่อเข้าใช้ {0} แล้ว
+This budget is now only on this computer, in {0}.	ตอนนี้งบประมาณนี้อยู่บนคอมพิวเตอร์เครื่องนี้เท่านั้น ที่ {0}
+Choose folder…	เลือกโฟลเดอร์…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	เลือกโฟลเดอร์ที่ Dropbox หรือ iCloud Drive ไม่ได้ซิงค์

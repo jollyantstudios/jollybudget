@@ -1,0 +1,12 @@
+[package]
+name = "ob-model"
+description = "Data model for YNAB 4 compatible budgets: entities, IDs, money, dates, version vectors"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true

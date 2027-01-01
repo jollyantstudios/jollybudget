@@ -1,0 +1,225 @@
+Add budget	Költségvetés hozzáadása
+App lock	Alkalmazászár
+Camera unavailable. Allow camera access to scan the pairing code.	A kamera nem érhető el. A párosítási kód beolvasásához engedélyezze a kamera használatát.
+Check number (optional)	Csekkszám (nem kötelező)
+Could not confirm the cloud edit. Sync before trying again.	A felhőben végzett módosítás nem erősíthető meg. Újrapróbálkozás előtt szinkronizáljon.
+Edit queued transaction	Várakozó tranzakció szerkesztése
+Edit synced budget	Szinkronizált költségvetés szerkesztése
+Import budget ZIP	Költségvetés importálása ZIP-ből
+Import from iCloud Drive	Importálás az iCloud Drive-ról
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	A számítógépes Jolly Budgetben válassza a Fájl → Párosítás telefonnal Wi-Fi-n keresztül menüpontot.
+Light Sidebar	Világos oldalsáv
+Nearby payees	Közeli kedvezményezettek
+No YNAB budgets were found in Google Drive /jolly-budget.	A Google Drive /jolly-budget mappájában nincsenek YNAB-költségvetések.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	Az iCloud Drive /jolly-budget mappájában nincsenek YNAB-költségvetések.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Helyezze a költségvetés .ynab4 mappáját az iCloud Drive › Jolly Budget › jolly-budget mappába. Várja meg a feltöltés végét, majd próbálja újra.
+Remove this transaction from the synced budget?	Eltávolítja ezt a tranzakciót a szinkronizált költségvetésből?
+Saved payee locations	Kedvezményezettek mentett helyei
+Select a Google Drive budget	Költségvetés kiválasztása a Google Drive-ról
+Select an iCloud Drive budget	Költségvetés kiválasztása az iCloud Drive-ról
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Indítsa el a párosítást a telefon IP-címének és hozzáférési kódjának megjelenítéséhez. Adja meg ezeket a számítógépes Jolly Budgetben vagy a YNAB 4-ben.
+Starting…	Indítás…
+Sync iCloud Drive now	Szinkronizálás az iCloud Drive-val most
+The source category cannot cover {0}.	A forráskategória nem fedezi ezt az összeget: {0}.
+The synced budget changed. Reopen the editor and try again.	A szinkronizált költségvetés megváltozott. Nyissa meg újra a szerkesztőt, és próbálja újra.
+This category has no overspending.	Ebben a kategóriában nincs túlköltés.
+Use last month’s allocation	Az előző havi felosztás használata
+Use last month’s net spending	Az előző havi nettó kiadás használata
+iCloud Drive budget synced.	Az iCloud Drive-on tárolt költségvetés szinkronizálva.
+{0} queued · {1} awaiting desktop snapshot	Sorban áll: {0} · a számítógépes költségvetésmásolatra vár: {1}
+Action	Cselekmény
+Add transaction in this category	Adjon tranzakciót e kategóriába
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Ha engedélyezte a Dropbox-ot, térjen vissza ide, és takarítsa be a kódot, amit a Dropbox megjelenít.
+Amount to move	Áthelyezendő pénzösszeg
+Approve	Jóváhagyás
+Authorization code	Hivatalos kód
+Authorization link copied	A jogosultsági hivatkozás másolat
+Authorize Dropbox	Adjon hozzáférést a Dropboxhoz
+Back up now	Biztonsági mentés most
+Carry in this category	E kategóriában előzetes túlmenő kiadások
+Check the desktop register	Ellenőrizze a tranzakciós nyilvántartást a számítógépes alkalmazásban
+Checking Dropbox…	Ellenőriztem a Dropbox változásait…
+Choose budget month	Válassza ki a költségvetési hónapot
+Choose payee	Válassza ki a kedvezményezett
+Choose the phone’s Wi-Fi address	Válassza ki a telefon Wi-Fi címét
+Choose {0}	Kiválasztás: {0}
+Clear search and filters	Újraállítsa a keresést és az összes szűrőt
+Clear sent batch	A már elküldött tranzakciók nyilvántartását eltávolítsa.
+Cloud recovery copy saved.	A felhő helyreállítási másolat mentve.
+Connect this phone to Wi-Fi first.	Először csatlakoztassa a telefont a Wi-Fi-hez.
+Connected to Dropbox	Kapcsolat Dropbox-hoz
+Copy authorization link	Másolja a engedélyezési hivatkozást a pincérre
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Kopírozza a költségvetését a Dropbox-ra a desktop alkalmazásból, várja meg a Dropbox szinkronizálását, és ellenőrizze, hogy mindkét eszköz ugyanazt a Dropbox-fiókot használja-e.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Nem tudott csatlakozni a Jolly Budget-hez a számítógépen. Ellenőrizze a Wi-Fi-t, és szkennelje az új kódot.
+Could not export the edited budget ZIP.	Nem tudott exportálni a szerkesztett költségvetési ZIP-t.
+Could not import the cloud budget.	Nem tudtam importálni a felhő költségvetést.
+Could not link your Dropbox account.	Nem tudott összekapcsolni a Dropbox fiókodat.
+Could not listen on Wi-Fi port {0}.	Nem hallottam a Wi-Fi {0}-as portot.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Nem tudtam kinyitni a Dropboxot. Másolja le a jogosultsági linket és nyissa ki a böngészőjében.
+Could not open the budget from Dropbox.	Nem nyithatom meg a Dropbox-ból a költségvetést.
+Could not read saved locations.	Nem tudtam olvasni a mentett helyeket.
+Could not read the app lock setting.	Nem tudtam elolvasni az app zár beállítását.
+Could not refresh the budget from Dropbox.	A Dropbox nem frissítette a költségvetést.
+Could not register this phone with the Dropbox budget.	Nem tudtuk ezt a telefont beírni a Dropbox költségvetésébe.
+Could not remove the saved location.	Nem tudom eltávolítani a mentett helyet.
+Could not save the app lock setting.	Nem menthettem meg az app zár beállítását.
+Could not save the appearance preference.	Nem menthettem meg a megjelenési preferenciát.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Nem sikerült a helyreállítási másolatot a felhőbe menteni. Próbáld meg a „Biztonsági mentés most” lehetőséget a(z) „Beállítások” menüben.
+Could not save the cloud sync preference.	Nem menthettem meg a felhő szinkronizációs preferenciát.
+Could not save the language preference.	Nem menthettem meg a nyelvi preferenciát.
+Could not save the transaction queue.	Nem mentettem meg a tranzakciós sorot.
+Could not send the queued transactions to Dropbox.	Nem tudták elküldeni a sorban lévő tranzakciókat a Dropbox-ra.
+Deduct from Available to Budget	A költségvetéshez rendelkezésre álló összegből levonás
+Desktop budget received.	A számítógép költségvetése érkezett.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Az asztali számítógép nem működik Wi-Fi-szinkronizálásban. Ellenőrizze, hogy ugyanaz a költségvetés nyitva van-e, és szkennelje az új kódot.
+Desktop did not confirm the transaction queue.	Az asztali nem erősítette meg a tranzakciós sorrendet.
+Desktop did not request the transaction queue.	A Desktop nem kért a tranzakciós sorot.
+Desktop disconnected before receiving the response.	Az asztali leválasztás a válasz beérkezésének előtt.
+Desktop upload timed out.	A számítógép túl sokáig tartott, hogy feltöltse a költségvetést.
+Device authentication could not finish ({0}). Try again.	A készülék hitelesítése nem sikerült befejezni ({0}). Próbáld meg újra!
+Device authentication was canceled.	A készülék hitelesítését törölték.
+Disconnect Dropbox for this session	Kapcsolja le a Dropbox-ot a jelen üléshez
+Download a budget from Dropbox. Phone edits stay in the local queue.	Letöltsd le egy költségvetést a Dropboxról. A telefon szerkesztése a helyi sorban marad.
+Dropbox app key	Dropbox alkalmazás kulcsa
+Dropbox budget downloaded.	Dropbox költségvetés letöltött.
+Dropbox budget synced.	A Dropbox költségvetése szinkronizált.
+Dropbox did not accept the authorization code. Start authorization again.	A Dropbox nem fogadta el a jogosultsági kódot. Kezdjük újra a felhatalmazást.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	A Dropbox nem tért vissza a Jolly Budget-re. Engedje meg, hogy böngészőjében megnyissák a linkeket az alkalmazásokban, vagy használja a kézi engedélyezési kódot.
+Edit budget ZIP	A költségvetés ZIP-jét szerkesztse
+Edit transactions in ZIP	A ZIP-ben történő tranzakciók szerkesztése
+Edited budget ZIP exported.	A kivitelt költségvetési ZIP.
+Enter a month in YYYY-MM format	Adjon be egy hónapot YYYY-MM formátumban
+Enter a valid amount, including zero	Adjon be egy érvényes összeget, beleértve a nullát
+Enter due transactions and export ZIP	A fizetendő tranzakciók bejegyzése és az export ZIP
+Enter scheduled transactions in ZIP	Bejegyzés a bejegyzett tranzakcióknak a ZIP-ben
+Expected a multipart YNAB 4 upload.	A YNAB 4-ből való feltöltésnek a több részleges formátumot kell használni.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Készítsd be a Dropbox engedélyezést, majd térj vissza a Jolly Budget-re.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	A küldött Wi-Fi csomag átvizsgálását fejezze be, mielőtt frissíti a Dropbox-ot.
+Forget	A mentett helyiség törlése
+Forget this location	Törölje meg ezt a mentett helyet
+Forget this location for {0}?	Törölje el a {0} mentett helyét?
+From category	Forráskategória
+From the last desktop snapshot. Manage schedules in the desktop application.	A legutóbbi asztali pillanatképből. Az ütemezett tranzakciókat az asztali alkalmazásban kezelheti.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Ha egyik elküldött tranzakció sem érkezett meg, tedd őket újra a várólistára. Ha mind megérkezett és látható a költségvetés legutóbbi másolatában, töröld az elküldött tranzakciók listáját. Egyébként hagyd őket függőben.
+Import from Dropbox	A Dropbox-ból import
+Import from Google Drive	Google Drive-ból importáljuk
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	A YNAB 4-ben a szinkronizálás előtt {0}-ot kell kinyitni. A legacy asztali ügyfél a sorban lévő tranzakciókat kér, mielőtt feltölti a pillanatnyilvántartást.
+Last Dropbox download	A legújabb letöltés a Dropboxról
+Last Wi-Fi sync	Utolsó Wi-Fi szinkronizáció
+Left to allocate	A megkülönböztetendő összeg
+Link Account	Kapcsolja össze Dropbox fiókját
+Link your Dropbox account again.	Kapcsold vissza a Dropbox fiókodat.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Kapcsold vissza a Dropbox fiókodat. A módosítások elküldéséhez a Dropbox-hoz történő íráshoz engedély szükséges.
+Manage locations saved on this device	A készülékben tárolt helyek kezelése
+Month (YYYY-MM)	Hónap (YYYY-MM)
+Needs desktop approval	Az asztali alkalmazásban várja a jóváhagyást
+New total budgeted	Új költségvetésből származó teljes összeg
+Newest first	Legújabbak elöl
+Next year	Következő év
+No YNAB budgets were found in Dropbox /jolly-budget.	A Dropbox /jolly-budget-ben nem találtak YNAB költségvetéseket.
+No locations saved on this device.	Nincs hely a készülékben.
+No payee	Nincs kiválasztott kedvezményezett
+No scheduled transactions in the latest snapshot.	A legújabb pillanatnyilvánításban nincs tervezett tranzakció.
+No transactions	Tranzakciók nélkül
+Oldest first	Legrégebbiek elöl
+Open Dropbox again	Nyisd meg újra a Dropbox-ot
+Over-allocated	A rendelkezésre állónál nagyobb összeg
+Overspending treatment	Túlköltés kezelése
+Pairing session ended.	A párolás befejeződött.
+Paste authorization code	A engedélyezési kódot tekerjük be
+Previous year	Előző év
+Queue again	Adja meg újra a szinkronizációs sorot
+Queued	Sorban áll
+Receiving desktop budget…	A költségvetést a számítógépről kapom…
+Refresh from Dropbox	Kapjon meg a legújabb változást a Dropbox-ból
+Register again	Regisztráld újra ezt a telefont.
+Remove	Törlés
+Remove queued transaction?	El kell távolítani ezt a tranzakciót a szinkronizációs sorból?
+Removing a transfer also removes its linked entry.	A transfer eltávolítása a kapcsolódó bejegyzést is eltávolítja.
+Rename active budget	Aktíva költségvetés átnevezése
+Restore cloud recovery file	A felhő helyreállítási fájlt helyreállítani
+Review sent transactions	A küldött tranzakciók felülvizsgálata
+Review sent transactions before starting another Wi-Fi sync.	Ellenőrizd az elküldött tranzakciókat, mielőtt egy újabb Wi-Fi szinkronizációt indítanád.
+Save line	Állítsa meg a megosztott vonalt
+Save payee location	Tartsa meg a kedvezményezett helyét
+Scheduled transaction	Tervezett tranzakció
+Search or enter a payee	Keresni vagy belépni a kedvezményezett
+Select a Dropbox budget	Válassza ki a Dropbox költségvetést
+Send queued transactions?	Küldj sorban lévő tranzakciókat?
+Sent	Elküldve
+Set up a screen lock in your device settings first.	Először állítson be egy képernyő zárat a készülék beállításaiban.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	A többi eszközön lévő változások még mindig feltöltődnek. A következő frissítésen importáljuk.
+Split line	Felosztási sor
+Sync Dropbox now	Szinkronizálja a Dropbox-ot
+Sync Google Drive now	Szinkronizáljuk a Google Drive-ot most
+Sync failed. Your last saved budget is still available.	A szinkronizáció nem sikerült. Az utolsó megtakarított költségvetésed még mindig rendelkezésre áll.
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	A Dropbox költségvetése már nem áll rendelkezésre. Nyissa ki az Importot a Dropboxból, hogy frissítse a listát.
+The Wi-Fi transaction queue is too large.	A Wi-Fi tranzakciós sor túl nagy.
+The desktop snapshot exceeds 64 MB.	Az asztali pillanatnyomtatás 64 MB-t meghaladja.
+The desktop upload has an invalid boundary.	A számítógépről való feltöltés nem érvényes több részleges határ.
+The desktop upload was incomplete.	Az asztali feltöltés nem volt teljes.
+The exported copy will include all occurrences due through {0}.	Az exportált másolat tartalmazza a {0}-as időszakig előforduló összes előfordulást.
+The linked Dropbox folder is missing.	A kapcsolódó mappát nem találták a Dropbox-ban.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	A kapcsolódó Dropbox mappát hiányzik. Nyissa meg a Megtartott költségvetéseket, és válassza ki az Import a Dropboxból, hogy kiválassza a helyettesítőt. A megtakarított költségvetésed és a folyamatban lévő tranzakciók még mindig ezen a készüléken vannak.
+The saved budget could not be opened.	Nem sikerült megnyitni a mentett költségvetést.
+The upload did not contain syncFile.ynab4.	A feltöltés nem tartalmazta a syncFile.ynab4-et.
+This phone is registered with the budget again.	Ez a telefon újra a költségvetésbe került.
+To category	Célkategória
+Transaction export requested by desktop.	Az ügyletek exportját a számítógépes asztalnál kérjük.
+Transfer from {0}	Átutalás erről a számláról: {0}
+Transfer to {0}	Átutalás erre a számlára: {0}
+Try automatic authorization	Próbálja ki az automatikus engedélyezést
+Unlock Jolly Budget	Nyissa ki a Jolly Budget-es alkalmazást
+Unlock the phone with your device PIN or password, then try again.	Nyissa ki a telefont a készülék PIN-jével vagy jelszóval, majd próbáld meg újra.
+Use a manual authorization code	Használjon kézi engedélyezési kódot
+Use previous month’s setting	Használja az előző hónapok beállítását
+Use “{0}”	Használja {0}
+Verify your identity to enable app lock	Ellenőrizze az Ön személyazonosságát, hogy engedélyezze az alkalmazás bezárását
+Verify your identity to turn off app lock	Ellenőrizze a személyazonosságát, hogy kikapcsolja az alkalmazást.
+Wi-Fi connection interrupted.	A Wi-Fi kapcsolat megszakadt.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	Az iCloud Drive nem áll rendelkezésre. Jelentkezzen be az iCloud-ba, és vezesse be az iCloud Drive-ot a Jolly Budget-re a beállításokban.
+{0} (active)	{0} (aktív)
+{0} flag	Jelölő: {0}
+Discard	Elvetés
+Keep editing	Szerkesztés folytatása
+Discard budget changes?	Elveti a költségvetés módosításait?
+Discard transaction changes?	Elveti a tranzakció módosításait?
+{0} carries into next month	{0} átkerül a következő hónapra
+A budget write is already in progress.	A költségvetés mentése már folyamatban van.
+A location update is already in progress.	A hely frissítése már folyamatban van.
+A queued transaction has no matching account.	Egy sorban álló tranzakcióhoz nem tartozik egyező számla.
+Allow location access in your device settings to find nearby payees.	A közeli kedvezményezettek megkereséséhez engedélyezze a helyhozzáférést az eszköz beállításaiban.
+Budget archive is larger than 64 MB.	A költségvetés-archívum nagyobb 64 MB-nál.
+Choose a Jolly Budget recovery file.	Válasszon egy Jolly Budget helyreállítási fájlt.
+Cloud budget file is too large.	A felhős költségvetésfájl túl nagy.
+Cloud package contains ambiguous file names.	A felhős csomag nem egyértelmű fájlneveket tartalmaz.
+Cloud package is nested too deeply.	A felhős csomagban túl sok egymásba ágyazott mappa van.
+Could not open the cloud backup folder.	Nem sikerült megnyitni a felhős biztonsági mentések mappáját.
+Could not register this device. Try again.	Nem sikerült regisztrálni ezt az eszközt. Próbálja újra.
+Dropbox authorization is temporarily unavailable.	A Dropbox-engedélyezés átmenetileg nem érhető el.
+Dropbox did not return a file revision.	A Dropbox nem adott vissza fájlváltozatot.
+Enter a unique budget name.	Adjon meg egyedi költségvetésnevet.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	A felhőtárhelyről való frissítés előtt fejezze be az elküldött Wi-Fi-köteg ellenőrzését.
+Google Drive contains duplicate budget file names.	A Google Drive ismétlődő költségvetés-fájlneveket tartalmaz.
+Invalid budget amount.	Érvénytelen költségvetési összeg.
+Invalid cursor.	Érvénytelen kurzor.
+Invalid saved budget identifier.	Érvénytelen mentett költségvetés-azonosító.
+Invalid transaction date.	Érvénytelen tranzakciódátum.
+My Drive has more than one jolly-budget folder. Keep one and try again.	A Saját meghajtón több jolly-budget-mappa is van. Tartson meg egyet, és próbálja újra.
+Saved budget is missing.	A mentett költségvetés hiányzik.
+The Dropbox file is too large.	A Dropbox-fájl túl nagy.
+The active saved budget is missing.	Az aktív mentett költségvetés hiányzik.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	A felhős költségvetés régebbi vagy hiányos. Várja meg, amíg befejeződik a szinkronizálás.
+The cloud budget kept changing while it downloaded. Try again.	A felhős költségvetés folyamatosan változott a letöltés közben. Próbálja újra.
+The edited ZIP is too large to export on mobile.	A szerkesztett ZIP túl nagy ahhoz, hogy mobilon exportálni lehessen.
+The incoming budget is missing an account or category used by a queued transaction.	A beérkező költségvetésből hiányzik egy számla vagy kategória, amelyet egy sorban álló tranzakció használ.
+The recovery file is too large.	A helyreállítási fájl túl nagy.
+This Dropbox budget contains unresolved changes.	Ez a Dropbox-költségvetés feloldatlan módosításokat tartalmaz.
+This is a different cloud budget folder.	Ez egy másik felhős költségvetésmappa.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Úgy tűnik, ez a pillanatkép egy másik költségvetéshez tartozik. Szinkronizálás előtt váltson költségvetést a telefonon.
+Turn on location services to find nearby payees.	A közeli kedvezményezettek megkereséséhez kapcsolja be a helymeghatározást.
+Unexpected cloud storage URL.	Váratlan felhőtárhely-URL.
+Unknown upload mode.	Ismeretlen feltöltési mód.
+iCloud Drive did not return a revision.	Az iCloud Drive nem adott vissza változatot.
+Theme	Téma
+Google Drive budget synced.	Az Google Drive-on tárolt költségvetés szinkronizálva.

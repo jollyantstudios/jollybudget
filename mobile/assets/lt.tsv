@@ -1,0 +1,231 @@
+A budget write is already in progress.	Į biudžetą jau rašoma.
+A location update is already in progress.	Vieta jau atnaujinama.
+A queued transaction has no matching account.	Eilėje esanti operacija neturi atitinkamos sąskaitos.
+Action	Veiksmas
+Add budget	Pridėti biudžetą
+Add transaction in this category	Pridėti operaciją šioje kategorijoje
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Suteikę leidimą „Dropbox“, grįžkite čia ir įklijuokite „Dropbox“ rodomą kodą.
+Allow location access in your device settings to find nearby payees.	Įrenginio nustatymuose leiskite prieigą prie vietos, kad rastumėte netoliese esančius gavėjus.
+Amount to move	Perkeliama suma
+App lock	Programos užraktas
+Authorization code	Leidimo kodas
+Authorization link copied	Leidimo nuoroda nukopijuota
+Authorize Dropbox	Suteikti leidimą „Dropbox“
+Back up now	Kurti kopiją dabar
+Budget archive is larger than 64 MB.	Biudžeto archyvas didesnis nei 64 MB.
+Camera unavailable. Allow camera access to scan the pairing code.	Kamera nepasiekiama. Leiskite prieigą prie kameros, kad nuskaitytumėte susiejimo kodą.
+Carry in this category	Perkelti toliau šioje kategorijoje
+Check number (optional)	Čekio numeris (neprivaloma)
+Check the desktop register	Patikrinkite registrą kompiuteryje
+Checking Dropbox…	Tikrinama „Dropbox“…
+Choose a Jolly Budget recovery file.	Pasirinkite „Jolly Budget“ atkūrimo failą.
+Choose budget month	Pasirinkti biudžeto mėnesį
+Choose payee	Pasirinkti gavėją
+Choose the phone’s Wi-Fi address	Pasirinkite telefono „Wi-Fi“ adresą
+Choose {0}	Pasirinkti: {0}
+Clear search and filters	Išvalyti paiešką ir filtrus
+Clear sent batch	Išvalyti išsiųstą paketą
+Cloud budget file is too large.	Debesies biudžeto failas per didelis.
+Cloud package contains ambiguous file names.	Debesies pakete yra nevienareikšmių failų pavadinimų.
+Cloud package is nested too deeply.	Debesies pakete per daug aplankų lygių.
+Cloud recovery copy saved.	Atkūrimo kopija įrašyta debesyje.
+Cloud sync for this budget	Šio biudžeto sinchronizavimas su debesimi
+Connect this phone to Wi-Fi first.	Pirmiausia prijunkite šį telefoną prie „Wi-Fi“.
+Connected to Dropbox	Prisijungta prie „Dropbox“
+Copy authorization link	Kopijuoti leidimo nuorodą
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Nukopijuokite biudžetą į „Dropbox“ iš kompiuterio programos, palaukite, kol „Dropbox“ sinchronizuos, ir patikrinkite, ar abu įrenginiai naudoja tą pačią „Dropbox“ paskyrą.
+Could not confirm the cloud edit. Sync before trying again.	Nepavyko patvirtinti pakeitimo debesyje. Prieš bandydami dar kartą sinchronizuokite.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Nepavyko prisijungti prie „Jolly Budget“ kompiuteryje. Patikrinkite „Wi-Fi“ ir nuskaitykite naują kodą.
+Could not export the edited budget ZIP.	Nepavyko eksportuoti pakeisto biudžeto ZIP.
+Could not import the cloud budget.	Nepavyko importuoti debesies biudžeto.
+Could not link your Dropbox account.	Nepavyko susieti „Dropbox“ paskyros.
+Could not listen on Wi-Fi port {0}.	Nepavyko klausytis „Wi-Fi“ prievado {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Nepavyko atidaryti „Dropbox“. Nukopijuokite leidimo nuorodą ir atidarykite ją naršyklėje.
+Could not open the budget from Dropbox.	Nepavyko atidaryti biudžeto iš „Dropbox“.
+Could not open the cloud backup folder.	Nepavyko atidaryti debesies atsarginių kopijų aplanko.
+Could not read saved locations.	Nepavyko nuskaityti įrašytų vietų.
+Could not read the app lock setting.	Nepavyko nuskaityti programos užrakto nustatymo.
+Could not refresh the budget from Dropbox.	Nepavyko atnaujinti biudžeto iš „Dropbox“.
+Could not register this device. Try again.	Nepavyko užregistruoti šio įrenginio. Bandykite dar kartą.
+Could not register this phone with the Dropbox budget.	Nepavyko užregistruoti šio telefono „Dropbox“ biudžete.
+Could not remove the saved location.	Nepavyko pašalinti įrašytos vietos.
+Could not save the app lock setting.	Nepavyko įrašyti programos užrakto nustatymo.
+Could not save the appearance preference.	Nepavyko įrašyti išvaizdos nuostatos.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Nepavyko įrašyti atkūrimo kopijos debesyje. Nustatymuose pabandykite „Kurti kopiją dabar“.
+Could not save the cloud sync preference.	Nepavyko įrašyti debesies sinchronizavimo nuostatos.
+Could not save the language preference.	Nepavyko įrašyti kalbos nuostatos.
+Could not save the transaction queue.	Nepavyko įrašyti operacijų eilės.
+Could not send the queued transactions to Dropbox.	Nepavyko išsiųsti eilėje esančių operacijų į „Dropbox“.
+Deduct from Available to Budget	Atimti iš „Galima paskirti“
+Desktop budget received.	Biudžetas iš kompiuterio gautas.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Kompiuteris atmetė „Wi-Fi“ sinchronizavimą. Patikrinkite, ar atidarytas tas pats biudžetas, ir nuskaitykite naują kodą.
+Desktop did not confirm the transaction queue.	Kompiuteris nepatvirtino operacijų eilės.
+Desktop did not request the transaction queue.	Kompiuteris nepaprašė operacijų eilės.
+Desktop disconnected before receiving the response.	Kompiuteris atsijungė negavęs atsakymo.
+Desktop upload timed out.	Baigėsi įkėlimo iš kompiuterio laikas.
+Device authentication could not finish ({0}). Try again.	Nepavyko užbaigti įrenginio tapatumo patvirtinimo ({0}). Bandykite dar kartą.
+Device authentication was canceled.	Įrenginio tapatumo patvirtinimas atšauktas.
+Discard	Atmesti
+Discard budget changes?	Atmesti biudžeto pakeitimus?
+Discard transaction changes?	Atmesti operacijos pakeitimus?
+Disconnect Dropbox for this session	Atjungti „Dropbox“ šiam seansui
+Download a budget from Dropbox. Phone edits stay in the local queue.	Atsisiųskite biudžetą iš „Dropbox“. Telefone atlikti pakeitimai lieka vietinėje eilėje.
+Dropbox app key	„Dropbox“ programos raktas
+Dropbox authorization is temporarily unavailable.	„Dropbox“ leidimas laikinai nepasiekiamas.
+Dropbox budget downloaded.	„Dropbox“ biudžetas atsisiųstas.
+Dropbox budget synced.	„Dropbox“ biudžetas sinchronizuotas.
+Dropbox did not accept the authorization code. Start authorization again.	„Dropbox“ nepriėmė leidimo kodo. Pradėkite leidimo suteikimą iš naujo.
+Dropbox did not return a file revision.	„Dropbox“ negrąžino failo versijos.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	„Dropbox“ negrįžo į „Jolly Budget“. Leiskite naršyklei atidaryti nuorodas programose arba naudokite rankinį leidimo kodą.
+Edit budget ZIP	Redaguoti biudžeto ZIP
+Edit queued transaction	Redaguoti eilėje esančią operaciją
+Edit synced budget	Redaguoti sinchronizuotą biudžetą
+Edit transactions in ZIP	Redaguoti operacijas ZIP faile
+Edited budget ZIP exported.	Pakeistas biudžeto ZIP eksportuotas.
+Enter a month in YYYY-MM format	Įveskite mėnesį MMMM-mm formatu
+Enter a unique budget name.	Įveskite unikalų biudžeto pavadinimą.
+Enter a valid amount, including zero	Įveskite tinkamą sumą, galima ir nulį
+Enter due transactions and export ZIP	Įvesti operacijas, kurių laikas atėjo, ir eksportuoti ZIP
+Enter scheduled transactions in ZIP	Įvesti suplanuotas operacijas į ZIP
+Expected a multipart YNAB 4 upload.	Tikėtasi kelių dalių YNAB 4 įkėlimo.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Užbaikite leidimo suteikimą „Dropbox“ ir grįžkite į „Jolly Budget“.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Prieš atnaujindami iš „Dropbox“, baikite peržiūrėti per „Wi-Fi“ išsiųstą paketą.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Prieš atnaujindami iš debesies, baikite peržiūrėti per „Wi-Fi“ išsiųstą paketą.
+Forget	Pamiršti
+Forget this location	Pamiršti šią vietą
+Forget this location for {0}?	Pamiršti šią {0} vietą?
+From category	Iš kategorijos
+From the last desktop snapshot. Manage schedules in the desktop application.	Iš paskutinės kompiuterio momentinės kopijos. Planus tvarkykite kompiuterio programoje.
+Google Drive budget synced.	„Google Drive“ biudžetas sinchronizuotas.
+Google Drive contains duplicate budget file names.	„Google Drive“ yra pasikartojančių biudžeto failų pavadinimų.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Jei nė viena išsiųsta operacija nepasiekė tikslo, vėl įtraukite jas į eilę. Jei pasiekė visos ir paskutinė momentinė kopija jas jau rodo, išvalykite išsiųstą paketą. Kitu atveju palikite jį laukti.
+Import a budget from this provider to pull its changes.	Importuokite šio teikėjo biudžetą, kad gautumėte jo pakeitimus.
+Import budget ZIP	Importuoti biudžetą iš ZIP
+Import from Dropbox	Importuoti iš „Dropbox“
+Import from Google Drive	Importuoti iš „Google Drive“
+Import from iCloud Drive	Importuoti iš „iCloud Drive“
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	Kompiuterio programoje „Jolly Budget“ pasirinkite Failas → Susieti su telefonu per „Wi-Fi“.
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	Prieš sinchronizuodami YNAB 4 atidarykite „{0}“. Senoji kompiuterio programa paprašo eilėje esančių operacijų prieš įkeldama savo momentinę kopiją.
+Invalid budget amount.	Netinkama biudžeto suma.
+Invalid cursor.	Netinkamas žymeklis.
+Invalid saved budget identifier.	Netinkamas įrašyto biudžeto identifikatorius.
+Invalid transaction date.	Netinkama operacijos data.
+Keep editing	Tęsti redagavimą
+Last Dropbox download	Paskutinis atsisiuntimas iš „Dropbox“
+Last Wi-Fi sync	Paskutinis „Wi-Fi“ sinchronizavimas
+Left to allocate	Liko paskirti
+Light Sidebar	Šviesi šoninė juosta
+Link Account	Susieti paskyrą
+Link your Dropbox account again.	Iš naujo susiekite „Dropbox“ paskyrą.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Iš naujo susiekite „Dropbox“ paskyrą. Pakeitimams siųsti reikia leidimo rašyti į „Dropbox“.
+Linked budget	Susietas biudžetas
+Manage locations saved on this device	Tvarkyti šiame įrenginyje įrašytas vietas
+Month (YYYY-MM)	Mėnuo (MMMM-mm)
+My Drive has more than one jolly-budget folder. Keep one and try again.	„Mano diske“ yra daugiau nei vienas aplankas jolly-budget. Palikite vieną ir bandykite dar kartą.
+Nearby payees	Netoliese esantys gavėjai
+Needs desktop approval	Reikia patvirtinti kompiuteryje
+New total budgeted	Nauja iš viso paskirta suma
+Newest first	Naujausi pirmiau
+Next year	Kiti metai
+No YNAB budgets were found in Dropbox /jolly-budget.	YNAB biudžetų Dropbox /jolly-budget nerasta.
+No YNAB budgets were found in Google Drive /jolly-budget.	YNAB biudžetų Google Drive /jolly-budget nerasta.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	YNAB biudžetų iCloud Drive /jolly-budget nerasta.
+No locations saved on this device.	Šiame įrenginyje įrašytų vietų nėra.
+No payee	Be gavėjo
+No scheduled transactions in the latest snapshot.	Paskutinėje momentinėje kopijoje suplanuotų operacijų nėra.
+No transactions	Operacijų nėra
+Oldest first	Seniausi pirmiau
+Open Dropbox again	Vėl atidaryti „Dropbox“
+Over-allocated	Paskirta per daug
+Overspending treatment	Ką daryti su pereikvojimu
+Pairing session ended.	Susiejimo seansas baigtas.
+Paste authorization code	Įklijuoti leidimo kodą
+Previous year	Ankstesni metai
+Pull changes	Gauti pakeitimus
+Push changes	Siųsti pakeitimus
+Push saves a recovery copy of your budget and queued transactions.	Siunčiant įrašoma biudžeto ir eilėje esančių operacijų atkūrimo kopija.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Įdėkite biudžeto .ynab4 aplanką į iCloud Drive › Jolly Budget › jolly-budget, palaukite, kol jis bus įkeltas, ir bandykite dar kartą.
+Queue again	Vėl įtraukti į eilę
+Queued	Eilėje
+Receiving desktop budget…	Gaunamas biudžetas iš kompiuterio…
+Refresh from Dropbox	Atnaujinti iš „Dropbox“
+Register again	Registruoti iš naujo
+Remove	Šalinti
+Remove queued transaction?	Pašalinti eilėje esančią operaciją?
+Remove this transaction from the synced budget?	Pašalinti šią operaciją iš sinchronizuoto biudžeto?
+Removing a transfer also removes its linked entry.	Pašalinus pervedimą, pašalinamas ir su juo susietas įrašas.
+Rename active budget	Pervadinti aktyvų biudžetą
+Restore cloud recovery file	Atkurti failą iš debesies
+Review sent transactions	Peržiūrėti išsiųstas operacijas
+Review sent transactions before starting another Wi-Fi sync.	Prieš pradėdami kitą „Wi-Fi“ sinchronizavimą, peržiūrėkite išsiųstas operacijas.
+Save line	Įrašyti eilutę
+Save payee location	Įrašyti gavėjo vietą
+Saved budget is missing.	Įrašyto biudžeto nėra.
+Saved payee locations	Įrašytos gavėjų vietos
+Scheduled transaction	Suplanuota operacija
+Search or enter a payee	Ieškokite arba įveskite gavėją
+Select a Dropbox budget	Pasirinkite „Dropbox“ biudžetą
+Select a Google Drive budget	Pasirinkite „Google Drive“ biudžetą
+Select an iCloud Drive budget	Pasirinkite „iCloud Drive“ biudžetą
+Send queued transactions?	Siųsti eilėje esančias operacijas?
+Sent	Išsiųsta
+Set up a screen lock in your device settings first.	Pirmiausia įrenginio nustatymuose nustatykite ekrano užraktą.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Kai kurie kitų įrenginių pakeitimai dar įkeliami. Jie bus importuoti kitą kartą atnaujinus.
+Split line	Skaidymo eilutė
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Pradėkite susiejimą, kad pamatytumėte telefono IP adresą ir prieigos kodą. Įveskite juos „Jolly Budget“ arba YNAB 4 kompiuteryje.
+Starting…	Paleidžiama…
+Sync Dropbox now	Sinchronizuoti „Dropbox“ dabar
+Sync Google Drive now	Sinchronizuoti „Google Drive“ dabar
+Sync failed. Your last saved budget is still available.	Sinchronizuoti nepavyko. Paskutinis įrašytas biudžetas tebėra pasiekiamas.
+Sync iCloud Drive now	Sinchronizuoti „iCloud Drive“ dabar
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Šis „Dropbox“ biudžetas nebepasiekiamas. Atidarykite „Importuoti iš Dropbox“, kad atnaujintumėte sąrašą.
+The Dropbox file is too large.	„Dropbox“ failas per didelis.
+The Wi-Fi transaction queue is too large.	„Wi-Fi“ operacijų eilė per didelė.
+The active saved budget is missing.	Aktyvaus įrašyto biudžeto nėra.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Debesies biudžetas senesnis arba neišsamus. Palaukite, kol baigsis sinchronizavimas.
+The cloud budget kept changing while it downloaded. Try again.	Atsisiunčiant debesies biudžetas vis keitėsi. Bandykite dar kartą.
+The desktop snapshot exceeds 64 MB.	Kompiuterio momentinė kopija viršija 64 MB.
+The desktop upload has an invalid boundary.	Įkėlimo iš kompiuterio skirtukas netinkamas.
+The desktop upload was incomplete.	Įkėlimas iš kompiuterio neišsamus.
+The edited ZIP is too large to export on mobile.	Pakeistas ZIP per didelis eksportuoti telefone.
+The exported copy will include all occurrences due through {0}.	Eksportuotoje kopijoje bus visi pasikartojimai iki {0}.
+The incoming budget is missing an account or category used by a queued transaction.	Gaunamame biudžete trūksta sąskaitos arba kategorijos, kurią naudoja eilėje esanti operacija.
+The linked Dropbox folder is missing.	Susieto „Dropbox“ aplanko nėra.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Susieto „Dropbox“ aplanko nėra. Atidarykite „Įrašyti biudžetai“ ir pasirinkite „Importuoti iš Dropbox“, kad pasirinktumėte kitą. Įrašytas biudžetas ir laukiančios operacijos tebėra šiame įrenginyje.
+The recovery file is too large.	Atkūrimo failas per didelis.
+The saved budget could not be opened.	Nepavyko atidaryti įrašyto biudžeto.
+The source category cannot cover {0}.	Šaltinio kategorija negali padengti {0}.
+The synced budget changed. Reopen the editor and try again.	Sinchronizuotas biudžetas pasikeitė. Iš naujo atidarykite rengyklę ir bandykite dar kartą.
+The upload did not contain syncFile.ynab4.	Įkėlime nebuvo syncFile.ynab4.
+Theme	Tema
+This Dropbox budget contains unresolved changes.	Šiame „Dropbox“ biudžete yra neišspręstų pakeitimų.
+This category has no overspending.	Šioje kategorijoje pereikvojimo nėra.
+This is a different cloud budget folder.	Tai kitas debesies biudžeto aplankas.
+This phone is registered with the budget again.	Šis telefonas vėl užregistruotas biudžete.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Panašu, kad ši momentinė kopija priklauso kitam biudžetui. Prieš sinchronizuodami telefone perjunkite biudžetą.
+To category	Į kategoriją
+Transaction export requested by desktop.	Kompiuteris paprašė eksportuoti operacijas.
+Transfer from {0}	Pervedimas iš {0}
+Transfer to {0}	Pervedimas į {0}
+Try automatic authorization	Bandyti automatinį leidimą
+Turn on location services to find nearby payees.	Įjunkite vietos nustatymo paslaugas, kad rastumėte netoliese esančius gavėjus.
+Unexpected cloud storage URL.	Netikėtas debesies saugyklos URL.
+Unknown upload mode.	Nežinomas įkėlimo režimas.
+Unlock Jolly Budget	Atrakinti „Jolly Budget“
+Unlock the phone with your device PIN or password, then try again.	Atrakinkite telefoną PIN kodu arba slaptažodžiu ir bandykite dar kartą.
+Use a manual authorization code	Naudoti rankinį leidimo kodą
+Use last month’s allocation	Naudoti praėjusio mėnesio paskirtą sumą
+Use last month’s net spending	Naudoti praėjusio mėnesio grynąsias išlaidas
+Use previous month’s setting	Naudoti ankstesnio mėnesio nustatymą
+Use your device screen lock or biometrics to reopen Jolly Budget.	Norėdami vėl atidaryti „Jolly Budget“, naudokite ekrano užraktą arba biometrinius duomenis.
+Use “{0}”	Naudoti „{0}“
+Verify your identity to enable app lock	Patvirtinkite tapatybę, kad įjungtumėte programos užraktą
+Verify your identity to turn off app lock	Patvirtinkite tapatybę, kad išjungtumėte programos užraktą
+Wi-Fi connection interrupted.	„Wi-Fi“ ryšys nutrūko.
+iCloud Drive budget synced.	„iCloud Drive“ biudžetas sinchronizuotas.
+iCloud Drive did not return a revision.	„iCloud Drive“ negrąžino versijos.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	„iCloud Drive“ nepasiekiama. Prisijunkite prie „iCloud“ ir Nustatymuose įjunkite „iCloud Drive“ programai „Jolly Budget“.
+{0} (active)	{0} (aktyvus)
+{0} carries into next month	{0} perkeliama į kitą mėnesį
+{0} flag	Vėliavėlė: {0}
+{0} queued · {1} awaiting desktop snapshot	Eilėje: {0} · laukia kompiuterio kopijos: {1}

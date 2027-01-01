@@ -1,0 +1,225 @@
+Add budget	افزودن بودجه
+App lock	قفل برنامه
+Camera unavailable. Allow camera access to scan the pairing code.	دوربین در دسترس نیست. برای اسکن کد اتصال، دسترسی به دوربین را مجاز کنید.
+Check number (optional)	شمارهٔ چک (اختیاری)
+Could not confirm the cloud edit. Sync before trying again.	تأیید تغییر در فضای ابری ممکن نبود. پیش از تلاش دوباره همگام‌سازی کنید.
+Edit queued transaction	ویرایش تراکنش در صف
+Edit synced budget	ویرایش بودجهٔ همگام‌شده
+Import budget ZIP	وارد کردن بودجه از ZIP
+Import from iCloud Drive	وارد کردن از iCloud Drive
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	در Jolly Budget روی رایانه، پرونده ← اتصال تلفن از طریق وای‌فای را انتخاب کنید.
+Light Sidebar	نوار کناری روشن
+Nearby payees	طرف‌های حساب نزدیک
+No YNAB budgets were found in Google Drive /jolly-budget.	بودجهٔ YNAB در پوشهٔ /jolly-budget در Google Drive پیدا نشد.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	بودجهٔ YNAB در پوشهٔ /jolly-budget در iCloud Drive پیدا نشد.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	پوشهٔ .ynab4 بودجه را در iCloud Drive › Jolly Budget › jolly-budget قرار دهید. پس از پایان بارگذاری دوباره تلاش کنید.
+Remove this transaction from the synced budget?	این تراکنش از بودجهٔ همگام‌شده حذف شود؟
+Saved payee locations	مکان‌های ذخیره‌شدهٔ طرف‌های حساب
+Select a Google Drive budget	انتخاب بودجه از Google Drive
+Select an iCloud Drive budget	انتخاب بودجه از iCloud Drive
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	اتصال را شروع کنید تا نشانی IP و رمز تلفن نمایش داده شود. آن‌ها را در Jolly Budget یا YNAB 4 روی رایانه وارد کنید.
+Starting…	در حال شروع…
+Sync iCloud Drive now	همگام‌سازی با iCloud Drive
+The source category cannot cover {0}.	دستهٔ مبدأ بودجهٔ کافی برای پوشش {0} ندارد.
+The synced budget changed. Reopen the editor and try again.	بودجهٔ همگام‌شده تغییر کرده است. ویرایشگر را دوباره باز کنید و دوباره تلاش کنید.
+This category has no overspending.	در این دسته هزینهٔ مازادی وجود ندارد.
+Use last month’s allocation	استفاده از تخصیص ماه گذشته
+Use last month’s net spending	استفاده از هزینهٔ خالص ماه گذشته
+iCloud Drive budget synced.	بودجهٔ iCloud Drive همگام شد.
+{0} queued · {1} awaiting desktop snapshot	در صف: {0} · در انتظار نسخهٔ بودجه از رایانه: {1}
+Action	اقدام
+Add transaction in this category	اضافه کردن معامله در این دسته
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	پس از مجوز در Dropbox، به اینجا برگردید و کد نمایش داده شده در Dropbox را پیوند دهید.
+Amount to move	مبلغ پولی که باید انتقال داده شود
+Approve	تأیید
+Authorization code	کد مجوز
+Authorization link copied	کپی کردن لینک مجوز
+Authorize Dropbox	اجازه دسترسی به Dropbox
+Back up now	همین حالا پشتیبان‌گیری کنید
+Carry in this category	هزینه های بیش از حد در این دسته
+Check the desktop register	ثبت معاملات را در اپلیکیشن دسکتاپ بررسی کنید
+Checking Dropbox…	چک کردن تغییرات در Dropbox…
+Choose budget month	ماه بودجه را انتخاب کنید
+Choose payee	دریافت کننده را انتخاب کنید
+Choose the phone’s Wi-Fi address	آدرس وای فای گوشی را انتخاب کنید
+Choose {0}	انتخاب کنید: {0}
+Clear search and filters	بازنویسی جستجو و تمام فیلتر ها
+Clear sent batch	ثبت معاملات ارسال شده را حذف کنید
+Cloud recovery copy saved.	کپي بازپرداخت ابر حفظ شده
+Connect this phone to Wi-Fi first.	اول اين تلفن رو به واي فاي وصل کن
+Connected to Dropbox	با Dropbox متصل شده
+Copy authorization link	کپی لینک مجوز به کلپ بورد
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	بودجه خود را از برنامه کامپیوتری Dropbox کپی کنید، منتظر باشید تا Dropbox همبستگی کند و بررسی کنید که هر دو دستگاه از حساب Dropbox یکسان استفاده می کنند.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	نتونستم با شماره Jolly Budget توي کامپيترت ارتباط برقرار کنم وای فای رو چک کن و کد جدیدی رو اسکن کن
+Could not export the edited budget ZIP.	نتوانستم بودجه اصلاح شده ZIP را صادر کنم.
+Could not import the cloud budget.	نتونستم بودجه ابر رو وارد کنم
+Could not link your Dropbox account.	نتونستم حساب Dropboxت رو وصل کنم
+Could not listen on Wi-Fi port {0}.	نتونستم از پورت وای فای {0} گوش بدم
+Could not open Dropbox. Copy the authorization link and open it in your browser.	نتونستم Dropbox رو باز کنم لینک مجوز را کپی کنید و در مرورگر خود باز کنید.
+Could not open the budget from Dropbox.	نتونستم بودجه رو از Dropbox باز کنم
+Could not read saved locations.	نتونستم مکان های ذخیره شده رو بخونم
+Could not read the app lock setting.	نتونستم تنظیمات قفل اپلیکیشن رو بخونم
+Could not refresh the budget from Dropbox.	نتونستم بودجه رو از Dropbox تازه کنم
+Could not register this phone with the Dropbox budget.	نتونستم اين تلفن رو با بودجه Dropbox ثبت کنم
+Could not remove the saved location.	نتونستم مکان ذخیره شده رو حذف کنم
+Could not save the app lock setting.	نتونستم تنظیمات قفل اپلیکیشن رو حفظ کنم
+Could not save the appearance preference.	نميتونستم از نظر ظاهري استفاده کنم
+Could not save the cloud recovery copy. Try Back up now in Settings.	نسخهٔ بازیابی در فضای ابری ذخیره نشد. در «تنظیمات»، گزینهٔ «همین حالا پشتیبان‌گیری کنید» را امتحان کنید.
+Could not save the cloud sync preference.	نتونستم ترجيح هماهنگي ابر رو حفظ کنم
+Could not save the language preference.	نتونستم ترجيح زبان رو حفظ کنم
+Could not save the transaction queue.	نتونستم صف معاملات رو حفظ کنم
+Could not send the queued transactions to Dropbox.	نتونستم تراکنش هاي قطار رو به Dropbox بفرستم
+Deduct from Available to Budget	تخفیف از مبلغ موجود برای بودجه بندی
+Desktop budget received.	بودجه کامپيوتر رسيد
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	همگام سازی وای فای روی دیسکتاپ رد شد چک کنید که همان بودجه باز است و کد جدیدی را اسکن کنید.
+Desktop did not confirm the transaction queue.	ديسک تاپ صف تراکنش رو تائيد نکرد
+Desktop did not request the transaction queue.	ديسک تاپ از صف تراکنش درخواست نکرد
+Desktop disconnected before receiving the response.	قبل از اينکه پاسخ رو بگيريد، ديسک تاپ قطع شده
+Desktop upload timed out.	کامپیوتر زمان زیادی برای بارگذاری بودجه برد.
+Device authentication could not finish ({0}). Try again.	تأیید هویت دستگاه نتوانسته شد ({0}) دوباره امتحان کن
+Device authentication was canceled.	اعتبار دستگاه لغو شد.
+Disconnect Dropbox for this session	برای این جلسه Dropbox را قطع کنید
+Download a budget from Dropbox. Phone edits stay in the local queue.	بودجه رو از Dropbox دانلود کن تغييرات تلفنی در صف محلی باقی می مانند.
+Dropbox app key	کلید اپلیکیشن Dropbox
+Dropbox budget downloaded.	بودجه Dropbox دانلود شده
+Dropbox budget synced.	Dropbox بودجه هماهنگ شده
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox کد مجوز را قبول نکرد. دوباره مجوز رو شروع کن
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox به شماره Jolly Budget برگشته اجازه دهید مرورگر شما لینک ها را در برنامه ها باز کند، یا از کد مجوز دستی استفاده کنید.
+Edit budget ZIP	ویرایش بودجه ZIP
+Edit transactions in ZIP	ویرایش معاملات در ZIP
+Edited budget ZIP exported.	بودجه اصلاح شده ZIP صادر شده
+Enter a month in YYYY-MM format	یک ماه را در قالب YYYY-MM وارد کنید
+Enter a valid amount, including zero	یک مقدار معتبر از جمله صفر را وارد کنید
+Enter due transactions and export ZIP	وارد کردن معاملات واجد شرایط و صادر کردن ZIP
+Enter scheduled transactions in ZIP	وارد کردن معاملات برنامه ریزی شده در ZIP
+Expected a multipart YNAB 4 upload.	بارگذاری از YNAB 4 باید از فرمت چند بخش استفاده کند.
+Finish authorizing in Dropbox, then return to Jolly Budget.	اجازه دادن را در Dropbox تمام کنید، سپس به Jolly Budget برگردید.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	قبل از تازه شدن از Dropbox، بررسی دسته ی وای فای ارسال شده را تمام کنید.
+Forget	حذف مکان ذخیره شده
+Forget this location	حذف این مکان ذخیره شده
+Forget this location for {0}?	محل ذخیره شده برای {0} رو حذف کنید؟
+From category	از دسته
+From the last desktop snapshot. Manage schedules in the desktop application.	از آخرین نسخهٔ ذخیره‌شده در رایانه. تراکنش‌های زمان‌بندی‌شده را در برنامهٔ دسکتاپ مدیریت کنید.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	اگر هیچ‌یک از تراکنش‌های ارسال‌شده نرسیده‌اند، دوباره آن‌ها را در صف قرار دهید. اگر همه رسیده‌اند و در آخرین نسخهٔ بودجه دیده می‌شوند، فهرست ارسال را پاک کنید. در غیر این صورت، آن‌ها را در حالت انتظار بگذارید.
+Import from Dropbox	واردات از Dropbox
+Import from Google Drive	واردات از Google Drive
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	در YNAB 4 {0} را قبل از همگام سازی باز کنید. کلائنت ورثایی دسکتاپ قبل از بارگذاری عکس عکس، درخواست معاملات قطار شما را می کند.
+Last Dropbox download	آخرین دانلود از Dropbox
+Last Wi-Fi sync	آخرين همگامي Wi-Fi
+Left to allocate	مبلغ باقیمانده برای اختصاص
+Link Account	حساب Dropbox خود را پیوند دهید
+Link your Dropbox account again.	دوباره حساب Dropbox رو وصل کن
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	دوباره حساب Dropbox رو وصل کن برای ارسال تغییرات نیاز به مجوز برای نوشتن به Dropbox دارد.
+Manage locations saved on this device	مدیریت مکان های ذخیره شده در این دستگاه
+Month (YYYY-MM)	ماه (YYYY-MM)
+Needs desktop approval	منتظر تایید در اپلیکیشن کامپیوتری
+New total budgeted	کل بودجه های جدید
+Newest first	جدیدترین‌ها اول
+Next year	سال بعد
+No YNAB budgets were found in Dropbox /jolly-budget.	هیچ بودجه ی YNAB در Dropbox /jolly-budget یافت نشد.
+No locations saved on this device.	هیچ مکانی در این دستگاه ذخیره نشده.
+No payee	هیچ گیرنده ای انتخاب نشده است
+No scheduled transactions in the latest snapshot.	هیچ معامله ای برنامه ریزی نشده در آخرین عکس.
+No transactions	هیچ معامله ای نیست
+Oldest first	قدیمی‌ترین‌ها اول
+Open Dropbox again	دوباره Dropbox رو باز کن
+Over-allocated	بیش از آنچه در دسترس است اختصاص داده شده است
+Overspending treatment	نحوهٔ برخورد با هزینهٔ مازاد
+Pairing session ended.	جلسه جفت کردن تموم شد
+Paste authorization code	کد مجوز را پیوند دهید
+Previous year	سال قبل
+Queue again	دوباره به صف همگام سازی اضافه کنید
+Queued	در صف
+Receiving desktop budget…	…حسابات رو از کامپيوتر دریافت مي کنم
+Refresh from Dropbox	آخرین تغییرات را از Dropbox دریافت کنید
+Register again	دوباره اين تلفن رو ثبت کن
+Remove	حذف
+Remove queued transaction?	اين معامله رو از صف همگامي حذف کنين؟
+Removing a transfer also removes its linked entry.	حذف یک انتقال همچنین ورودی مرتبط آن را حذف می کند.
+Rename active budget	تغییر نام بودجه فعال
+Restore cloud recovery file	فایل بازیابی ابر را بازیابی کنید
+Review sent transactions	بررسی معاملات ارسال شده
+Review sent transactions before starting another Wi-Fi sync.	قبل از شروع همگامي Wi-Fi ديگري، تراکنش هاي ارسال شده رو بررسي کن
+Save line	خط تقسیم شده را ذخیره کنید
+Save payee location	مکان دریافت کننده را حفظ کنید
+Scheduled transaction	معاملات برنامه ریزی شده
+Search or enter a payee	جستجو یا وارد کردن یک دریافت کننده
+Select a Dropbox budget	بودجه Dropbox را انتخاب کنید
+Send queued transactions?	ارسال معاملات قطار؟
+Sent	ارسال شد
+Set up a screen lock in your device settings first.	اول یه قفل صفحه رو در تنظیمات دستگاهت تنظیم کن
+Some changes from other devices are still uploading. They will be imported on the next refresh.	بعضی از تغییرات از دستگاه های دیگر هنوز در حال بارگذاری هستند. آنها در تازه کاری بعدی وارد می شوند.
+Split line	سطر تقسیم
+Sync Dropbox now	هم وقت سازي Dropbox
+Sync Google Drive now	هم وقت سازي Google Drive
+Sync failed. Your last saved budget is still available.	هماهنگي شکست خورده آخرین بودجه ی پس اندازت هنوز در دسترس است.
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	اون بودجه Dropbox ديگه در دسترس نيست واردات را از Dropbox باز کنید تا لیست را تازه کنید.
+The Wi-Fi transaction queue is too large.	صف معاملات وای فای خیلی بزرگه
+The desktop snapshot exceeds 64 MB.	عکس سریع صفحه نمایش بیش از 64 MB است.
+The desktop upload has an invalid boundary.	بارگذاری از کامپیوتر دارای مرز چند بخش غیرفعال است.
+The desktop upload was incomplete.	اپلود کامپیوتری نامکمل بود.
+The exported copy will include all occurrences due through {0}.	کپی صادر شده شامل تمام اتفاقاتی خواهد شد که تا سال {0} واجد شرایط است.
+The linked Dropbox folder is missing.	پوشه مرتبط در Dropbox پیدا نشد.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	پوشه Dropbox مرتبط گم شده بودجه های ذخیره شده را باز کنید و برای انتخاب جایگزین، واردات از Dropbox را انتخاب کنید. بودجه ذخیره شده و معاملات منتظر شما هنوز روی این دستگاه است.
+The saved budget could not be opened.	بودجهٔ ذخیره‌شده باز نشد.
+The upload did not contain syncFile.ynab4.	بارگذاری syncFile.ynab4 را نداشت.
+This phone is registered with the budget again.	اين تلفن دوباره با بودجه ثبت شده
+To category	به دسته
+Transaction export requested by desktop.	صادرات معاملات که از طریق دسکتاپ درخواست شده است.
+Transfer from {0}	انتقال از {0}
+Transfer to {0}	انتقال به {0}
+Try automatic authorization	مجوز خودکار رو امتحان کن
+Unlock Jolly Budget	اپلیکیشن Jolly Budget رو باز کن
+Unlock the phone with your device PIN or password, then try again.	تلفن را با رمز PIN یا رمز عبور دستگاه باز کنید، سپس دوباره امتحان کنید.
+Use a manual authorization code	استفاده از کد مجوز دستی
+Use previous month’s setting	از تنظیمات ماه های قبلی استفاده کنید
+Use “{0}”	استفاده کنید {0}
+Verify your identity to enable app lock	هویت خود را برای فعال کردن قفل اپلیکیشن تأیید کنید
+Verify your identity to turn off app lock	هویت خود را تایید کنید تا قفل اپلیکیشن را خاموش کنید
+Wi-Fi connection interrupted.	اتصال وای فای قطع شده
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive در دسترس نیست. وارد iCloud شوید و iCloud Drive را برای Jolly Budget در تنظیمات فعال کنید.
+{0} (active)	{0} (فعال)
+{0} flag	نشان: {0}
+Discard	دور انداختن
+Keep editing	ادامهٔ ویرایش
+Discard budget changes?	تغییرات بودجه دور انداخته شود؟
+Discard transaction changes?	تغییرات تراکنش دور انداخته شود؟
+{0} carries into next month	{0} به ماه بعد منتقل می‌شود
+A budget write is already in progress.	بودجه از قبل در حال ذخیره شدن است.
+A location update is already in progress.	موقعیت مکانی از قبل در حال به‌روزرسانی است.
+A queued transaction has no matching account.	یک تراکنش در صف، حساب متناظری ندارد.
+Allow location access in your device settings to find nearby payees.	برای یافتن طرف‌های حساب نزدیک، در تنظیمات دستگاه اجازهٔ دسترسی به موقعیت مکانی را بدهید.
+Budget archive is larger than 64 MB.	بایگانی بودجه بزرگ‌تر از 64 مگابایت است.
+Choose a Jolly Budget recovery file.	یک پروندهٔ بازیابی Jolly Budget انتخاب کنید.
+Cloud budget file is too large.	پروندهٔ بودجهٔ ابری بیش از حد بزرگ است.
+Cloud package contains ambiguous file names.	بستهٔ ابری نام‌های پروندهٔ مبهم دارد.
+Cloud package is nested too deeply.	بستهٔ ابری پوشه‌های تودرتوی بیش از حد دارد.
+Could not open the cloud backup folder.	پوشهٔ پشتیبان ابری باز نشد.
+Could not register this device. Try again.	این دستگاه ثبت نشد. دوباره امتحان کنید.
+Dropbox authorization is temporarily unavailable.	مجوز Dropbox موقتاً در دسترس نیست.
+Dropbox did not return a file revision.	Dropbox نسخه‌ای از پرونده برنگرداند.
+Enter a unique budget name.	یک نام یکتا برای بودجه وارد کنید.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	پیش از تازه‌سازی از فضای ذخیره‌سازی ابری، بررسی دستهٔ ارسال‌شده با وای‌فای را تمام کنید.
+Google Drive contains duplicate budget file names.	Google Drive پرونده‌های بودجه با نام تکراری دارد.
+Invalid budget amount.	مبلغ بودجه نامعتبر است.
+Invalid cursor.	نشانگر نامعتبر است.
+Invalid saved budget identifier.	شناسهٔ بودجهٔ ذخیره‌شده نامعتبر است.
+Invalid transaction date.	تاریخ تراکنش نامعتبر است.
+My Drive has more than one jolly-budget folder. Keep one and try again.	در «درایو من» بیش از یک پوشهٔ jolly-budget وجود دارد. یکی را نگه دارید و دوباره امتحان کنید.
+Saved budget is missing.	بودجهٔ ذخیره‌شده پیدا نشد.
+The Dropbox file is too large.	پروندهٔ Dropbox بیش از حد بزرگ است.
+The active saved budget is missing.	بودجهٔ ذخیره‌شدهٔ فعال پیدا نشد.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	بودجهٔ ابری قدیمی‌تر یا ناقص است. صبر کنید تا همگام‌سازی آن تمام شود.
+The cloud budget kept changing while it downloaded. Try again.	بودجهٔ ابری هنگام بارگیری مدام تغییر کرد. دوباره امتحان کنید.
+The edited ZIP is too large to export on mobile.	ZIP ویرایش‌شده برای خروجی گرفتن در تلفن همراه بیش از حد بزرگ است.
+The incoming budget is missing an account or category used by a queued transaction.	بودجهٔ دریافتی حساب یا دسته‌ای را که یک تراکنش در صف از آن استفاده می‌کند ندارد.
+The recovery file is too large.	پروندهٔ بازیابی بیش از حد بزرگ است.
+This Dropbox budget contains unresolved changes.	این بودجهٔ Dropbox تغییرات حل‌نشده دارد.
+This is a different cloud budget folder.	این پوشهٔ بودجهٔ ابری دیگری است.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	به نظر می‌رسد این نسخه متعلق به بودجهٔ دیگری است. پیش از همگام‌سازی، بودجه را در تلفن عوض کنید.
+Turn on location services to find nearby payees.	برای یافتن طرف‌های حساب نزدیک، خدمات موقعیت مکانی را روشن کنید.
+Unexpected cloud storage URL.	نشانی URL غیرمنتظرهٔ فضای ذخیره‌سازی ابری.
+Unknown upload mode.	حالت بارگذاری ناشناخته.
+iCloud Drive did not return a revision.	iCloud Drive نسخه‌ای برنگرداند.
+Theme	پوسته
+Google Drive budget synced.	بودجهٔ Google Drive همگام شد.

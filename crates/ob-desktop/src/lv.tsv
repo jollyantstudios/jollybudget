@@ -1,0 +1,780 @@
+File	Fails
+Appearance	Izskats
+Budget	Budžets
+Reports	Atskaites
+All Accounts	Visi konti
+Budget Accounts	Budžeta konti
+Off-Budget Accounts	Konti ārpus budžeta
+Closed Accounts	Slēgtie konti
+Open Budget…	Atvērt budžetu…
+Open Budget	Atvērt budžetu
+Import transactions…	Importēt darījumus…
+Export budget ZIP…	Eksportēt budžetu ZIP formātā…
+Budget Properties…	Budžeta rekvizīti…
+Budget Properties	Budžeta rekvizīti
+Reload	Pārlādēt
+Blue	Zila
+Forest	Meža zaļa
+Plum	Plūmju
+Custom accent…	Pielāgota izcēluma krāsa…
+Currency	Valūta
+Language	Valoda
+Save Changes	Saglabāt izmaiņas
+Cancel	Atcelt
+Ready.	Gatavs.
+Budget formats saved.	Budžeta formāti saglabāti.
+Search currencies	Meklēt valūtas
+Import transactions	Importēt darījumus
+Choose statement…	Izvēlēties izrakstu…
+Skip this guide next time	Nākamreiz nerādīt šo ceļvedi
+Download a statement from your bank or credit card provider.	Lejupielādējiet izrakstu no savas bankas vai kredītkartes izdevēja.
+Recommended when your bank offers either format.	Ieteicams, ja jūsu banka piedāvā kādu no šiem formātiem.
+Choose an account and check the date format in the import preview.	Izvēlieties kontu un importa priekšskatījumā pārbaudiet datuma formātu.
+Edit Transactions	Rediģēt darījumus
+Import	Importēt
+Hide reconciled	Paslēpt saskaņotos
+All Dates	Visi datumi
+This Month	Šis mēnesis
+Last Month	Pagājušais mēnesis
+This Year	Šis gads
+Show	Rādīt
+Show all	Rādīt visu
+Account	Konts
+Date	Datums
+Payee	Saņēmējs
+Category	Kategorija
+Memo	Piezīme
+Outflow	Izdevumi
+Inflow	Ieņēmumi
+Done	Gatavs
+Check number	Čeka numurs
+Add a new transaction	Pievienot jaunu darījumu
+Make a transfer	Veikt pārskaitījumu
+Scheduled Transactions	Plānotie darījumi
+Cleared Balance	Apstiprinātais atlikums
+Uncleared Transactions	Neapstiprinātie darījumi
+Working Balance	Pašreizējais atlikums
+Reconcile Account	Saskaņot kontu
+Spending By Category	Tēriņi pa kategorijām
+Spending By Payee	Tēriņi pa saņēmējiem
+Spending Trends	Tēriņu tendences
+Income v. Expense	Ienākumi un izdevumi
+Net Worth	Neto vērtība
+Debts	Parādi
+Assets	Aktīvi
+Month	Mēnesis
+Export	Eksportēt
+Timeframe:	Laikposms:
+Categories:	Kategorijas:
+Payees:	Saņēmēji:
+Accounts:	Konti:
+All Categories	Visas kategorijas
+All Payees	Visi saņēmēji
+Budgeted	Budžetā
+Outflows	Izdevumi
+Balance	Atlikums
+Categories	Kategorijas
+Available to Budget	Pieejams budžetam
+Overbudgeted	Iedalīts par daudz
+Move money	Pārvietot naudu
+Move Money…	Pārvietot naudu…
+Save	Saglabāt
+Search	Meklēt
+Add	Pievienot
+Approve Transaction	Akceptēt darījumu
+Calculator	Kalkulators
+Close	Aizvērt
+Close Account…	Slēgt kontu…
+Close account	Slēgt kontu
+Create Account	Izveidot kontu
+Custom accent	Pielāgota izcēluma krāsa
+Dates are written as	Datumus raksta kā
+Delete Scheduled Transaction	Dzēst plānoto darījumu
+Edit Transaction…	Rediģēt darījumu…
+Enter a six-digit hex color.	Ievadiet sešu ciparu heksadecimālu krāsu.
+Export edited ZIP	Eksportēt rediģēto ZIP
+Import Preview	Importa priekšskatījums
+Mark as Cleared	Atzīmēt kā apstiprinātu
+Mark as Uncleared	Atzīmēt kā neapstiprinātu
+Memos:	Piezīmes:
+Name	Nosaukums
+Reconcile	Saskaņot
+Reopen Account	Atkārtoti atvērt kontu
+Take overspending from next month	Atņemt pārtēriņu no nākamā mēneša
+Type	Veids
+Use amount	Izmantot summu
+Uncategorized	Bez kategorijas
+Choose category	Izvēlēties kategoriju
+Search payees	Meklēt saņēmējus
+Choose saved payee	Izvēlēties saglabātu saņēmēju
+Choose date	Izvēlēties datumu
+Previous month	Iepriekšējais mēnesis
+Next month	Nākamais mēnesis
+Calculate amount	Aprēķināt summu
+Amount	Summa
+Signed amount	Summa ar zīmi
+Split memo	Sadalījuma piezīme
+Remove split line	Noņemt sadalījuma rindu
+Add split line	Pievienot sadalījuma rindu
+No flag	Bez karodziņa
+Red	Sarkans
+Orange	Oranžs
+Yellow	Dzeltens
+Green	Zaļš
+Purple	Violets
+Show reconciled	Rādīt saskaņotos
+Last Year	Pagājušais gads
+Custom	Pielāgots
+Open all	Izvērst visu
+Close all	Sakļaut visu
+Income	Ienākumi
+Expenses	Izdevumi
+Total	Kopā
+Choose destination	Izvēlēties galamērķi
+Move	Pārvietot
+Enter a positive amount.	Ievadiet pozitīvu summu.
+Enter a valid amount.	Ievadiet derīgu summu.
+Enter a valid date.	Ievadiet derīgu datumu.
+Cannot divide by zero.	Ar nulli dalīt nevar.
+Enter a second amount.	Ievadiet otru summu.
+Result is out of range.	Rezultāts ir ārpus pieļaujamā diapazona.
+Enter a nonnegative amount.	Ievadiet summu, kas nav negatīva.
+Transaction saved.	Darījums saglabāts.
+January	janvāris
+February	februāris
+March	marts
+April	aprīlis
+May	maijs
+June	jūnijs
+July	jūlijs
+August	augusts
+September	septembris
+October	oktobris
+November	novembris
+December	decembris
+Jan	janv.
+Feb	febr.
+Mar	marts
+Apr	apr.
+Jun	jūn.
+Jul	jūl.
+Aug	aug.
+Sep	sept.
+Oct	okt.
+Nov	nov.
+Dec	dec.
+Latest 3 Months	Pēdējie 3 mēneši
+Timeframe	Laikposms
+From:	No:
+Through:	Līdz:
+{0} to {1}	{0} – {1}
+Spending	Tēriņi
+All Other Categories	Visas pārējās kategorijas
+All Other Payees	Visi pārējie saņēmēji
+Total Spending	Tēriņi kopā
+Select All	Atlasīt visu
+Select None	Noņemt atlasi
+{0} of {1} Categories	Kategorijas: {0} no {1}
+{0} of {1} Payees	Saņēmēji: {0} no {1}
+Not Budgeted in {0}	Nav iedalīts ({0})
+Overspent in {0}	Pārtēriņš ({0})
+Income for {0}	Ienākumi ({0})
+Budgeted in {0}	Budžetā ({0})
+From {0} · {1}	No {0} · {1}
+Total Income	Ienākumi kopā
+Total Expenses	Izdevumi kopā
+Net Income	Neto ienākumi
+Save this report as a CSV file	Saglabāt šo atskaiti kā CSV failu
+Mo	Pr
+Tu	Ot
+We	Tr
+Th	Ce
+Fr	Pk
+Sa	Se
+Su	Sv
+Month year	{1}. gada {0}
+Short month year	{0} {1}
+Transfer : {0}	Pārskaitījums: {0}
+month.January	janvāris
+month.February	februāris
+month.March	marts
+month.April	aprīlis
+month.May	maijs
+month.June	jūnijs
+month.July	jūlijs
+month.August	augusts
+month.September	septembris
+month.October	oktobris
+month.November	novembris
+month.December	decembris
+month.Jan	janv.
+month.Feb	febr.
+month.Mar	marts
+month.Apr	apr.
+month.Jun	jūn.
+month.Jul	jūl.
+month.Aug	aug.
+month.Sep	sept.
+month.Oct	okt.
+month.Nov	nov.
+month.Dec	dec.
+month.May.short	maijs
+Add a Category	Pievienot kategoriju
+Added {0}.	Pievienots: {0}.
+Income for this month	Ienākumi šim mēnesim
+Income for next month	Ienākumi nākamajam mēnesim
+This needs a category	Vajadzīga kategorija
+ Split (Multiple Categories)…	 Sadalīts (vairākas kategorijas)…
+Category…	Kategorija…
+(none)	(nav)
+Transfer	Pārskaitījums
+into:	uz:
+(remembered)	(iegaumēts)
+Negative for outflow, positive for inflow	Negatīva izdevumiem, pozitīva ieņēmumiem
+Add a Master Category	Pievienot galveno kategoriju
+Add a master category	Pievienot galveno kategoriju
+Carry overspending forward (red arrow)	Pārnest pārtēriņu tālāk (sarkana bultiņa)
+Clear search	Notīrīt meklēšanu
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Ievadiet izraksta atlikumu un datumu. Līdz šim datumam (ieskaitot) apstiprinātie darījumi tiek atzīmēti kā saskaņoti, un starpība tiek ievadīta kā korekcija.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Importēt darījumus no bankas faila (OFX, QFX, QIF vai CSV)
+Export budget ZIP	Eksportēt budžetu ZIP formātā
+Import Transactions	Importēt darījumus
+Import successful	Imports izdevās
+Import transactions from a bank file	Importēt darījumus no bankas faila
+Open a YNAB 4 budget (.ynab4)	Atvērt YNAB 4 budžetu (.ynab4)
+Export report	Eksportēt atskaiti
+Schedule a new transaction	Ieplānot jaunu darījumu
+Schedule a transfer	Ieplānot pārskaitījumu
+Search {0}	Meklēt: {0}
+Search All Accounts	Meklēt visos kontos
+Frequency	Biežums
+Once	Vienreiz
+Daily	Katru dienu
+Weekly	Katru nedēļu
+Every other week	Katru otro nedēļu
+Twice a month	Divreiz mēnesī
+Every 4 weeks	Ik pēc 4 nedēļām
+Monthly	Katru mēnesi
+Every other month	Katru otro mēnesi
+Every 3 months	Ik pēc 3 mēnešiem
+Every 4 months	Ik pēc 4 mēnešiem
+Twice a year	Divreiz gadā
+Yearly	Katru gadu
+Every other year	Katru otro gadu
+Frequency…	Biežums…
+All Income Sources	Visi ienākumu avoti
+category.MasterCategory/__Hidden__	Paslēptās kategorijas
+category.A4	Ziedojumi
+category.A5	Desmitā tiesa
+category.A6	Labdarība
+category.A7	Ikmēneša rēķini
+category.A8	Īre/Hipotēka
+category.A9	Tālrunis
+category.A10	Internets
+category.A11	Kabeļtelevīzija
+category.A12	Elektrība
+category.A13	Ūdens
+category.A14	Gāze/Propāns/Šķidrais kurināmais
+category.A15	Ikdienas izdevumi
+category.A16	Pārtika
+category.A17	Degviela
+category.A18	Kabatas nauda
+category.A19	Restorāni
+category.A20	Veselība
+category.A21	Apģērbs
+category.A22	Mājsaimniecības preces
+category.A23	Uzkrājumi nebaltai dienai
+category.A24	Ārkārtas fonds
+category.A25	Auto remonts
+category.A26	Mājas uzturēšana
+category.A27	Auto apdrošināšana
+category.A28	Dzīvības apdrošināšana
+category.A29	Veselības apdrošināšana
+category.A30	Dzimšanas dienas
+category.A31	Ziemassvētki
+category.A32	Uzkrājumu mērķi
+category.A33	Jauns auto
+category.A34	Atvaļinājums
+category.A35	Parādi
+category.A36	Auto maksājums
+category.A37	Studiju kredīta maksājums
+category.A38	Patēriņa kredīta maksājums
+Checking	Norēķinu konts
+Savings	Krājkonts
+Credit Card	Kredītkarte
+Cash	Skaidra nauda
+Line of Credit	Kredītlīnija
+PayPal	PayPal
+Merchant Account	Tirgotāja konts
+Investment Account	Ieguldījumu konts
+Mortgage	Hipotēka
+Other Asset	Cits aktīvs
+Other Liability	Citas saistības
+Budget account	Budžeta konts
+Arabic	arābu
+Open from Google Drive…	Atvērt no Google Drive…
+Open iCloud Drive budget…	Atvērt iCloud Drive budžetu…
+Sync now	Sinhronizēt tūlīt
+Cloud accounts	Mākoņa konti
+Sign out of	Izrakstīties no
+synced	sinhronizēts
+syncing…	sinhronizē…
+read-only	tikai lasāms
+Budget updated from	Budžets atjaunināts no
+OK	Labi
+Upload to	Augšupielādēt uz
+Move to	Pārvietot uz
+Pair with mobile over Wi-Fi…	Savienot pārī ar tālruni, izmantojot Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	Tālrunī atveriet Wi-Fi sinhronizāciju un noskenējiet šo kodu.
+OR	VAI
+Rose	Rozā
+Gold	Zelta
+Use system language	Izmantot sistēmas valodu
+Formats	Formāti
+Saved in the budget, so every device shows amounts and dates this way.	Saglabāts budžetā, tāpēc visas ierīces rāda summas un datumus vienādi.
+Numbers	Skaitļi
+Dates	Datumi
+How amounts and dates will look.	Kā izskatīsies summas un datumi.
+This computer	Šis dators
+Only changes how Jolly Budget looks here.	Maina tikai to, kā Jolly Budget izskatās šeit.
+Time	Laiks
+Sync	Sinhronizācija
+Keep this budget up to date on your other devices.	Uzturiet šo budžetu aktuālu arī citās ierīcēs.
+Synced with	Sinhronizēts ar
+Syncing now…	Notiek sinhronizācija…
+Last synced at	Pēdējoreiz sinhronizēts plkst.
+Waiting for the first sync.	Gaida pirmo sinhronizāciju.
+In your Dropbox folder	Jūsu Dropbox mapē
+The Dropbox desktop app keeps it in sync.	To sinhronizē Dropbox datora lietotne.
+In iCloud Drive	iCloud Drive
+macOS keeps it in sync.	To sinhronizē macOS.
+Only on this computer	Tikai šajā datorā
+Upload it to sync with your phone and other computers.	Augšupielādējiet to, lai sinhronizētu ar tālruni un citiem datoriem.
+Using the Dropbox desktop app?	Izmantojat Dropbox datora lietotni?
+Copy to your Dropbox folder	Kopēt uz Dropbox mapi
+Nothing has changed.	Nekas nav mainījies.
+Quick Budget	Ātrais budžets
+Amount budgeted last month	Pagājušajā mēnesī iedalītā summa
+Outflows last month	Pagājušā mēneša izdevumi
+Average outflows for last year	Vidējie izdevumi pēdējā gadā
+Total scheduled outflows this month	Šī mēneša plānotie izdevumi kopā
+Updated {0} empty allocations.	Aizpildīti tukši lauki: {0}.
+Average outflows for last {0} months	Vidējie izdevumi pēdējos mēnešos ({0})
+Average outflows for last year (only {0} months available)	Vidējie izdevumi pēdējā gadā (pieejami tikai mēneši: {0})
+Balance to {0}	Atlikums līdz {0}
+Load Another Version	Ielādēt citu versiju
+There are no backups available yet	Dublējumu vēl nav
+Make a Fresh Start…	Sākt no jauna…
+Load the version saved on {0}?	Vai ielādēt versiju, kas saglabāta {0}?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Vispirms tiek izveidots pašreizējā budžeta dublējums, lai to varētu atkal ielādēt no šīs izvēlnes. Pārējās ierīces izvēlēto versiju ielādēs, kad nākamreiz atvērs budžetu.
+Load This Version	Ielādēt šo versiju
+Make a fresh start with your budget	Sākt budžetu no jauna
+Delete everything before:	Dzēst visu pirms:
+ALL DATES	VISI DATUMI
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Konti, plānotie darījumi un budžeta kategorijas tiks saglabātas, bet visi darījumi un budžeta dati tiks dzēsti. Tā varat sākt plānot no šodienas, neveicot visu iestatīšanu vēlreiz. Pašreizējā budžeta kopija tiks saglabāta, ja vēlāk to vajadzēs.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Kontu atlikumos tiks ieskaitīti tikai paturētie darījumi. Pēc tam saskaņojiet katru kontu, lai iestatītu tā atlikumu.
+Make a Fresh Start	Sākt no jauna
+Loaded the version saved on {0}.	Ielādēta versija, kas saglabāta {0}.
+Erased all transactions and budget data prior to {0}.	Dzēsti visi darījumi un budžeta dati pirms {0}.
+Erased all transactions and budget data.	Dzēsti visi darījumi un budžeta dati.
+A copy was saved as "{0}".	Kopija saglabāta kā “{0}”.
+Move to Group	Pārvietot uz grupu
+Category moved.	Kategorija pārvietota.
+Category group moved.	Kategoriju grupa pārvietota.
+Account moved.	Konts pārvietots.
+Transfer updated.	Pārskaitījums atjaunināts.
+{0} transactions	Darījumi: {0}
+Move Up	Pārvietot augšup
+Move Down	Pārvietot lejup
+Light	Gaišs
+Dark	Tumšs
+High Contrast	Augsts kontrasts
+Active budget	Aktīvais budžets
+Activity	Aktivitāte
+Add Account	Pievienot kontu
+All transactions	Visi darījumi
+Amount needed: {0}	Nepieciešamā summa: {0}
+Browse for a budget snapshot	Atrast budžeta momentuzņēmumu
+Budget name	Budžeta nosaukums
+Changes synced.	Izmaiņas sinhronizētas.
+Cleared	Apstiprināts
+Could not enter scheduled transactions: {0}	Nevarēja ievadīt plānotos darījumus: {0}
+Could not open or save that budget.	Šo budžetu nevarēja atvērt vai saglabāt.
+Could not select a budget archive.	Nevarēja atlasīt budžeta arhīvu.
+Cover Overspending	Segt pārtēriņu
+Create a new budget	Izveidot jaunu budžetu
+Delete	Dzēst
+Download	Lejupielādēt
+Dropbox Sync	Dropbox sinhronizācija
+Edit	Rediģēt
+Edit Scheduled Transfer	Rediģēt plānoto pārskaitījumu
+Edit budget	Rediģēt budžetu
+End pairing	Beigt savienošanu pārī
+Enter a budget name.	Ievadiet budžeta nosaukumu.
+Enter a name for your first account.	Ievadiet pirmā konta nosaukumu.
+Enter due transactions	Ievadīt darījumus, kam pienācis termiņš
+Entered scheduled transactions ({0}). They’re waiting for approval.	Plānotie darījumi ievadīti ({0}). Tie gaida akceptēšanu.
+Expected a YNAB 4 budget snapshot.	Bija gaidāms YNAB 4 budžeta momentuzņēmums.
+First account name	Pirmā konta nosaukums
+Flag	Karodziņš
+Go	Iet
+Hidden Categories	Paslēptās kategorijas
+Hide Category	Paslēpt kategoriju
+IP address	IP adrese
+Needs approval	Jāakceptē
+New Budget…	Jauns budžets…
+New transaction	Jauns darījums
+No matches	Nav atbilstību
+No matching transactions	Nav atbilstošu darījumu
+No transactions this month	Šomēnes darījumu nav
+No transfer	Bez pārskaitījuma
+None due	Nekam nav pienācis termiņš
+Note	Komentārs
+On-Budget Accounts	Budžeta konti
+Open Recent	Atvērt nesenos
+Open a budget on this device	Atvērt budžetu no šīs ierīces
+Open from Dropbox	Atvērt no Dropbox
+Open from Google Drive	Atvērt no Google Drive
+Open from iCloud Drive	Atvērt no iCloud Drive
+Opened {0}.	Atvērts: {0}.
+Pair manually	Savienot pārī manuāli
+Passcode	Piekļuves kods
+Pending sync	Gaida sinhronizāciju
+Reconciled	Saskaņots
+Restore a budget from ZIP	Atjaunot budžetu no ZIP
+Restore budget ZIP…	Atjaunot budžetu no ZIP…
+Saved budgets	Saglabātie budžeti
+Scan desktop QR code	Skenēt QR kodu datorā
+Search transactions	Meklēt darījumus
+Set allocation	Iestatīt iedalīto summu
+Set up your budget	Iestatiet savu budžetu
+Settings	Iestatījumi
+Split	Sadalīt
+Start pairing	Sākt savienošanu pārī
+Sync with a computer over Wi-Fi	Sinhronizēt ar datoru, izmantojot Wi-Fi
+System default	Sistēmas noklusējums
+The budget file is larger than 64 MB.	Budžeta fails ir lielāks par 64 MB.
+Transaction	Darījums
+Transactions	Darījumi
+Transfer to	Pārskaitīt uz
+Try again	Mēģināt vēlreiz
+Uncleared	Neapstiprināts
+Unhide Category	Rādīt kategoriju
+Upload	Augšupielādēt
+Waiting for desktop…	Gaida datoru…
+Wi-Fi Sync	Wi-Fi sinhronizācija
+Amount to cover {0}	Summa, lai segtu: {0}
+Budget refreshed from Dropbox.	Budžets atsvaidzināts no Dropbox.
+Budget refreshed from iCloud Drive.	Budžets atsvaidzināts no iCloud Drive.
+Budget refreshed.	Budžets atsvaidzināts.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Nevar atrast šī datora iestatījumu mapi, tāpēc mākoņa pierakstīšanos nevar saglabāt.
+Choose a payee to rename it or combine others into it.	Izvēlieties saņēmēju, ko pārdēvēt vai kam pievienot citus.
+Choose where to restore the budget	Izvēlieties, kur atjaunot budžetu
+Close all master categories	Sakļaut visas galvenās kategorijas
+Cloud budgets	Mākoņa budžeti
+Cloud sync failed: {0}	Mākoņa sinhronizācija neizdevās: {0}
+Combine payees	Apvienot saņēmējus
+Copy to Dropbox with a new name	Kopēt uz Dropbox ar jaunu nosaukumu
+Could not set up this computer’s budget identity.	Nevarēja iestatīt šī datora identitāti budžetā.
+Cover Overspending…	Segt pārtēriņu…
+Deleted {0}.	Dzēsts: {0}.
+Downloading the budget from {0}…	Lejupielādē budžetu no {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Lai pierakstītos Dropbox, vajadzīga Dropbox lietotnes atslēga ar piekļuvi failiem. Pirms Jolly Budget palaišanas iestatiet OB_DROPBOX_APP_KEY.
+Edit Account	Rediģēt kontu
+Edit Account…	Rediģēt kontu…
+End Wi-Fi pairing before opening another budget.	Pirms cita budžeta atvēršanas beidziet Wi-Fi savienošanu pārī.
+Enter details manually	Ievadīt datus manuāli
+Export budget and register	Eksportēt budžetu un reģistru
+Export budget and register (CSV, QIF)…	Eksportēt budžetu un reģistru (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Pabeidziet pierakstīšanos Dropbox tīmekļa pārlūkā.
+Finish signing in to Google Drive in your web browser.	Pabeidziet pierakstīšanos Google Drive tīmekļa pārlūkā.
+Looking for budgets in {0}…	Meklē budžetus: {0}…
+Master category	Galvenā kategorija
+Mobile budget synced.	Tālruņa budžets sinhronizēts.
+Month note saved.	Mēneša komentārs saglabāts.
+New Budget	Jauns budžets
+No category can cover the shortfall in this view.	Neviena kategorija šajā skatā nevar segt iztrūkumu.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Tālrunī atveriet Wi-Fi sinhronizāciju un izvēlieties Sākt savienošanu pārī.
+Only a category no transaction uses can be deleted.	Var dzēst tikai kategoriju, ko neizmanto neviens darījums.
+Only an empty master category can be deleted.	Var dzēst tikai tukšu galveno kategoriju.
+Open Dropbox budget…	Atvērt Dropbox budžetu…
+Open all master categories	Izvērst visas galvenās kategorijas
+Payee Settings	Saņēmēju iestatījumi
+Phone IP address	Tālruņa IP adrese
+Phone passcode	Tālruņa piekļuves kods
+Rename	Pārdēvēt
+Rename, Note or Delete…	Pārdēvēt, komentēt vai dzēst…
+Renamed to {0}.	Pārdēvēts par {0}.
+Restore budget ZIP	Atjaunot budžetu no ZIP
+Scan QR code	Skenēt QR kodu
+Sign in to {0} from the File menu to sync this budget.	Lai sinhronizētu šo budžetu, izvēlnē Fails pierakstieties pakalpojumā {0}.
+Signed out of {0}.	Jūs izrakstījāties no {0}.
+Syncing…	Sinhronizē…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Budžets tagad atrodas {0} {1}. Jolly Budget atvēra mākoņa kopiju un to sinhronizē. Turpiniet izmantot šo kopiju; oriģināls šajā datorā vairs netiek atjaunināts.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Budžets tiks augšupielādēts {0} {1} un sinhronizēts tur, nevis {2}. Kopija {2} paliek, bet vairs nesaņems šī datora izmaiņas. Pārvietojiet uz jauno kopiju arī citas ierīces, citādi abas kopijas sāks atšķirties.
+Undo	Atsaukt
+Uploading the budget to {0}…	Augšupielādē budžetu uz {0}…
+Apply	Lietot
+Swap with Payees	Apmainīt ar saņēmējiem
++ Line	+ Rinda
+Close {0}?	Vai slēgt {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Konts tiks pārvietots uz slēgtajiem kontiem. Tā darījumi paliek budžetā.
+Imported and matched with a transaction you entered: approve it to accept the match	Importēts un salāgots ar jūsu ievadītu darījumu: akceptējiet to, lai pieņemtu
+Entered automatically: approve it to accept it	Ievadīts automātiski: akceptējiet to, lai pieņemtu
+Open from Yandex Disk	Atvērt no Yandex Disk
+Open from Yandex Disk…	Atvērt no Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	Pabeidziet pierakstīšanos Yandex Disk tīmekļa pārlūkā.
+Sync Yandex Disk now	Sinhronizēt Yandex Disk tūlīt
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Yandex Disk /jolly-budget netika atrasts neviens YNAB budžets.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Ievietojiet budžeta .ynab4 mapi Yandex Disk /jolly-budget, pagaidiet, līdz tā tiek augšupielādēta, un mēģiniet vēlreiz.
+Save a Version	Saglabāt versiju
+Version saved.	Versija saglabāta.
+Open as a copy	Atvērt kā kopiju
+Open from Dropbox account…	Atvērt no Dropbox konta…
+Open from local Dropbox folder…	Atvērt no lokālās Dropbox mapes…
+(No Category)	(Bez kategorijas)
+1 transaction	1 darījums
+Add a New Rename Rule	Pievienot jaunu pārdēvēšanas kārtulu
+Approve	Akceptēt
+Autocomplete (all payees):	Automātiska pabeigšana (visi saņēmēji):
+Automatically categorize this payee as:	Šim saņēmējam automātiski piešķirt kategoriju:
+Categorize As	Piešķirt kategoriju
+Category changed.	Kategorija mainīta.
+Changed the category of {0} transactions.	Darījumi ar mainītu kategoriju: {0}.
+Click to rename	Noklikšķiniet, lai pārdēvētu
+Combine {0} into {1}? Their transactions will be renamed.	Vai apvienot {0} ar {1}? Viņu darījumi tiks pārdēvēti.
+Combined {0} payees.	Apvienotie saņēmēji: {0}.
+Contains	Satur
+Ends with	Beidzas ar
+For one transaction dated in the future.	Vienam darījumam ar datumu nākotnē.
+Imported transactions can't be renamed to a transfer.	Importētos darījumus nevar pārdēvēt par pārskaitījumu.
+Imported transactions named like this get this payee from now on.	Turpmāk šādi nosaukti importētie darījumi saņems šo saņēmēju.
+Is	Ir
+List and Autocomplete this payee	Rādīt un ieteikt šo saņēmēju
+Make recurring…	Padarīt regulāru…
+Match	Salāgot
+Matched. Approve it to accept the match.	Salāgots. Akceptējiet darījumu, lai pieņemtu.
+Matches: {0}	Atbilstības: {0}
+Move to account	Pārvietot uz kontu
+Move to scheduler…	Pārvietot uz plānotajiem…
+Moved 1 transaction.	Pārvietots 1 darījums.
+Moved to Scheduled Transactions.	Pārvietots uz plānotajiem darījumiem.
+Moved {0} transactions.	Pārvietotie darījumi: {0}.
+No other payee matches these rules.	Neviens cits saņēmējs neatbilst šīm kārtulām.
+Nothing to change.	Nav ko mainīt.
+Nothing was moved.	Nekas netika pārvietots.
+Only the rule is added; no payee changes name.	Tiek pievienota tikai kārtula; neviens saņēmējs nemaina nosaukumu.
+Payee saved.	Saņēmējs saglabāts.
+Payee settings…	Saņēmēju iestatījumi…
+Payees renamed: {0}	Pārdēvētie saņēmēji: {0}
+Reject (Delete)	Noraidīt (dzēst)
+Remove this rule	Noņemt šo kārtulu
+Rename Existing Payees	Pārdēvēt esošos saņēmējus
+Rename Like Payees	Pārdēvēt līdzīgus saņēmējus
+Rename imported transactions to {0} if payee:	Pārdēvēt importētos darījumus par {0}, ja saņēmējs:
+Rename like payees…	Pārdēvēt līdzīgus saņēmējus…
+Rename payees that	Pārdēvēt saņēmējus, kuru nosaukums
+Rename rules saved.	Pārdēvēšanas kārtulas saglabātas.
+Starts with	Sākas ar
+That payee no longer exists.	Šis saņēmējs vairs neeksistē.
+Their old names become rename rules.	To vecie nosaukumi kļūst par pārdēvēšanas kārtulām.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Atzīmējiet vienu importētu un vienu manuāli ievadītu darījumu tajā pašā kontā un ar tādu pašu summu.
+Transfer payees can't be combined.	Pārskaitījumu saņēmējus nevar apvienot.
+Transfers don't get a category automatically.	Pārskaitījumiem kategorija netiek piešķirta automātiski.
+Unmatch	Atcelt salāgošanu
+Unmatched.	Salāgošana atcelta.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Ja tas ir izslēgts, saņēmējs netiek ieteikts rakstīšanas laikā. Tā darījumi paliek nemainīti.
+Rename them to	Pārdēvēt par
+(used in {0})	(izmantots: {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} palika savā vietā (saskaņoti vai pārskaitījumi, ko tur nevar pārvietot).
+{0} payees will become one:	Šie saņēmēji ({0}) kļūs par vienu:
+Back	Atpakaļ
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Pārbaudiet sinhronizācijas statusu krātuves nodrošinātāja datora lietotnē un padariet visu budžetu pieejamu bezsaistē. Detalizēti: {0}
+Close guide	Aizvērt ceļvedi
+Cloud sync	Mākoņa sinhronizācija
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Mākoņa sinhronizāciju nevarēja sākt. Pārbaudiet lietotnes iestatījumu mapi un vēlreiz pierakstieties sadaļā Mākoņa konti.
+Details	Detalizēti
+Dismiss	Nerādīt
+Edit balance	Rediģēt atlikumu
+Is {0} your starting balance?	Vai {0} ir jūsu sākuma atlikums?
+Keep zero balance	Paturēt nulles atlikumu
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Pārbaudiet, vai pierakstījāties pareizajā kontā un vai visa .ynab4 pakotne atrodas tā mapē jolly-budget.
+Personal/Family	Personīgais/Ģimenes
+Small Business	Mazs uzņēmums
+Start walkthrough	Sākt iepazīšanos
+Starting categories	Sākuma kategorijas
+Step {0} of {1}	{0}. solis no {1}
+Take a short tour of categories, accounts, and planning your first month.	Īsi iepazīstieties ar kategorijām, kontiem un pirmā mēneša plānošanu.
+The app settings folder is unavailable.	Lietotnes iestatījumu mape nav pieejama.
+You can keep this balance or go back and enter another amount.	Varat paturēt šo atlikumu vai atgriezties un ievadīt citu summu.
+Your new budget is ready	Jūsu jaunais budžets ir gatavs
+Date of Current Balance:	Pašreizējā atlikuma datums:
+You can always change this later	To vēlāk vienmēr varēs mainīt
+Select an Account Type…	Izvēlieties konta veidu…
+This account should affect my budget	Šim kontam jāietekmē mans budžets
+This account should not affect my budget	Šim kontam nav jāietekmē mans budžets
+Edit category	Rediģēt kategoriju
+Hide this category	Paslēpt šo kategoriju
+Delete this category	Dzēst šo kategoriju
+Delete Note	Dzēst komentāru
+Click to add a note here	Noklikšķiniet, lai šeit pievienotu komentāru
+Edit Payees	Rediģēt saņēmējus
+Budget Categories	Budžeta kategorijas
+What date do you want to reconcile against?	Uz kuru datumu vēlaties saskaņot?
+What is your account balance on that date?	Kāds ir konta atlikums šajā datumā?
+Fill in all empty budget cells with:	Aizpildīt visas tukšās budžeta šūnas ar:
+Remove Flag	Noņemt karodziņu
+Create a New Account	Izveidot jaunu kontu
+Budget Account	Budžeta konts
+Off-Budget	Ārpus budžeta
+Add Category	Pievienot kategoriju
+Memorized Payees	Iegaumētie saņēmēji
+Budget values used last month	Pagājušā mēneša budžeta summas
+Average outflows for the last {0} months	Vidējie izdevumi pēdējos mēnešos ({0})
+Average outflows for the last year	Vidējie izdevumi pēdējā gadā
+Name:	Nosaukums:
+Current Balance:	Pašreizējais atlikums:
+Type:	Veids:
+Go to Accounts	Doties uz kontiem
+Go to Budget	Doties uz budžetu
+Go to Reports	Doties uz atskaitēm
+Go to Payee Settings	Doties uz saņēmēju iestatījumiem
+Help	Palīdzība
+User Guide (English)	Lietotāja rokasgrāmata (angļu valodā)
+Getting Started	Pirmie soļi
+About {0}	Par {0}
+Quit {0}	Iziet no {0}
+Hide {0}	Paslēpt {0}
+Hide Others	Paslēpt pārējās
+Services	Pakalpojumi
+Window	Logs
+Minimize	Minimizēt
+Zoom	Tālummaiņa
+Meet your budget	Iepazīstiet savu budžetu
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Budžetā ir tas, ko iedalāt. Izdevumi ir tas, ko tērējat. Atlikums ir tas, kas paliek.
+Choose your categories	Izvēlieties kategorijas
+Expand a group to see its categories. Use + to add a group or category.	Izvērsiet grupu, lai redzētu tās kategorijas. Ar + pievienojiet grupu vai kategoriju.
+Add your first account	Pievienojiet pirmo kontu
+Add an on-budget account with its current balance and date to continue.	Lai turpinātu, pievienojiet budžeta kontu ar pašreizējo atlikumu un datumu.
+Check the starting balance	Pārbaudiet sākuma atlikumu
+Check the account’s starting balance in its register.	Pārbaudiet konta sākuma atlikumu tā reģistrā.
+Give Every Dollar a Job	Dodiet katram eiro darbu
+Assign money in the Budgeted column, starting with what you need before payday.	Iedaliet naudu slejā Budžetā, sākot ar to, kas vajadzīgs līdz algai.
+Save for a Rainy Day	Krājiet nebaltai dienai
+Set aside a little each month for future bills. Unspent amounts carry forward.	Katru mēnesi atlieciet nedaudz nākotnes rēķiniem. Neiztērētās summas pāriet tālāk.
+Roll with the Punches	Pielāgojieties pārsteigumiem
+Open an overspent category’s balance and use Cover Overspending to move money.	Atveriet pārtērētas kategorijas atlikumu un ar Segt pārtēriņu pārvietojiet naudu.
+Live on Last Month’s Income	Dzīvojiet no pagājušā mēneša ienākumiem
+After covering this month’s bills, set aside what you can for next month.	Kad šī mēneša rēķini ir segti, atlieciet, cik varat, nākamajam.
+Next	Tālāk
+Account saved.	Konts saglabāts.
+Category saved.	Kategorija saglabāta.
+Scheduled transaction saved.	Plānotais darījums saglabāts.
+Scheduled transaction deleted.	Plānotais darījums dzēsts.
+Transaction added.	Darījums pievienots.
+Transactions approved: {0}	Akceptētie darījumi: {0}
+Transactions updated: {0}	Atjauninātie darījumi: {0}
+Transactions deleted: {0}	Dzēstie darījumi: {0}
+Transactions restored: {0}	Atjaunotie darījumi: {0}
+Account closed.	Konts slēgts.
+Account reopened.	Konts atkal atvērts.
+Category hidden.	Kategorija paslēpta.
+Category restored.	Kategorija atjaunota.
+Budgeted {0} in {1}.	Iedalīts {0} ({1}).
+Covered {0} from another category.	No citas kategorijas segts {0}.
+Moved {0} between categories.	Starp kategorijām pārvietots {0}.
+Overspending will come out of next month’s Available to Budget.	Pārtēriņš tiks atņemts no nākamajā mēnesī budžetam pieejamās summas.
+Overspending will carry forward in this category.	Pārtēriņš šajā kategorijā tiks pārnests tālāk.
+Exported to {0}.	Eksportēts uz {0}.
+Could not export: {0}	Nevarēja eksportēt: {0}
+Could not import: {0}	Nevarēja importēt: {0}
+Could not read {0}.	Nevarēja nolasīt {0}.
+No transactions to import in {0}.	Failā {0} nav importējamu darījumu.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget nevar nolasīt šī faila datumus. Izmantojiet MM/DD/YYYY, DD/MM/YYYY vai YYYY/MM/DD.
+Open a budget before importing a bank file.	Pirms bankas faila importēšanas atveriet budžetu.
+Transactions to import: {0}	Importējamie darījumi: {0}
+Choose an account…	Izvēlieties kontu…
+Reconciled transactions: {0}. Reconciled up to {1}.	Saskaņotie darījumi: {0}. Saskaņots līdz {1}.
+A balance adjustment was added for the difference.	Starpībai pievienota atlikuma korekcija.
+Could not restore the budget ZIP: {0}	Nevarēja atjaunot budžetu no ZIP: {0}
+Could not create the budget: {0}	Nevarēja izveidot budžetu: {0}
+Pick an account.	Izvēlieties kontu.
+Pick the account to transfer to.	Izvēlieties kontu, uz kuru pārskaitīt.
+Choose how often it repeats.	Izvēlieties, cik bieži tas atkārtojas.
+Enter an outflow or an inflow.	Ievadiet izdevumus vai ieņēmumus.
+Enter the amount to transfer as an outflow.	Pārskaitāmo summu ievadiet kā izdevumus.
+Enter a signed amount on each split line.	Katrā sadalījuma rindā ievadiet summu ar zīmi.
+Split amounts must add up to {0}.	Sadalījuma summām kopā jābūt {0}.
+The date should look like {0}.	Datumam jāizskatās šādi: {0}.
+Give the account a name.	Piešķiriet kontam nosaukumu.
+This transaction has changed. Open it again to edit it.	Šis darījums ir mainījies. Lai to rediģētu, atveriet vēlreiz.
+Cleared: click to mark uncleared	Apstiprināts: noklikšķiniet, lai atzīmētu kā neapstiprinātu
+Uncleared: click to mark cleared	Neapstiprināts: noklikšķiniet, lai atzīmētu kā apstiprinātu
+Edit Scheduled Transaction	Rediģēt plānoto darījumu
+Save and add another	Saglabāt un pievienot vēl
+To account…	Uz kontu…
+From account…	No konta…
+Bank:	Banka:
+Yours:	Jūsu:
+No spending in this timeframe	Šajā laikposmā nav tēriņu
+Could not save: {0}	Nevarēja saglabāt: {0}
+Saved to {0}.	Saglabāts: {0}.
+Could not open cloud budgets	Nevarēja atvērt mākoņa budžetus
+Could not download the budget	Nevarēja lejupielādēt budžetu
+Could not upload the budget	Nevarēja augšupielādēt budžetu
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Nodrošinātājs šo savienojumu neautorizēja. Pierakstieties vēlreiz un pārlūkā apstipriniet piekļuvi.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Nodrošinātājs liedza piekļuvi. Pārbaudiet, vai jums ir atļauja lasīt un rakstīt budžetu, vai pierakstieties ar kontu, kuram tas pieder.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Mākonī jau ir budžets ar šādu nosaukumu. Atveriet esošo kopiju vai pirms augšupielādes piešķiriet lokālajam budžetam citu nosaukumu.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Nevarēja atrast vajadzīgu failu. Pārbaudiet, vai visa .ynab4 pakotne ir mākonī un nav pārvietota vai dzēsta.
+The provider has run out of storage. Free space in your cloud account, then try again.	Nodrošinātāja krātuvē vairs nav vietas. Atbrīvojiet vietu savā mākoņa kontā un mēģiniet vēlreiz.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Nodrošinātājs īslaicīgi nav pieejams vai ierobežo pieprasījumus. Brīdi pagaidiet un mēģiniet vēlreiz.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget nevarēja sasniegt nodrošinātāju. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Mākoņa budžets mainījās, kamēr Jolly Budget strādāja. Ļaujiet citām ierīcēm pabeigt sinhronizāciju un mēģiniet vēlreiz.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Pārlūks neatgriezās Jolly Budget. Aizveriet citus pierakstīšanās logus un mēģiniet vēlreiz. Ja nodrošinātājs ziņo par novirzīšanas kļūdu, nosūtiet informāciju atbalsta dienestam.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget nevarēja rakstīt šajā datorā. Pārbaudiet vietu diskā un to, vai varat rakstīt budžeta vai iestatījumu mapē.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Mākoņa darbība negaidīti apstājās. Mēģiniet vēlreiz. Ja tas atkārtojas, nosūtiet informāciju atbalsta dienestam.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Pārbaudiet, vai varat atvērt budžetu savā mākoņa kontā, un mēģiniet vēlreiz. Ja problēma nepazūd, nosūtiet informāciju atbalsta dienestam.
+Open a cloud budget	Atvērt mākoņa budžetu
+No budgets found	Budžeti nav atrasti
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Augšupielādējiet budžetu no Jolly Budget un katrā ierīcē pierakstieties ar to pašu Google kontu.
+Check cloud folder	Pārbaudīt mākoņa mapi
+Move cloud budget	Pārvietot mākoņa budžetu
+Find existing budget	Atrast esošu budžetu
+Sign in again	Pierakstīties vēlreiz
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Koplietotā Jolly Budget mape iCloud nav pieejama. Ieslēdziet iCloud Drive šajā Mac un atveriet Jolly Budget savā iPhone vai iPad ar to pašu Apple kontu.
+Enter the phone’s local IPv4 address.	Ievadiet tālruņa lokālo IPv4 adresi.
+Enter the eight-character passcode shown on the phone.	Ievadiet tālrunī redzamo astoņu rakstzīmju piekļuves kodu.
+Wi-Fi pairing expired.	Wi-Fi savienošanai pārī beidzās termiņš.
+Could not open the user guide.	Nevarēja atvērt lietotāja rokasgrāmatu.
+Previous topic	Iepriekšējā tēma
+Saving…	Saglabā…
+Rename budget	Pārdēvēt budžetu
+My budget	Mans budžets
+This budget is read-only.	Šis budžets ir tikai lasāms.
+The cloud upload is still pending.	Augšupielāde mākonī vēl gaida.
+The synced budget changed. This transaction is outside the current filter.	Sinhronizētais budžets ir mainījies. Šis darījums neatbilst pašreizējam filtram.
+Enter at least two splits that add up to the transaction amount.	Ievadiet vismaz divas rindas, kuru summa ir vienāda ar darījuma summu.
+Frequency unavailable	Biežums nav pieejams
+Getting location…	Nosaka atrašanās vietu…
+Find nearby	Meklēt tuvumā
+No saved payees are nearby.	Tuvumā nav saglabātu saņēmēju.
+No saved payee locations for this budget.	Šim budžetam nav saglabātu saņēmēju vietu.
+Location saved for {0} on this device.	Vieta saņēmējam {0} saglabāta šajā ierīcē.
+Could not complete the location action. You can still choose or enter a payee.	Darbību ar atrašanās vietu nevarēja pabeigt. Jūs joprojām varat izvēlēties vai ievadīt saņēmēju.
+Remove from ZIP copy	Noņemt no ZIP kopijas
+Remove transaction from the exported copy?	Vai noņemt darījumu no eksportētās kopijas?
+iCloud Drive is not available.	iCloud Drive nav pieejams.
+A different budget with the same name already exists in /jolly-budget.	Mapē /jolly-budget jau ir cits budžets ar tādu pašu nosaukumu.
+category.MasterCategory/__PreYNABDebtMaster__	Parādi pirms budžeta
+Turquoise	Tirkīzs
+Indigo	Indigo
+Graphite	Grafīts
+Sign in to {0}…	Pierakstīties pakalpojumā {0}…
+Stop syncing…	Pārtraukt sinhronizāciju…
+Stop syncing this budget	Pārtraukt šī budžeta sinhronizāciju
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Jūsu izvēlētajā mapē tiks saglabāta un atvērta kopija. Kopija pakalpojumā {0} paliks, bet vairs nesaņems šī datora izmaiņas.
+Changes made on other devices since the last sync aren’t included.	Izmaiņas, kas citās ierīcēs veiktas pēc pēdējās sinhronizācijas, nav iekļautas.
+Signed in to {0}.	Jūs pierakstījāties pakalpojumā {0}.
+This budget is now only on this computer, in {0}.	Šis budžets tagad ir tikai šajā datorā: {0}.
+Choose folder…	Izvēlēties mapi…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Izvēlieties mapi, ko nesinhronizē Dropbox vai iCloud Drive.

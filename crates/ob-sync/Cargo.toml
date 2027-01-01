@@ -1,0 +1,15 @@
+[package]
+name = "ob-sync"
+description = "Provider-neutral cloud sync for YNAB 4 budget packages: plans downloads and uploads against a local mirror"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+ob-format.workspace = true
+ob-model.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true

@@ -1,0 +1,195 @@
+Action	العمل
+Add transaction in this category	إضافة المعاملات في هذه الفئة
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	بعد الإذن في Dropbox ، ارجع إلى هنا ورقم الرمز الذي يظهر في Dropbox.
+Amount to move	مبلغ الأموال التي سيتم تحويلها
+Approve	اعتماد
+Authorization code	رمز الترخيص
+Authorization link copied	الرابط المصرح به نسخة
+Authorize Dropbox	منح الوصول إلى Dropbox
+Back up now	إنشاء نسخة احتياطية الآن
+Carry in this category	تحمل النفقات المفرطة للأمام في هذه الفئة
+Check the desktop register	تحقق من سجل المعاملات في تطبيق سطح المكتب
+Checking Dropbox…	أتحقق من التغييرات في Dropbox…
+Choose budget month	اختر شهر الميزانية
+Choose payee	اختر المستفيد
+Choose the phone’s Wi-Fi address	اختر عنوان الهاتف على شبكة واي فاي
+Choose {0}	اختر: {0}
+Clear search and filters	إعادة تعيين البحث وجميع الفلترات
+Clear sent batch	إزالة سجل المعاملات التي تم إرسالها بالفعل
+Cloud recovery copy saved.	نسخة استعادة السحاب محفوظة.
+Connect this phone to Wi-Fi first.	ربط هذا الهاتف بالواي فاي أولاً
+Connected to Dropbox	متصلة بـ Dropbox
+Copy authorization link	نسخ رابط الإذن إلى لوحة المقطوعات
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	نسخ ميزانيتك إلى Dropbox من تطبيق سطح المكتب، وانتظر التزام Dropbox، والتحقق من أن كلا الأجهزة تستخدم نفس حساب Dropbox.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	لم تتمكن من الاتصال بـ Jolly Budget على جهاز الكمبيوتر الخاص بك تحقق من Wi-Fi و مسح رمز جديد.
+Could not export the edited budget ZIP.	لم يتمكن من تصدير الميزانية المعدلة ZIP.
+Could not import the cloud budget.	لم يتمكن من استيراد ميزانية السحابة.
+Could not link your Dropbox account.	لم تتمكن من ربط حسابك في Dropbox.
+Could not listen on Wi-Fi port {0}.	لم تتمكن من الاستماع على منفذ واي فاي {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	لم أستطع فتح Dropbox نسخ رابط الترخيص وفتحه في متصفحك.
+Could not open the budget from Dropbox.	لم أستطع فتح الميزانية من Dropbox.
+Could not read saved locations.	لم أستطع قراءة المواقع المحفوظة
+Could not read the app lock setting.	لم أستطع قراءة إعدادات قفل التطبيق
+Could not refresh the budget from Dropbox.	لم أستطع تحديث الميزانية من Dropbox.
+Could not register this phone with the Dropbox budget.	لم أستطع تسجيل هذا الهاتف مع ميزانية Dropbox.
+Could not remove the saved location.	لم يتمكن من إزالة الموقع المحفوظ
+Could not save the app lock setting.	لم أستطع حفظ إعداد قفل التطبيق
+Could not save the appearance preference.	لم أستطع حفظ تفضيل المظهر
+Could not save the cloud recovery copy. Try Back up now in Settings.	تعذّر حفظ نسخة الاستعادة في السحابة. جرّب «إنشاء نسخة احتياطية الآن» في «الإعدادات».
+Could not save the cloud sync preference.	لم أستطع حفظ تفضيلات التزامن السحابي
+Could not save the language preference.	لم يتمكن من حفظ تفضيل اللغة
+Could not save the transaction queue.	لم يتمكن من حفظ صف المعاملات
+Could not send the queued transactions to Dropbox.	لم يتمكن من إرسال المعاملات المتواجدة في الصف إلى Dropbox.
+Deduct from Available to Budget	خصم من المبلغ المتاح للميزانية
+Desktop budget received.	ميزانية سطح المكتب قد وصلت
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	المكتب رفض التزامن Wi-Fi. تحقق من أن نفس الميزانية مفتوحة و مسح رمز جديد.
+Desktop did not confirm the transaction queue.	لم يؤكد مكتب المكتب صف المعاملات
+Desktop did not request the transaction queue.	مكتب المكتب لم يطلب صف المعاملات
+Desktop disconnected before receiving the response.	أوقف الاتصال قبل استلام الإجابة.
+Desktop upload timed out.	لقد استغرق الحاسوب وقتًا طويلاً لتحميل الميزانية
+Device authentication could not finish ({0}). Try again.	لم يتمكن من استكمال تحديد مصادقة الجهاز ({0}). حاولي مرة أخرى
+Device authentication was canceled.	تم إلغاء تصحيح الجهاز
+Disconnect Dropbox for this session	إزالة اتصال Dropbox لهذا الجلسة
+Download a budget from Dropbox. Phone edits stay in the local queue.	قم بتنزيل ميزانية من Dropbox. تحرير الهاتف يبقى في الطابور المحلي.
+Dropbox app key	مفتاح تطبيق Dropbox
+Dropbox budget downloaded.	تم تحميل ميزانية Dropbox.
+Dropbox budget synced.	Dropbox الموازنة المزامنة.
+Dropbox did not accept the authorization code. Start authorization again.	لم تقبل Dropbox رمز الترخيص. أبدأ التأمين مرة أخرى
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox لم يعود إلى Jolly Budget. السماح لمصفحك بفتح الروابط في التطبيقات، أو استخدام رمز تفويض يدوي.
+Edit budget ZIP	إصلاح الميزانية ZIP
+Edit transactions in ZIP	تحرير المعاملات في ZIP
+Edited budget ZIP exported.	الميزانية المعدلة ZIP صادرة
+Enter a month in YYYY-MM format	إدخال شهر في شكل YYYY-MM
+Enter a valid amount, including zero	إدخال مبلغ صالح، بما في ذلك الصفر
+Enter due transactions and export ZIP	إدخال المعاملات المستحقة والصادرة ZIP
+Enter scheduled transactions in ZIP	إدخال المعاملات المجدولة في ZIP
+Expected a multipart YNAB 4 upload.	يجب أن يستخدم تحميل من YNAB 4 تنسيق متعدد الأجزاء.
+Finish authorizing in Dropbox, then return to Jolly Budget.	أنهي الإذن في Dropbox، ثم عود إلى Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	انتهي من مراجعة مجموعة Wi-Fi المرسلة قبل التجديد من Dropbox.
+Forget	إزالة الموقع المحفوظ
+Forget this location	إزالة هذا الموقع المحفوظ
+Forget this location for {0}?	إزالة الموقع المحفوظ لـ {0}؟
+From category	من الفئة
+From the last desktop snapshot. Manage schedules in the desktop application.	من آخر لقطة لسطح المكتب. يمكنك إدارة المعاملات المجدولة في تطبيق سطح المكتب.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	إذا لم تصل أي معاملة من المعاملات المرسلة، فأعِد وضعها في قائمة الانتظار. إذا وصلت كلها وظهرت في آخر نسخة من الميزانية، فامسح سجل الإرسال. في غير ذلك، اتركها معلّقة.
+Import from Dropbox	الاستيراد من Dropbox
+Import from Google Drive	الاستيراد من Google Drive
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	في YNAB 4، افتح {0} قبل التزامن. يطلب عميل سطح المكتب القديم صفقاتك المتسلسلة قبل تحميل صورة سريعة.
+Last Dropbox download	أحدث تحميل من Dropbox
+Last Wi-Fi sync	آخر مزامنة Wi-Fi
+Left to allocate	المبلغ المتبقي للتخصيص
+Link Account	ربط حساب Dropbox الخاص بك
+Link your Dropbox account again.	ربط حسابك Dropbox مرة أخرى.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	ربط حساب دروبكس الخاص بك مرة أخرى إرسال التغييرات يحتاج إلى إذن لكتابة إلى Dropbox.
+Manage locations saved on this device	إدارة المواقع المحفوظة على هذا الجهاز
+Month (YYYY-MM)	الشهر (YYYY-MM)
+Needs desktop approval	تنتظر الموافقة في تطبيق سطح المكتب
+New total budgeted	إجمالي الميزانية الجديدة
+Newest first	الأحدث أولاً
+Next year	السنة التالية
+No YNAB budgets were found in Dropbox /jolly-budget.	لم يتم العثور على ميزانيات YNAB في Dropbox /jolly-budget.
+No locations saved on this device.	لا توجد مواقع مدخنة على هذا الجهاز.
+No payee	لم يتم اختيار المستفيد
+No scheduled transactions in the latest snapshot.	لا توجد صفقات مخططة في آخر صورة
+No transactions	لا صفقات
+Oldest first	الأقدم أولاً
+Open Dropbox again	افتح Dropbox مرة أخرى
+Over-allocated	تم تخصيص أكثر من المتاحة
+Overspending treatment	معالجة الإنفاق الزائد
+Pairing session ended.	انتهت جلسة التزاوج
+Paste authorization code	إلصاق رمز الإذن
+Previous year	السنة السابقة
+Queue again	إضافة إلى صف التزامن مرة أخرى
+Queued	في قائمة الانتظار
+Receiving desktop budget…	تلقي الميزانية من الكمبيوتر
+Refresh from Dropbox	الحصول على أحدث التغييرات من Dropbox
+Register again	سجل هذا الهاتف مرة أخرى
+Remove	حذف
+Remove queued transaction?	إزالة هذه المعاملة من صف المزامنة؟
+Removing a transfer also removes its linked entry.	إزالة التحويل يزيل أيضاً إدخالها المرتبط.
+Rename active budget	إعادة تسمية الميزانية النشطة
+Restore cloud recovery file	استعادة ملف استعادة السحابة
+Review sent transactions	مراجعة المعاملات المرسلة
+Review sent transactions before starting another Wi-Fi sync.	مراجعة المعاملات المرسلة قبل بدء مزامنة Wi-Fi أخرى.
+Save line	احتفظ بالخط المنقسم
+Save payee location	احفظ موقع المستفيد
+Scheduled transaction	المعاملات المخطط لها
+Search or enter a payee	البحث أو إدخال المستفيد
+Select a Dropbox budget	اختر ميزانية Dropbox
+Send queued transactions?	إرسال المعاملات المتسلسلة؟
+Sent	تم الإرسال
+Set up a screen lock in your device settings first.	قم بتعيين قفل الشاشة في إعدادات الجهاز أولاً
+Some changes from other devices are still uploading. They will be imported on the next refresh.	بعض التغييرات من الأجهزة الأخرى لا تزال تحميل. سيتم استيرادهم في التجديد التالي
+Split line	سطر التقسيم
+Sync Dropbox now	مزامنة Dropbox الآن
+Sync Google Drive now	المزامنة مع Google Drive الآن
+Sync failed. Your last saved budget is still available.	التزامن فشل آخر ميزانية مدخرة لديك مازالت متاحة
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	هذا ميزانية دروبكس لم تعد متاحة. افتح استيراد من Dropbox لتجديد القائمة.
+The Wi-Fi transaction queue is too large.	صف معاملات واي فاي كبير جداً
+The desktop snapshot exceeds 64 MB.	الصورة الفورية المكتبية تتجاوز 64 MB.
+The desktop upload has an invalid boundary.	تحميل من الكمبيوتر لديه حد متعدد الأجزاء غير صالح.
+The desktop upload was incomplete.	تحميل سطح المكتب كان غير كامل.
+The exported copy will include all occurrences due through {0}.	النسخة المصدرة ستشمل جميع الحوادث المطلوبة حتى {0}.
+The linked Dropbox folder is missing.	لم يتم العثور على المجلد المرتبط في Dropbox.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	المجلد المرتبط بـ Dropbox مفقود. افتح الميزانيات المحفوظة واختيار استيراد من Dropbox لتحديد بديل. ميزانيتك المحفوظة والمعاملات المنتظرة ما زالت على هذا الجهاز
+The saved budget could not be opened.	تعذّر فتح الميزانية المحفوظة.
+The upload did not contain syncFile.ynab4.	التحميل لم يحتوي على syncFile.ynab4.
+This phone is registered with the budget again.	هذا الهاتف مسجل مع الميزانية مرة أخرى.
+To category	إلى الفئة
+Transaction export requested by desktop.	تصدير المعاملات طلب من خلال سطح المكتب.
+Transfer from {0}	تحويل من {0}
+Transfer to {0}	تحويل إلى {0}
+Try automatic authorization	جرب الإذن التلقائي
+Unlock Jolly Budget	إفتح تطبيق Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	إفتح الهاتف باستخدام رقم PIN أو كلمة المرور الخاصة بالجهاز، ثم حاول مرة أخرى.
+Use a manual authorization code	استخدم رمز الترخيص اليدوي
+Use previous month’s setting	استخدم إعدادات الشهر السابق
+Use “{0}”	استخدام {0}
+Verify your identity to enable app lock	التحقق من هويتك لتشغيل قفل التطبيق
+Verify your identity to turn off app lock	التحقق من هويتك لإيقاف قفل التطبيق
+Wi-Fi connection interrupted.	اتصالات واي فاي مقطوعة
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive غير متوفر. تسجيل الدخول إلى iCloud و تشغيل iCloud Drive لـ Jolly Budget في الإعدادات.
+{0} (active)	{0} (فعالة)
+{0} flag	العلامة: {0}
+Discard	تجاهل
+Keep editing	متابعة التعديل
+Discard budget changes?	هل تريد تجاهل تغييرات الميزانية؟
+Discard transaction changes?	هل تريد تجاهل تغييرات المعاملة؟
+{0} carries into next month	{0} ينتقل إلى الشهر التالي
+A budget write is already in progress.	يجري حفظ الميزانية بالفعل.
+A location update is already in progress.	يجري تحديث الموقع بالفعل.
+A queued transaction has no matching account.	لا يوجد حساب مطابق لمعاملة في قائمة الانتظار.
+Allow location access in your device settings to find nearby payees.	اسمح بالوصول إلى الموقع في إعدادات الجهاز للعثور على الأطراف القريبة.
+Budget archive is larger than 64 MB.	حجم أرشيف الميزانية أكبر من 64 ميغابايت.
+Choose a Jolly Budget recovery file.	اختر ملف استرداد من Jolly Budget.
+Cloud budget file is too large.	ملف الميزانية السحابية كبير جدًا.
+Cloud package contains ambiguous file names.	تحتوي الحزمة السحابية على أسماء ملفات ملتبسة.
+Cloud package is nested too deeply.	تحتوي الحزمة السحابية على مجلدات متداخلة أكثر من اللازم.
+Could not open the cloud backup folder.	تعذّر فتح مجلد النسخ الاحتياطية في السحابة.
+Could not register this device. Try again.	تعذّر تسجيل هذا الجهاز. أعد المحاولة.
+Dropbox authorization is temporarily unavailable.	تفويض Dropbox غير متاح مؤقتًا.
+Dropbox did not return a file revision.	لم يُرجع Dropbox إصدارًا للملف.
+Enter a unique budget name.	أدخل اسمًا فريدًا للميزانية.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	أكمل مراجعة الدفعة المرسلة عبر Wi-Fi قبل التحديث من التخزين السحابي.
+Google Drive contains duplicate budget file names.	يحتوي Google Drive على ملفات ميزانية بأسماء مكررة.
+Invalid budget amount.	مبلغ الميزانية غير صالح.
+Invalid cursor.	المؤشر غير صالح.
+Invalid saved budget identifier.	معرّف الميزانية المحفوظة غير صالح.
+Invalid transaction date.	تاريخ المعاملة غير صالح.
+My Drive has more than one jolly-budget folder. Keep one and try again.	يحتوي ملفاتي في Drive على أكثر من مجلد jolly-budget. احتفظ بمجلد واحد وأعد المحاولة.
+Saved budget is missing.	الميزانية المحفوظة غير موجودة.
+The Dropbox file is too large.	ملف Dropbox كبير جدًا.
+The active saved budget is missing.	الميزانية المحفوظة النشطة غير موجودة.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	الميزانية السحابية أقدم أو غير مكتملة. انتظر حتى تنتهي مزامنتها.
+The cloud budget kept changing while it downloaded. Try again.	ظلت الميزانية السحابية تتغير أثناء تنزيلها. أعد المحاولة.
+The edited ZIP is too large to export on mobile.	ملف ZIP المعدّل كبير جدًا بحيث لا يمكن تصديره على الهاتف.
+The incoming budget is missing an account or category used by a queued transaction.	تفتقد الميزانية الواردة حسابًا أو فئة تستخدمها معاملة في قائمة الانتظار.
+The recovery file is too large.	ملف الاسترداد كبير جدًا.
+This Dropbox budget contains unresolved changes.	تحتوي ميزانية Dropbox هذه على تغييرات لم تُحسم.
+This is a different cloud budget folder.	هذا مجلد ميزانية سحابية مختلف.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	يبدو أن هذه النسخة تخص ميزانية أخرى. بدّل الميزانية على الهاتف قبل المزامنة.
+Turn on location services to find nearby payees.	شغّل خدمات الموقع للعثور على الأطراف القريبة.
+Unexpected cloud storage URL.	عنوان URL غير متوقع للتخزين السحابي.
+Unknown upload mode.	وضع رفع غير معروف.
+iCloud Drive did not return a revision.	لم يُرجع iCloud Drive إصدارًا.
+Theme	السمة

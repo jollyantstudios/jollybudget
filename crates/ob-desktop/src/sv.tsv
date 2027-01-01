@@ -1,0 +1,780 @@
+File	Arkiv
+Edit	Redigera
+Appearance	Utseende
+Settings	Inställningar
+Language	Språk
+Use system language	Använd systemspråk
+Budget	Budget
+Reports	Rapporter
+All Accounts	Alla konton
+On-Budget Accounts	Konton i budgeten
+Off-Budget Accounts	Konton utanför budgeten
+Budget Accounts	Budgetkonton
+Closed Accounts	Stängda konton
+Account	Konto
+Add Account	Lägg till konto
+Name	Namn
+Type	Typ
+Checking	Transaktionskonto
+Savings	Sparkonto
+Cash	Kontanter
+Credit Card	Kreditkort
+Mortgage	Bolån
+Budget Properties	Budgetinställningar
+Budget name	Budgetnamn
+Currency	Valuta
+Set up your budget	Ställ in din budget
+Browse for a budget snapshot	Bläddra efter en budgetögonblicksbild
+First account name	Namn på första kontot
+Create a new budget	Skapa en ny budget
+Open Budget…	Öppna budget…
+Open Budget	Öppna budget
+Open a budget on this device	Öppna en budget på den här enheten
+Open a YNAB 4 budget (.ynab4)	Öppna en YNAB 4-budget (.ynab4)
+Saved budgets	Sparade budgetar
+Active budget	Aktiv budget
+Restore a budget from ZIP	Återställ en budget från ZIP
+Export budget ZIP	Exportera budget som ZIP
+Open from Dropbox	Öppna från Dropbox
+Open from Google Drive	Öppna från Google Drive
+Open from iCloud Drive	Öppna från iCloud Drive
+Sync now	Synkronisera nu
+Sync with a computer over Wi-Fi	Synkronisera med en dator via Wi-Fi
+Wi-Fi Sync	Wi-Fi-synkronisering
+Pair manually	Parkoppla manuellt
+IP address	IP-adress
+Passcode	Åtkomstkod
+Start pairing	Starta parkoppling
+End pairing	Avsluta parkoppling
+Waiting for desktop…	Väntar på datorn…
+Scan desktop QR code	Skanna datorns QR-kod
+Available to Budget	Tillgängligt att fördela
+Budgeted	Budgeterat
+Balance	Saldo
+Income	Inkomster
+Expenses	Utgifter
+Inflow	Inbetalning
+Outflow	Utbetalning
+Activity	Aktivitet
+Categories	Kategorier
+Category	Kategori
+Uncategorized	Utan kategori
+Hidden Categories	Dolda kategorier
+Add a Category	Lägg till kategori
+Move Money…	Flytta pengar mellan kategorier…
+Cover Overspending	Täck överutgiften
+Quick Budget	Snabbudgetering
+Set allocation	Ange tilldelat belopp
+Edit budget	Redigera budget
+Date	Datum
+Amount	Belopp
+Payee	Betalningspart
+Memo	Beskrivning
+Note	Anteckning
+Flag	Flagga
+Check number	Checknummer
+Transaction	Transaktion
+New transaction	Ny transaktion
+Add a new transaction	Lägg till transaktion
+Edit Transactions	Redigera transaktioner
+Transfer	Överföring
+Transfer to	Överför till
+No transfer	Ingen överföring
+Cleared	Bokförd
+Uncleared	Ej bokförd
+Cleared Balance	Saldo för bokförda transaktioner
+Working Balance	Saldo inklusive väntande transaktioner
+Reconciled	Avstämd
+Reconcile Account	Stäm av kontot
+Search	Sök
+Search transactions	Sök bland transaktioner
+No matches	Inga träffar
+Scheduled Transactions	Schemalagda transaktioner
+Once	En gång
+Daily	Dagligen
+Weekly	Varje vecka
+Monthly	Varje månad
+Yearly	Varje år
+Previous month	Föregående månad
+Next month	Nästa månad
+This Month	Den här månaden
+Last Month	Förra månaden
+All Dates	Alla datum
+Timeframe	Period
+Spending By Category	Utgifter per kategori
+Spending By Payee	Utgifter per betalningspart
+Spending Trends	Utgiftstrender
+Income v. Expense	Inkomster och utgifter
+Net Worth	Nettoförmögenhet
+Assets	Tillgångar
+Debts	Skulder
+Total	Totalt
+Export report	Exportera rapporten
+Import	Importera
+Export	Exportera
+Add	Lägg till
+Cancel	Avbryt
+Close	Stäng
+Done	Klar
+OK	OK
+Save	Spara
+Save Changes	Spara ändringar
+Delete	Ta bort
+Try again	Försök igen
+Amount needed: {0}	Belopp som behövs: {0}
+category.A4	Gåvor
+category.A5	Tionde
+category.A6	Välgörenhet
+category.A7	Månadsräkningar
+category.A8	Hyra eller bolån
+category.A9	Telefon
+category.A10	Internet
+category.A11	Kabel-tv
+category.A12	El
+category.A13	Vatten
+category.A14	Gas, gasol eller eldningsolja
+category.A15	Vardagsutgifter
+category.A16	Matvaror
+category.A17	Drivmedel
+category.A18	Utgifter för nöjen
+category.A19	Restauranger
+category.A20	Sjukvård
+category.A21	Kläder
+category.A22	Hushållsvaror
+category.A23	Buffertsparande
+category.A24	Buffert
+category.A25	Bilreparationer
+category.A26	Hemunderhåll
+category.A27	Bilförsäkring
+category.A28	Livförsäkring
+category.A29	Sjukförsäkring
+category.A30	Födelsedagar
+category.A31	Jul
+category.A32	Sparmål
+category.A33	Ny bil
+category.A34	Semester
+category.A35	Skulder
+category.A36	Avbetalning på billån
+category.A37	Avbetalning på studielån
+category.A38	Avbetalning på privatlån
+category.MasterCategory/__Hidden__	Dolda kategorier
+Needs approval	Väntar på godkännande
+Not Budgeted in {0}	Ej budgeterat i {0}
+Overspent in {0}	Överskridande i {0}
+Budgeted in {0}	Budgeterat i {0}
+Income for {0}	Inkomst i {0}
+Overbudgeted	Överbudgeterat
+Opened {0}.	Budgeten ”{0}” öppnades.
+Entered scheduled transactions ({0}). They’re waiting for approval.	Schemalagda transaktioner registrerades ({0}). De väntar på godkännande.
+Could not enter scheduled transactions: {0}	Det gick inte att registrera schemalagda transaktioner: {0}
+Month year	{0} {1}
+Short month year	{0} {1}
+{0} to {1}	{0} till {1}
+Enter a valid amount.	Ange ett giltigt belopp.
+Enter a valid date.	Ange ett giltigt datum.
+Transaction saved.	Transaktionen sparades.
+Budget formats saved.	Budgetformaten sparades.
+Import successful	Importen lyckades
+Last synced at	Senast synkroniserad kl.
+Waiting for the first sync.	Väntar på den första synkroniseringen.
+Syncing now…	Synkroniserar…
+No matching transactions	Inga matchande transaktioner
+Pending sync	Väntar på synkronisering
+Ready.	Klart.
+Changes synced.	Ändringarna synkroniserades.
+None due	Inga förfallna transaktioner
+month.Jan	jan.
+month.Feb	feb.
+month.Mar	mars
+month.Apr	apr.
+month.May.short	maj
+month.Jun	juni
+month.Jul	juli
+month.Aug	aug.
+month.Sep	sep.
+month.Oct	okt.
+month.Nov	nov.
+month.Dec	dec.
+month.January	januari
+month.February	februari
+month.March	mars
+month.April	april
+month.May	maj
+month.June	juni
+month.July	juli
+month.August	augusti
+month.September	september
+month.October	oktober
+month.November	november
+month.December	december
+Open from Google Drive…	Öppna från Google Drive…
+Open iCloud Drive budget…	Öppna budget från iCloud Drive…
+Import transactions…	Importera transaktioner…
+Import transactions	Importera transaktioner
+Import Preview	Förhandsgranska import
+Choose statement…	Välj kontoutdrag…
+Reload	Läs in igen
+Move to Group	Flytta till grupp
+Move money	Flytta pengar
+Choose destination	Välj mål
+Choose category	Välj kategori
+Choose date	Välj datum
+Create Account	Skapa konto
+Close account	Stäng konto
+Mark as Cleared	Markera som bokförd
+Edit Transaction…	Redigera transaktion…
+Delete Scheduled Transaction	Ta bort schemalagd transaktion
+Search {0}	Sök i {0}
+Net Income	Nettoinkomst
+Total Spending	Totala utgifter
+Select All	Markera alla
+Select None	Avmarkera alla
+Account moved.	Kontot flyttades.
+Category moved.	Kategorin flyttades.
+Category group moved.	Kategorigruppen flyttades.
+Transfer updated.	Överföringen uppdaterades.
+Add a master category	Lägg till en kategorigrupp
+Added {0}.	Lade till {0}.
+All Income Sources	Alla inkomstkällor
+All Other Categories	Alla övriga kategorier
+All Other Payees	Alla övriga betalningsmottagare
+Amount budgeted last month	Budgeterat belopp förra månaden
+Arabic	Arabiska
+Average outflows for last year	Genomsnittliga utgifter de senaste 12 månaderna
+Average outflows for last year (only {0} months available)	Genomsnittliga utgifter de senaste 12 månaderna (data för {0} månader)
+Average outflows for last {0} months	Genomsnittliga utgifter de senaste {0} månaderna
+Balance to {0}	Saldo till {0}
+Budget account	Budgetkonto
+Budget updated from	Budget uppdaterad från
+Copy to your Dropbox folder	Kopiera till din Dropbox-mapp
+Custom accent	Anpassad accentfärg
+Dark	Mörkt
+Dates	Datum
+Dates are written as	Datum visas som
+Delete everything before:	Ta bort alla uppgifter före:
+Erased all transactions and budget data prior to {0}.	Alla transaktioner och budgetuppgifter före {0} togs bort.
+Erased all transactions and budget data.	Alla transaktioner och budgetuppgifter togs bort.
+Every 3 months	Var tredje månad
+Every 4 months	Var fjärde månad
+Every 4 weeks	Var fjärde vecka
+Every other year	Vartannat år
+Export edited ZIP	Exportera ändrad ZIP-fil
+Formats	Format
+Frequency…	Intervall…
+From {0} · {1}	Från {0} · {1}
+From:	Från:
+Through:	Till och med:
+Gold	Guld
+High Contrast	Hög kontrast
+How amounts and dates will look.	Förhandsvisning av belopp och datum.
+Import transactions from a bank file	Importera transaktioner från en bankfil
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Importera transaktioner från en bankfil (OFX, QFX, QIF eller CSV)
+In iCloud Drive	I iCloud Drive
+In your Dropbox folder	I din Dropbox-mapp
+Income for next month	Inkomst för nästa månad
+Income for this month	Inkomst för den här månaden
+Latest 3 Months	Senaste 3 månaderna
+Light	Ljust
+Load This Version	Läs in den här versionen
+Load the version saved on {0}?	Läsa in versionen som sparades {0}?
+Loaded the version saved on {0}.	Versionen som sparades {0} lästes in.
+Make a Fresh Start	Börja om
+Memos:	Anteckningar:
+Merchant Account	Handelskonto
+Move to	Flytta till
+Nothing has changed.	Ingenting har ändrats.
+Numbers	Tal
+OR	ELLER
+Only on this computer	Bara på den här datorn
+Outflows last month	Utgifter förra månaden
+Pair with mobile over Wi-Fi…	Parkoppla med telefon via Wi-Fi…
+PayPal	PayPal
+Rose	Rosa
+Save this report as a CSV file	Spara rapporten som CSV-fil
+Search All Accounts	Sök i alla konton
+Sign out of	Logga ut från
+Spending	Utgifter
+Split memo	Anteckning för delpost
+Synced with	Synkroniserad med
+There are no backups available yet	Det finns inga säkerhetskopior ännu
+This computer	Den här datorn
+This needs a category	Välj en kategori
+Time	Tid
+Total scheduled outflows this month	Schemalagda utgifter totalt den här månaden
+Transfer : {0}	Överföring: {0}
+Twice a year	Två gånger om året
+Updated {0} empty allocations.	Tomma tilldelningar uppdaterade: {0}.
+Upload to	Ladda upp till
+Using the Dropbox desktop app?	Använder du Dropbox-appen på datorn?
+macOS keeps it in sync.	macOS synkroniserar budgeten.
+read-only	skrivskyddad
+synced	synkroniserad
+syncing…	synkroniserar…
+{0} of {1} Categories	Kategorier: {0} av {1}
+{0} of {1} Payees	Betalningsmottagare: {0} av {1}
+{0} transactions	Antal transaktioner: {0}
+Jan	jan.
+Feb	feb.
+Mar	mars
+Apr	apr.
+May	maj
+Jun	juni
+Jul	juli
+Aug	aug.
+Sep	sep.
+Oct	okt.
+Nov	nov.
+Dec	dec.
+January	januari
+February	februari
+March	mars
+April	april
+June	juni
+July	juli
+August	augusti
+September	september
+October	oktober
+November	november
+December	december
+ Split (Multiple Categories)…	 Dela upp mellan flera kategorier…
+(none)	(ingen)
+(remembered)	(sparat)
+A copy was saved as "{0}".	En kopia sparades som ”{0}”.
+ALL DATES	ALLA DATUM
+Add a Master Category	Lägg till kategorigrupp
+Add split line	Lägg till delpost
+Remove split line	Ta bort delpost
+Category…	Kategori…
+Choose saved payee	Välj sparad betalningsmottagare
+Clear search	Rensa sökning
+Cloud accounts	Molnkonton
+Edit Scheduled Transfer	Redigera schemalagd överföring
+Enter due transactions	Registrera förfallna transaktioner
+Every other month	Varannan månad
+Every other week	Varannan vecka
+Frequency	Intervall
+Go	Gå till
+Hide Category	Dölj kategori
+Import Transactions	Importera transaktioner
+Investment Account	Investeringskonto
+Line of Credit	Kreditlina
+Load Another Version	Läs in en annan version
+Make a Fresh Start…	Börja om…
+Move Down	Flytta ned
+Move Up	Flytta upp
+New Budget…	Ny budget…
+Open Recent	Öppna senaste budget
+Other Asset	Övrig tillgång
+Other Liability	Övrig skuld
+Restore budget ZIP…	Återställ budget från ZIP…
+Schedule a new transaction	Schemalägg en ny transaktion
+Schedule a transfer	Schemalägg en överföring
+Show reconciled	Visa avstämda
+Split	Dela upp
+Total Expenses	Totala kostnader
+Total Income	Totala inkomster
+Transactions	Transaktioner
+Twice a month	Två gånger i månaden
+Unhide Category	Visa kategorin igen
+into:	till:
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Kontosaldon räknar bara med transaktionerna du behåller. Stäm sedan av varje konto för att fastställa saldot.
+Carry overspending forward (red arrow)	För överutgifter vidare (röd pil)
+Choose an account and check the date format in the import preview.	Välj ett konto och kontrollera datumformatet i förhandsvisningen.
+Download a statement from your bank or credit card provider.	Hämta ett kontoutdrag från banken eller kortutgivaren.
+Enter a six-digit hex color.	Ange en sexsiffrig hexadecimal färgkod.
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Ange saldo och datum från kontoutdraget. Bokförda transaktioner till och med datumet stäms av och eventuell differens bokförs som en justering.
+Fr	Fr
+Keep this budget up to date on your other devices.	Synkronisera budgeten med dina andra enheter.
+Make a fresh start with your budget	Börja om med din budget
+Mo	Må
+Negative for outflow, positive for inflow	Negativt för utbetalning, positivt för inbetalning
+On your phone, open Wi-Fi Sync and scan this code.	Öppna Wi-Fi-synkronisering på telefonen och skanna koden.
+Only changes how Jolly Budget looks here.	Ändrar bara utseendet på Jolly Budget på den här enheten.
+Recommended when your bank offers either format.	Rekommenderas om banken erbjuder båda formaten.
+Sa	Lö
+Saved in the budget, so every device shows amounts and dates this way.	Formaten sparas i budgeten så att belopp och datum visas likadant på alla enheter.
+Su	Sö
+Take overspending from next month	Täck överutgifterna med nästa månads medel
+Th	To
+The Dropbox desktop app keeps it in sync.	Dropbox-appen på datorn synkroniserar budgeten.
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Den aktuella budgeten säkerhetskopieras först så att du kan läsa in den igen från menyn. Övriga enheter läser in din valda version nästa gång budgeten öppnas.
+Tu	Ti
+Upload it to sync with your phone and other computers.	Ladda upp budgeten för att synkronisera den med telefonen och andra datorer.
+We	On
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Konton, schemalagda transaktioner och kategorier behålls. Övriga transaktioner och budgetuppgifter tas bort. Du kan börja om från i dag med samma inställningar. En kopia av den aktuella budgeten sparas om du behöver den senare.
+Accounts:	Konton:
+All Categories	Alla kategorier
+All Payees	Alla betalningsmottagare
+All transactions	Alla transaktioner
+Approve Transaction	Godkänn transaktionen
+Blue	Blå
+Budget Properties…	Budgetegenskaper…
+Calculate amount	Beräkna belopp
+Calculator	Miniräknare
+Cannot divide by zero.	Det går inte att dividera med noll.
+Categories:	Kategorier:
+Close Account…	Stäng konto…
+Close all	Fäll ihop alla
+Could not open or save that budget.	Det gick inte att öppna eller spara budgeten.
+Could not select a budget archive.	Det gick inte att välja ett budgetarkiv.
+Custom	Anpassat
+Custom accent…	Anpassad accentfärg…
+Download	Ladda ner
+Dropbox Sync	Dropbox-synkronisering
+Enter a budget name.	Ange ett budgetnamn.
+Enter a name for your first account.	Ange ett namn för ditt första konto.
+Enter a nonnegative amount.	Ange noll eller ett positivt belopp.
+Enter a positive amount.	Ange ett positivt belopp.
+Enter a second amount.	Ange ett andra belopp.
+Expected a YNAB 4 budget snapshot.	En sparad kopia av en YNAB 4-budget krävs.
+Export budget ZIP…	Exportera budget som ZIP…
+Forest	Skogsgrön
+Green	Grön
+Hide reconciled	Dölj avstämda
+Last Year	Förra året
+Make a transfer	Gör en överföring
+Mark as Uncleared	Markera som ej bokförd
+Month	Månad
+Move	Flytta
+No flag	Ingen flagga
+No transactions this month	Inga transaktioner den här månaden
+Open all	Fäll ut alla
+Orange	Orange
+Outflows	Utbetalningar
+Payees:	Betalningsmottagare:
+Plum	Plommon
+Purple	Lila
+Reconcile	Stäm av
+Red	Röd
+Reopen Account	Öppna kontot igen
+Result is out of range.	Resultatet ligger utanför intervallet.
+Search currencies	Sök efter valutor
+Search payees	Sök efter betalningsmottagare
+Show	Visa
+Show all	Visa alla
+Signed amount	Belopp med tecken
+Skip this guide next time	Hoppa över guiden nästa gång
+Sync	Synkronisera
+System default	Systemets standardinställning
+The budget file is larger than 64 MB.	Budgetfilen är större än 64 MB.
+This Year	I år
+Timeframe:	Period:
+Uncleared Transactions	Ej bokförda transaktioner
+Upload	Ladda upp
+Use amount	Använd beloppet
+Yellow	Gul
+Amount to cover {0}	Belopp att täcka: {0}
+Budget refreshed from Dropbox.	Budgeten uppdaterades från Dropbox.
+Budget refreshed from iCloud Drive.	Budgeten uppdaterades från iCloud Drive.
+Budget refreshed.	Budgeten uppdaterades.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Den här datorns inställningsmapp hittades inte, så molninloggningar kan inte sparas.
+Choose a payee to rename it or combine others into it.	Välj en betalningsmottagare för att byta namn på den eller slå ihop andra med den.
+Choose where to restore the budget	Välj var budgeten ska återställas
+Close all master categories	Fäll ihop alla kategorigrupper
+Cloud budgets	Molnbudgetar
+Cloud sync failed: {0}	Molnsynkroniseringen misslyckades: {0}
+Combine payees	Slå ihop betalningsmottagare
+Copy to Dropbox with a new name	Kopiera till Dropbox med ett nytt namn
+Could not set up this computer’s budget identity.	Den här datorns budgetidentitet kunde inte konfigureras.
+Cover Overspending…	Täck överutgiften…
+Deleted {0}.	{0} har tagits bort.
+Downloading the budget from {0}…	Hämtar budgeten från {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Inloggning i Dropbox kräver appnyckeln för en Dropbox-app med filåtkomst. Ange OB_DROPBOX_APP_KEY innan du startar Jolly Budget.
+Edit Account	Redigera konto
+Edit Account…	Redigera konto…
+End Wi-Fi pairing before opening another budget.	Avsluta Wi-Fi-parkopplingen innan du öppnar en annan budget.
+Enter details manually	Ange uppgifter manuellt
+Export budget and register	Exportera budget och register
+Export budget and register (CSV, QIF)…	Exportera budget och register (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Slutför inloggningen i Dropbox i webbläsaren.
+Finish signing in to Google Drive in your web browser.	Slutför inloggningen i Google Drive i webbläsaren.
+Looking for budgets in {0}…	Söker efter budgetar i {0}…
+Master category	Kategorigrupp
+Mobile budget synced.	Mobilbudgeten synkroniserades.
+Month note saved.	Månadsanteckningen sparades.
+New Budget	Ny budget
+No category can cover the shortfall in this view.	Ingen kategori i den här vyn kan täcka underskottet.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Öppna Wi-Fi-synkronisering på telefonen och välj Starta parkoppling.
+Only a category no transaction uses can be deleted.	Bara en kategori som inga transaktioner använder kan tas bort.
+Only an empty master category can be deleted.	Bara en tom kategorigrupp kan tas bort.
+Open Dropbox budget…	Öppna Dropbox-budget…
+Open all master categories	Fäll ut alla kategorigrupper
+Payee Settings	Inställningar för betalningsmottagare
+Phone IP address	Telefonens IP-adress
+Phone passcode	Telefonens åtkomstkod
+Rename	Byt namn
+Rename, Note or Delete…	Byt namn, anteckna eller ta bort…
+Renamed to {0}.	Namnet ändrades till {0}.
+Restore budget ZIP	Återställ budget från ZIP
+Scan QR code	Skanna QR-kod
+Sign in to {0} from the File menu to sync this budget.	Logga in på {0} från Arkiv-menyn för att synkronisera den här budgeten.
+Signed out of {0}.	Utloggad från {0}.
+Syncing…	Synkroniserar…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Budgeten finns nu i {0} {1}. Jolly Budget har öppnat molnkopian och håller den synkroniserad. Fortsätt använda den här kopian; originalet på den här datorn uppdateras inte längre.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Budgeten laddas upp till {0} {1} och synkroniseras där i stället för i {2}. Kopian i {2} finns kvar men får inte längre ändringar från den här datorn. Flytta även dina andra enheter till den nya kopian, annars glider de två isär.
+Undo	Ångra
+Uploading the budget to {0}…	Laddar upp budgeten till {0}…
+Apply	Verkställ
+Swap with Payees	Byt med betalningsmottagare
++ Line	+ rad
+Close {0}?	Stäng {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Kontot flyttas till Stängda konton. Dess transaktioner finns kvar i budgeten.
+Imported and matched with a transaction you entered: approve it to accept the match	Importerad och matchad mot en transaktion du har angett: godkänn den för att acceptera matchningen
+Entered automatically: approve it to accept it	Angiven automatiskt: godkänn den för att acceptera den
+Open from Yandex Disk	Öppna från Yandex Disk
+Open from Yandex Disk…	Öppna från Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	Slutför inloggningen i Yandex Disk i webbläsaren.
+Sync Yandex Disk now	Synkronisera med Yandex Disk nu
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Inga YNAB-budgetar hittades i mappen /jolly-budget på Yandex Disk.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Lägg budgetens .ynab4-mapp i Yandex Disk /jolly-budget. Vänta tills uppladdningen är klar och försök igen.
+Save a Version	Spara en version
+Version saved.	Versionen har sparats.
+Open as a copy	Öppna som kopia
+Open from Dropbox account…	Öppna från Dropbox-konto…
+Open from local Dropbox folder…	Öppna från lokal Dropbox-mapp…
+(No Category)	(Ingen kategori)
+1 transaction	Antal transaktioner: 1
+Add a New Rename Rule	Lägg till en regel för namnbyte
+Approve	Godkänn
+Autocomplete (all payees):	Autoifyll (alla betalningsmottagare):
+Automatically categorize this payee as:	Kategorisera den här betalningsmottagaren automatiskt som:
+Categorize As	Kategorisera som
+Category changed.	Kategorin har ändrats.
+Changed the category of {0} transactions.	Kategorin har ändrats på {0} transaktioner.
+Click to rename	Klicka för att byta namn
+Combine {0} into {1}? Their transactions will be renamed.	Slå ihop {0} med {1}? Deras transaktioner får nytt namn.
+Combined {0} payees.	Slog ihop {0} betalningsmottagare.
+Contains	Innehåller
+Ends with	Slutar med
+For one transaction dated in the future.	För en transaktion med ett framtida datum.
+Imported transactions can't be renamed to a transfer.	Importerade transaktioner kan inte få namnet på en överföring.
+Imported transactions named like this get this payee from now on.	Importerade transaktioner med ett sådant namn får den här betalningsmottagaren från och med nu.
+Is	Är
+List and Autocomplete this payee	Visa och autoifyll den här betalningsmottagaren
+Make recurring…	Gör återkommande…
+Match	Matcha
+Matched. Approve it to accept the match.	Matchad. Godkänn den för att acceptera matchningen.
+Matches: {0}	Träffar: {0}
+Move to account	Flytta till konto
+Move to scheduler…	Flytta till schemalagda…
+Moved 1 transaction.	Flyttade 1 transaktion.
+Moved to Scheduled Transactions.	Flyttad till schemalagda transaktioner.
+Moved {0} transactions.	Flyttade {0} transaktioner.
+No other payee matches these rules.	Inga andra betalningsmottagare matchar de här reglerna.
+Nothing to change.	Inget att ändra.
+Nothing was moved.	Inget flyttades.
+Only the rule is added; no payee changes name.	Bara regeln läggs till; ingen betalningsmottagare byter namn.
+Payee saved.	Betalningsmottagaren har sparats.
+Payee settings…	Inställningar för betalningsmottagaren…
+Payees renamed: {0}	Betalningsmottagare som bytt namn: {0}
+Reject (Delete)	Avvisa (ta bort)
+Remove this rule	Ta bort den här regeln
+Rename Existing Payees	Byt namn på befintliga betalningsmottagare
+Rename Like Payees	Byt namn på liknande betalningsmottagare
+Rename imported transactions to {0} if payee:	Ge importerade transaktioner namnet {0} om betalningsmottagaren:
+Rename like payees…	Byt namn på liknande betalningsmottagare…
+Rename payees that	Byt namn på betalningsmottagare som
+Rename rules saved.	Reglerna för namnbyte har sparats.
+Starts with	Börjar med
+That payee no longer exists.	Den betalningsmottagaren finns inte längre.
+Their old names become rename rules.	Deras gamla namn blir regler för namnbyte.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Markera en importerad transaktion och en som har förts in för hand, på samma konto och med samma belopp.
+Transfer payees can't be combined.	Betalningsmottagare för överföringar kan inte slås ihop.
+Transfers don't get a category automatically.	Överföringar får inte någon kategori automatiskt.
+Unmatch	Ta bort matchning
+Unmatched.	Matchningen har tagits bort.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	När detta är av föreslås inte betalningsmottagaren medan du skriver. Transaktionerna ändras inte.
+Rename them to	Ge dem namnet
+(used in {0})	(används i {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} lämnades kvar (bokförda, eller en överföring som inte kan flyttas dit).
+{0} payees will become one:	{0} betalningsmottagare blir en:
+Back	Tillbaka
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Kontrollera synkroniseringsstatusen i lagringstjänstens skrivbordsapp och gör hela budgeten tillgänglig offline. Detaljer: {0}
+Close guide	Stäng guiden
+Cloud sync	Molnsynkronisering
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Molnsynkroniseringen kunde inte starta. Kontrollera appens inställningsmapp och logga in igen under Molnkonton.
+Details	Detaljer
+Dismiss	Dölj
+Edit balance	Ändra saldo
+Is {0} your starting balance?	Är {0} ditt startsaldo?
+Keep zero balance	Behåll nollsaldo
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Kontrollera att du är inloggad på rätt konto och att hela .ynab4-paketet ligger i sin jolly-budget-mapp.
+Personal/Family	Privat/familj
+Small Business	Litet företag
+Start walkthrough	Starta rundturen
+Starting categories	Startkategorier
+Step {0} of {1}	Steg {0} av {1}
+Take a short tour of categories, accounts, and planning your first month.	Ta en kort rundtur bland kategorier, konton och planeringen av din första månad.
+The app settings folder is unavailable.	Appens inställningsmapp är inte tillgänglig.
+You can keep this balance or go back and enter another amount.	Du kan behålla saldot eller gå tillbaka och ange ett annat belopp.
+Your new budget is ready	Din nya budget är klar
+Date of Current Balance:	Datum för aktuellt saldo:
+You can always change this later	Du kan alltid ändra detta senare
+Select an Account Type…	Välj en kontotyp…
+This account should affect my budget	Det här kontot ska påverka min budget
+This account should not affect my budget	Det här kontot ska inte påverka min budget
+Edit category	Redigera kategori
+Hide this category	Dölj den här kategorin
+Delete this category	Ta bort den här kategorin
+Delete Note	Ta bort anteckning
+Click to add a note here	Klicka för att lägga till en anteckning här
+Edit Payees	Redigera betalningsmottagare
+Budget Categories	Budgetkategorier
+What date do you want to reconcile against?	Vilket datum vill du stämma av mot?
+What is your account balance on that date?	Vad är kontots saldo det datumet?
+Fill in all empty budget cells with:	Fyll i alla tomma budgetfält med:
+Remove Flag	Ta bort flagga
+Create a New Account	Lägg till ett nytt konto
+Budget Account	Budgetkonto
+Off-Budget	Konto utanför budgeten
+Add Category	Lägg till kategori
+Memorized Payees	Sparade betalningsmottagare
+Budget values used last month	Budgeterat belopp förra månaden
+Average outflows for the last {0} months	Genomsnittliga utgifter de senaste {0} månaderna
+Average outflows for the last year	Genomsnittliga utgifter de senaste 12 månaderna
+Name:	Namn:
+Current Balance:	Aktuellt saldo:
+Type:	Typ:
+Go to Accounts	Gå till Konton
+Go to Budget	Gå till Budget
+Go to Reports	Gå till Rapporter
+Go to Payee Settings	Gå till Inställningar för betalningsmottagare
+Help	Hjälp
+User Guide (English)	Användarhandbok (engelska)
+Getting Started	Kom igång
+About {0}	Om {0}
+Quit {0}	Avsluta {0}
+Hide {0}	Göm {0}
+Hide Others	Göm övriga
+Services	Tjänster
+Window	Fönster
+Minimize	Minimera
+Zoom	Zooma
+Meet your budget	Lär känna din budget
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Budgeterat är det du fördelar. Utbetalningar är det du spenderar. Saldo är det som är kvar.
+Choose your categories	Välj dina kategorier
+Expand a group to see its categories. Use + to add a group or category.	Expandera en grupp för att se dess kategorier. Använd + för att lägga till en grupp eller kategori.
+Add your first account	Lägg till ditt första konto
+Add an on-budget account with its current balance and date to continue.	Lägg till ett budgetkonto med aktuellt saldo och datum för att fortsätta.
+Check the starting balance	Kontrollera startsaldot
+Check the account’s starting balance in its register.	Kontrollera kontots startsaldo i dess register.
+Give Every Dollar a Job	Ge varje krona ett jobb
+Assign money in the Budgeted column, starting with what you need before payday.	Fördela pengar i kolumnen Budgeterat och börja med det du behöver före lönedagen.
+Save for a Rainy Day	Spara till sämre tider
+Set aside a little each month for future bills. Unspent amounts carry forward.	Lägg undan lite varje månad till kommande räkningar. Oanvända belopp förs vidare.
+Roll with the Punches	Anpassa dig när det händer något
+Open an overspent category’s balance and use Cover Overspending to move money.	Öppna saldot för en kategori med överutgift och använd Täck överutgiften för att flytta pengar.
+Live on Last Month’s Income	Lev på förra månadens inkomst
+After covering this month’s bills, set aside what you can for next month.	När månadens räkningar är täckta lägger du undan det du kan till nästa månad.
+Next	Nästa
+Account saved.	Kontot har sparats.
+Category saved.	Kategorin har sparats.
+Scheduled transaction saved.	Den schemalagda transaktionen har sparats.
+Scheduled transaction deleted.	Den schemalagda transaktionen har raderats.
+Transaction added.	Transaktionen har lagts till.
+Transactions approved: {0}	Godkända transaktioner: {0}
+Transactions updated: {0}	Uppdaterade transaktioner: {0}
+Transactions deleted: {0}	Raderade transaktioner: {0}
+Transactions restored: {0}	Återställda transaktioner: {0}
+Account closed.	Kontot har stängts.
+Account reopened.	Kontot har öppnats igen.
+Category hidden.	Kategorin har dolts.
+Category restored.	Kategorin har återställts.
+Budgeted {0} in {1}.	{0} budgeterat i {1}.
+Covered {0} from another category.	{0} täckt från en annan kategori.
+Moved {0} between categories.	{0} flyttat mellan kategorier.
+Overspending will come out of next month’s Available to Budget.	Överutgiften dras från det belopp som är tillgängligt att fördela nästa månad.
+Overspending will carry forward in this category.	Överutgiften förs vidare i den här kategorin.
+Exported to {0}.	Exporterat till {0}.
+Could not export: {0}	Det gick inte att exportera: {0}
+Could not import: {0}	Det gick inte att importera: {0}
+Could not read {0}.	Det gick inte att läsa {0}.
+No transactions to import in {0}.	Det finns inga transaktioner att importera i {0}.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget kan inte läsa datumen i den här filen. Använd MM/DD/YYYY, DD/MM/YYYY eller YYYY/MM/DD.
+Open a budget before importing a bank file.	Öppna en budget innan du importerar en bankfil.
+Transactions to import: {0}	Transaktioner att importera: {0}
+Choose an account…	Välj ett konto…
+Reconciled transactions: {0}. Reconciled up to {1}.	Avstämda transaktioner: {0}. Avstämt till och med {1}.
+A balance adjustment was added for the difference.	En saldojustering har lagts till för skillnaden.
+Could not restore the budget ZIP: {0}	Det gick inte att återställa budgeten från ZIP: {0}
+Could not create the budget: {0}	Det gick inte att skapa budgeten: {0}
+Pick an account.	Välj ett konto.
+Pick the account to transfer to.	Välj kontot du vill överföra till.
+Choose how often it repeats.	Välj hur ofta den upprepas.
+Enter an outflow or an inflow.	Ange en utbetalning eller inbetalning.
+Enter the amount to transfer as an outflow.	Ange beloppet som ska överföras som en utbetalning.
+Enter a signed amount on each split line.	Ange ett belopp med tecken på varje delpost.
+Split amounts must add up to {0}.	De delade beloppen måste tillsammans bli {0}.
+The date should look like {0}.	Datumet ska se ut så här: {0}.
+Give the account a name.	Ge kontot ett namn.
+This transaction has changed. Open it again to edit it.	Transaktionen har ändrats. Öppna den igen för att redigera den.
+Cleared: click to mark uncleared	Bokförd: klicka för att markera som ej bokförd
+Uncleared: click to mark cleared	Ej bokförd: klicka för att markera som bokförd
+Edit Scheduled Transaction	Redigera schemalagd transaktion
+Save and add another	Spara och lägg till en till
+To account…	Till konto…
+From account…	Från konto…
+Bank:	Bank:
+Yours:	Din:
+No spending in this timeframe	Inga utgifter under den här perioden
+Could not save: {0}	Det gick inte att spara: {0}
+Saved to {0}.	Sparat i {0}.
+Could not open cloud budgets	Det gick inte att öppna molnbudgetar
+Could not download the budget	Det gick inte att ladda ner budgeten
+Could not upload the budget	Det gick inte att ladda upp budgeten
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Leverantören godkände inte anslutningen. Logga in igen och godkänn åtkomsten i webbläsaren.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Leverantören nekade åtkomst. Kontrollera att du har behörighet att läsa och skriva budgeten, eller logga in med kontot som äger den.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Det finns redan en budget med det här namnet i molnet. Öppna den befintliga kopian eller ge den lokala budgeten ett annat namn innan du laddar upp.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	En nödvändig fil kunde inte hittas. Kontrollera att hela .ynab4-paketet finns i molnet och inte har flyttats eller raderats.
+The provider has run out of storage. Free space in your cloud account, then try again.	Leverantören har slut på lagringsutrymme. Frigör utrymme på ditt molnkonto och försök igen.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Leverantören är tillfälligt otillgänglig eller begränsar antalet förfrågningar. Vänta en stund och försök igen.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget kunde inte nå leverantören. Kontrollera din internetanslutning och försök igen.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Molnbudgeten ändrades medan Jolly Budget arbetade. Låt andra enheter synkronisera klart och försök igen.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Webbläsaren återvände inte till Jolly Budget. Stäng andra inloggningsfönster och försök igen. Om leverantören rapporterar ett omdirigeringsfel, skicka uppgifterna till supporten.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget kunde inte skriva på den här datorn. Kontrollera diskutrymmet och att du kan skriva i budget- eller inställningsmappen.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Molnåtgärden avbröts oväntat. Försök igen. Om det händer igen, skicka uppgifterna till supporten.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Kontrollera att du kan öppna budgeten på ditt molnkonto och försök igen. Om problemet kvarstår, skicka uppgifterna till supporten.
+Open a cloud budget	Öppna en molnbudget
+No budgets found	Inga budgetar hittades
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Ladda upp budgeten från Jolly Budget och logga in med samma Google-konto på varje enhet.
+Check cloud folder	Kontrollera molnmappen
+Move cloud budget	Flytta molnbudget
+Find existing budget	Hitta befintlig budget
+Sign in again	Logga in igen
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Den delade iCloud-mappen för Jolly Budget är inte tillgänglig. Aktivera iCloud Drive på den här datorn och öppna Jolly Budget på din iPhone eller iPad med samma Apple-konto.
+Enter the phone’s local IPv4 address.	Ange telefonens lokala IPv4-adress.
+Enter the eight-character passcode shown on the phone.	Ange åtkomstkoden på åtta tecken som visas på telefonen.
+Wi-Fi pairing expired.	Wi-Fi-parkopplingen har gått ut.
+Could not open the user guide.	Det gick inte att öppna användarhandboken.
+Previous topic	Föregående ämne
+Saving…	Sparar…
+Rename budget	Byt namn på budget
+My budget	Min budget
+This budget is read-only.	Den här budgeten är skrivskyddad.
+The cloud upload is still pending.	Uppladdningen till molnet väntar fortfarande.
+The synced budget changed. This transaction is outside the current filter.	Den synkroniserade budgeten har ändrats. Transaktionen ligger utanför det aktuella filtret.
+Enter at least two splits that add up to the transaction amount.	Ange minst två delposter som tillsammans blir transaktionens belopp.
+Frequency unavailable	Frekvens inte tillgänglig
+Getting location…	Hämtar plats…
+Find nearby	Hitta i närheten
+No saved payees are nearby.	Inga sparade betalningsmottagare i närheten.
+No saved payee locations for this budget.	Inga sparade platser för betalningsmottagare i den här budgeten.
+Location saved for {0} on this device.	Platsen för {0} har sparats på den här enheten.
+Could not complete the location action. You can still choose or enter a payee.	Platsåtgärden kunde inte slutföras. Du kan fortfarande välja eller ange en betalningsmottagare.
+Remove from ZIP copy	Ta bort från ZIP-kopian
+Remove transaction from the exported copy?	Ta bort transaktionen från den exporterade kopian?
+iCloud Drive is not available.	iCloud Drive är inte tillgängligt.
+A different budget with the same name already exists in /jolly-budget.	Det finns redan en annan budget med samma namn i /jolly-budget.
+category.MasterCategory/__PreYNABDebtMaster__	Skuld från innan du började budgetera
+Turquoise	Turkos
+Indigo	Indigo
+Graphite	Grafit
+Sign in to {0}…	Logga in på {0}…
+Stop syncing…	Sluta synkronisera…
+Stop syncing this budget	Sluta synkronisera den här budgeten
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	En kopia sparas i en mapp som du väljer och öppnas. Kopian i {0} finns kvar men får inte längre ändringar från den här datorn.
+Changes made on other devices since the last sync aren’t included.	Ändringar som gjorts på andra enheter sedan den senaste synkroniseringen ingår inte.
+Signed in to {0}.	Inloggad på {0}.
+This budget is now only on this computer, in {0}.	Den här budgeten finns nu bara på den här datorn, i {0}.
+Choose folder…	Välj mapp…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Välj en mapp som inte synkroniseras av Dropbox eller iCloud Drive.

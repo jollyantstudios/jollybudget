@@ -1,0 +1,17 @@
+name: Build all platforms
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mobile:
+    uses: ./.github/workflows/release-mobile.yml
+    secrets: inherit
+  desktop:
+    uses: ./.github/workflows/release-desktop.yml
+    secrets: inherit
+  cli:
+    uses: ./.github/workflows/release-cli.yml

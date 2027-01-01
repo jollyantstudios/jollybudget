@@ -1,0 +1,221 @@
+# Builds Android and iOS downloads and attaches them to a draft GitHub release.
+#
+# Start it by pushing a tag that matches the version in mobile/pubspec.yaml (without the build
+# number): for "version: 0.17.0+19",
+#   git tag mobile-v0.17.0 && git push origin mobile-v0.17.0
+#
+# Android release signing needs these repository secrets (see README, "Android signing"):
+#   ANDROID_KEYSTORE_BASE64     base64 of the upload keystore (.jks)
+#   ANDROID_KEYSTORE_PASSWORD   the keystore's password
+#   ANDROID_KEY_ALIAS           the key's alias
+#   ANDROID_KEY_PASSWORD        the key's password
+#
+# To send a release to Google Play and Huawei AppGallery afterwards, run publish-stores.yml.
+#
+# With the IOS_* signing secrets, iOS exports a signed IPA. Otherwise it builds an unsigned .app ZIP.
+name: Release mobile
+
+on:
+  push:
+    tags: ['mobile-v*']
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  version:
+    name: Check the version
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+      build_label: ${{ steps.version.outputs.build_label }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: version
+        run: |
+          version=$(awk '/^version:/ { print $2; exit }' mobile/pubspec.yaml)
+          name=${version%%+*}
+          if [[ $GITHUB_EVENT_NAME == push && $GITHUB_REF_TYPE == tag && $GITHUB_REF_NAME != "mobile-v$name" ]]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match pubspec.yaml version $version"
+            exit 1
+          fi
+          echo "version=$name" >> "$GITHUB_OUTPUT"
+          build_label="$name"
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            build_label="$build_label-$(git rev-parse --short=8 HEAD)"
+          fi
+          echo "build_label=$build_label" >> "$GITHUB_OUTPUT"
+
+  documentation:
+    name: Build release help
+    needs: version
+    runs-on: ubuntu-latest
+    env:
+      HELP_VERSION: mobile-v${{ needs.version.outputs.build_label }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get update && sudo apt-get install -y pandoc
+      - run: python3 scripts/build-documentation.py target/help --version "$HELP_VERSION" --mobile-asset mobile/assets/help.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: help-input
+          path: mobile/assets/help.json
+
+  android:
+    name: Android (.apk, .aab)
+    needs: [version, documentation]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: help-input
+          path: mobile/assets
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          # Android lint calls List.removeLast(), which was added in Java 21.
+          java-version: '21'
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android,armv7-linux-androideabi,x86_64-linux-android
+      - uses: Swatinem/rust-cache@v2
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: Signing key
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [[ -z $ANDROID_KEYSTORE_BASE64 ]]; then
+            echo "::error::Add the ANDROID_KEYSTORE_* secrets to sign the release."
+            exit 1
+          fi
+          echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/upload.jks"
+          {
+            echo "storeFile=$RUNNER_TEMP/upload.jks"
+            echo "storePassword=$ANDROID_KEYSTORE_PASSWORD"
+            echo "keyAlias=$ANDROID_KEY_ALIAS"
+            echo "keyPassword=$ANDROID_KEY_PASSWORD"
+          } > mobile/android/key.properties
+      - run: flutter config --jdk-dir "$JAVA_HOME"
+      - name: Build
+        run: scripts/build-android.sh google dist "${{ needs.version.outputs.build_label }}"
+      # For F-Droid, Huawei AppGallery and phones without Google.
+      - name: Build without Google libraries
+        run: scripts/build-android.sh no-google dist "${{ needs.version.outputs.build_label }}"
+      - name: Upload Android arm64 APK
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/Jolly-Budget-${{ needs.version.outputs.build_label }}-android-arm64-v8a.apk
+          archive: false
+          if-no-files-found: error
+      - name: Upload Android armv7 APK
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/Jolly-Budget-${{ needs.version.outputs.build_label }}-android-armeabi-v7a.apk
+          archive: false
+          if-no-files-found: error
+      - name: Upload Android x86_64 APK
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/Jolly-Budget-${{ needs.version.outputs.build_label }}-android-x86_64.apk
+          archive: false
+          if-no-files-found: error
+      - name: Upload Android arm64 APK without Google
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/Jolly-Budget-${{ needs.version.outputs.build_label }}-android-no-google-arm64-v8a.apk
+          archive: false
+          if-no-files-found: error
+      - name: Upload Android armv7 APK without Google
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/Jolly-Budget-${{ needs.version.outputs.build_label }}-android-no-google-armeabi-v7a.apk
+          archive: false
+          if-no-files-found: error
+      - name: Upload Android x86_64 APK without Google
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/Jolly-Budget-${{ needs.version.outputs.build_label }}-android-no-google-x86_64.apk
+          archive: false
+          if-no-files-found: error
+      - name: Upload Android universal APK without Google
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/Jolly-Budget-${{ needs.version.outputs.build_label }}-android-no-google-universal.apk
+          archive: false
+          if-no-files-found: error
+      - name: Upload Android App Bundle
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/Jolly-Budget-${{ needs.version.outputs.build_label }}-android.aab
+          archive: false
+          if-no-files-found: error
+
+  ios:
+    name: iOS (.ipa or unsigned app)
+    needs: [version, documentation]
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: help-input
+          path: mobile/assets
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios
+      - uses: Swatinem/rust-cache@v2
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: Build and package
+        working-directory: mobile
+        env:
+          IOS_CERTIFICATE_BASE64: ${{ secrets.IOS_CERTIFICATE_BASE64 }}
+          IOS_CERTIFICATE_PASSWORD: ${{ secrets.IOS_CERTIFICATE_PASSWORD }}
+          IOS_PROFILE_BASE64: ${{ secrets.IOS_PROFILE_BASE64 }}
+          IOS_EXPORT_OPTIONS_BASE64: ${{ secrets.IOS_EXPORT_OPTIONS_BASE64 }}
+          BUILD_LABEL: ${{ needs.version.outputs.build_label }}
+        run: bash ../scripts/package-ios.sh ../dist "$BUILD_LABEL"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: mobile-ios
+          path: dist/*
+          if-no-files-found: error
+
+  release:
+    name: Draft the release
+    needs: [version, android, ios]
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: mobile-ios
+          path: dist
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: Jolly-Budget-${{ needs.version.outputs.build_label }}-android*
+          path: dist
+          merge-multiple: true
+          skip-decompress: true
+      - name: Checksums
+        working-directory: dist
+        run: sha256sum -- * > SHA256SUMS.txt
+      - name: Create the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --draft \
+            --title "Jolly Budget mobile ${{ needs.version.outputs.version }}" --generate-notes

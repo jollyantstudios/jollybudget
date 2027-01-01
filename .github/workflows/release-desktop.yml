@@ -1,0 +1,249 @@
+# Builds the desktop downloads and attaches them to a draft GitHub release.
+#
+# Start it by pushing a tag that matches the version in Cargo.toml:
+#   git tag desktop-v0.1.0 && git push origin desktop-v0.1.0
+#
+# Produces: .deb and .rpm (Linux x86-64), a universal .dmg (macOS), and an .msi installer and a
+# portable .zip (Windows x64). The release is left as a draft to check before publishing.
+#
+# macOS signing is optional. Without these secrets the app is ad-hoc signed; with them it is
+# signed with a Developer ID and notarised:
+#   MACOS_CERTIFICATE           base64 of the Developer ID Application .p12
+#   MACOS_CERTIFICATE_PASSWORD  the .p12's password
+#   MACOS_SIGNING_IDENTITY      e.g. "Developer ID Application: Name (TEAMID)"
+#   APPLE_ID, APPLE_TEAM_ID, APPLE_APP_PASSWORD   for notarisation
+name: Release desktop
+
+on:
+  push:
+    tags: ['desktop-v*']
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  version:
+    name: Check the version
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+      build_label: ${{ steps.version.outputs.build_label }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: version
+        run: |
+          version=$(awk -F '"' '/^version = "/ { print $2; exit }' Cargo.toml)
+          if [[ $GITHUB_EVENT_NAME == push && $GITHUB_REF_TYPE == tag && $GITHUB_REF_NAME != "desktop-v$version" ]]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match Cargo.toml version $version"
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          build_label="$version"
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            build_label="$build_label-$(git rev-parse --short=8 HEAD)"
+          fi
+          echo "build_label=$build_label" >> "$GITHUB_OUTPUT"
+
+  documentation:
+    name: Build release help
+    needs: version
+    runs-on: ubuntu-latest
+    env:
+      HELP_VERSION: desktop-v${{ needs.version.outputs.build_label }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get update && sudo apt-get install -y pandoc
+      - run: python3 scripts/build-documentation.py target/help --version "$HELP_VERSION" --archive target/jolly-budget-help.zip
+      - uses: actions/upload-artifact@v7
+        with:
+          name: help-input-desktop
+          path: target/jolly-budget-help.zip
+          if-no-files-found: error
+
+  linux:
+    name: Linux (.deb, .rpm)
+    needs: [version, documentation]
+    # The oldest supported runner, so the packages run on older distributions too.
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/download-artifact@v8
+        with:
+          name: help-input-desktop
+          path: release-help
+      - name: Stage offline help
+        shell: bash
+        run: |
+          archive=release-help/jolly-budget-help.zip
+          if [[ ! -s "$archive" ]]; then
+            echo "::error::Desktop help artifact is missing $archive"
+            exit 1
+          fi
+          mkdir -p target
+          cp "$archive" target/jolly-budget-help.zip
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-deb,cargo-generate-rpm
+      - run: cargo build --locked --release -p ob-desktop -p ob-cli
+      - name: Package
+        run: |
+          build_label=${{ needs.version.outputs.build_label }}
+          mkdir -p dist
+          cargo deb --no-build -p ob-desktop -o "dist/jolly-budget_${build_label}_amd64.deb"
+          cargo generate-rpm -p crates/ob-desktop -o "dist/jolly-budget-${build_label}-1.x86_64.rpm"
+          target/release/jb-cli guide > "$RUNNER_TEMP/jolly-budget-cli-guide.txt"
+          grep -F 'Use the Jolly Budget CLI' "$RUNNER_TEMP/jolly-budget-cli-guide.txt"
+          dpkg-deb --contents "dist/jolly-budget_${build_label}_amd64.deb" > "$RUNNER_TEMP/deb-files.txt"
+          grep -F './usr/share/jolly-budget/jolly-budget-help.zip' "$RUNNER_TEMP/deb-files.txt"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: desktop-linux
+          path: dist/*
+          if-no-files-found: error
+
+  macos:
+    name: macOS (.dmg)
+    needs: [version, documentation]
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/download-artifact@v8
+        with:
+          name: help-input-desktop
+          path: release-help
+      - name: Stage offline help
+        shell: bash
+        run: |
+          archive=release-help/jolly-budget-help.zip
+          if [[ ! -s "$archive" ]]; then
+            echo "::error::Desktop help artifact is missing $archive"
+            exit 1
+          fi
+          mkdir -p target
+          cp "$archive" target/jolly-budget-help.zip
+      - name: Import the signing certificate
+        env:
+          MACOS_CERTIFICATE: ${{ secrets.MACOS_CERTIFICATE }}
+          MACOS_CERTIFICATE_PASSWORD: ${{ secrets.MACOS_CERTIFICATE_PASSWORD }}
+        run: |
+          if [[ -z $MACOS_CERTIFICATE ]]; then
+            echo "No certificate: the app will be ad-hoc signed."
+            exit 0
+          fi
+          keychain="$RUNNER_TEMP/signing.keychain-db"
+          password=$(uuidgen)
+          echo "$MACOS_CERTIFICATE" | base64 --decode > "$RUNNER_TEMP/certificate.p12"
+          security create-keychain -p "$password" "$keychain"
+          security set-keychain-settings -lut 21600 "$keychain"
+          security unlock-keychain -p "$password" "$keychain"
+          security import "$RUNNER_TEMP/certificate.p12" -k "$keychain" \
+            -P "$MACOS_CERTIFICATE_PASSWORD" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$password" "$keychain"
+          security list-keychains -d user -s "$keychain" login.keychain-db
+      - name: Build and package
+        env:
+          BUILD_LABEL: ${{ needs.version.outputs.build_label }}
+          MACOS_SIGNING_IDENTITY: ${{ secrets.MACOS_SIGNING_IDENTITY }}
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          APPLE_APP_PASSWORD: ${{ secrets.APPLE_APP_PASSWORD }}
+        run: bash scripts/package-macos.sh dist
+      - uses: actions/upload-artifact@v7
+        with:
+          path: dist/Jolly-Budget-${{ needs.version.outputs.build_label }}-macos-universal.dmg
+          archive: false
+          if-no-files-found: error
+
+  windows:
+    name: Windows (.msi, portable .zip)
+    needs: [version, documentation]
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/download-artifact@v8
+        with:
+          name: help-input-desktop
+          path: release-help
+      - name: Stage offline help
+        shell: bash
+        run: |
+          archive=release-help/jolly-budget-help.zip
+          if [[ ! -s "$archive" ]]; then
+            echo "::error::Desktop help artifact is missing $archive"
+            exit 1
+          fi
+          mkdir -p target
+          cp "$archive" target/jolly-budget-help.zip
+      - name: Install the WiX Toolset
+        run: dotnet tool install --global wix --version 6.0.2
+      - name: Build and package
+        shell: pwsh
+        env:
+          BUILD_LABEL: ${{ needs.version.outputs.build_label }}
+        run: |
+          ./scripts/package-windows.ps1 -Destination dist
+          $guide = & ./target/release/jb-cli.exe guide
+          if ($LASTEXITCODE -ne 0 -or -not ($guide -match 'Use the Jolly Budget CLI')) {
+              throw 'CLI guide verification failed'
+          }
+      - uses: actions/upload-artifact@v7
+        with:
+          name: desktop-windows
+          if-no-files-found: error
+          path: |
+            dist/*.msi
+            dist/*.zip
+
+  release:
+    name: Draft the release
+    needs: [version, linux, macos, windows]
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: desktop-*
+          path: dist
+          merge-multiple: true
+      - uses: actions/download-artifact@v8
+        with:
+          name: Jolly-Budget-${{ needs.version.outputs.build_label }}-macos-universal.dmg
+          path: dist
+          skip-decompress: true
+      - name: Verify desktop packages and create checksums
+        working-directory: dist
+        env:
+          BUILD_LABEL: ${{ needs.version.outputs.build_label }}
+        run: |
+          files=(
+            "jolly-budget_${BUILD_LABEL}_amd64.deb"
+            "jolly-budget-${BUILD_LABEL}-1.x86_64.rpm"
+            "Jolly-Budget-${BUILD_LABEL}-macos-universal.dmg"
+            "Jolly-Budget-${BUILD_LABEL}-windows-x64.msi"
+            "Jolly-Budget-${BUILD_LABEL}-windows-x64-portable.zip"
+          )
+          for package in "${files[@]}"; do
+            if [[ ! -s "$package" ]]; then
+              echo "::error::Missing or empty release package $package"
+              exit 1
+            fi
+          done
+          sha256sum -- "${files[@]}" > SHA256SUMS.txt
+      - name: Create the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --draft \
+            --title "Jolly Budget desktop ${{ needs.version.outputs.version }}" --generate-notes

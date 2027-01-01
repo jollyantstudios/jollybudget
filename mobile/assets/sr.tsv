@@ -1,0 +1,225 @@
+Add budget	Додај буџет
+App lock	Закључавање апликације
+Camera unavailable. Allow camera access to scan the pairing code.	Камера није доступна. Дозволите приступ камери да бисте скенирали код за упаривање.
+Check number (optional)	Број чека (опционо)
+Could not confirm the cloud edit. Sync before trying again.	Није могуће потврдити измену у облаку. Синхронизујте пре поновног покушаја.
+Edit queued transaction	Уреди трансакцију на чекању
+Edit synced budget	Уреди синхронизовани буџет
+Import budget ZIP	Увези буџет из ZIP датотеке
+Import from iCloud Drive	Увези са iCloud Drive-а
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	У Jolly Budget-у на рачунару изаберите Датотека → Упари са телефоном преко Wi-Fi мреже.
+Light Sidebar	Светла бочна трака
+Nearby payees	Примаоци у близини
+No YNAB budgets were found in Google Drive /jolly-budget.	У фасцикли /jolly-budget на Google Drive-у нису пронађени YNAB буџети.
+No YNAB budgets were found in iCloud Drive /jolly-budget.	У фасцикли /jolly-budget на iCloud Drive-у нису пронађени YNAB буџети.
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	Ставите фасциклу .ynab4 свог буџета у iCloud Drive › Jolly Budget › jolly-budget, сачекајте да се отпремање заврши и покушајте поново.
+Remove this transaction from the synced budget?	Уклонити ову трансакцију из синхронизованог буџета?
+Saved payee locations	Сачуване локације прималаца
+Select a Google Drive budget	Изабери буџет са Google Drive-а
+Select an iCloud Drive budget	Изабери буџет са iCloud Drive-а
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	Започните упаривање да бисте видели IP адресу и приступни код телефона. Унесите их у Jolly Budget или YNAB 4 на рачунару.
+Starting…	Покретање…
+Sync iCloud Drive now	Синхронизуј са iCloud Drive-ом одмах
+The source category cannot cover {0}.	У изворној категорији нема довољно средстава за износ {0}.
+The synced budget changed. Reopen the editor and try again.	Синхронизовани буџет је промењен. Поново отворите уређивач и покушајте поново.
+This category has no overspending.	У овој категорији нема прекомерне потрошње.
+Use last month’s allocation	Употреби износ распоређен прошлог месеца
+Use last month’s net spending	Употреби нето потрошњу прошлог месеца
+iCloud Drive budget synced.	Буџет на iCloud Drive-у је синхронизован.
+{0} queued · {1} awaiting desktop snapshot	На чекању: {0} · чека копију буџета са рачунара: {1}
+Action	Акције
+Add transaction in this category	Додајте трансакцију у ову категорију
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Након одобрења у Dropbox-у, вратите се овде и уставите код који се приказује на Dropbox-у.
+Amount to move	Размер новца који се преноси
+Approve	Одобри
+Authorization code	Код дозволе
+Authorization link copied	Копирана линка дозволе
+Authorize Dropbox	Доступ на број Dropbox
+Back up now	Направи резервну копију сада
+Carry in this category	Преиздатке у овој категорији
+Check the desktop register	Проверите регистар трансакција у апликацији за десктоп
+Checking Dropbox…	Проверујем да ли су промене у Dropbox…
+Choose budget month	Изаберете месец буџета
+Choose payee	Изаберите корисника
+Choose the phone’s Wi-Fi address	Изаберете телефонски Ви-Фи адресу
+Choose {0}	Изаберите: {0}
+Clear search and filters	Ресотирајте претрагу и све филтере
+Clear sent batch	Улучити запис трансакција који су већ послати
+Cloud recovery copy saved.	Копија опоравака у облаку спасана.
+Connect this phone to Wi-Fi first.	Прво повези овај телефон на Wi-Fi.
+Connected to Dropbox	Везан са Dropbox-ом
+Copy authorization link	Копирати линк дозволе на клипборд
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	Копирајте свој буџет на Dropbox из десктоп апликације, чекајте да се Dropbox синхронизује и проверите да ли оба уређаја користе исти Dropbox рачун.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	Не могу се повезити са Jolly Budget на вашем рачунару. Проверите Wi-Fi и сканирајте нови код.
+Could not export the edited budget ZIP.	Не могу износити исправљени буџет ZIP.
+Could not import the cloud budget.	Не могу импортовати бюджет облака.
+Could not link your Dropbox account.	Не могу повезати свој Dropbox рачуна.
+Could not listen on Wi-Fi port {0}.	Не могу да слушам на ви-фи порту {0}.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Не могу отворити Dropbox. Копирајте линк дозволе и отворите га у прегледачу.
+Could not open the budget from Dropbox.	Не могу отворити буџет од Dropbox.
+Could not read saved locations.	Не могу да прочитам спасана локација.
+Could not read the app lock setting.	Не могу прочитати подешавање за закључавање апликације.
+Could not refresh the budget from Dropbox.	Не могу да оновим буџет од Dropbox.
+Could not register this phone with the Dropbox budget.	Не могу да региструјем овај телефон са Dropbox буџетом.
+Could not remove the saved location.	Не могу уклонити спасана локација.
+Could not save the app lock setting.	Не могу да спасем подешавање за закључавање апликације.
+Could not save the appearance preference.	Не могу да спасем преференцију изгледа.
+Could not save the cloud recovery copy. Try Back up now in Settings.	Копија за опоравак није могла да се сачува у облаку. Покушајте да изаберете „Направи резервну копију сада” у одељку „Подешавања”.
+Could not save the cloud sync preference.	Не могу да спасем преференцију синхронизације у облаку.
+Could not save the language preference.	Не могу да спасем преференцију језика.
+Could not save the transaction queue.	Не могу да спасем честа трансакција.
+Could not send the queued transactions to Dropbox.	Не могу да пратим трансакције у очеви на Dropbox.
+Deduct from Available to Budget	Одсутак од износ који је доступан за буџет
+Desktop budget received.	Дошао је буџет за рачун.
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	Десктоп је одбио синхронизацију Wi-Fi-а. Проверите да ли је исти буџет отворен и сканирајте нови код.
+Desktop did not confirm the transaction queue.	Десктоп није потврдио честа трансакција.
+Desktop did not request the transaction queue.	Десктоп није тражио честа за трансакције.
+Desktop disconnected before receiving the response.	Десктоп је искључен пре него што је добио одговор.
+Desktop upload timed out.	Компјутер је трајао превише времена да подигне буџет.
+Device authentication could not finish ({0}). Try again.	Аутентификација уређаја није могла завршити ({0}). Покушај поново.
+Device authentication was canceled.	Аутентификација уређаја је укинута.
+Disconnect Dropbox for this session	Стварајте Dropbox за ову сесију
+Download a budget from Dropbox. Phone edits stay in the local queue.	Снимите буџет из Dropbox. Телефонски уређивања остају у локалној очеви.
+Dropbox app key	Кључ апликације Dropbox
+Dropbox budget downloaded.	Буџет Dropbox је преузета.
+Dropbox budget synced.	Dropbox синхронизовани буџет.
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox није прихватио код дозволе. Почни поново овлашћење.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox се није вратио на Jolly Budget. Дозволите прегледачу да отвори везе у апликацијама, или користите ручни код дозволе.
+Edit budget ZIP	Редактирање буџета ZIP
+Edit transactions in ZIP	Редактирајте трансакције у ZIP-у
+Edited budget ZIP exported.	Редагиран буџет ZIP извезено.
+Enter a month in YYYY-MM format	Уведите месец у формату YYYY-MM
+Enter a valid amount, including zero	Уведите валидан износ, укључујући нуле
+Enter due transactions and export ZIP	Уписање достојних трансакција и извоз ZIP
+Enter scheduled transactions in ZIP	Уписати планиране трансакције у ZIP
+Expected a multipart YNAB 4 upload.	Улазак из YNAB 4 мора користити формат више делова.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Завршите одобривање на Dropbox, а затим се вратите на Jolly Budget.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Завршите прегледање послате Wi-Fi партије пре освежавања из Dropbox-a.
+Forget	Избришајте сачувано место
+Forget this location	Избришајте ово спасана локација
+Forget this location for {0}?	Убриши спасана локација за {0}?
+From category	Из категорије
+From the last desktop snapshot. Manage schedules in the desktop application.	Из последњег снимка са рачунара. Управљајте заказаним трансакцијама у апликацији за рачунар.
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	Ако ниједна послата трансакција није стигла, поново их ставите у ред за слање. Ако су све стигле и приказане су у најновијој копији буџета, очистите списак послатих трансакција. У супротном их оставите на чекању.
+Import from Dropbox	Импорт из Dropbox-а
+Import from Google Drive	Увоз од Google Drive
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	У YNAB 4, отвори {0} пре синхронизације. Стари десктоп клијент тражи ваше трансакције у очеви пре него што подигне своју снимку.
+Last Dropbox download	Најновији преузимање из Dropbox
+Last Wi-Fi sync	Последња синхронизација Wi-Fi-а
+Left to allocate	Остала сума за доделу
+Link Account	Поврзајте свој Dropbox рачун
+Link your Dropbox account again.	Опет повези свој рачун Dropbox.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	Опет повези свој Дропбокс рачун. Да бисте послали промене, потребно је дозвола да пишете на Dropbox.
+Manage locations saved on this device	Управљајте локацијама сачуваним на овом уређају
+Month (YYYY-MM)	Месец (YYYY-MM)
+Needs desktop approval	Чекајући одобрење у апликацији за десктоп
+New total budgeted	Нови укупни буџетови
+Newest first	Најновије прво
+Next year	Следећа година
+No YNAB budgets were found in Dropbox /jolly-budget.	Нису пронађени YNAB буџети у Dropbox /jolly-budget.
+No locations saved on this device.	Не сачувана локација на овом уређају.
+No payee	Ниједна избрана корисница
+No scheduled transactions in the latest snapshot.	Нема планованих трансакција у најновијем снимку.
+No transactions	Нема трансакција
+Oldest first	Најстарије прво
+Open Dropbox again	Опет отвори Dropbox.
+Over-allocated	Доделили су више од доступних
+Overspending treatment	Поступање са прекорачењем
+Pairing session ended.	Сесција паровања је завршена.
+Paste authorization code	Устави код дозволе
+Previous year	Претходна година
+Queue again	Додајте поново у синхронизовани ред
+Queued	На чекању
+Receiving desktop budget…	Примајући буџет са рачунара…
+Refresh from Dropbox	Добијте најновије промене из Dropbox-а
+Register again	Попишите овај телефон поново.
+Remove	Избриши
+Remove queued transaction?	Да ли уклоним ову трансакцију из синхронизоване очере?
+Removing a transfer also removes its linked entry.	Узимање преноса такође уклоњује његов повезан упис.
+Rename active budget	Преименовање активног буџета
+Restore cloud recovery file	Врати датотеку о опоравак у облаку
+Review sent transactions	Преглед посланих трансакција
+Review sent transactions before starting another Wi-Fi sync.	Прегледајте послате трансакције пре покретања друге синхронизације Wi-Fi-а.
+Save line	Сачувајте подељену линији
+Save payee location	Сачувајте локацију корисника
+Scheduled transaction	Планирана трансакција
+Search or enter a payee	Прошући или унети корисника
+Select a Dropbox budget	Изаберете буџет Dropbox-а
+Send queued transactions?	Послати трансакције у очеви?
+Sent	Послато
+Set up a screen lock in your device settings first.	Прво поставите закључак екрана у подешавања уређаја.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	Неке промене са других уређаја се и даље преузимају. Они ће бити увезени на следећи осветљење.
+Split line	Ред поделе
+Sync Dropbox now	Синхронизовати Dropbox сада
+Sync Google Drive now	Синхронизација Google Drive сада
+Sync failed. Your last saved budget is still available.	Синхронизација није успела. Ваш последњи уштеђен буџет је још увек доступан.
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	Тај буџет Dropbox више није доступан. Отвори импорт из Dropbox-а да бисте освежили листу.
+The Wi-Fi transaction queue is too large.	У реду трансакција са Ви-Фи-ом је превише.
+The desktop snapshot exceeds 64 MB.	Снимка на рачунарском рачунару прелази 64 МБ.
+The desktop upload has an invalid boundary.	Улазак са рачунара има неважећу границу више делова.
+The desktop upload was incomplete.	Унесађивање је било неповршено.
+The exported copy will include all occurrences due through {0}.	У извозну копију ће бити укључени сви догађаји до {0}.
+The linked Dropbox folder is missing.	У Dropbox-у није пронађена повезана папка.
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	Линкована папка Dropbox недостаје. Отворите Сачуване буџете и одаберете Импорт из Dropbox-а како бисте изабрали замену. Ваш уштеђен буџет и трансакције које су чекане су још увек на овом уређају.
+The saved budget could not be opened.	Сачувани буџет није могао да се отвори.
+The upload did not contain syncFile.ynab4.	У преузимању није било syncFile.ynab4.
+This phone is registered with the budget again.	Овај телефон је поново регистрован у буџету.
+To category	У категорију
+Transaction export requested by desktop.	Извоз трансакција затражен од стране десктопа.
+Transfer from {0}	Пренос са рачуна {0}
+Transfer to {0}	Пренос на рачун {0}
+Try automatic authorization	Покушајте аутоматску ауторизацију
+Unlock Jolly Budget	Откључи апликацију Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	Отклучите телефон својим ПИН-ом или лозинком уређаја, а затим покушајте поново.
+Use a manual authorization code	Користите ручну коду дозволе
+Use previous month’s setting	Користе се подешавање претходних месеци
+Use “{0}”	Употреба {0}
+Verify your identity to enable app lock	Проверите свој идентитет да бисте омогућили блокирање апликације
+Verify your identity to turn off app lock	Проверите свој идентитет да бисте искључили блокирање апликације
+Wi-Fi connection interrupted.	Ви-Фи веза прекинута.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive није доступан. Упишите се у iCloud и укључите iCloud Drive за Jolly Budget у подешавањама.
+{0} (active)	{0} (активни)
+{0} flag	Ознака: {0}
+Discard	Одбаци
+Keep editing	Настави уређивање
+Discard budget changes?	Одбацити измене буџета?
+Discard transaction changes?	Одбацити измене трансакције?
+{0} carries into next month	{0} се преноси у следећи месец
+A budget write is already in progress.	Буџет се већ чува.
+A location update is already in progress.	Локација се већ ажурира.
+A queued transaction has no matching account.	Трансакција на чекању нема одговарајући рачун.
+Allow location access in your device settings to find nearby payees.	Дозволите приступ локацији у подешавањима уређаја да бисте пронашли примаоце у близини.
+Budget archive is larger than 64 MB.	Архива буџета је већа од 64 MB.
+Choose a Jolly Budget recovery file.	Изаберите датотеку за опоравак из апликације Jolly Budget.
+Cloud budget file is too large.	Датотека буџета у облаку је превелика.
+Cloud package contains ambiguous file names.	Пакет у облаку садржи двосмислене називе датотека.
+Cloud package is nested too deeply.	Пакет у облаку има превише угнежђених фасцикли.
+Could not open the cloud backup folder.	Није могуће отворити фасциклу резервних копија у облаку.
+Could not register this device. Try again.	Није могуће регистровати овај уређај. Покушајте поново.
+Dropbox authorization is temporarily unavailable.	Ауторизација за Dropbox привремено није доступна.
+Dropbox did not return a file revision.	Dropbox није вратио верзију датотеке.
+Enter a unique budget name.	Унесите јединствен назив буџета.
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	Довршите преглед послате Wi-Fi серије пре освежавања из складишта у облаку.
+Google Drive contains duplicate budget file names.	Google Drive садржи датотеке буџета са истим називима.
+Invalid budget amount.	Неважећи износ буџета.
+Invalid cursor.	Неважећи курсор.
+Invalid saved budget identifier.	Неважећи идентификатор сачуваног буџета.
+Invalid transaction date.	Неважећи датум трансакције.
+My Drive has more than one jolly-budget folder. Keep one and try again.	Мој диск садржи више од једне jolly-budget фасцикле. Задржите једну и покушајте поново.
+Saved budget is missing.	Сачувани буџет недостаје.
+The Dropbox file is too large.	Датотека у Dropbox-у је превелика.
+The active saved budget is missing.	Активни сачувани буџет недостаје.
+The cloud budget is older or incomplete. Wait for it to finish syncing.	Буџет у облаку је старији или непотпун. Сачекајте да се синхронизација заврши.
+The cloud budget kept changing while it downloaded. Try again.	Буџет у облаку се мењао током преузимања. Покушајте поново.
+The edited ZIP is too large to export on mobile.	Измењена ZIP датотека је превелика за извоз на мобилном уређају.
+The incoming budget is missing an account or category used by a queued transaction.	Долазном буџету недостаје рачун или категорија коју користи трансакција на чекању.
+The recovery file is too large.	Датотека за опоравак је превелика.
+This Dropbox budget contains unresolved changes.	Овај буџет у Dropbox-у садржи нерешене измене.
+This is a different cloud budget folder.	Ово је друга фасцикла буџета у облаку.
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	Изгледа да овај снимак припада другом буџету. Пре синхронизације промените буџет на телефону.
+Turn on location services to find nearby payees.	Укључите услуге локације да бисте пронашли примаоце у близини.
+Unexpected cloud storage URL.	Неочекивани URL складишта у облаку.
+Unknown upload mode.	Непознати режим отпремања.
+iCloud Drive did not return a revision.	iCloud Drive није вратио верзију.
+Theme	Тема
+Google Drive budget synced.	Буџет на Google Drive-у је синхронизован.

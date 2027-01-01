@@ -1,0 +1,12 @@
+/target
+# Test corpus snapshots, produced by scripts/extract-corpus.sh (not committed)
+/corpus
+# Copies of reference budgets for checking against YNAB 4 (not committed)
+/test-budgets
+.DS_Store
+/_to_delete
+
+# Working notes, kept locally
+/DESKTOP_ROADMAP.md
+/mobile/CLOUD_SYNC.md
+/mobile/MOBILE_PLAN.md

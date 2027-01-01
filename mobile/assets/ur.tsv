@@ -1,0 +1,195 @@
+Action	کارروائی
+Add transaction in this category	اس زمرے میں ٹرانزیکشن شامل کریں
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	Dropbox میں اجازت دینے کے بعد، یہاں واپس آتے ہیں اور کوڈ Dropbox ڈسپلے چسپاں.
+Amount to move	منتقلی کے لئے رقم
+Approve	منظور کریں
+Authorization code	اجازت کا کوڈ
+Authorization link copied	اجازت لنک کاپی کیا گیا
+Authorize Dropbox	Dropbox تک رسائی فراہم کرنا
+Back up now	ابھی بیک اپ بنائیں
+Carry in this category	اس زمرے میں آگے بڑھنے والے اخراجات
+Check the desktop register	ڈیسک ٹاپ ایپ میں ٹرانزیکشن رجسٹر چیک کریں
+Checking Dropbox…	Dropbox میں تبدیلیوں کی جانچ پڑتال…
+Choose budget month	بجٹ کا مہینہ منتخب کریں
+Choose payee	ادائیگی کرنے والے کا انتخاب کریں
+Choose the phone’s Wi-Fi address	فون کے وائی فائی ایڈریس کا انتخاب کریں
+Choose {0}	منتخب کریں: {0}
+Clear search and filters	تلاش اور تمام فلٹر دوبارہ ترتیب دیں
+Clear sent batch	پہلے ہی بھیجے گئے لین دین کا ریکارڈ ہٹا دیں
+Cloud recovery copy saved.	کلاؤڈ ریکوری کاپی محفوظ.
+Connect this phone to Wi-Fi first.	پہلے اس فون کو وائی فائی سے مربوط کریں۔
+Connected to Dropbox	Dropbox سے منسلک
+Copy authorization link	کلپ بورڈ میں اجازت لنک کاپی کریں
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	اپنے بجٹ کو ڈیسک ٹاپ ایپ سے Dropbox پر کاپی کریں، Dropbox کی ہم آہنگی کا انتظار کریں، اور چیک کریں کہ دونوں آلات ایک ہی Dropbox اکاؤنٹ کا استعمال کرتے ہیں.
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	آپ کے کمپیوٹر پر Jolly Budget سے رابطہ قائم نہیں کیا جا سکا. وائی فائی چیک کریں اور ایک نیا کوڈ اسکین.
+Could not export the edited budget ZIP.	ترمیم شدہ بجٹ ZIP کو برآمد نہیں کر سکا۔
+Could not import the cloud budget.	بادل بجٹ درآمد نہیں کر سکا.
+Could not link your Dropbox account.	آپ کے Dropbox اکاؤنٹ سے منسلک نہیں کیا جا سکتا.
+Could not listen on Wi-Fi port {0}.	وائی فائی پورٹ {0} پر سننے کے قابل نہیں تھا.
+Could not open Dropbox. Copy the authorization link and open it in your browser.	Dropbox کھول نہیں سکا. اجازت لنک کاپی کریں اور اسے اپنے براؤزر میں کھولیں۔
+Could not open the budget from Dropbox.	Dropbox سے بجٹ نہیں کھول سکا۔
+Could not read saved locations.	محفوظ مقامات کو نہیں پڑھ سکا.
+Could not read the app lock setting.	ایپ لاک سیٹنگ نہیں پڑھ سکا.
+Could not refresh the budget from Dropbox.	Dropbox سے بجٹ کو تازہ نہیں کیا جا سکا۔
+Could not register this phone with the Dropbox budget.	Dropbox بجٹ کے ساتھ اس فون کو رجسٹر نہیں کر سکتے تھے.
+Could not remove the saved location.	محفوظ مقام کو ہٹا نہیں سکا.
+Could not save the app lock setting.	ایپ لاک سیٹنگ کو محفوظ نہیں کیا جا سکا.
+Could not save the appearance preference.	ظاہری ترجیح کو محفوظ نہیں کر سکتے تھے.
+Could not save the cloud recovery copy. Try Back up now in Settings.	بازیابی کی کاپی کلاؤڈ میں محفوظ نہیں کی جا سکی۔ ”ترتیبات“ میں ”ابھی بیک اپ بنائیں“ منتخب کر کے دوبارہ کوشش کریں۔
+Could not save the cloud sync preference.	بادل مطابقت پذیری ترجیحات کو محفوظ نہیں کیا جا سکتا.
+Could not save the language preference.	زبان کی ترجیح کو محفوظ نہیں کیا جا سکا.
+Could not save the transaction queue.	ٹرانزیکشن قطار کو محفوظ نہیں کیا جا سکا.
+Could not send the queued transactions to Dropbox.	Dropbox پر قطار میں ٹرانزیکشنز بھیجنے کے قابل نہیں تھا.
+Deduct from Available to Budget	بجٹ کے لئے دستیاب رقم سے کٹوتی
+Desktop budget received.	ڈیسک ٹاپ بجٹ موصول ہوا۔
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	ڈیسک ٹاپ Wi-Fi مطابقت پذیری کو مسترد کر دیا. چیک کریں کہ وہی بجٹ کھلا ہے اور ایک نیا کوڈ اسکین کریں.
+Desktop did not confirm the transaction queue.	ڈیسک ٹاپ ٹرانزیکشن قطار کی تصدیق نہیں کی.
+Desktop did not request the transaction queue.	ڈیسک ٹاپ نے ٹرانزیکشن کی قطار کی درخواست نہیں کی۔
+Desktop disconnected before receiving the response.	جواب موصول ہونے سے پہلے ڈیسک ٹاپ سے منسلک نہیں ہوا۔
+Desktop upload timed out.	کمپیوٹر کو بجٹ اپ لوڈ کرنے میں بہت وقت لگا۔
+Device authentication could not finish ({0}). Try again.	ڈیوائس کی تصدیق مکمل نہیں ہو سکی ({0}). دوبارہ کوشش کریں.
+Device authentication was canceled.	ڈیوائس کی توثیق منسوخ کر دی گئی۔
+Disconnect Dropbox for this session	اس سیشن کے لئے Dropbox سے منقطع کریں
+Download a budget from Dropbox. Phone edits stay in the local queue.	Dropbox سے بجٹ ڈاؤن لوڈ کریں. فون کی ترمیمیں مقامی قطار میں رہیں.
+Dropbox app key	Dropbox اپلی کیشن کلید
+Dropbox budget downloaded.	Dropbox بجٹ ڈاؤن لوڈ کیا گیا۔
+Dropbox budget synced.	Dropbox بجٹ ہم آہنگ
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox نے اجازت کا کوڈ قبول نہیں کیا۔ دوبارہ اجازت شروع کریں.
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox Jolly Budget پر واپس نہیں آیا۔ اپنے براؤزر کو ایپس میں لنکس کھولنے کی اجازت دیں، یا دستی اجازت کا کوڈ استعمال کریں۔
+Edit budget ZIP	بجٹ ZIP میں ترمیم کریں
+Edit transactions in ZIP	ZIP میں لین دین میں ترمیم کریں
+Edited budget ZIP exported.	ایڈیٹڈ بجٹ ZIP برآمد کیا گیا.
+Enter a month in YYYY-MM format	YYYY-MM فارمیٹ میں ایک ماہ درج کریں
+Enter a valid amount, including zero	صفر سمیت ایک درست رقم درج کریں
+Enter due transactions and export ZIP	واجب الادا ٹرانزیکشنز درج کریں اور ZIP برآمد کریں
+Enter scheduled transactions in ZIP	ZIP میں شیڈول شدہ لین دین درج کریں
+Expected a multipart YNAB 4 upload.	YNAB 4 سے اپ لوڈ کرنے کے لئے ملٹی پارٹ فارمیٹ کا استعمال کرنا ضروری ہے.
+Finish authorizing in Dropbox, then return to Jolly Budget.	Dropbox پر اجازت ختم کریں، پھر Jolly Budget پر واپس جائیں.
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	Dropbox سے تازہ کاری کرنے سے پہلے بھیجنے والے وائی فائی بیچ کا جائزہ لیں.
+Forget	محفوظ مقام کو حذف کریں
+Forget this location	محفوظ کردہ مقام کو حذف کریں
+Forget this location for {0}?	{0} کے لئے محفوظ مقام کو حذف کریں؟
+From category	ماخذ زمرہ
+From the last desktop snapshot. Manage schedules in the desktop application.	آخری ڈیسک ٹاپ اسنیپ شاٹ سے۔ شیڈول شدہ لین دین کا انتظام ڈیسک ٹاپ ایپ میں کریں۔
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	اگر بھیجے گئے لین دین میں سے کوئی بھی نہیں پہنچا تو انہیں دوبارہ قطار میں شامل کریں۔ اگر سب پہنچ گئے ہیں اور بجٹ کی تازہ ترین کاپی میں دکھائی دے رہے ہیں تو بھیجے گئے لین دین کی فہرست صاف کریں۔ بصورت دیگر انہیں زیر التوا رہنے دیں۔
+Import from Dropbox	Dropbox سے درآمد
+Import from Google Drive	Google Drive سے درآمد کریں
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	YNAB 4 میں مطابقت پذیر ہونے سے پہلے {0} کھولیں۔ ورثہ ڈیسک ٹاپ کلائنٹ اپنی سنیپ شاٹ اپ لوڈ کرنے سے پہلے آپ کی قطار میں لین دین کی درخواست کرتا ہے.
+Last Dropbox download	Dropbox سے تازہ ترین ڈاؤن لوڈ
+Last Wi-Fi sync	آخری وائی فائی ہم وقت سازی
+Left to allocate	مختص کرنے کے لئے باقی رقم
+Link Account	اپنے ڈراپ باکس اکاؤنٹ سے لنک کریں
+Link your Dropbox account again.	آپ کے Dropbox اکاؤنٹ کو دوبارہ مربوط کریں.
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	آپ کے Dropbox اکاؤنٹ کو دوبارہ مربوط کریں. تبدیلیاں بھیجنے کے لیے Dropbox پر لکھنے کی اجازت درکار ہے۔
+Manage locations saved on this device	اس آلہ پر محفوظ مقامات کا نظم کریں
+Month (YYYY-MM)	مہینہ (YYYY-MM)
+Needs desktop approval	ڈیسک ٹاپ ایپ میں منظوری کا انتظار
+New total budgeted	نئے کل بجٹ
+Newest first	تازہ ترین پہلے
+Next year	اگلا سال
+No YNAB budgets were found in Dropbox /jolly-budget.	Dropbox /jolly-budget میں YNAB کے کوئی بجٹ نہیں پائے گئے۔
+No locations saved on this device.	اس آلہ پر کوئی مقام محفوظ نہیں ہے.
+No payee	کوئی ادائیگی کرنے والا منتخب نہیں ہوا
+No scheduled transactions in the latest snapshot.	تازہ ترین تصویر میں کوئی شیڈول ٹرانزیکشنز نہیں.
+No transactions	کوئی لین دین نہیں
+Oldest first	قدیم ترین پہلے
+Open Dropbox again	Dropbox دوبارہ کھولیں
+Over-allocated	دستیاب سے زیادہ مختص
+Overspending treatment	اضافی خرچ کا طریقہ
+Pairing session ended.	جوڑے کی سیشن ختم.
+Paste authorization code	اجازت کا کوڈ چسپاں کریں
+Previous year	پچھلا سال
+Queue again	ہم وقت سازی کی قطار میں دوبارہ شامل کریں
+Queued	قطار میں
+Receiving desktop budget…	کمپیوٹر سے بجٹ وصول کرنا…
+Refresh from Dropbox	Dropbox سے تازہ ترین تبدیلیاں حاصل کریں
+Register again	اس فون کو دوبارہ رجسٹر کریں
+Remove	حذف کریں
+Remove queued transaction?	ہم آہنگی قطار سے اس لین دین کو ہٹا دیں؟
+Removing a transfer also removes its linked entry.	منتقلی کو ہٹانے سے اس کی منسلک اندراج بھی ہٹ جاتی ہے۔
+Rename active budget	فعال بجٹ کا نام تبدیل کرنا
+Restore cloud recovery file	کلاؤڈ ریکوری فائل کو بحال کریں
+Review sent transactions	بھیجے گئے لین دین کا جائزہ لیں
+Review sent transactions before starting another Wi-Fi sync.	ایک اور وائی فائی ہم آہنگی شروع کرنے سے پہلے بھیجا لین دین کا جائزہ لیں.
+Save line	تقسیم لائن محفوظ کریں
+Save payee location	اس ادائیگی کرنے والے کے مقام کو محفوظ کریں
+Scheduled transaction	شیڈول شدہ لین دین
+Search or enter a payee	کسی ادائیگی یافتہ کو تلاش کریں یا درج کریں
+Select a Dropbox budget	Dropbox بجٹ منتخب کریں
+Send queued transactions?	قطار ٹرانزیکشن بھیجیں؟
+Sent	بھیج دیا گیا
+Set up a screen lock in your device settings first.	سب سے پہلے اپنے آلہ کی ترتیبات میں ایک اسکرین لاک مقرر کریں.
+Some changes from other devices are still uploading. They will be imported on the next refresh.	دیگر آلات سے کچھ تبدیلیاں اب بھی اپ لوڈ کر رہے ہیں. وہ اگلے تازہ کاری پر درآمد کیا جائے گا.
+Split line	تقسیم کی سطر
+Sync Dropbox now	ہم آہنگی Dropbox اب
+Sync Google Drive now	ہم آہنگی Google Drive اب
+Sync failed. Your last saved budget is still available.	ہم آہنگی ناکام. آپ کا آخری بچت بجٹ اب بھی دستیاب ہے.
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	یہ Dropbox بجٹ اب دستیاب نہیں ہے۔ فہرست کو تازہ کرنے کے لئے Dropbox سے درآمد کھولیں۔
+The Wi-Fi transaction queue is too large.	وائی فائی ٹرانزیکشن کی قطار بہت بڑی ہے.
+The desktop snapshot exceeds 64 MB.	ڈیسک ٹاپ اسنیپ شاٹ 64 MB سے زیادہ ہے۔
+The desktop upload has an invalid boundary.	کمپیوٹر سے اپ لوڈ کرنے کی ایک غلط کثیر پارٹ حد ہے.
+The desktop upload was incomplete.	ڈیسک ٹاپ اپ لوڈ نامکمل تھا.
+The exported copy will include all occurrences due through {0}.	برآمد شدہ کاپی میں {0} تک ہونے والے تمام واقعات شامل ہوں گے۔
+The linked Dropbox folder is missing.	Dropbox میں منسلک فولڈر نہیں مل سکا۔
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	منسلک Dropbox فولڈر غائب ہے. محفوظ شدہ بجٹ کھولیں اور ایک متبادل منتخب کرنے کے لئے Dropbox سے درآمد منتخب کریں. آپ کی بچت بجٹ اور زیر التوا لین دین اب بھی اس آلہ پر ہیں.
+The saved budget could not be opened.	محفوظ بجٹ نہیں کھولا جا سکا۔
+The upload did not contain syncFile.ynab4.	اپ لوڈ میں syncFile.ynab4 نہیں تھے.
+This phone is registered with the budget again.	یہ فون دوبارہ بجٹ کے ساتھ رجسٹرڈ ہے.
+To category	منزل کا زمرہ
+Transaction export requested by desktop.	ڈیسک ٹاپ کے ذریعہ درخواست کردہ لین دین کی برآمد
+Transfer from {0}	{0} سے منتقلی
+Transfer to {0}	{0} کو منتقلی
+Try automatic authorization	خودکار اجازت کی کوشش کریں
+Unlock Jolly Budget	Jolly Budget ایپ کو کھولیں
+Unlock the phone with your device PIN or password, then try again.	اپنے آلہ کے پِن یا پاس ورڈ سے فون کو کھولیں، پھر دوبارہ کوشش کریں۔
+Use a manual authorization code	دستی اجازت کا کوڈ استعمال کریں
+Use previous month’s setting	پچھلے ماہ کی ترتیب استعمال کریں
+Use “{0}”	استعمال کریں {0}
+Verify your identity to enable app lock	ایپ لاک کرنے کے لئے اپنی شناخت کی تصدیق کریں
+Verify your identity to turn off app lock	ایپ لاک بند کرنے کے لئے اپنی شناخت کی تصدیق کریں
+Wi-Fi connection interrupted.	وائی فائی کنکشن منقطع.
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	iCloud Drive دستیاب نہیں ہے۔ iCloud میں سائن ان کریں اور ترتیبات میں iCloud Drive کو Jolly Budget پر چالو کریں۔
+{0} (active)	{0} (فعال)
+{0} flag	نشان: {0}
+Discard	رد کریں
+Keep editing	ترمیم جاری رکھیں
+Discard budget changes?	بجٹ میں کی گئی تبدیلیاں رد کریں؟
+Discard transaction changes?	لین دین میں کی گئی تبدیلیاں رد کریں؟
+{0} carries into next month	{0} اگلے مہینے میں منتقل ہوگا
+A budget write is already in progress.	بجٹ پہلے ہی محفوظ ہو رہا ہے۔
+A location update is already in progress.	مقام پہلے ہی اپ ڈیٹ ہو رہا ہے۔
+A queued transaction has no matching account.	قطار میں موجود ایک لین دین کا کوئی مماثل کھاتہ نہیں۔
+Allow location access in your device settings to find nearby payees.	قریبی فریق تلاش کرنے کے لیے آلے کی ترتیبات میں مقام تک رسائی کی اجازت دیں۔
+Budget archive is larger than 64 MB.	بجٹ آرکائیو 64 MB سے بڑا ہے۔
+Choose a Jolly Budget recovery file.	Jolly Budget کی بحالی فائل منتخب کریں۔
+Cloud budget file is too large.	کلاؤڈ بجٹ فائل بہت بڑی ہے۔
+Cloud package contains ambiguous file names.	کلاؤڈ پیکج میں مبہم فائل نام ہیں۔
+Cloud package is nested too deeply.	کلاؤڈ پیکج میں حد سے زیادہ تہہ در تہہ فولڈر ہیں۔
+Could not open the cloud backup folder.	کلاؤڈ بیک اپ فولڈر نہیں کھل سکا۔
+Could not register this device. Try again.	یہ آلہ رجسٹر نہیں ہو سکا۔ دوبارہ کوشش کریں۔
+Dropbox authorization is temporarily unavailable.	Dropbox کی اجازت عارضی طور پر دستیاب نہیں۔
+Dropbox did not return a file revision.	Dropbox نے فائل کا ورژن واپس نہیں کیا۔
+Enter a unique budget name.	بجٹ کا منفرد نام درج کریں۔
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	کلاؤڈ اسٹوریج سے تازہ کرنے سے پہلے وائی فائی سے بھیجی گئی کھیپ کا جائزہ مکمل کریں۔
+Google Drive contains duplicate budget file names.	Google Drive میں ایک جیسے ناموں والی بجٹ فائلیں ہیں۔
+Invalid budget amount.	بجٹ کی رقم درست نہیں۔
+Invalid cursor.	کرسر درست نہیں۔
+Invalid saved budget identifier.	محفوظ بجٹ کا شناخت کنندہ درست نہیں۔
+Invalid transaction date.	لین دین کی تاریخ درست نہیں۔
+My Drive has more than one jolly-budget folder. Keep one and try again.	میری ڈرائیو میں ایک سے زیادہ jolly-budget فولڈر ہیں۔ ایک رکھیں اور دوبارہ کوشش کریں۔
+Saved budget is missing.	محفوظ بجٹ موجود نہیں۔
+The Dropbox file is too large.	Dropbox فائل بہت بڑی ہے۔
+The active saved budget is missing.	فعال محفوظ بجٹ موجود نہیں۔
+The cloud budget is older or incomplete. Wait for it to finish syncing.	کلاؤڈ بجٹ پرانا یا نامکمل ہے۔ اس کی ہم وقتی مکمل ہونے کا انتظار کریں۔
+The cloud budget kept changing while it downloaded. Try again.	ڈاؤن لوڈ کے دوران کلاؤڈ بجٹ بدلتا رہا۔ دوبارہ کوشش کریں۔
+The edited ZIP is too large to export on mobile.	ترمیم شدہ ZIP موبائل پر برآمد کرنے کے لیے بہت بڑی ہے۔
+The incoming budget is missing an account or category used by a queued transaction.	آنے والے بجٹ میں وہ کھاتہ یا زمرہ موجود نہیں جو قطار میں موجود ایک لین دین استعمال کرتا ہے۔
+The recovery file is too large.	بحالی فائل بہت بڑی ہے۔
+This Dropbox budget contains unresolved changes.	اس Dropbox بجٹ میں غیر حل شدہ تبدیلیاں ہیں۔
+This is a different cloud budget folder.	یہ ایک مختلف کلاؤڈ بجٹ فولڈر ہے۔
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	لگتا ہے یہ نقل کسی دوسرے بجٹ کی ہے۔ ہم وقتی سے پہلے فون پر بجٹ بدلیں۔
+Turn on location services to find nearby payees.	قریبی فریق تلاش کرنے کے لیے مقام کی خدمات آن کریں۔
+Unexpected cloud storage URL.	کلاؤڈ اسٹوریج کا غیر متوقع URL۔
+Unknown upload mode.	اپ لوڈ کا نامعلوم طریقہ۔
+iCloud Drive did not return a revision.	iCloud Drive نے ورژن واپس نہیں کیا۔
+Theme	تھیم

@@ -1,0 +1,780 @@
+File	Файл
+Appearance	Внешний вид
+Budget	Бюджет
+Reports	Отчёты
+All Accounts	Все счета
+Budget Accounts	Бюджетные счета
+Off-Budget Accounts	Внебюджетные счета
+Closed Accounts	Закрытые счета
+Open Budget…	Открыть бюджет…
+Open Budget	Открыть бюджет
+Import transactions…	Импортировать операции…
+Export budget ZIP…	Экспортировать бюджет в ZIP…
+Budget Properties…	Настройки бюджета…
+Budget Properties	Настройки бюджета
+Reload	Перезагрузить
+Blue	Синий
+Forest	Тёмно-зелёный
+Plum	Сливовый
+Custom accent…	Свой цвет акцента…
+Currency	Валюта
+Language	Язык
+Save Changes	Сохранить изменения
+Cancel	Отмена
+Ready.	Готово.
+Budget formats saved.	Форматы бюджета сохранены.
+Search currencies	Поиск валют
+Import transactions	Импорт операций
+Choose statement…	Выбрать выписку…
+Skip this guide next time	Больше не показывать эту подсказку
+Download a statement from your bank or credit card provider.	Скачайте выписку из банка или у эмитента кредитной карты.
+Recommended when your bank offers either format.	Рекомендуется, если ваш банк поддерживает один из этих форматов.
+Choose an account and check the date format in the import preview.	Выберите счёт и проверьте формат даты в окне предварительного просмотра импорта.
+Edit Transactions	Редактировать операции
+Import	Импорт
+Hide reconciled	Скрыть сверенные операции
+All Dates	Все даты
+This Month	Этот месяц
+Last Month	Прошлый месяц
+This Year	Этот год
+Show	Показать
+Show all	Показать всё
+Account	Счёт
+Date	Дата
+Payee	Контрагент
+Category	Категория
+Memo	Заметка
+Outflow	Списание
+Inflow	Поступление
+Done	Готово
+Check number	Номер чека
+Add a new transaction	Добавить операцию
+Make a transfer	Сделать перевод
+Scheduled Transactions	Запланированные операции
+Cleared Balance	Подтверждённый остаток
+Uncleared Transactions	Неподтверждённые операции
+Working Balance	Текущий остаток
+Reconcile Account	Сверить счёт
+Spending By Category	Расходы по категориям
+Spending By Payee	Расходы по контрагентам
+Spending Trends	Динамика расходов
+Income v. Expense	Доходы и расходы
+Net Worth	Чистые активы
+Debts	Долги
+Assets	Активы
+Month	Месяц
+Export	Экспорт
+Timeframe:	Период:
+Categories:	Категории:
+Payees:	Контрагенты:
+Accounts:	Счета:
+All Categories	Все категории
+All Payees	Все контрагенты
+Budgeted	Запланировано
+Outflows	Списания
+Balance	Остаток
+Categories	Категории
+Available to Budget	Доступно для распределения
+Overbudgeted	Превышение бюджета
+Move money	Перераспределить средства
+Move Money…	Перераспределить средства…
+Save	Сохранить
+Search	Поиск
+Add	Добавить
+Approve Transaction	Одобрить операцию
+Calculator	Калькулятор
+Close	Закрыть
+Close Account…	Закрыть счёт…
+Close account	Закрыть счёт
+Create Account	Создать счёт
+Custom accent	Свой цвет акцента
+Dates are written as	Порядок элементов даты
+Delete Scheduled Transaction	Удалить запланированную операцию
+Edit Transaction…	Редактировать операцию…
+Enter a six-digit hex color.	Введите шестизначный шестнадцатеричный код цвета.
+Export edited ZIP	Экспортировать изменённый ZIP
+Import Preview	Предпросмотр импорта
+Mark as Cleared	Отметить как подтверждённую
+Mark as Uncleared	Снять отметку о подтверждении
+Memos:	Заметки:
+Name	Название
+Reconcile	Сверить
+Reopen Account	Открыть счёт заново
+Take overspending from next month	Покрыть перерасход из бюджета следующего месяца
+Type	Тип
+Use amount	Использовать сумму
+Uncategorized	Без категории
+Choose category	Выбрать категорию
+Search payees	Поиск контрагентов
+Choose saved payee	Выбрать сохранённого контрагента
+Choose date	Выбрать дату
+Previous month	Предыдущий месяц
+Next month	Следующий месяц
+Calculate amount	Рассчитать сумму
+Amount	Сумма
+Signed amount	Сумма со знаком
+Split memo	Заметка к части операции
+Remove split line	Удалить часть операции
+Add split line	Добавить часть операции
+No flag	Без метки
+Red	Красный
+Orange	Оранжевый
+Yellow	Жёлтый
+Green	Зелёный
+Purple	Фиолетовый
+Show reconciled	Показать сверенные операции
+Last Year	Прошлый год
+Custom	Пользовательский
+Open all	Развернуть всё
+Close all	Свернуть всё
+Income	Доходы
+Expenses	Расходы
+Total	Итого
+Choose destination	Выбрать назначение
+Move	Переместить
+Enter a positive amount.	Введите положительную сумму.
+Enter a valid amount.	Введите допустимую сумму.
+Enter a valid date.	Введите допустимую дату.
+Cannot divide by zero.	Деление на ноль невозможно.
+Enter a second amount.	Введите вторую сумму.
+Result is out of range.	Результат вне допустимого диапазона.
+Enter a nonnegative amount.	Введите сумму не меньше нуля.
+Transaction saved.	Операция сохранена.
+January	январь
+February	февраль
+March	март
+April	апрель
+May	май
+June	июнь
+July	июль
+August	август
+September	сентябрь
+October	октябрь
+November	ноябрь
+December	декабрь
+Jan	янв.
+Feb	февр.
+Mar	март
+Apr	апр.
+Jun	июнь
+Jul	июль
+Aug	авг.
+Sep	сент.
+Oct	окт.
+Nov	нояб.
+Dec	дек.
+Latest 3 Months	Последние 3 месяца
+Timeframe	Период
+From:	С:
+Through:	По:
+{0} to {1}	С {0} по {1}
+Spending	Расходы
+All Other Categories	Все остальные категории
+All Other Payees	Все остальные контрагенты
+Total Spending	Общие расходы
+Select All	Выбрать всё
+Select None	Снять выделение
+{0} of {1} Categories	{0} из {1} категорий
+{0} of {1} Payees	{0} из {1} контрагентов
+Not Budgeted in {0}	Не распределено ({0})
+Overspent in {0}	Перерасход ({0})
+Income for {0}	Доходы ({0})
+Budgeted in {0}	Запланировано ({0})
+From {0} · {1}	Из {0} · {1}
+Total Income	Общие доходы
+Total Expenses	Общие расходы
+Net Income	Чистый доход
+Save this report as a CSV file	Сохранить отчёт в CSV
+Mo	Пн
+Tu	Вт
+We	Ср
+Th	Чт
+Fr	Пт
+Sa	Сб
+Su	Вс
+Month year	{0} {1} г.
+Short month year	{0} {1}
+Transfer : {0}	Перевод: {0}
+month.January	январь
+month.February	февраль
+month.March	март
+month.April	апрель
+month.May	май
+month.June	июнь
+month.July	июль
+month.August	август
+month.September	сентябрь
+month.October	октябрь
+month.November	ноябрь
+month.December	декабрь
+month.Jan	янв.
+month.Feb	февр.
+month.Mar	март
+month.Apr	апр.
+month.Jun	июнь
+month.Jul	июль
+month.Aug	авг.
+month.Sep	сент.
+month.Oct	окт.
+month.Nov	нояб.
+month.Dec	дек.
+month.May.short	май
+Add a Category	Добавить категорию
+Added {0}.	Добавлено: {0}.
+Income for this month	Доходы этого месяца
+Income for next month	Доходы следующего месяца
+This needs a category	Для этой операции нужна категория
+ Split (Multiple Categories)…	 Разбиение на несколько категорий…
+Category…	Категория…
+(none)	(нет)
+Transfer	Перевод
+into:	в:
+(remembered)	(сохранено)
+Negative for outflow, positive for inflow	Отрицательная сумма для списания, положительная для поступления
+Add a Master Category	Добавить группу категорий
+Add a master category	Добавить группу категорий
+Carry overspending forward (red arrow)	Перенести перерасход на следующий месяц (красная стрелка)
+Clear search	Очистить поиск
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Введите остаток и дату из выписки. Подтверждённые операции по эту дату включительно будут отмечены как сверенные, а разница будет записана как корректировка.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Импортировать операции из банковского файла (OFX, QFX, QIF или CSV)
+Export budget ZIP	Экспортировать бюджет в ZIP
+Import Transactions	Импорт операций
+Import successful	Импорт завершён
+Import transactions from a bank file	Импортировать операции из банковского файла
+Open a YNAB 4 budget (.ynab4)	Открыть бюджет YNAB 4 (.ynab4)
+Export report	Экспортировать отчёт
+Schedule a new transaction	Запланировать операцию
+Schedule a transfer	Запланировать перевод
+Search {0}	Поиск по счёту {0}
+Search All Accounts	Поиск по всем счетам
+Frequency	Периодичность
+Once	Однократно
+Daily	Ежедневно
+Weekly	Еженедельно
+Every other week	Каждые две недели
+Twice a month	Дважды в месяц
+Every 4 weeks	Каждые четыре недели
+Monthly	Ежемесячно
+Every other month	Раз в два месяца
+Every 3 months	Раз в три месяца
+Every 4 months	Раз в четыре месяца
+Twice a year	Дважды в год
+Yearly	Ежегодно
+Every other year	Раз в два года
+Frequency…	Периодичность…
+All Income Sources	Все источники дохода
+category.MasterCategory/__Hidden__	Скрытые категории
+category.A4	Пожертвования
+category.A5	Десятина
+category.A6	Благотворительность
+category.A7	Ежемесячные счета
+category.A8	Аренда или ипотека
+category.A9	Телефон
+category.A10	Интернет
+category.A11	Кабельное телевидение
+category.A12	Электричество
+category.A13	Вода
+category.A14	Природный газ, пропан или жидкое топливо
+category.A15	Повседневные расходы
+category.A16	Продукты
+category.A17	Топливо
+category.A18	Личные расходы
+category.A19	Рестораны
+category.A20	Медицинские расходы
+category.A21	Одежда
+category.A22	Товары для дома
+category.A23	Резервы на непредвиденные расходы
+category.A24	Резервный фонд
+category.A25	Ремонт автомобиля
+category.A26	Содержание жилья
+category.A27	Автострахование
+category.A28	Страхование жизни
+category.A29	Медицинская страховка
+category.A30	Дни рождения
+category.A31	Рождество
+category.A32	Цели накоплений
+category.A33	Замена автомобиля
+category.A34	Отпуск
+category.A35	Долги
+category.A36	Платёж по автокредиту
+category.A37	Платёж по образовательному кредиту
+category.A38	Платёж по потребительскому кредиту
+Checking	Текущий счёт
+Savings	Сберегательный счёт
+Credit Card	Кредитная карта
+Cash	Наличные
+Line of Credit	Кредитная линия
+PayPal	PayPal
+Merchant Account	Счёт для приёма платежей
+Investment Account	Инвестиционный счёт
+Mortgage	Ипотека
+Other Asset	Прочий актив
+Other Liability	Прочее обязательство
+Budget account	Бюджетный счёт
+Arabic	Арабский
+Open from Google Drive…	Открыть из Google Диска…
+Open iCloud Drive budget…	Открыть бюджет из iCloud Drive…
+Sync now	Синхронизировать сейчас
+Cloud accounts	Облачные аккаунты
+Sign out of	Выйти из
+synced	синхронизировано
+syncing…	синхронизация…
+read-only	только чтение
+Budget updated from	Бюджет обновлён из
+OK	ОК
+Upload to	Загрузить в
+Move to	Перенести в
+Pair with mobile over Wi-Fi…	Подключить телефон по Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	На телефоне откройте синхронизацию по Wi-Fi и отсканируйте этот код.
+OR	ИЛИ
+Rose	Розовый
+Gold	Золотой
+Use system language	Использовать язык системы
+Formats	Форматы
+Saved in the budget, so every device shows amounts and dates this way.	Сохраняется в бюджете, поэтому все устройства показывают суммы и даты так.
+Numbers	Числа
+Dates	Даты
+How amounts and dates will look.	Так будут выглядеть суммы и даты.
+This computer	Этот компьютер
+Only changes how Jolly Budget looks here.	Меняет только вид Jolly Budget на этом компьютере.
+Time	Время
+Sync	Синхронизация
+Keep this budget up to date on your other devices.	Держите этот бюджет в актуальном состоянии на других устройствах.
+Synced with	Синхронизируется с
+Syncing now…	Синхронизация…
+Last synced at	Последняя синхронизация в
+Waiting for the first sync.	Ожидание первой синхронизации.
+In your Dropbox folder	В вашей папке Dropbox
+The Dropbox desktop app keeps it in sync.	Синхронизацию выполняет приложение Dropbox.
+In iCloud Drive	В iCloud Drive
+macOS keeps it in sync.	Синхронизацию выполняет macOS.
+Only on this computer	Только на этом компьютере
+Upload it to sync with your phone and other computers.	Загрузите его, чтобы синхронизировать с телефоном и другими компьютерами.
+Using the Dropbox desktop app?	Пользуетесь приложением Dropbox?
+Copy to your Dropbox folder	Скопировать в папку Dropbox
+Nothing has changed.	Ничего не изменилось.
+Quick Budget	Быстрый бюджет
+Amount budgeted last month	Сумма бюджета за прошлый месяц
+Outflows last month	Расходы за прошлый месяц
+Average outflows for last year	Средние расходы за последний год
+Total scheduled outflows this month	Всего запланированных расходов в этом месяце
+Updated {0} empty allocations.	Обновлено пустых сумм: {0}.
+Average outflows for last {0} months	Средние расходы за последние {0} мес.
+Average outflows for last year (only {0} months available)	Средние расходы за последний год (доступно только {0} мес.)
+Balance to {0}	Остаток до {0}
+Load Another Version	Загрузить другую версию
+There are no backups available yet	Резервных копий пока нет
+Make a Fresh Start…	Начать заново…
+Load the version saved on {0}?	Загрузить версию, сохранённую {0}?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Сначала будет сохранена резервная копия текущего бюджета, чтобы его можно было снова загрузить из этого меню. Другие устройства загрузят выбранную версию при следующем открытии бюджета.
+Load This Version	Загрузить эту версию
+Make a fresh start with your budget	Начать бюджет заново
+Delete everything before:	Удалить всё до:
+ALL DATES	ВСЕ ДАТЫ
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Счета, запланированные операции и категории будут сохранены, а все операции и данные бюджета удалены. Так можно начать планировать бюджет с сегодняшнего дня без повторной настройки. Копия текущего бюджета будет сохранена на случай, если она понадобится.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Остатки на счетах будут учитывать только сохранённые операции. Затем сверьте каждый счёт, чтобы задать остаток.
+Make a Fresh Start	Начать заново
+Loaded the version saved on {0}.	Загружена версия, сохранённая {0}.
+Erased all transactions and budget data prior to {0}.	Все операции и данные бюджета до {0} удалены.
+Erased all transactions and budget data.	Все операции и данные бюджета удалены.
+A copy was saved as "{0}".	Копия сохранена как «{0}».
+Move to Group	Переместить в группу
+Category moved.	Категория перемещена.
+Category group moved.	Группа категорий перемещена.
+Account moved.	Счёт перемещён.
+Transfer updated.	Перевод обновлён.
+{0} transactions	Операций: {0}
+Move Up	Вверх
+Move Down	Вниз
+Light	Светлая
+Dark	Тёмная
+High Contrast	Высокая контрастность
+Active budget	Активный бюджет
+Activity	Операции
+Add Account	Добавить счёт
+All transactions	Все операции
+Amount needed: {0}	Необходимая сумма: {0}
+Browse for a budget snapshot	Найти сохранённую копию бюджета
+Budget name	Название бюджета
+Changes synced.	Изменения синхронизированы.
+Cleared	Проведено
+Could not enter scheduled transactions: {0}	Не удалось внести запланированные операции: {0}
+Could not open or save that budget.	Не удалось открыть или сохранить бюджет.
+Could not select a budget archive.	Не удалось выбрать архив бюджета.
+Cover Overspending	Покрыть перерасход
+Create a new budget	Создать новый бюджет
+Delete	Удалить
+Download	Скачать
+Dropbox Sync	Синхронизация с Dropbox
+Edit	Редактировать
+Edit Scheduled Transfer	Редактировать запланированный перевод
+Edit budget	Редактировать бюджет
+End pairing	Завершить сопряжение
+Enter a budget name.	Введите название бюджета.
+Enter a name for your first account.	Введите название первого счёта.
+Enter due transactions	Внести операции, срок которых наступил
+Entered scheduled transactions ({0}). They’re waiting for approval.	Внесены запланированные операции ({0}). Они ожидают подтверждения.
+Expected a YNAB 4 budget snapshot.	Требуется сохранённая копия бюджета YNAB 4.
+First account name	Название первого счёта
+Flag	Метка
+Go	Переход
+Hidden Categories	Скрытые категории
+Hide Category	Скрыть категорию
+IP address	IP-адрес
+Needs approval	Ожидает подтверждения
+New Budget…	Новый бюджет…
+New transaction	Новая операция
+No matches	Нет совпадений
+No matching transactions	Подходящих операций нет
+No transactions this month	В этом месяце нет операций
+No transfer	Без перевода
+None due	Нет операций к внесению
+Note	Заметка
+On-Budget Accounts	Счета в бюджете
+Open Recent	Недавние бюджеты
+Open a budget on this device	Открыть бюджет на этом устройстве
+Open from Dropbox	Открыть из Dropbox
+Open from Google Drive	Открыть из Google Drive
+Open from iCloud Drive	Открыть из iCloud Drive
+Opened {0}.	Открыт бюджет «{0}».
+Pair manually	Подключить вручную
+Passcode	Код доступа
+Pending sync	Ожидает синхронизации
+Reconciled	Сверено
+Restore a budget from ZIP	Восстановить бюджет из ZIP-архива
+Restore budget ZIP…	Восстановить бюджет из ZIP…
+Saved budgets	Сохранённые бюджеты
+Scan desktop QR code	Отсканировать QR-код на компьютере
+Search transactions	Поиск операций
+Set allocation	Задать сумму распределения
+Set up your budget	Настройте свой бюджет
+Settings	Настройки
+Split	Разбивка
+Start pairing	Начать сопряжение
+Sync with a computer over Wi-Fi	Синхронизировать с компьютером по Wi-Fi
+System default	По умолчанию в системе
+The budget file is larger than 64 MB.	Файл бюджета превышает 64 МБ.
+Transaction	Операция
+Transactions	Операции
+Transfer to	Перевод на счёт
+Try again	Повторить попытку
+Uncleared	Не проведено
+Unhide Category	Показать категорию
+Upload	Загрузить
+Waiting for desktop…	Ожидание подключения компьютера…
+Wi-Fi Sync	Синхронизация по Wi-Fi
+Amount to cover {0}	Сумма для покрытия: {0}
+Budget refreshed from Dropbox.	Бюджет обновлён из Dropbox.
+Budget refreshed from iCloud Drive.	Бюджет обновлён из iCloud Drive.
+Budget refreshed.	Бюджет обновлён.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Не удаётся найти папку настроек на этом компьютере, поэтому входы в облачные сервисы нельзя сохранить.
+Choose a payee to rename it or combine others into it.	Выберите контрагента, чтобы переименовать его или объединить с ним других.
+Choose where to restore the budget	Выберите, куда восстановить бюджет
+Close all master categories	Свернуть все группы категорий
+Cloud budgets	Облачные бюджеты
+Cloud sync failed: {0}	Ошибка облачной синхронизации: {0}
+Combine payees	Объединить контрагентов
+Copy to Dropbox with a new name	Скопировать в Dropbox под новым именем
+Could not set up this computer’s budget identity.	Не удалось настроить идентификатор этого компьютера для бюджета.
+Cover Overspending…	Покрыть перерасход…
+Deleted {0}.	Удалено: {0}.
+Downloading the budget from {0}…	Скачивание бюджета из {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Для входа в Dropbox нужен ключ приложения Dropbox с доступом к файлам. Задайте OB_DROPBOX_APP_KEY перед запуском Jolly Budget.
+Edit Account	Изменить счёт
+Edit Account…	Изменить счёт…
+End Wi-Fi pairing before opening another budget.	Завершите сопряжение по Wi-Fi, прежде чем открывать другой бюджет.
+Enter details manually	Ввести данные вручную
+Export budget and register	Экспортировать бюджет и реестр
+Export budget and register (CSV, QIF)…	Экспортировать бюджет и реестр (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Завершите вход в Dropbox в браузере.
+Finish signing in to Google Drive in your web browser.	Завершите вход в Google Drive в браузере.
+Looking for budgets in {0}…	Поиск бюджетов в {0}…
+Master category	Группа категорий
+Mobile budget synced.	Бюджет с телефона синхронизирован.
+Month note saved.	Заметка к месяцу сохранена.
+New Budget	Новый бюджет
+No category can cover the shortfall in this view.	В этом представлении нет категории, которая могла бы покрыть нехватку.
+On your phone, open Wi-Fi Sync and choose Start pairing.	На телефоне откройте синхронизацию по Wi-Fi и выберите «Начать сопряжение».
+Only a category no transaction uses can be deleted.	Удалить можно только категорию, которая не используется ни в одной операции.
+Only an empty master category can be deleted.	Удалить можно только пустую группу категорий.
+Open Dropbox budget…	Открыть бюджет из Dropbox…
+Open all master categories	Развернуть все группы категорий
+Payee Settings	Настройки контрагентов
+Phone IP address	IP-адрес телефона
+Phone passcode	Код доступа телефона
+Rename	Переименовать
+Rename, Note or Delete…	Переименовать, добавить заметку или удалить…
+Renamed to {0}.	Переименовано в {0}.
+Restore budget ZIP	Восстановить бюджет из ZIP
+Scan QR code	Сканировать QR-код
+Sign in to {0} from the File menu to sync this budget.	Войдите в {0} через меню «Файл», чтобы синхронизировать этот бюджет.
+Signed out of {0}.	Выполнен выход из {0}.
+Syncing…	Синхронизация…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Теперь бюджет находится в {0} {1}. Jolly Budget открыл облачную копию и поддерживает её синхронизацию. Продолжайте работать с этой копией: оригинал на этом компьютере больше не обновляется.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Бюджет будет загружен в {0} {1} и будет синхронизироваться там, а не в {2}. Копия в {2} останется, но перестанет получать изменения с этого компьютера. Перенесите на новую копию и другие устройства, иначе две копии начнут расходиться.
+Undo	Отменить
+Uploading the budget to {0}…	Отправка бюджета в {0}…
+Apply	Применить
+Swap with Payees	Поменять местами с контрагентами
++ Line	+ строка
+Close {0}?	Закрыть {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Счёт переместится в закрытые счета. Его операции останутся в бюджете.
+Imported and matched with a transaction you entered: approve it to accept the match	Импортирована и сопоставлена с операцией, которую вы ввели: одобрите её, чтобы принять сопоставление
+Entered automatically: approve it to accept it	Введена автоматически: одобрите её, чтобы принять
+Open from Yandex Disk	Открыть из Яндекс Диска
+Open from Yandex Disk…	Открыть из Яндекс Диска…
+Finish signing in to Yandex Disk in your web browser.	Завершите вход в Яндекс Диск в браузере.
+Sync Yandex Disk now	Синхронизировать с Яндекс Диском
+No YNAB budgets were found in Yandex Disk /jolly-budget.	В Яндекс Диске /jolly-budget не найдено бюджетов YNAB.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Поместите папку .ynab4 вашего бюджета в Yandex Disk /jolly-budget, дождитесь окончания загрузки и повторите попытку.
+Save a Version	Сохранить версию
+Version saved.	Версия сохранена.
+Open as a copy	Открыть как копию
+Open from Dropbox account…	Открыть из аккаунта Dropbox…
+Open from local Dropbox folder…	Открыть из локальной папки Dropbox…
+(No Category)	(Без категории)
+1 transaction	Операций: 1
+Add a New Rename Rule	Добавить правило переименования
+Approve	Одобрить
+Autocomplete (all payees):	Автозаполнение (все контрагенты):
+Automatically categorize this payee as:	Автоматически присваивать этому контрагенту категорию:
+Categorize As	Присвоить категорию
+Category changed.	Категория изменена.
+Changed the category of {0} transactions.	Изменена категория операций: {0}.
+Click to rename	Нажмите, чтобы переименовать
+Combine {0} into {1}? Their transactions will be renamed.	Объединить {0} с {1}? Их операции будут переименованы.
+Combined {0} payees.	Объединено контрагентов: {0}.
+Contains	Содержит
+Ends with	Заканчивается на
+For one transaction dated in the future.	Для одной операции с будущей датой.
+Imported transactions can't be renamed to a transfer.	Импортированные операции нельзя переименовать в перевод.
+Imported transactions named like this get this payee from now on.	Импортированные операции с таким названием теперь будут получать этого контрагента.
+Is	Равно
+List and Autocomplete this payee	Показывать и подставлять этого контрагента
+Make recurring…	Сделать регулярной…
+Match	Сопоставить
+Matched. Approve it to accept the match.	Сопоставлено. Одобрите операцию, чтобы принять сопоставление.
+Matches: {0}	Совпадения: {0}
+Move to account	Перенести на счёт
+Move to scheduler…	Перенести в запланированные…
+Moved 1 transaction.	Перенесена 1 операция.
+Moved to Scheduled Transactions.	Перенесено в запланированные операции.
+Moved {0} transactions.	Перенесено операций: {0}.
+No other payee matches these rules.	Этим правилам не соответствует ни один другой контрагент.
+Nothing to change.	Нечего менять.
+Nothing was moved.	Ничего не перенесено.
+Only the rule is added; no payee changes name.	Добавлено только правило; ни один контрагент не переименован.
+Payee saved.	Контрагент сохранён.
+Payee settings…	Настройки контрагента…
+Payees renamed: {0}	Переименованы контрагенты: {0}
+Reject (Delete)	Отклонить (удалить)
+Remove this rule	Удалить это правило
+Rename Existing Payees	Переименовать существующих контрагентов
+Rename Like Payees	Переименовать похожих контрагентов
+Rename imported transactions to {0} if payee:	Переименовывать импортированные операции в {0}, если контрагент:
+Rename like payees…	Переименовать похожих контрагентов…
+Rename payees that	Переименовать контрагентов, которые
+Rename rules saved.	Правила переименования сохранены.
+Starts with	Начинается с
+That payee no longer exists.	Этого контрагента больше нет.
+Their old names become rename rules.	Их прежние имена станут правилами переименования.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Отметьте одну импортированную операцию и одну введённую вручную — на одном счёте и на одну сумму.
+Transfer payees can't be combined.	Контрагентов переводов нельзя объединять.
+Transfers don't get a category automatically.	Переводы не получают категорию автоматически.
+Unmatch	Отменить сопоставление
+Unmatched.	Сопоставление отменено.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Если выключено, контрагент не предлагается при вводе. Его операции не меняются.
+Rename them to	Переименовать в
+(used in {0})	(в операциях: {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	Оставлено на месте: {0} (подтверждённые или переводы, которые нельзя туда перенести).
+{0} payees will become one:	Контрагентов станет один вместо {0}:
+Back	Назад
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Проверьте состояние синхронизации в настольном приложении облачного хранилища и сделайте весь бюджет доступным офлайн. Подробности: {0}
+Close guide	Закрыть руководство
+Cloud sync	Облачная синхронизация
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Не удалось запустить облачную синхронизацию. Проверьте папку настроек приложения и снова войдите в разделе «Облачные аккаунты».
+Details	Подробности
+Dismiss	Скрыть
+Edit balance	Изменить остаток
+Is {0} your starting balance?	{0} — ваш начальный остаток?
+Keep zero balance	Оставить нулевой остаток
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Убедитесь, что вы вошли в нужный аккаунт и что полный пакет .ynab4 лежит в своей папке jolly-budget.
+Personal/Family	Личный/семейный
+Small Business	Малый бизнес
+Start walkthrough	Начать знакомство
+Starting categories	Начальные категории
+Step {0} of {1}	Шаг {0} из {1}
+Take a short tour of categories, accounts, and planning your first month.	Короткое знакомство с категориями, счетами и планированием первого месяца.
+The app settings folder is unavailable.	Папка настроек приложения недоступна.
+You can keep this balance or go back and enter another amount.	Можно оставить этот остаток или вернуться и ввести другую сумму.
+Your new budget is ready	Ваш новый бюджет готов
+Date of Current Balance:	Дата текущего остатка:
+You can always change this later	Это всегда можно изменить позже
+Select an Account Type…	Выберите тип счёта…
+This account should affect my budget	Этот счёт должен влиять на мой бюджет
+This account should not affect my budget	Этот счёт не должен влиять на мой бюджет
+Edit category	Изменить категорию
+Hide this category	Скрыть эту категорию
+Delete this category	Удалить эту категорию
+Delete Note	Удалить заметку
+Click to add a note here	Нажмите, чтобы добавить заметку
+Edit Payees	Изменить контрагентов
+Budget Categories	Категории бюджета
+What date do you want to reconcile against?	На какую дату вы хотите сверить счёт?
+What is your account balance on that date?	Какой остаток на счёте на эту дату?
+Fill in all empty budget cells with:	Заполнить все пустые ячейки бюджета:
+Remove Flag	Снять метку
+Create a New Account	Добавить счёт
+Budget Account	Бюджетный счёт
+Off-Budget	Внебюджетный счёт
+Add Category	Добавить категорию
+Memorized Payees	Сохранённые контрагенты
+Budget values used last month	Сумма бюджета за прошлый месяц
+Average outflows for the last {0} months	Средние расходы за последние {0} мес.
+Average outflows for the last year	Средние расходы за последний год
+Name:	Название:
+Current Balance:	Текущий остаток:
+Type:	Тип:
+Go to Accounts	Перейти к счетам
+Go to Budget	Перейти к бюджету
+Go to Reports	Перейти к отчётам
+Go to Payee Settings	Перейти к настройкам контрагентов
+Help	Справка
+User Guide (English)	Руководство пользователя (на английском)
+Getting Started	Начало работы
+About {0}	О программе {0}
+Quit {0}	Завершить {0}
+Hide {0}	Скрыть {0}
+Hide Others	Скрыть остальные
+Services	Службы
+Window	Окно
+Minimize	Свернуть
+Zoom	Изменить масштаб
+Meet your budget	Познакомьтесь со своим бюджетом
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	«Запланировано» — это то, что вы распределяете. «Списания» — то, что тратите. «Остаток» — то, что осталось.
+Choose your categories	Выберите категории
+Expand a group to see its categories. Use + to add a group or category.	Разверните группу, чтобы увидеть её категории. Нажмите +, чтобы добавить группу или категорию.
+Add your first account	Добавьте первый счёт
+Add an on-budget account with its current balance and date to continue.	Чтобы продолжить, добавьте счёт в бюджете с текущим остатком и датой.
+Check the starting balance	Проверьте начальный остаток
+Check the account’s starting balance in its register.	Проверьте начальный остаток счёта в его реестре.
+Give Every Dollar a Job	Дайте работу каждому рублю
+Assign money in the Budgeted column, starting with what you need before payday.	Распределите деньги в столбце «Запланировано», начиная с того, что нужно до зарплаты.
+Save for a Rainy Day	Откладывайте на чёрный день
+Set aside a little each month for future bills. Unspent amounts carry forward.	Каждый месяц откладывайте понемногу на будущие счета. Неизрасходованные суммы переносятся дальше.
+Roll with the Punches	Подстраивайтесь под неожиданности
+Open an overspent category’s balance and use Cover Overspending to move money.	Откройте остаток категории с перерасходом и переведите деньги с помощью «Покрыть перерасход».
+Live on Last Month’s Income	Живите на доход прошлого месяца
+After covering this month’s bills, set aside what you can for next month.	Когда счета этого месяца покрыты, отложите, сколько сможете, на следующий.
+Next	Далее
+Account saved.	Счёт сохранён.
+Category saved.	Категория сохранена.
+Scheduled transaction saved.	Запланированная операция сохранена.
+Scheduled transaction deleted.	Запланированная операция удалена.
+Transaction added.	Операция добавлена.
+Transactions approved: {0}	Одобрено операций: {0}
+Transactions updated: {0}	Обновлено операций: {0}
+Transactions deleted: {0}	Удалено операций: {0}
+Transactions restored: {0}	Восстановлено операций: {0}
+Account closed.	Счёт закрыт.
+Account reopened.	Счёт снова открыт.
+Category hidden.	Категория скрыта.
+Category restored.	Категория восстановлена.
+Budgeted {0} in {1}.	Запланировано {0} ({1}).
+Covered {0} from another category.	Покрыто {0} из другой категории.
+Moved {0} between categories.	Перемещено {0} между категориями.
+Overspending will come out of next month’s Available to Budget.	Перерасход будет вычтен из суммы, доступной для распределения в следующем месяце.
+Overspending will carry forward in this category.	Перерасход будет переноситься дальше в этой категории.
+Exported to {0}.	Экспортировано в {0}.
+Could not export: {0}	Не удалось экспортировать: {0}
+Could not import: {0}	Не удалось импортировать: {0}
+Could not read {0}.	Не удалось прочитать {0}.
+No transactions to import in {0}.	В {0} нет операций для импорта.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget не может прочитать даты в этом файле. Используйте MM/DD/YYYY, DD/MM/YYYY или YYYY/MM/DD.
+Open a budget before importing a bank file.	Откройте бюджет, прежде чем импортировать банковский файл.
+Transactions to import: {0}	Операций для импорта: {0}
+Choose an account…	Выберите счёт…
+Reconciled transactions: {0}. Reconciled up to {1}.	Сверено операций: {0}. Сверено по {1}.
+A balance adjustment was added for the difference.	На сумму разницы добавлена корректировка остатка.
+Could not restore the budget ZIP: {0}	Не удалось восстановить бюджет из ZIP: {0}
+Could not create the budget: {0}	Не удалось создать бюджет: {0}
+Pick an account.	Выберите счёт.
+Pick the account to transfer to.	Выберите счёт, на который переводите.
+Choose how often it repeats.	Выберите, как часто операция повторяется.
+Enter an outflow or an inflow.	Введите списание или поступление.
+Enter the amount to transfer as an outflow.	Введите сумму перевода как списание.
+Enter a signed amount on each split line.	Введите сумму со знаком в каждой строке разбивки.
+Split amounts must add up to {0}.	Сумма частей должна составлять {0}.
+The date should look like {0}.	Дата должна выглядеть так: {0}.
+Give the account a name.	Укажите название счёта.
+This transaction has changed. Open it again to edit it.	Эта операция изменилась. Откройте её снова, чтобы отредактировать.
+Cleared: click to mark uncleared	Подтверждена: нажмите, чтобы снять подтверждение
+Uncleared: click to mark cleared	Не подтверждена: нажмите, чтобы подтвердить
+Edit Scheduled Transaction	Изменить запланированную операцию
+Save and add another	Сохранить и добавить ещё
+To account…	На счёт…
+From account…	Со счёта…
+Bank:	Банк:
+Yours:	Ваша:
+No spending in this timeframe	За этот период расходов нет
+Could not save: {0}	Не удалось сохранить: {0}
+Saved to {0}.	Сохранено в {0}.
+Could not open cloud budgets	Не удалось открыть облачные бюджеты
+Could not download the budget	Не удалось скачать бюджет
+Could not upload the budget	Не удалось загрузить бюджет
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Сервис не авторизовал это подключение. Войдите снова и разрешите доступ в браузере.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Сервис отказал в доступе. Проверьте, есть ли у вас право читать и изменять бюджет, или войдите в аккаунт, которому он принадлежит.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Бюджет с таким названием уже есть в облаке. Откройте существующую копию или переименуйте локальный бюджет перед загрузкой.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Не найден необходимый файл. Проверьте, что пакет .ynab4 целиком находится в облаке и не был перемещён или удалён.
+The provider has run out of storage. Free space in your cloud account, then try again.	В хранилище сервиса закончилось место. Освободите место в облачном аккаунте и повторите попытку.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Сервис временно недоступен или ограничивает запросы. Подождите немного и повторите попытку.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget не удалось связаться с сервисом. Проверьте подключение к интернету и повторите попытку.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Облачный бюджет изменился, пока Jolly Budget работал. Дождитесь, когда другие устройства закончат синхронизацию, и повторите попытку.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Браузер не вернулся в Jolly Budget. Закройте другие окна входа и повторите попытку. Если сервис сообщает об ошибке перенаправления, передайте подробности в поддержку.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget не удалось записать данные на этот компьютер. Проверьте место на диске и возможность записи в папку бюджета или настроек.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Операция в облаке неожиданно прервалась. Повторите попытку. Если это повторится, передайте подробности в поддержку.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Проверьте, открывается ли бюджет в вашем облачном аккаунте, и повторите попытку. Если проблема сохраняется, передайте подробности в поддержку.
+Open a cloud budget	Открыть облачный бюджет
+No budgets found	Бюджеты не найдены
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Загрузите бюджет из Jolly Budget и войдите в один и тот же аккаунт Google на каждом устройстве.
+Check cloud folder	Проверить облачную папку
+Move cloud budget	Переместить облачный бюджет
+Find existing budget	Найти существующий бюджет
+Sign in again	Войти снова
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Общая папка Jolly Budget в iCloud недоступна. Включите iCloud Drive на этом Mac и откройте Jolly Budget на iPhone или iPad с тем же аккаунтом Apple.
+Enter the phone’s local IPv4 address.	Введите локальный IPv4-адрес телефона.
+Enter the eight-character passcode shown on the phone.	Введите восьмизначный код доступа, показанный на телефоне.
+Wi-Fi pairing expired.	Срок сопряжения по Wi-Fi истёк.
+Could not open the user guide.	Не удалось открыть руководство пользователя.
+Previous topic	Предыдущая тема
+Saving…	Сохранение…
+Rename budget	Переименовать бюджет
+My budget	Мой бюджет
+This budget is read-only.	Этот бюджет доступен только для чтения.
+The cloud upload is still pending.	Загрузка в облако ещё не завершена.
+The synced budget changed. This transaction is outside the current filter.	Синхронизированный бюджет изменился. Эта операция не попадает в текущий фильтр.
+Enter at least two splits that add up to the transaction amount.	Введите не менее двух частей, сумма которых равна сумме операции.
+Frequency unavailable	Периодичность недоступна
+Getting location…	Определение местоположения…
+Find nearby	Найти поблизости
+No saved payees are nearby.	Поблизости нет сохранённых контрагентов.
+No saved payee locations for this budget.	Для этого бюджета нет сохранённых мест контрагентов.
+Location saved for {0} on this device.	Место для {0} сохранено на этом устройстве.
+Could not complete the location action. You can still choose or enter a payee.	Не удалось выполнить действие с местоположением. Вы всё равно можете выбрать или ввести контрагента.
+Remove from ZIP copy	Удалить из копии ZIP
+Remove transaction from the exported copy?	Удалить операцию из экспортированной копии?
+iCloud Drive is not available.	iCloud Drive недоступен.
+A different budget with the same name already exists in /jolly-budget.	В /jolly-budget уже есть другой бюджет с таким же названием.
+category.MasterCategory/__PreYNABDebtMaster__	Долги до начала ведения бюджета
+Turquoise	Бирюзовый
+Indigo	Индиго
+Graphite	Графитовый
+Sign in to {0}…	Войти в {0}…
+Stop syncing…	Прекратить синхронизацию…
+Stop syncing this budget	Прекратить синхронизацию этого бюджета
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Копия будет сохранена в выбранной вами папке и открыта. Копия в {0} останется, но больше не будет получать изменения с этого компьютера.
+Changes made on other devices since the last sync aren’t included.	Изменения, сделанные на других устройствах после последней синхронизации, не включены.
+Signed in to {0}.	Выполнен вход в {0}.
+This budget is now only on this computer, in {0}.	Теперь этот бюджет хранится только на этом компьютере: {0}.
+Choose folder…	Выбрать папку…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Выберите папку, которую не синхронизирует Dropbox или iCloud Drive.

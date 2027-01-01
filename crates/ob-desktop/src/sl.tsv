@@ -1,0 +1,780 @@
+File	Datoteka
+Appearance	Videz
+Budget	Proračun
+Reports	Poročila
+All Accounts	Vsi računi
+Budget Accounts	Računi v proračunu
+Off-Budget Accounts	Računi zunaj proračuna
+Closed Accounts	Zaprti računi
+Open Budget…	Odpri proračun…
+Open Budget	Odpri proračun
+Import transactions…	Uvozi transakcije…
+Export budget ZIP…	Izvozi proračun kot ZIP…
+Budget Properties…	Lastnosti proračuna…
+Budget Properties	Lastnosti proračuna
+Reload	Znova naloži
+Blue	Modra
+Forest	Gozdno zelena
+Plum	Slivova
+Custom accent…	Poudarna barva po meri…
+Currency	Valuta
+Language	Jezik
+Save Changes	Shrani spremembe
+Cancel	Prekliči
+Ready.	Pripravljeno.
+Budget formats saved.	Oblike zapisa proračuna so shranjene.
+Search currencies	Išči valute
+Import transactions	Uvozi transakcije
+Choose statement…	Izberi izpisek…
+Skip this guide next time	Naslednjič ne prikaži tega vodnika
+Download a statement from your bank or credit card provider.	Prenesite izpisek svoje banke ali izdajatelja kreditne kartice.
+Recommended when your bank offers either format.	Priporočeno, če vaša banka ponuja katerega od teh formatov.
+Choose an account and check the date format in the import preview.	Izberite račun in v predogledu uvoza preverite obliko datuma.
+Edit Transactions	Uredi transakcije
+Import	Uvozi
+Hide reconciled	Skrij usklajene
+All Dates	Vsi datumi
+This Month	Ta mesec
+Last Month	Prejšnji mesec
+This Year	To leto
+Show	Prikaži
+Show all	Prikaži vse
+Account	Račun
+Date	Datum
+Payee	Prejemnik
+Category	Kategorija
+Memo	Zaznamek
+Outflow	Odliv
+Inflow	Priliv
+Done	Končano
+Check number	Številka čeka
+Add a new transaction	Dodaj novo transakcijo
+Make a transfer	Naredi prenos
+Scheduled Transactions	Načrtovane transakcije
+Cleared Balance	Potrjeno stanje
+Uncleared Transactions	Nepotrjene transakcije
+Working Balance	Trenutno stanje
+Reconcile Account	Uskladi račun
+Spending By Category	Poraba po kategorijah
+Spending By Payee	Poraba po prejemnikih
+Spending Trends	Gibanje porabe
+Income v. Expense	Prihodki in odhodki
+Net Worth	Neto premoženje
+Debts	Dolgovi
+Assets	Sredstva
+Month	Mesec
+Export	Izvozi
+Timeframe:	Obdobje:
+Categories:	Kategorije:
+Payees:	Prejemniki:
+Accounts:	Računi:
+All Categories	Vse kategorije
+All Payees	Vsi prejemniki
+Budgeted	Razporejeno
+Outflows	Odlivi
+Balance	Stanje
+Categories	Kategorije
+Available to Budget	Na voljo za razporeditev
+Overbudgeted	Preveč razporejeno
+Move money	Premakni denar
+Move Money…	Premakni denar…
+Save	Shrani
+Search	Išči
+Add	Dodaj
+Approve Transaction	Odobri transakcijo
+Calculator	Kalkulator
+Close	Zapri
+Close Account…	Zapri račun…
+Close account	Zapri račun
+Create Account	Ustvari račun
+Custom accent	Poudarna barva po meri
+Dates are written as	Datumi so zapisani kot
+Delete Scheduled Transaction	Izbriši načrtovano transakcijo
+Edit Transaction…	Uredi transakcijo…
+Enter a six-digit hex color.	Vnesite šestmestno šestnajstiško barvo.
+Export edited ZIP	Izvozi urejeni ZIP
+Import Preview	Predogled uvoza
+Mark as Cleared	Označi kot potrjeno
+Mark as Uncleared	Označi kot nepotrjeno
+Memos:	Zaznamki:
+Name	Ime
+Reconcile	Uskladi
+Reopen Account	Znova odpri račun
+Take overspending from next month	Odštej prekoračitev od naslednjega meseca
+Type	Vrsta
+Use amount	Uporabi znesek
+Uncategorized	Brez kategorije
+Choose category	Izberi kategorijo
+Search payees	Išči prejemnike
+Choose saved payee	Izberi shranjenega prejemnika
+Choose date	Izberi datum
+Previous month	Prejšnji mesec
+Next month	Naslednji mesec
+Calculate amount	Izračunaj znesek
+Amount	Znesek
+Signed amount	Znesek s predznakom
+Split memo	Zaznamek delitve
+Remove split line	Odstrani vrstico delitve
+Add split line	Dodaj vrstico delitve
+No flag	Brez zastavice
+Red	Rdeča
+Orange	Oranžna
+Yellow	Rumena
+Green	Zelena
+Purple	Vijolična
+Show reconciled	Prikaži usklajene
+Last Year	Lansko leto
+Custom	Po meri
+Open all	Odpri vse
+Close all	Zapri vse
+Income	Prihodki
+Expenses	Odhodki
+Total	Skupaj
+Choose destination	Izberi cilj
+Move	Premakni
+Enter a positive amount.	Vnesite pozitiven znesek.
+Enter a valid amount.	Vnesite veljaven znesek.
+Enter a valid date.	Vnesite veljaven datum.
+Cannot divide by zero.	Z nič ni mogoče deliti.
+Enter a second amount.	Vnesite drugi znesek.
+Result is out of range.	Rezultat je zunaj dovoljenega obsega.
+Enter a nonnegative amount.	Vnesite znesek, ki ni negativen.
+Transaction saved.	Transakcija je shranjena.
+January	januar
+February	februar
+March	marec
+April	april
+May	maj
+June	junij
+July	julij
+August	avgust
+September	september
+October	oktober
+November	november
+December	december
+Jan	jan.
+Feb	feb.
+Mar	mar.
+Apr	apr.
+Jun	jun.
+Jul	jul.
+Aug	avg.
+Sep	sep.
+Oct	okt.
+Nov	nov.
+Dec	dec.
+Latest 3 Months	Zadnji 3 meseci
+Timeframe	Obdobje
+From:	Od:
+Through:	Do:
+{0} to {1}	{0} do {1}
+Spending	Poraba
+All Other Categories	Vse druge kategorije
+All Other Payees	Vsi drugi prejemniki
+Total Spending	Skupna poraba
+Select All	Izberi vse
+Select None	Počisti izbor
+{0} of {1} Categories	Kategorije: {0} od {1}
+{0} of {1} Payees	Prejemniki: {0} od {1}
+Not Budgeted in {0}	Nerazporejeno ({0})
+Overspent in {0}	Prekoračeno ({0})
+Income for {0}	Prihodki za {0}
+Budgeted in {0}	Razporejeno ({0})
+From {0} · {1}	Iz {0} · {1}
+Total Income	Skupni prihodki
+Total Expenses	Skupni odhodki
+Net Income	Neto prihodki
+Save this report as a CSV file	Shrani to poročilo kot datoteko CSV
+Mo	pon.
+Tu	tor.
+We	sre.
+Th	čet.
+Fr	pet.
+Sa	sob.
+Su	ned.
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	Prenos: {0}
+month.January	januar
+month.February	februar
+month.March	marec
+month.April	april
+month.May	maj
+month.June	junij
+month.July	julij
+month.August	avgust
+month.September	september
+month.October	oktober
+month.November	november
+month.December	december
+month.Jan	jan.
+month.Feb	feb.
+month.Mar	mar.
+month.Apr	apr.
+month.Jun	jun.
+month.Jul	jul.
+month.Aug	avg.
+month.Sep	sep.
+month.Oct	okt.
+month.Nov	nov.
+month.Dec	dec.
+month.May.short	maj
+Add a Category	Dodaj kategorijo
+Added {0}.	Dodano: {0}.
+Income for this month	Prihodek za ta mesec
+Income for next month	Prihodek za naslednji mesec
+This needs a category	Manjka kategorija
+ Split (Multiple Categories)…	 Razdeljeno (več kategorij)…
+Category…	Kategorija…
+(none)	(brez)
+Transfer	Prenos
+into:	v:
+(remembered)	(zapomnjeno)
+Negative for outflow, positive for inflow	Negativno za odliv, pozitivno za priliv
+Add a Master Category	Dodaj glavno kategorijo
+Add a master category	Dodaj glavno kategorijo
+Carry overspending forward (red arrow)	Prenesi prekoračitev naprej (rdeča puščica)
+Clear search	Počisti iskanje
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Vnesite stanje in datum z izpiska. Potrjene transakcije do vključno tega datuma so označene kot usklajene, morebitna razlika pa se vnese kot prilagoditev.
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Uvozi transakcije iz bančne datoteke (OFX, QFX, QIF ali CSV)
+Export budget ZIP	Izvozi proračun kot ZIP
+Import Transactions	Uvozi transakcije
+Import successful	Uvoz je uspel
+Import transactions from a bank file	Uvozi transakcije iz bančne datoteke
+Open a YNAB 4 budget (.ynab4)	Odpri proračun YNAB 4 (.ynab4)
+Export report	Izvozi poročilo
+Schedule a new transaction	Načrtuj novo transakcijo
+Schedule a transfer	Načrtuj prenos
+Search {0}	Išči: {0}
+Search All Accounts	Išči po vseh računih
+Frequency	Pogostost
+Once	Enkrat
+Daily	Dnevno
+Weekly	Tedensko
+Every other week	Vsak drugi teden
+Twice a month	Dvakrat na mesec
+Every 4 weeks	Vsake 4 tedne
+Monthly	Mesečno
+Every other month	Vsak drugi mesec
+Every 3 months	Vsake 3 mesece
+Every 4 months	Vsake 4 mesece
+Twice a year	Dvakrat na leto
+Yearly	Letno
+Every other year	Vsako drugo leto
+Frequency…	Pogostost…
+All Income Sources	Vsi viri prihodkov
+category.MasterCategory/__Hidden__	Skrite kategorije
+category.A4	Darovanje
+category.A5	Desetina
+category.A6	Dobrodelnost
+category.A7	Mesečni računi
+category.A8	Najemnina/Hipoteka
+category.A9	Telefon
+category.A10	Internet
+category.A11	Kabelska televizija
+category.A12	Elektrika
+category.A13	Voda
+category.A14	Plin/Propan/Kurilno olje
+category.A15	Vsakdanji izdatki
+category.A16	Živila
+category.A17	Gorivo
+category.A18	Žepnina
+category.A19	Restavracije
+category.A20	Zdravje
+category.A21	Oblačila
+category.A22	Gospodinjski izdelki
+category.A23	Skladi za hude čase
+category.A24	Rezerva za nujne primere
+category.A25	Popravila avtomobila
+category.A26	Vzdrževanje doma
+category.A27	Avtomobilsko zavarovanje
+category.A28	Življenjsko zavarovanje
+category.A29	Zdravstveno zavarovanje
+category.A30	Rojstni dnevi
+category.A31	Božič
+category.A32	Varčevalni cilji
+category.A33	Nov avtomobil
+category.A34	Počitnice
+category.A35	Dolgovi
+category.A36	Obrok za avtomobil
+category.A37	Obrok študentskega posojila
+category.A38	Obrok osebnega posojila
+Checking	Tekoči račun
+Savings	Varčevalni račun
+Credit Card	Kreditna kartica
+Cash	Gotovina
+Line of Credit	Kreditna linija
+PayPal	PayPal
+Merchant Account	Trgovski račun
+Investment Account	Naložbeni račun
+Mortgage	Hipoteka
+Other Asset	Drugo sredstvo
+Other Liability	Druga obveznost
+Budget account	Račun v proračunu
+Arabic	arabščina
+Open from Google Drive…	Odpri iz Google Drive…
+Open iCloud Drive budget…	Odpri proračun iz iCloud Drive…
+Sync now	Sinhroniziraj zdaj
+Cloud accounts	Računi v oblaku
+Sign out of	Odjava iz
+synced	sinhronizirano
+syncing…	sinhronizacija…
+read-only	samo za branje
+Budget updated from	Proračun je posodobljen iz
+OK	V redu
+Upload to	Naloži v
+Move to	Premakni v
+Pair with mobile over Wi-Fi…	Seznani s telefonom prek Wi-Fi…
+On your phone, open Wi-Fi Sync and scan this code.	V telefonu odprite Sinhronizacija prek Wi-Fi in optično preberite to kodo.
+OR	ALI
+Rose	Rožnata
+Gold	Zlata
+Use system language	Uporabi jezik sistema
+Formats	Oblike zapisa
+Saved in the budget, so every device shows amounts and dates this way.	Shranjeno je v proračunu, zato vse naprave zneske in datume prikazujejo enako.
+Numbers	Številke
+Dates	Datumi
+How amounts and dates will look.	Kako bodo videti zneski in datumi.
+This computer	Ta računalnik
+Only changes how Jolly Budget looks here.	Spremeni le videz programa Jolly Budget tukaj.
+Time	Čas
+Sync	Sinhronizacija
+Keep this budget up to date on your other devices.	Naj bo ta proračun posodobljen tudi v drugih napravah.
+Synced with	Sinhronizirano z
+Syncing now…	Sinhronizacija poteka…
+Last synced at	Zadnja sinhronizacija ob
+Waiting for the first sync.	Čakanje na prvo sinhronizacijo.
+In your Dropbox folder	V vaši mapi Dropbox
+The Dropbox desktop app keeps it in sync.	Sinhronizira ga namizna aplikacija Dropbox.
+In iCloud Drive	V iCloud Drive
+macOS keeps it in sync.	Sinhronizira ga macOS.
+Only on this computer	Samo v tem računalniku
+Upload it to sync with your phone and other computers.	Naložite ga, da se sinhronizira s telefonom in drugimi računalniki.
+Using the Dropbox desktop app?	Uporabljate namizno aplikacijo Dropbox?
+Copy to your Dropbox folder	Kopiraj v mapo Dropbox
+Nothing has changed.	Nič se ni spremenilo.
+Quick Budget	Hitra razporeditev
+Amount budgeted last month	Znesek, razporejen prejšnji mesec
+Outflows last month	Odlivi prejšnjega meseca
+Average outflows for last year	Povprečni odlivi v zadnjem letu
+Total scheduled outflows this month	Skupni načrtovani odlivi ta mesec
+Updated {0} empty allocations.	Izpolnjene prazne razporeditve: {0}.
+Average outflows for last {0} months	Povprečni odlivi v zadnjih mesecih ({0})
+Average outflows for last year (only {0} months available)	Povprečni odlivi v zadnjem letu (na voljo mesecev: {0})
+Balance to {0}	Stanje na {0}
+Load Another Version	Naloži drugo različico
+There are no backups available yet	Varnostnih kopij še ni
+Make a Fresh Start…	Začni znova…
+Load the version saved on {0}?	Naložim različico, shranjeno {0}?
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Najprej se naredi varnostna kopija trenutnega proračuna, tako da ga lahko znova naložite iz tega menija. Druge naprave bodo izbrano različico naložile, ko bodo naslednjič odprle proračun.
+Load This Version	Naloži to različico
+Make a fresh start with your budget	Začni s proračunom znova
+Delete everything before:	Izbriši vse pred:
+ALL DATES	VSI DATUMI
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Računi, načrtovane transakcije in kategorije se ohranijo, vse transakcije in podatki proračuna pa se izbrišejo. Tako lahko začnete načrtovati od danes, ne da bi morali vse znova nastaviti. Kopija trenutnega proračuna se shrani, če bi jo pozneje potrebovali.
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Stanja računov bodo upoštevala le transakcije, ki jih obdržite. Nato uskladite vsak račun, da nastavite njegovo stanje.
+Make a Fresh Start	Začni znova
+Loaded the version saved on {0}.	Naložena je različica, shranjena {0}.
+Erased all transactions and budget data prior to {0}.	Vse transakcije in podatki proračuna pred {0} so izbrisani.
+Erased all transactions and budget data.	Vse transakcije in podatki proračuna so izbrisani.
+A copy was saved as "{0}".	Kopija je shranjena kot »{0}«.
+Move to Group	Premakni v skupino
+Category moved.	Kategorija je premaknjena.
+Category group moved.	Skupina kategorij je premaknjena.
+Account moved.	Račun je premaknjen.
+Transfer updated.	Prenos je posodobljen.
+{0} transactions	Transakcije: {0}
+Move Up	Premakni navzgor
+Move Down	Premakni navzdol
+Light	Svetel
+Dark	Temen
+High Contrast	Visok kontrast
+Active budget	Dejavni proračun
+Activity	Dejavnost
+Add Account	Dodaj račun
+All transactions	Vse transakcije
+Amount needed: {0}	Potreben znesek: {0}
+Browse for a budget snapshot	Poišči posnetek proračuna
+Budget name	Ime proračuna
+Changes synced.	Spremembe so sinhronizirane.
+Cleared	Potrjena
+Could not enter scheduled transactions: {0}	Načrtovanih transakcij ni bilo mogoče vnesti: {0}
+Could not open or save that budget.	Tega proračuna ni bilo mogoče odpreti ali shraniti.
+Could not select a budget archive.	Arhiva proračuna ni bilo mogoče izbrati.
+Cover Overspending	Pokrij prekoračitev
+Create a new budget	Ustvari nov proračun
+Delete	Izbriši
+Download	Prenesi
+Dropbox Sync	Sinhronizacija z Dropboxom
+Edit	Uredi
+Edit Scheduled Transfer	Uredi načrtovani prenos
+Edit budget	Uredi proračun
+End pairing	Končaj seznanjanje
+Enter a budget name.	Vnesite ime proračuna.
+Enter a name for your first account.	Vnesite ime svojega prvega računa.
+Enter due transactions	Vnesi zapadle transakcije
+Entered scheduled transactions ({0}). They’re waiting for approval.	Načrtovane transakcije so vnesene ({0}). Čakajo na odobritev.
+Expected a YNAB 4 budget snapshot.	Pričakovan je bil posnetek proračuna YNAB 4.
+First account name	Ime prvega računa
+Flag	Zastavica
+Go	Pojdi
+Hidden Categories	Skrite kategorije
+Hide Category	Skrij kategorijo
+IP address	Naslov IP
+Needs approval	Čaka na odobritev
+New Budget…	Nov proračun…
+New transaction	Nova transakcija
+No matches	Ni zadetkov
+No matching transactions	Ni ustreznih transakcij
+No transactions this month	Ta mesec ni transakcij
+No transfer	Brez prenosa
+None due	Nič ni zapadlo
+Note	Opomba
+On-Budget Accounts	Računi v proračunu
+Open Recent	Odpri nedavne
+Open a budget on this device	Odpri proračun iz te naprave
+Open from Dropbox	Odpri iz Dropboxa
+Open from Google Drive	Odpri iz Google Drive
+Open from iCloud Drive	Odpri iz iCloud Drive
+Opened {0}.	Odprto: {0}.
+Pair manually	Seznani ročno
+Passcode	Geslo
+Pending sync	Čaka na sinhronizacijo
+Reconciled	Usklajena
+Restore a budget from ZIP	Obnovi proračun iz datoteke ZIP
+Restore budget ZIP…	Obnovi proračun iz ZIP…
+Saved budgets	Shranjeni proračuni
+Scan desktop QR code	Preberi kodo QR z računalnika
+Search transactions	Išči transakcije
+Set allocation	Nastavi razporeditev
+Set up your budget	Nastavite svoj proračun
+Settings	Nastavitve
+Split	Razdeli
+Start pairing	Začni seznanjanje
+Sync with a computer over Wi-Fi	Sinhroniziraj z računalnikom prek Wi-Fi
+System default	Sistemsko privzeto
+The budget file is larger than 64 MB.	Datoteka proračuna je večja od 64 MB.
+Transaction	Transakcija
+Transactions	Transakcije
+Transfer to	Prenesi na
+Try again	Poskusi znova
+Uncleared	Nepotrjena
+Unhide Category	Pokaži kategorijo
+Upload	Naloži
+Waiting for desktop…	Čakanje na računalnik…
+Wi-Fi Sync	Sinhronizacija prek Wi-Fi
+Amount to cover {0}	Znesek za pokritje: {0}
+Budget refreshed from Dropbox.	Proračun je osvežen iz Dropboxa.
+Budget refreshed from iCloud Drive.	Proračun je osvežen iz iCloud Drive.
+Budget refreshed.	Proračun je osvežen.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Mape z nastavitvami tega računalnika ni mogoče najti, zato prijav v oblak ni mogoče shraniti.
+Choose a payee to rename it or combine others into it.	Izberite prejemnika, da ga preimenujete ali vanj združite druge.
+Choose where to restore the budget	Izberite, kam naj se proračun obnovi
+Close all master categories	Zapri vse glavne kategorije
+Cloud budgets	Proračuni v oblaku
+Cloud sync failed: {0}	Sinhronizacija z oblakom ni uspela: {0}
+Combine payees	Združi prejemnike
+Copy to Dropbox with a new name	Kopiraj v Dropbox z novim imenom
+Could not set up this computer’s budget identity.	Identitete tega računalnika za proračun ni bilo mogoče nastaviti.
+Cover Overspending…	Pokrij prekoračitev…
+Deleted {0}.	Izbrisano: {0}.
+Downloading the budget from {0}…	Prenašanje proračuna iz {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Za prijavo v Dropbox je potreben ključ aplikacije Dropbox z dostopom do datotek. Pred zagonom programa Jolly Budget nastavite OB_DROPBOX_APP_KEY.
+Edit Account	Uredi račun
+Edit Account…	Uredi račun…
+End Wi-Fi pairing before opening another budget.	Preden odprete drug proračun, končajte seznanjanje prek Wi-Fi.
+Enter details manually	Vnesi podatke ročno
+Export budget and register	Izvozi proračun in register
+Export budget and register (CSV, QIF)…	Izvozi proračun in register (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Dokončajte prijavo v Dropbox v spletnem brskalniku.
+Finish signing in to Google Drive in your web browser.	Dokončajte prijavo v Google Drive v spletnem brskalniku.
+Looking for budgets in {0}…	Iskanje proračunov v {0}…
+Master category	Glavna kategorija
+Mobile budget synced.	Mobilni proračun je sinhroniziran.
+Month note saved.	Opomba meseca je shranjena.
+New Budget	Nov proračun
+No category can cover the shortfall in this view.	Nobena kategorija v tem pogledu ne more pokriti primanjkljaja.
+On your phone, open Wi-Fi Sync and choose Start pairing.	V telefonu odprite Sinhronizacija prek Wi-Fi in izberite Začni seznanjanje.
+Only a category no transaction uses can be deleted.	Izbrisati je mogoče le kategorijo, ki je ne uporablja nobena transakcija.
+Only an empty master category can be deleted.	Izbrisati je mogoče le prazno glavno kategorijo.
+Open Dropbox budget…	Odpri proračun iz Dropboxa…
+Open all master categories	Odpri vse glavne kategorije
+Payee Settings	Nastavitve prejemnikov
+Phone IP address	Naslov IP telefona
+Phone passcode	Geslo telefona
+Rename	Preimenuj
+Rename, Note or Delete…	Preimenuj, dodaj opombo ali izbriši…
+Renamed to {0}.	Preimenovano v {0}.
+Restore budget ZIP	Obnovi proračun iz ZIP
+Scan QR code	Preberi kodo QR
+Sign in to {0} from the File menu to sync this budget.	Za sinhronizacijo tega proračuna se v meniju Datoteka prijavite v {0}.
+Signed out of {0}.	Odjavljeni ste iz {0}.
+Syncing…	Sinhronizacija…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Proračun je zdaj v {0} {1}. Jolly Budget je odprl kopijo v oblaku in jo sinhronizira. Še naprej uporabljajte to kopijo; izvirnik v tem računalniku se ne posodablja več.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Proračun se bo naložil v {0} {1} in se sinhroniziral tam namesto v {2}. Kopija v {2} ostane, vendar ne bo več prejemala sprememb iz tega računalnika. Na novo kopijo premaknite tudi druge naprave, sicer se bosta kopiji začeli razlikovati.
+Undo	Razveljavi
+Uploading the budget to {0}…	Nalaganje proračuna v {0}…
+Apply	Uporabi
+Swap with Payees	Zamenjaj s prejemniki
++ Line	+ Vrstica
+Close {0}?	Zaprem {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Račun bo premaknjen med Zaprte račune. Njegove transakcije ostanejo v proračunu.
+Imported and matched with a transaction you entered: approve it to accept the match	Uvožena in povezana s transakcijo, ki ste jo vnesli: odobrite jo, da sprejmete povezavo
+Entered automatically: approve it to accept it	Vnesena samodejno: odobrite jo, da jo sprejmete
+Open from Yandex Disk	Odpri iz Yandex Disk
+Open from Yandex Disk…	Odpri iz Yandex Disk…
+Finish signing in to Yandex Disk in your web browser.	Dokončajte prijavo v Yandex Disk v spletnem brskalniku.
+Sync Yandex Disk now	Sinhroniziraj Yandex Disk zdaj
+No YNAB budgets were found in Yandex Disk /jolly-budget.	V Yandex Disk /jolly-budget ni proračunov YNAB.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Mapo .ynab4 svojega proračuna postavite v Yandex Disk /jolly-budget, počakajte, da se naloži, in poskusite znova.
+Save a Version	Shrani različico
+Version saved.	Različica je shranjena.
+Open as a copy	Odpri kot kopijo
+Open from Dropbox account…	Odpri iz računa Dropbox…
+Open from local Dropbox folder…	Odpri iz lokalne mape Dropbox…
+(No Category)	(Brez kategorije)
+1 transaction	1 transakcija
+Add a New Rename Rule	Dodaj novo pravilo preimenovanja
+Approve	Odobri
+Autocomplete (all payees):	Samodokončanje (vsi prejemniki):
+Automatically categorize this payee as:	Temu prejemniku samodejno določi kategorijo:
+Categorize As	Določi kategorijo
+Category changed.	Kategorija je spremenjena.
+Changed the category of {0} transactions.	Transakcije s spremenjeno kategorijo: {0}.
+Click to rename	Kliknite za preimenovanje
+Combine {0} into {1}? Their transactions will be renamed.	Združim {0} v {1}? Njihove transakcije bodo preimenovane.
+Combined {0} payees.	Združeni prejemniki: {0}.
+Contains	Vsebuje
+Ends with	Se konča z
+For one transaction dated in the future.	Za eno transakcijo s prihodnjim datumom.
+Imported transactions can't be renamed to a transfer.	Uvoženih transakcij ni mogoče preimenovati v prenos.
+Imported transactions named like this get this payee from now on.	Tako imenovane uvožene transakcije bodo odslej dobile tega prejemnika.
+Is	Je
+List and Autocomplete this payee	Prikaži in samodejno dokončaj tega prejemnika
+Make recurring…	Nastavi ponavljanje…
+Match	Poveži
+Matched. Approve it to accept the match.	Povezano. Odobrite transakcijo, da sprejmete povezavo.
+Matches: {0}	Ujemanja: {0}
+Move to account	Premakni na račun
+Move to scheduler…	Premakni med načrtovane…
+Moved 1 transaction.	Premaknjena je 1 transakcija.
+Moved to Scheduled Transactions.	Premaknjeno med Načrtovane transakcije.
+Moved {0} transactions.	Premaknjene transakcije: {0}.
+No other payee matches these rules.	Tem pravilom ne ustreza noben drug prejemnik.
+Nothing to change.	Ničesar ni treba spremeniti.
+Nothing was moved.	Nič ni bilo premaknjeno.
+Only the rule is added; no payee changes name.	Doda se le pravilo; noben prejemnik ne spremeni imena.
+Payee saved.	Prejemnik je shranjen.
+Payee settings…	Nastavitve prejemnikov…
+Payees renamed: {0}	Preimenovani prejemniki: {0}
+Reject (Delete)	Zavrni (izbriši)
+Remove this rule	Odstrani to pravilo
+Rename Existing Payees	Preimenuj obstoječe prejemnike
+Rename Like Payees	Preimenuj podobne prejemnike
+Rename imported transactions to {0} if payee:	Preimenuj uvožene transakcije v {0}, če prejemnik:
+Rename like payees…	Preimenuj podobne prejemnike…
+Rename payees that	Preimenuj prejemnike, katerih ime
+Rename rules saved.	Pravila preimenovanja so shranjena.
+Starts with	Se začne z
+That payee no longer exists.	Ta prejemnik ne obstaja več.
+Their old names become rename rules.	Njihova stara imena postanejo pravila preimenovanja.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Označite eno uvoženo in eno ročno vneseno transakcijo na istem računu in z istim zneskom.
+Transfer payees can't be combined.	Prejemnikov prenosov ni mogoče združiti.
+Transfers don't get a category automatically.	Prenosi samodejno ne dobijo kategorije.
+Unmatch	Prekini povezavo
+Unmatched.	Povezava je prekinjena.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Če je to izklopljeno, prejemnik med tipkanjem ni predlagan. Njegove transakcije ostanejo nespremenjene.
+Rename them to	Preimenuj jih v
+(used in {0})	(uporabljeno v {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} jih je ostalo na mestu (usklajene ali prenosi, ki jih tja ni mogoče premakniti).
+{0} payees will become one:	Ti prejemniki ({0}) bodo postali eden:
+Back	Nazaj
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	V namizni aplikaciji ponudnika shrambe preverite stanje sinhronizacije in poskrbite, da bo celoten proračun na voljo brez povezave. Podrobnosti: {0}
+Close guide	Zapri vodnik
+Cloud sync	Sinhronizacija z oblakom
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Sinhronizacije z oblakom ni bilo mogoče začeti. Preverite mapo z nastavitvami aplikacije in se znova prijavite v meniju Računi v oblaku.
+Details	Podrobnosti
+Dismiss	Opusti
+Edit balance	Uredi stanje
+Is {0} your starting balance?	Ali je {0} vaše začetno stanje?
+Keep zero balance	Obdrži ničelno stanje
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Preverite, ali ste prijavljeni v pravi račun in ali je celoten paket .ynab4 v njegovi mapi jolly-budget.
+Personal/Family	Osebno/Družina
+Small Business	Malo podjetje
+Start walkthrough	Začni ogled
+Starting categories	Začetne kategorije
+Step {0} of {1}	Korak {0} od {1}
+Take a short tour of categories, accounts, and planning your first month.	Oglejte si kratek pregled kategorij, računov in načrtovanja prvega meseca.
+The app settings folder is unavailable.	Mapa z nastavitvami aplikacije ni na voljo.
+You can keep this balance or go back and enter another amount.	To stanje lahko obdržite ali pa se vrnete in vnesete drug znesek.
+Your new budget is ready	Vaš novi proračun je pripravljen
+Date of Current Balance:	Datum trenutnega stanja:
+You can always change this later	To lahko pozneje kadar koli spremenite
+Select an Account Type…	Izberite vrsto računa…
+This account should affect my budget	Ta račun naj vpliva na moj proračun
+This account should not affect my budget	Ta račun naj ne vpliva na moj proračun
+Edit category	Uredi kategorijo
+Hide this category	Skrij to kategorijo
+Delete this category	Izbriši to kategorijo
+Delete Note	Izbriši opombo
+Click to add a note here	Kliknite, da tukaj dodate opombo
+Edit Payees	Uredi prejemnike
+Budget Categories	Kategorije proračuna
+What date do you want to reconcile against?	Glede na kateri datum želite uskladiti račun?
+What is your account balance on that date?	Kakšno je stanje na računu na ta datum?
+Fill in all empty budget cells with:	Izpolni vsa prazna polja proračuna z:
+Remove Flag	Odstrani zastavico
+Create a New Account	Ustvari nov račun
+Budget Account	Račun v proračunu
+Off-Budget	Zunaj proračuna
+Add Category	Dodaj kategorijo
+Memorized Payees	Zapomnjeni prejemniki
+Budget values used last month	Vrednosti proračuna iz prejšnjega meseca
+Average outflows for the last {0} months	Povprečni odlivi v zadnjih mesecih ({0})
+Average outflows for the last year	Povprečni odlivi v zadnjem letu
+Name:	Ime:
+Current Balance:	Trenutno stanje:
+Type:	Vrsta:
+Go to Accounts	Pojdi na Račune
+Go to Budget	Pojdi na Proračun
+Go to Reports	Pojdi na Poročila
+Go to Payee Settings	Pojdi na Nastavitve prejemnikov
+Help	Pomoč
+User Guide (English)	Uporabniški priročnik (v angleščini)
+Getting Started	Prvi koraki
+About {0}	O programu {0}
+Quit {0}	Končaj {0}
+Hide {0}	Skrij {0}
+Hide Others	Skrij druge
+Services	Storitve
+Window	Okno
+Minimize	Pomanjšaj
+Zoom	Povečaj
+Meet your budget	Spoznajte svoj proračun
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Razporejeno je, kar dodelite. Odlivi so, kar porabite. Stanje je, kar ostane.
+Choose your categories	Izberite svoje kategorije
+Expand a group to see its categories. Use + to add a group or category.	Razširite skupino in oglejte si njene kategorije. S + dodate skupino ali kategorijo.
+Add your first account	Dodajte svoj prvi račun
+Add an on-budget account with its current balance and date to continue.	Za nadaljevanje dodajte račun v proračunu s trenutnim stanjem in datumom.
+Check the starting balance	Preverite začetno stanje
+Check the account’s starting balance in its register.	Začetno stanje računa preverite v njegovem registru.
+Give Every Dollar a Job	Dajte vsakemu evru nalogo
+Assign money in the Budgeted column, starting with what you need before payday.	Dodelite denar v stolpcu Razporejeno. Začnite s tem, kar potrebujete do plače.
+Save for a Rainy Day	Varčujte za hude čase
+Set aside a little each month for future bills. Unspent amounts carry forward.	Vsak mesec odložite nekaj za prihodnje račune. Neporabljeni zneski se prenesejo naprej.
+Roll with the Punches	Prilagodite se presenečenjem
+Open an overspent category’s balance and use Cover Overspending to move money.	Odprite stanje prekoračene kategorije in z ukazom Pokrij prekoračitev premaknite denar.
+Live on Last Month’s Income	Živite od prihodka prejšnjega meseca
+After covering this month’s bills, set aside what you can for next month.	Ko pokrijete račune tega meseca, odložite, kolikor lahko, za naslednjega.
+Next	Naprej
+Account saved.	Račun je shranjen.
+Category saved.	Kategorija je shranjena.
+Scheduled transaction saved.	Načrtovana transakcija je shranjena.
+Scheduled transaction deleted.	Načrtovana transakcija je izbrisana.
+Transaction added.	Transakcija je dodana.
+Transactions approved: {0}	Odobrene transakcije: {0}
+Transactions updated: {0}	Posodobljene transakcije: {0}
+Transactions deleted: {0}	Izbrisane transakcije: {0}
+Transactions restored: {0}	Obnovljene transakcije: {0}
+Account closed.	Račun je zaprt.
+Account reopened.	Račun je znova odprt.
+Category hidden.	Kategorija je skrita.
+Category restored.	Kategorija je obnovljena.
+Budgeted {0} in {1}.	Razporejeno: {0} ({1}).
+Covered {0} from another category.	Iz druge kategorije je pokrito {0}.
+Moved {0} between categories.	Med kategorijami je premaknjeno {0}.
+Overspending will come out of next month’s Available to Budget.	Prekoračitev se bo odštela od zneska, ki bo naslednji mesec na voljo za razporeditev.
+Overspending will carry forward in this category.	Prekoračitev se bo prenesla naprej v tej kategoriji.
+Exported to {0}.	Izvoženo v {0}.
+Could not export: {0}	Izvoz ni uspel: {0}
+Could not import: {0}	Uvoz ni uspel: {0}
+Could not read {0}.	Ni bilo mogoče prebrati: {0}.
+No transactions to import in {0}.	V {0} ni transakcij za uvoz.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget ne more prebrati datumov v tej datoteki. Uporabite MM/DD/YYYY, DD/MM/YYYY ali YYYY/MM/DD.
+Open a budget before importing a bank file.	Pred uvozom bančne datoteke odprite proračun.
+Transactions to import: {0}	Transakcije za uvoz: {0}
+Choose an account…	Izberite račun…
+Reconciled transactions: {0}. Reconciled up to {1}.	Usklajene transakcije: {0}. Usklajeno do {1}.
+A balance adjustment was added for the difference.	Za razliko je dodana prilagoditev stanja.
+Could not restore the budget ZIP: {0}	Proračuna iz ZIP ni bilo mogoče obnoviti: {0}
+Could not create the budget: {0}	Proračuna ni bilo mogoče ustvariti: {0}
+Pick an account.	Izberite račun.
+Pick the account to transfer to.	Izberite račun, na katerega prenašate.
+Choose how often it repeats.	Izberite, kako pogosto se ponavlja.
+Enter an outflow or an inflow.	Vnesite odliv ali priliv.
+Enter the amount to transfer as an outflow.	Znesek prenosa vnesite kot odliv.
+Enter a signed amount on each split line.	V vsako vrstico delitve vnesite znesek s predznakom.
+Split amounts must add up to {0}.	Zneski delitve morajo skupaj znašati {0}.
+The date should look like {0}.	Datum mora biti videti tako: {0}.
+Give the account a name.	Poimenujte račun.
+This transaction has changed. Open it again to edit it.	Ta transakcija se je spremenila. Za urejanje jo znova odprite.
+Cleared: click to mark uncleared	Potrjena: kliknite, da jo označite kot nepotrjeno
+Uncleared: click to mark cleared	Nepotrjena: kliknite, da jo označite kot potrjeno
+Edit Scheduled Transaction	Uredi načrtovano transakcijo
+Save and add another	Shrani in dodaj novo
+To account…	Na račun…
+From account…	Z računa…
+Bank:	Banka:
+Yours:	Vaša:
+No spending in this timeframe	V tem obdobju ni porabe
+Could not save: {0}	Shranjevanje ni uspelo: {0}
+Saved to {0}.	Shranjeno v {0}.
+Could not open cloud budgets	Proračunov v oblaku ni bilo mogoče odpreti
+Could not download the budget	Proračuna ni bilo mogoče prenesti
+Could not upload the budget	Proračuna ni bilo mogoče naložiti
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Ponudnik te povezave ni odobril. Znova se prijavite in v brskalniku odobrite dostop.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Ponudnik je zavrnil dostop. Preverite, ali imate dovoljenje za branje in pisanje proračuna, ali se prijavite z računom, ki je njegov lastnik.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Proračun s tem imenom je že v oblaku. Odprite obstoječo kopijo ali pa lokalnemu proračunu pred nalaganjem dajte drugo ime.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Zahtevane datoteke ni mogoče najti. Preverite, ali je celoten paket .ynab4 v oblaku in ali ni bil premaknjen ali izbrisan.
+The provider has run out of storage. Free space in your cloud account, then try again.	Ponudniku je zmanjkalo prostora. Sprostite prostor v svojem računu v oblaku in poskusite znova.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Ponudnik začasno ni na voljo ali omejuje zahteve. Počakajte trenutek in poskusite znova.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget ni mogel doseči ponudnika. Preverite internetno povezavo in poskusite znova.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Proračun v oblaku se je spremenil, medtem ko je Jolly Budget delal. Počakajte, da druge naprave končajo sinhronizacijo, in poskusite znova.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Brskalnik se ni vrnil v Jolly Budget. Zaprite druga prijavna okna in poskusite znova. Če ponudnik javi napako preusmeritve, podrobnosti posredujte podpori.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget ni mogel pisati v ta računalnik. Preverite prostor na disku in ali lahko pišete v mapo proračuna ali nastavitev.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Postopek v oblaku se je nepričakovano ustavil. Poskusite znova. Če se to ponovi, podrobnosti posredujte podpori.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Preverite, ali lahko proračun odprete v svojem računu v oblaku, in poskusite znova. Če težava ne mine, podrobnosti posredujte podpori.
+Open a cloud budget	Odpri proračun iz oblaka
+No budgets found	Ni najdenih proračunov
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Proračun naložite iz programa Jolly Budget in se v vsaki napravi prijavite z istim računom Google.
+Check cloud folder	Preveri mapo v oblaku
+Move cloud budget	Premakni proračun v oblaku
+Find existing budget	Poišči obstoječi proračun
+Sign in again	Znova se prijavi
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Mapa Jolly Budget v skupni rabi v iCloudu ni na voljo. V tem Macu vklopite iCloud Drive in odprite Jolly Budget v iPhonu ali iPadu z istim računom Apple.
+Enter the phone’s local IPv4 address.	Vnesite lokalni naslov IPv4 telefona.
+Enter the eight-character passcode shown on the phone.	Vnesite osemmestno geslo, prikazano v telefonu.
+Wi-Fi pairing expired.	Seznanjanje prek Wi-Fi je poteklo.
+Could not open the user guide.	Uporabniškega priročnika ni bilo mogoče odpreti.
+Previous topic	Prejšnja tema
+Saving…	Shranjevanje…
+Rename budget	Preimenuj proračun
+My budget	Moj proračun
+This budget is read-only.	Ta proračun je samo za branje.
+The cloud upload is still pending.	Nalaganje v oblak še čaka.
+The synced budget changed. This transaction is outside the current filter.	Sinhronizirani proračun se je spremenil. Ta transakcija ni v trenutnem filtru.
+Enter at least two splits that add up to the transaction amount.	Vnesite vsaj dve vrstici, katerih vsota je enaka znesku transakcije.
+Frequency unavailable	Pogostost ni na voljo
+Getting location…	Pridobivanje lokacije…
+Find nearby	Poišči v bližini
+No saved payees are nearby.	V bližini ni shranjenih prejemnikov.
+No saved payee locations for this budget.	Za ta proračun ni shranjenih lokacij prejemnikov.
+Location saved for {0} on this device.	Lokacija za {0} je shranjena v tej napravi.
+Could not complete the location action. You can still choose or enter a payee.	Dejanja z lokacijo ni bilo mogoče dokončati. Prejemnika lahko še vedno izberete ali vnesete.
+Remove from ZIP copy	Odstrani iz kopije ZIP
+Remove transaction from the exported copy?	Odstranim transakcijo iz izvožene kopije?
+iCloud Drive is not available.	iCloud Drive ni na voljo.
+A different budget with the same name already exists in /jolly-budget.	V /jolly-budget že obstaja drug proračun z istim imenom.
+category.MasterCategory/__PreYNABDebtMaster__	Dolgovi pred proračunom
+Turquoise	Turkizna
+Indigo	Indigo
+Graphite	Grafitna
+Sign in to {0}…	Prijava v {0}…
+Stop syncing…	Ustavi sinhronizacijo…
+Stop syncing this budget	Ustavi sinhronizacijo tega proračuna
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	V mapo, ki jo izberete, se shrani kopija in se odpre. Kopija v storitvi {0} ostane, vendar ne prejema več sprememb iz tega računalnika.
+Changes made on other devices since the last sync aren’t included.	Spremembe, narejene v drugih napravah po zadnji sinhronizaciji, niso vključene.
+Signed in to {0}.	Prijavljeni ste v {0}.
+This budget is now only on this computer, in {0}.	Ta proračun je zdaj samo v tem računalniku: {0}.
+Choose folder…	Izberi mapo…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Izberite mapo, ki je ne sinhronizira Dropbox ali iCloud Drive.

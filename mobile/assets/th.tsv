@@ -1,0 +1,225 @@
+App lock	ล็อกแอป
+Check number (optional)	หมายเลขเช็ค (ไม่บังคับ)
+Edit queued transaction	แก้ไขรายการที่รอซิงค์
+Edit synced budget	แก้ไขงบประมาณที่ซิงค์แล้ว
+Import budget ZIP	นำเข้างบประมาณจาก ZIP
+Import from iCloud Drive	นำเข้าจาก iCloud Drive
+Light Sidebar	แถบด้านข้างสีอ่อน
+Nearby payees	ผู้รับเงินใกล้เคียง
+Saved payee locations	ตำแหน่งผู้รับเงินที่บันทึกไว้
+Select a Google Drive budget	เลือกงบประมาณจาก Google Drive
+Select an iCloud Drive budget	เลือกงบประมาณจาก iCloud Drive
+Starting…	กำลังเริ่ม…
+Sync iCloud Drive now	ซิงค์กับ iCloud Drive ตอนนี้
+This category has no overspending.	หมวดหมู่นี้ไม่มีการใช้จ่ายเกินงบ
+Use last month’s allocation	ใช้ยอดจัดสรรของเดือนที่แล้ว
+Use last month’s net spending	ใช้ยอดใช้จ่ายสุทธิของเดือนที่แล้ว
+iCloud Drive budget synced.	ซิงค์งบประมาณใน iCloud Drive แล้ว
+Add budget	เพิ่มงบประมาณ
+Camera unavailable. Allow camera access to scan the pairing code.	ใช้กล้องไม่ได้ โปรดอนุญาตให้ใช้กล้องเพื่อสแกนรหัสจับคู่
+Could not confirm the cloud edit. Sync before trying again.	ยืนยันการแก้ไขในคลาวด์ไม่ได้ โปรดซิงค์ก่อนลองอีกครั้ง
+In Jolly Budget on your computer, choose File → Pair with mobile over Wi-Fi.	ใน Jolly Budget บนคอมพิวเตอร์ ให้เลือก ไฟล์ → จับคู่กับมือถือผ่าน Wi-Fi
+No YNAB budgets were found in Google Drive /jolly-budget.	ไม่พบงบประมาณ YNAB ในโฟลเดอร์ /jolly-budget บน Google Drive
+No YNAB budgets were found in iCloud Drive /jolly-budget.	ไม่พบงบประมาณ YNAB ในโฟลเดอร์ /jolly-budget บน iCloud Drive
+Put your budget’s .ynab4 folder in iCloud Drive › Jolly Budget › jolly-budget, wait for it to finish uploading, and try again.	วางโฟลเดอร์ .ynab4 ของงบประมาณไว้ใน iCloud Drive › Jolly Budget › jolly-budget รอให้อัปโหลดเสร็จแล้วลองอีกครั้ง
+Remove this transaction from the synced budget?	นำรายการนี้ออกจากงบประมาณที่ซิงค์แล้วหรือไม่
+Start pairing to show the phone’s IP address and passcode. Enter them in Jolly Budget or YNAB 4 on your computer.	เริ่มจับคู่เพื่อดูที่อยู่ IP และรหัสของโทรศัพท์ แล้วกรอกใน Jolly Budget หรือ YNAB 4 บนคอมพิวเตอร์
+The source category cannot cover {0}.	หมวดหมู่ต้นทางมีเงินไม่พอสำหรับชดเชย {0}
+The synced budget changed. Reopen the editor and try again.	งบประมาณที่ซิงค์แล้วมีการเปลี่ยนแปลง เปิดหน้าจอแก้ไขอีกครั้งแล้วลองใหม่
+{0} queued · {1} awaiting desktop snapshot	อยู่ในคิว: {0} · รอสำเนางบประมาณจากคอมพิวเตอร์: {1}
+Action	การดําเนินการ
+Add transaction in this category	เพิ่มธุรกิจในประเภทนี้
+After authorizing in Dropbox, return here and paste the code Dropbox displays.	หลังจากให้อนุญาตใน Dropbox กลับไปที่นี้และติดตั้งรหัสที่ Dropbox แสดง
+Amount to move	เงินที่ต้องโอน
+Approve	อนุมัติ
+Authorization code	รหัสอนุญาต
+Authorization link copied	ลิงค์อนุญาตถูกเลียน
+Authorize Dropbox	ให้การเข้าถึง Dropbox
+Back up now	สำรองข้อมูลตอนนี้
+Carry in this category	การจ่ายเงินเกินในประเภทนี้
+Check the desktop register	ตรวจสอบทะเบียนธุรกิจในแอปพลิเคชั่น desktop
+Checking Dropbox…	ตรวจสอบการเปลี่ยนแปลงใน Dropbox…
+Choose budget month	เลือกเดือนงบประมาณ
+Choose payee	เลือกผู้รับเงิน
+Choose the phone’s Wi-Fi address	เลือกที่อยู่ Wi-Fi ของโทรศัพท์
+Choose {0}	เลือก {0}
+Clear search and filters	ตั้งใหม่การค้นหาและกรองทั้งหมด
+Clear sent batch	ยกบันทึกของธุรกิจที่ส่งไปแล้ว
+Cloud recovery copy saved.	สําเนาการฟื้นฟูเมฆถูกบันทึกไว้
+Connect this phone to Wi-Fi first.	เชื่อมโทรศัพท์นี้ไปยัง Wi-Fi ก่อน
+Connected to Dropbox	เชื่อมต่อกับ Dropbox
+Copy authorization link	สําเนาลิงค์อนุญาตไปยังกระดาน
+Copy your budget to Dropbox from the desktop app, wait for Dropbox to sync, and check that both devices use the same Dropbox account.	สําเนางบประมาณของคุณไปยัง Dropbox จากแอปพลิเคชันโต๊ปโต๊ป รอให้ Dropbox สอนคล้อง และตรวจสอบว่าทั้งสองอุปกรณ์ใช้บัญชี Dropbox เดียว
+Could not connect to Jolly Budget on your computer. Check Wi-Fi and scan a new code.	ไม่สามารถเชื่อมต่อกับ Jolly Budget ในคอมพิวเตอร์ของคุณ ตรวจสอบ Wi-Fi และสแกนรหัสใหม่
+Could not export the edited budget ZIP.	ไม่สามารถส่งออก ZIP งบประมาณที่แก้ไขได้
+Could not import the cloud budget.	ไม่สามารถนําเข้างบประมาณเมฆได้
+Could not link your Dropbox account.	ไม่สามารถเชื่อมต่อบัญชี Dropbox ของคุณได้
+Could not listen on Wi-Fi port {0}.	ไม่สามารถฟังทาง Wi-Fi ปอร์ต {0} ได้
+Could not open Dropbox. Copy the authorization link and open it in your browser.	ไม่สามารถเปิด Dropbox ได้ สําเนาลิงค์อนุญาตและเปิดมันใน trình duyệtของคุณ
+Could not open the budget from Dropbox.	ไม่สามารถเปิดงบประมาณได้จาก Dropbox
+Could not read saved locations.	ไม่สามารถอ่านสถานที่ที่บันทึกไว้ได้
+Could not read the app lock setting.	ไม่สามารถอ่านการตั้งค่าล็อคแอพได้
+Could not refresh the budget from Dropbox.	ไม่สามารถปรับปรุงงบประมาณจาก Dropbox ได้
+Could not register this phone with the Dropbox budget.	ไม่สามารถจดหมายโทรศัพท์นี้กับงบประมาณ Dropbox
+Could not remove the saved location.	ไม่สามารถลบสถานที่ที่บันทึกไว้ได้
+Could not save the app lock setting.	ไม่สามารถบันทึกการตั้งค่าล็อคแอพได้
+Could not save the appearance preference.	ไม่สามารถเก็บความชอบด้านการมองเห็นได้
+Could not save the cloud recovery copy. Try Back up now in Settings.	ไม่สามารถบันทึกสำเนาสำหรับกู้คืนในคลาวด์ได้ ลองเลือก “สำรองข้อมูลตอนนี้” ใน “การตั้งค่า”
+Could not save the cloud sync preference.	ไม่สามารถบันทึกความชอบการสอดคล้องเมฆได้
+Could not save the language preference.	ไม่สามารถเก็บความชอบภาษาได้
+Could not save the transaction queue.	ไม่สามารถบันทึกแถวธุรกิจได้
+Could not send the queued transactions to Dropbox.	ไม่สามารถส่งธุรกิจในแถวไปยัง Dropbox ได้
+Deduct from Available to Budget	ถอนจากปริมาณที่เปิดให้ใช้ในงบประมาณ
+Desktop budget received.	งบประมาณที่ได้รับ
+Desktop declined Wi-Fi sync. Check that the same budget is open and scan a new code.	โทรศัพท์มือถือไม่เข้าระบบ Wi-Fi ตรวจสอบว่างบประมาณเดียวกันเปิดแล้วสแกนรฟ์รหัสใหม่
+Desktop did not confirm the transaction queue.	Desktop ไม่ได้ยืนยันการจัดแถวการซื้อขาย
+Desktop did not request the transaction queue.	Desktop ไม่ขอแถวการทําธุรกิจ
+Desktop disconnected before receiving the response.	โทรศัพท์ดิสค็อปถูกตัดต่อ ก่อนรับคําตอบ
+Desktop upload timed out.	คอมพิวเตอร์ใช้เวลานานเกินกว่าจะโหลดงบ
+Device authentication could not finish ({0}). Try again.	การรับรองความเป็นจริงของอุปกรณ์ไม่สามารถเสร็จสิ้น ({0}). ลองอีกครั้งนะ
+Device authentication was canceled.	การรับรองความเป็นจริงของอุปกรณ์ถูกยกเลิก
+Disconnect Dropbox for this session	ปิดการเชื่อมต่อ Dropbox สําหรับการประชุมนี้
+Download a budget from Dropbox. Phone edits stay in the local queue.	ดาวน์โหลดงบประมาณจาก Dropbox การแก้ไขโทรศัพท์ อยู่ในแถวของท้องถิ่น
+Dropbox app key	คีย์แอพ Dropbox
+Dropbox budget downloaded.	ดาวน์โหลดงบประมาณ Dropbox
+Dropbox budget synced.	Dropbox เงินประกอบการ
+Dropbox did not accept the authorization code. Start authorization again.	Dropbox ไม่ยอมรับรหัสอนุญาต เริ่มอนุญาตอีกครั้ง
+Dropbox did not return to Jolly Budget. Allow your browser to open links in apps, or use a manual authorization code.	Dropbox ไม่กลับมาที่ Jolly Budget ให้บราวเซอร์ของคุณเปิดลิงค์ในแอพ หรือใช้รหัสอนุญาตแบบมือ
+Edit budget ZIP	ปรับงบประมาณ ZIP
+Edit transactions in ZIP	ปรับเปลี่ยนธุรกิจใน ZIP
+Edited budget ZIP exported.	เงินประกอบการออกแบบ ZIP
+Enter a month in YYYY-MM format	กรอกเดือนในรูปแบบ YYYY-MM
+Enter a valid amount, including zero	กรอกจํานวนที่มีค่าใช้จ่าย
+Enter due transactions and export ZIP	กรอกสินค้าที่ต้องจ่าย และส่ง ZIP
+Enter scheduled transactions in ZIP	กําหนดการทําธุรกิจใน ZIP
+Expected a multipart YNAB 4 upload.	การอัพโหลดจาก YNAB 4 ต้องใช้รูปแบบหลายส่วน
+Finish authorizing in Dropbox, then return to Jolly Budget.	จบการอนุญาตใน Dropbox แล้วกลับไปที่ Jolly Budget
+Finish reviewing the sent Wi-Fi batch before refreshing from Dropbox.	จบการตรวจสอบแบตช์ Wi-Fi ที่ส่ง ก่อนที่จะอํานวยความสะดวกจาก Dropbox
+Forget	ลบสถานที่ที่บันทึกไว้
+Forget this location	กดสถานที่ที่บันทึกนี้
+Forget this location for {0}?	ลบสถานที่ที่เก็บไว้สําหรับ {0}?
+From category	หมวดหมู่ต้นทาง
+From the last desktop snapshot. Manage schedules in the desktop application.	จากสแนปช็อตล่าสุดบนเดสก์ท็อป จัดการธุรกรรมตามกำหนดเวลาในแอปเดสก์ท็อป
+If none of the sent transactions arrived, queue them again. If all of them arrived and the latest snapshot already shows them, clear the sent batch. Otherwise leave it pending.	หากไม่มีรายการที่ส่งไปถึงปลายทางเลย ให้เพิ่มรายการเหล่านั้นกลับเข้าคิว หากถึงครบทุกรายการและแสดงอยู่ในสำเนางบประมาณล่าสุดแล้ว ให้ล้างรายการที่ส่งแล้ว มิฉะนั้นให้ปล่อยไว้ในสถานะรอดำเนินการ
+Import from Dropbox	นําเข้าจาก Dropbox
+Import from Google Drive	นําเข้าจาก Google Drive
+In YNAB 4, open “{0}” before syncing. The legacy desktop client requests your queued transactions before uploading its snapshot.	ใน YNAB 4 เปิด {0} ก่อนสัญลักษณ์ ลูกค้าโต๊ะทํางานเก่าจะขอการซื้อกินเทรนซัคของคุณก่อนการอัพโหลดรูปสั้น
+Last Dropbox download	การดาวน์โหลดล่าสุดจาก Dropbox
+Last Wi-Fi sync	การสอดคล้อง Wi-Fi ครั้งสุดท้าย
+Left to allocate	เงินที่เหลือในการจัดสรร
+Link Account	เชื่อมบัญชี Dropbox ของคุณ
+Link your Dropbox account again.	เชื่อมบัญชี Dropbox ของคุณอีกครั้ง
+Link your Dropbox account again. Sending changes needs permission to write to Dropbox.	เชื่อมบัญชี Dropbox ของคุณอีกครั้ง การส่งการเปลี่ยนแปลงต้องการอนุญาตในการเขียนไปยัง Dropbox
+Manage locations saved on this device	การจัดการสถานที่ที่บันทึกบนอุปกรณ์นี้
+Month (YYYY-MM)	เดือน (YYYY-MM)
+Needs desktop approval	รอรับการอนุมัติในแอปพลิเคชันโต๊ปโต๊ป
+New total budgeted	รวมงบประมาณใหม่
+Newest first	ใหม่สุดก่อน
+Next year	ปีถัดไป
+No YNAB budgets were found in Dropbox /jolly-budget.	ไม่พบงบประมาณของ YNAB ใน Dropbox /jolly-budget
+No locations saved on this device.	ไม่มีตําแหน่งที่บันทึกไว้บนเครื่องนี้
+No payee	ไม่มีผู้รับเงินได้รับการเลือก
+No scheduled transactions in the latest snapshot.	ไม่มีการทําธุรกิจที่กําหนดไว้ในภาพถ่ายล่าสุด
+No transactions	ไม่มีธุรกิจ
+Oldest first	เก่าสุดก่อน
+Open Dropbox again	เปิด Dropbox อีกครั้ง
+Over-allocated	โอนมากกว่าที่มี
+Overspending treatment	การจัดการยอดใช้จ่ายเกิน
+Pairing session ended.	การจับคู่จบแล้ว
+Paste authorization code	แผ่นรหัสอนุญาต
+Previous year	ปีก่อนหน้า
+Queue again	เพิ่มต่อแถวสัญลักษณ์อีกครั้ง
+Queued	อยู่ในคิว
+Receiving desktop budget…	การรับเงินจากคอมพิวเตอร์
+Refresh from Dropbox	รับการเปลี่ยนแปลงล่าสุดจาก Dropbox
+Register again	จดหมายโทรศัพท์นี้อีกครั้ง
+Remove	ลบ
+Remove queued transaction?	ถอดธุรกิจนี้ออกจากแถวซินคอนกรีช?
+Removing a transfer also removes its linked entry.	การยกเลิกการโอนเงินก็ยกเลิกการบันทึกที่เชื่อมโยงด้วย
+Rename active budget	ใหม่ชื่อประมาณที่ทํางาน
+Restore cloud recovery file	ฟื้นฟูไฟล์การฟื้นฟูเมฆ
+Review sent transactions	รีวิวธุรกิจที่ส่ง
+Review sent transactions before starting another Wi-Fi sync.	รีวิวส่งธุรกิจ ก่อนเริ่มการสอดคล้อง Wi-Fi อีกครั้ง
+Save line	เก็บเส้นแยก
+Save payee location	เก็บตําแหน่งผู้รับเงินนี้
+Scheduled transaction	การทําธุรกิจตามกําหนด
+Search or enter a payee	ค้นหาหรือบันทึกผู้ได้รับเงิน
+Select a Dropbox budget	เลือกงบประมาณ Dropbox
+Send queued transactions?	ส่งธุรกิจในแถว?
+Sent	ส่งแล้ว
+Set up a screen lock in your device settings first.	เตรียมล็อคจอในปรับแต่งของอุปกรณ์ของคุณก่อน
+Some changes from other devices are still uploading. They will be imported on the next refresh.	การเปลี่ยนแปลงจากอุปกรณ์อื่นๆ ยังมีการโหลด พวกเขาจะนําเข้าในการอํานวยความสะดวกต่อไป
+Split line	แถวที่แบ่ง
+Sync Dropbox now	ซินคอน Dropbox ตอนนี้
+Sync Google Drive now	ซินคอนแกร่ง Google Drive ตอนนี้
+Sync failed. Your last saved budget is still available.	การสัญลักษณ์ล้มเหลว เงินประหยัดสุดท้ายของคุณยังมีอยู่
+That Dropbox budget is no longer available. Open Import from Dropbox to refresh the list.	งบประมาณของด็อบบอ๊ปป์โบ๊กนั้นไม่มีแล้ว เปิด Import จาก Dropbox เพื่ออํานวยความสะดวกใหม่รายการ
+The Wi-Fi transaction queue is too large.	ตําแหน่งธุรกิจ Wi-Fi ใหญ่เกินไป
+The desktop snapshot exceeds 64 MB.	สน็อตโต๊ปโต๊ปเกิน 64 MB
+The desktop upload has an invalid boundary.	การอัพโหลดจากคอมพิวเตอร์มีขอบส่วนหลายส่วนที่ไร้ผล
+The desktop upload was incomplete.	การอัพโหลดในโต๊ะทํางานไม่สมบูรณ์
+The exported copy will include all occurrences due through {0}.	สําเนาส่งออกจะรวมถึงทุกเหตุการณ์ที่ต้องเกิดขึ้นจนถึง {0}
+The linked Dropbox folder is missing.	โฟลเดอร์ที่เชื่อมโยงไม่ได้พบใน Dropbox
+The linked Dropbox folder is missing. Open Saved budgets and choose Import from Dropbox to select a replacement. Your saved budget and pending transactions are still on this device.	แฟลเดอร์ของ Dropbox ที่เชื่อมโยงหายไป เปิดงบประมาณที่บันทึกแล้วเลือก Import from Dropbox เพื่อเลือกตัวแทน เงินประหยัดของคุณ และธุรกิจที่รออยู่ ยังอยู่ในอุปกรณ์นี้
+The saved budget could not be opened.	ไม่สามารถเปิดงบประมาณที่บันทึกไว้ได้
+The upload did not contain syncFile.ynab4.	การอัพโหลดไม่ได้มี syncFile.ynab4
+This phone is registered with the budget again.	โทรศัพท์นี้ถูกจดทะเบียนในงบประมาณอีกครั้ง
+To category	หมวดหมู่ปลายทาง
+Transaction export requested by desktop.	การส่งออกธุรกิจที่เรียกร้องผ่าน desktop
+Transfer from {0}	โอนจาก {0}
+Transfer to {0}	โอนไปยัง {0}
+Try automatic authorization	ลองอนุญาตอัตโนมัติ
+Unlock Jolly Budget	เปิดล็อคแอพ Jolly Budget
+Unlock the phone with your device PIN or password, then try again.	เปิดล็อคโทรศัพท์ด้วย PIN หรือรหัสผ่านของอุปกรณ์ของคุณ แล้วลองอีกครั้ง
+Use a manual authorization code	ใช้รหัสอนุญาตมือ
+Use previous month’s setting	ใช้การตั้งค่าเดือนก่อน
+Use “{0}”	ใช้ {0}
+Verify your identity to enable app lock	ยืนยันตัวตนของคุณเพื่อเปิดการล็อคแอพ
+Verify your identity to turn off app lock	ยืนยันตัวตนของคุณเพื่อปิดการล็อคแอพ
+Wi-Fi connection interrupted.	การเชื่อมต่อ Wi-Fi ได้ตัด
+iCloud Drive is not available. Sign in to iCloud and turn on iCloud Drive for Jolly Budget in Settings.	ไดรฟ iCloud ไม่สามารถใช้ได้ สมัครเข้าสู่ iCloud และเปิด iCloud Drive สําหรับ Jolly Budget ในการตั้งค่า
+{0} (active)	{0} (กิจกรรม)
+{0} flag	ธง: {0}
+Discard	ละทิ้ง
+Keep editing	แก้ไขต่อ
+Discard budget changes?	ละทิ้งการเปลี่ยนแปลงงบประมาณหรือไม่
+Discard transaction changes?	ละทิ้งการเปลี่ยนแปลงรายการหรือไม่
+{0} carries into next month	{0} ยกไปเดือนถัดไป
+A budget write is already in progress.	กำลังบันทึกงบประมาณอยู่แล้ว
+A location update is already in progress.	กำลังอัปเดตตำแหน่งอยู่แล้ว
+A queued transaction has no matching account.	รายการที่อยู่ในคิวไม่มีบัญชีที่ตรงกัน
+Allow location access in your device settings to find nearby payees.	อนุญาตการเข้าถึงตำแหน่งในการตั้งค่าอุปกรณ์เพื่อค้นหาผู้รับเงินใกล้เคียง
+Budget archive is larger than 64 MB.	ไฟล์เก็บถาวรงบประมาณใหญ่กว่า 64 MB
+Choose a Jolly Budget recovery file.	เลือกไฟล์กู้คืนของ Jolly Budget
+Cloud budget file is too large.	ไฟล์งบประมาณบนคลาวด์ใหญ่เกินไป
+Cloud package contains ambiguous file names.	แพ็กเกจบนคลาวด์มีชื่อไฟล์ที่กำกวม
+Cloud package is nested too deeply.	แพ็กเกจบนคลาวด์มีโฟลเดอร์ซ้อนกันลึกเกินไป
+Could not open the cloud backup folder.	เปิดโฟลเดอร์ข้อมูลสำรองบนคลาวด์ไม่ได้
+Could not register this device. Try again.	ลงทะเบียนอุปกรณ์นี้ไม่ได้ ลองอีกครั้ง
+Dropbox authorization is temporarily unavailable.	การอนุญาต Dropbox ใช้งานไม่ได้ชั่วคราว
+Dropbox did not return a file revision.	Dropbox ไม่ได้ส่งเวอร์ชันของไฟล์กลับมา
+Enter a unique budget name.	ป้อนชื่องบประมาณที่ไม่ซ้ำกัน
+Finish reviewing the sent Wi-Fi batch before refreshing from cloud storage.	ตรวจสอบชุดรายการที่ส่งผ่าน Wi-Fi ให้เสร็จก่อนรีเฟรชจากที่เก็บข้อมูลบนคลาวด์
+Google Drive contains duplicate budget file names.	Google Drive มีไฟล์งบประมาณที่ชื่อซ้ำกัน
+Invalid budget amount.	จำนวนเงินงบประมาณไม่ถูกต้อง
+Invalid cursor.	เคอร์เซอร์ไม่ถูกต้อง
+Invalid saved budget identifier.	รหัสงบประมาณที่บันทึกไว้ไม่ถูกต้อง
+Invalid transaction date.	วันที่ของรายการไม่ถูกต้อง
+My Drive has more than one jolly-budget folder. Keep one and try again.	ไดรฟ์ของฉันมีโฟลเดอร์ jolly-budget มากกว่าหนึ่งโฟลเดอร์ เก็บไว้หนึ่งโฟลเดอร์แล้วลองอีกครั้ง
+Saved budget is missing.	ไม่พบงบประมาณที่บันทึกไว้
+The Dropbox file is too large.	ไฟล์ Dropbox ใหญ่เกินไป
+The active saved budget is missing.	ไม่พบงบประมาณที่บันทึกไว้ซึ่งใช้งานอยู่
+The cloud budget is older or incomplete. Wait for it to finish syncing.	งบประมาณบนคลาวด์เก่ากว่าหรือไม่สมบูรณ์ รอให้ซิงค์เสร็จ
+The cloud budget kept changing while it downloaded. Try again.	งบประมาณบนคลาวด์เปลี่ยนแปลงตลอดระหว่างดาวน์โหลด ลองอีกครั้ง
+The edited ZIP is too large to export on mobile.	ไฟล์ ZIP ที่แก้ไขแล้วใหญ่เกินกว่าจะส่งออกบนมือถือ
+The incoming budget is missing an account or category used by a queued transaction.	งบประมาณที่ได้รับไม่มีบัญชีหรือหมวดหมู่ที่รายการในคิวใช้อยู่
+The recovery file is too large.	ไฟล์กู้คืนใหญ่เกินไป
+This Dropbox budget contains unresolved changes.	งบประมาณ Dropbox นี้มีการเปลี่ยนแปลงที่ยังไม่ได้แก้ไข
+This is a different cloud budget folder.	นี่เป็นโฟลเดอร์งบประมาณบนคลาวด์คนละโฟลเดอร์
+This snapshot appears to belong to a different budget. Switch budgets on the phone before syncing.	สแนปช็อตนี้ดูเหมือนเป็นของงบประมาณอื่น สลับงบประมาณบนโทรศัพท์ก่อนซิงค์
+Turn on location services to find nearby payees.	เปิดบริการหาตำแหน่งเพื่อค้นหาผู้รับเงินใกล้เคียง
+Unexpected cloud storage URL.	URL ของที่เก็บข้อมูลบนคลาวด์ไม่ถูกต้องตามที่คาดไว้
+Unknown upload mode.	ไม่รู้จักโหมดการอัปโหลด
+iCloud Drive did not return a revision.	iCloud Drive ไม่ได้ส่งเวอร์ชันกลับมา
+Theme	ธีม
+Google Drive budget synced.	ซิงค์งบประมาณใน Google Drive แล้ว

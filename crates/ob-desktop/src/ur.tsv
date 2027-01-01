@@ -1,0 +1,780 @@
+File	فائل
+Appearance	ظاہری شکل
+Budget	بجٹ
+Reports	رپورٹس
+All Accounts	تمام کھاتے
+Budget Accounts	بجٹ کے کھاتے
+Off-Budget Accounts	بجٹ سے باہر کے کھاتے
+Closed Accounts	بند کھاتے
+Open Budget…	بجٹ کھولیں…
+Open Budget	بجٹ کھولیں
+Import transactions…	لین دین درآمد کریں…
+Export budget ZIP…	بجٹ کو ZIP میں برآمد کریں…
+Budget Properties…	بجٹ کی ترتیبات…
+Budget Properties	بجٹ کی ترتیبات
+Reload	دوبارہ لوڈ کریں
+Blue	نیلا
+Forest	گہرا سبز
+Plum	آلوبخاری
+Custom accent…	اپنی پسند کا نمایاں رنگ…
+Currency	کرنسی
+Language	زبان
+Save Changes	تبدیلیاں محفوظ کریں
+Cancel	منسوخ کریں
+Ready.	تیار۔
+Budget formats saved.	بجٹ کی وضعیں محفوظ ہو گئیں۔
+Search currencies	کرنسی تلاش کریں
+Import transactions	لین دین درآمد کریں
+Choose statement…	گوشوارہ منتخب کریں…
+Skip this guide next time	آئندہ یہ رہنما نہ دکھائیں
+Download a statement from your bank or credit card provider.	اپنے بینک یا کریڈٹ کارڈ جاری کنندہ سے گوشوارہ ڈاؤن لوڈ کریں۔
+Recommended when your bank offers either format.	اگر آپ کا بینک ان میں سے کوئی وضع فراہم کرتا ہے تو اسے استعمال کرنے کی سفارش کی جاتی ہے۔
+Choose an account and check the date format in the import preview.	کھاتہ منتخب کریں اور درآمد کے پیش منظر میں تاریخ کی وضع دیکھیں۔
+Edit Transactions	لین دین میں ترمیم کریں
+Import	درآمد کریں
+Hide reconciled	تطبیق شدہ لین دین چھپائیں
+All Dates	تمام تاریخیں
+This Month	یہ مہینہ
+Last Month	گزشتہ مہینہ
+This Year	یہ سال
+Show	دکھائیں
+Show all	سب دکھائیں
+Account	کھاتہ
+Date	تاریخ
+Payee	فریق
+Category	زمرہ
+Memo	نوٹ
+Outflow	خارج شدہ رقم
+Inflow	وارد شدہ رقم
+Done	مکمل
+Check number	چیک نمبر
+Add a new transaction	نیا لین دین شامل کریں
+Make a transfer	رقم منتقل کریں
+Scheduled Transactions	طے شدہ لین دین
+Cleared Balance	تصدیق شدہ بقایا
+Uncleared Transactions	غیر تصدیق شدہ لین دین
+Working Balance	موجودہ بقایا
+Reconcile Account	کھاتے کی تطبیق کریں
+Spending By Category	زمرے کے لحاظ سے اخراجات
+Spending By Payee	فریق کے لحاظ سے اخراجات
+Spending Trends	اخراجات کے رجحانات
+Income v. Expense	آمدنی اور اخراجات
+Net Worth	خالص مالیت
+Debts	قرضے
+Assets	اثاثے
+Month	مہینہ
+Export	برآمد کریں
+Timeframe:	مدت:
+Categories:	زمرے:
+Payees:	فریق:
+Accounts:	کھاتے:
+All Categories	تمام زمرے
+All Payees	تمام فریق
+Budgeted	مختص رقم
+Outflows	خارج شدہ رقوم
+Balance	بقایا
+Categories	زمرے
+Available to Budget	بجٹ کے لیے دستیاب
+Overbudgeted	بجٹ سے زائد
+Move money	رقم منتقل کریں
+Move Money…	رقم منتقل کریں…
+Save	محفوظ کریں
+Search	تلاش کریں
+Add	شامل کریں
+Approve Transaction	لین دین منظور کریں
+Calculator	حساب کار
+Close	بند کریں
+Close Account…	کھاتہ بند کریں…
+Close account	کھاتہ بند کریں
+Create Account	کھاتہ بنائیں
+Custom accent	اپنی پسند کا نمایاں رنگ
+Dates are written as	تاریخ کی ترتیب
+Delete Scheduled Transaction	طے شدہ لین دین حذف کریں
+Edit Transaction…	لین دین میں ترمیم کریں…
+Enter a six-digit hex color.	رنگ کا چھ ہندسوں والا ہیکساڈیسیمل کوڈ درج کریں۔
+Export edited ZIP	ترمیم شدہ ZIP برآمد کریں
+Import Preview	درآمد کا پیش منظر
+Mark as Cleared	تصدیق شدہ نشان لگائیں
+Mark as Uncleared	تصدیق کا نشان ہٹائیں
+Memos:	نوٹس:
+Name	نام
+Reconcile	تطبیق کریں
+Reopen Account	کھاتہ دوبارہ کھولیں
+Take overspending from next month	اضافی خرچ اگلے ماہ کے بجٹ سے پورا کریں
+Type	قسم
+Use amount	یہ رقم استعمال کریں
+Uncategorized	بلا زمرہ
+Choose category	زمرہ منتخب کریں
+Search payees	فریق تلاش کریں
+Choose saved payee	محفوظ فریق منتخب کریں
+Choose date	تاریخ منتخب کریں
+Previous month	پچھلا مہینہ
+Next month	اگلا مہینہ
+Calculate amount	رقم کا حساب لگائیں
+Amount	رقم
+Signed amount	علامت کے ساتھ رقم
+Split memo	تقسیم کا نوٹ
+Remove split line	تقسیم کی سطر ہٹائیں
+Add split line	تقسیم کی سطر شامل کریں
+No flag	کوئی نشان نہیں
+Red	سرخ
+Orange	نارنجی
+Yellow	پیلا
+Green	سبز
+Purple	جامنی
+Show reconciled	تطبیق شدہ لین دین دکھائیں
+Last Year	گزشتہ سال
+Custom	حسبِ پسند
+Open all	سب کھولیں
+Close all	سب سمیٹیں
+Income	آمدنی
+Expenses	اخراجات
+Total	کل
+Choose destination	منزل منتخب کریں
+Move	منتقل کریں
+Enter a positive amount.	مثبت رقم درج کریں۔
+Enter a valid amount.	درست رقم درج کریں۔
+Enter a valid date.	درست تاریخ درج کریں۔
+Cannot divide by zero.	صفر سے تقسیم نہیں ہو سکتی۔
+Enter a second amount.	دوسری رقم درج کریں۔
+Result is out of range.	نتیجہ مقررہ حد سے باہر ہے۔
+Enter a nonnegative amount.	صفر یا اس سے زیادہ رقم درج کریں۔
+Transaction saved.	لین دین محفوظ ہو گیا۔
+January	جنوری
+February	فروری
+March	مارچ
+April	اپریل
+May	مئی
+June	جون
+July	جولائی
+August	اگست
+September	ستمبر
+October	اکتوبر
+November	نومبر
+December	دسمبر
+Jan	جنوری
+Feb	فروری
+Mar	مارچ
+Apr	اپریل
+Jun	جون
+Jul	جولائی
+Aug	اگست
+Sep	ستمبر
+Oct	اکتوبر
+Nov	نومبر
+Dec	دسمبر
+Latest 3 Months	گزشتہ 3 ماہ
+Timeframe	مدت
+From:	سے:
+Through:	تک:
+{0} to {1}	{0} سے {1} تک
+Spending	اخراجات
+All Other Categories	تمام دیگر زمرے
+All Other Payees	تمام دیگر فریق
+Total Spending	کل اخراجات
+Select All	سب منتخب کریں
+Select None	تمام انتخاب ختم کریں
+{0} of {1} Categories	{1} میں سے {0} زمرے
+{0} of {1} Payees	{1} میں سے {0} فریق
+Not Budgeted in {0}	{0} میں مختص نہیں
+Overspent in {0}	{0} میں اضافی خرچ
+Income for {0}	{0} کی آمدنی
+Budgeted in {0}	{0} میں مختص رقم
+From {0} · {1}	ذریعہ: {0} · {1}
+Total Income	کل آمدنی
+Total Expenses	کل اخراجات
+Net Income	خالص آمدنی
+Save this report as a CSV file	یہ رپورٹ CSV فائل کے طور پر محفوظ کریں
+Mo	پیر
+Tu	منگل
+We	بدھ
+Th	جمعرات
+Fr	جمعہ
+Sa	ہفتہ
+Su	اتوار
+Month year	{0} {1}
+Short month year	{0} {1}
+Transfer : {0}	منتقلی: {0}
+month.January	جنوری
+month.February	فروری
+month.March	مارچ
+month.April	اپریل
+month.May	مئی
+month.June	جون
+month.July	جولائی
+month.August	اگست
+month.September	ستمبر
+month.October	اکتوبر
+month.November	نومبر
+month.December	دسمبر
+month.Jan	جنوری
+month.Feb	فروری
+month.Mar	مارچ
+month.Apr	اپریل
+month.Jun	جون
+month.Jul	جولائی
+month.Aug	اگست
+month.Sep	ستمبر
+month.Oct	اکتوبر
+month.Nov	نومبر
+month.Dec	دسمبر
+month.May.short	مئی
+Add a Category	زمرہ شامل کریں
+Added {0}.	شامل کر دیا گیا: {0}۔
+Income for this month	اس ماہ کی آمدنی
+Income for next month	اگلے ماہ کی آمدنی
+This needs a category	اس لین دین کے لیے زمرہ منتخب کریں
+ Split (Multiple Categories)…	 تقسیم (متعدد زمرے)…
+Category…	زمرہ…
+(none)	(کوئی نہیں)
+Transfer	منتقلی
+into:	میں:
+(remembered)	(محفوظ)
+Negative for outflow, positive for inflow	خارج شدہ رقم کے لیے منفی اور وارد شدہ رقم کے لیے مثبت
+Add a Master Category	زمروں کا گروپ شامل کریں
+Add a master category	زمروں کا گروپ شامل کریں
+Carry overspending forward (red arrow)	اضافی خرچ اگلے مہینے منتقل کریں (سرخ تیر)
+Clear search	تلاش صاف کریں
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	گوشوارے پر درج بقایا اور تاریخ درج کریں۔ اس تاریخ تک کے تصدیق شدہ لین دین کی تطبیق ہوگی اور فرق بطور ایڈجسٹمنٹ درج ہوگا۔
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	بینک فائل سے لین دین درآمد کریں (OFX، QFX، QIF یا CSV)
+Export budget ZIP	بجٹ کو ZIP میں برآمد کریں
+Import Transactions	لین دین درآمد کریں
+Import successful	درآمد مکمل ہو گئی
+Import transactions from a bank file	بینک فائل سے لین دین درآمد کریں
+Open a YNAB 4 budget (.ynab4)	YNAB 4 بجٹ (.ynab4) کھولیں
+Export report	رپورٹ برآمد کریں
+Schedule a new transaction	نیا لین دین طے کریں
+Schedule a transfer	منتقلی طے کریں
+Search {0}	{0} میں تلاش کریں
+Search All Accounts	تمام کھاتوں میں تلاش کریں
+Frequency	تکرار
+Once	ایک بار
+Daily	روزانہ
+Weekly	ہر ہفتے
+Every other week	ہر دو ہفتے
+Twice a month	مہینے میں دو بار
+Every 4 weeks	ہر چار ہفتے
+Monthly	ہر مہینے
+Every other month	ہر دو مہینے
+Every 3 months	ہر تین مہینے
+Every 4 months	ہر چار مہینے
+Twice a year	سال میں دو بار
+Yearly	ہر سال
+Every other year	ہر دو سال
+Frequency…	تکرار…
+All Income Sources	آمدنی کے تمام ذرائع
+category.MasterCategory/__Hidden__	پوشیدہ زمرے
+category.A4	عطیات
+category.A5	عشر
+category.A6	خیراتی عطیات
+category.A7	ماہانہ بل
+category.A8	کرایہ یا رہن
+category.A9	فون
+category.A10	انٹرنیٹ
+category.A11	کیبل ٹی وی
+category.A12	بجلی
+category.A13	پانی
+category.A14	قدرتی گیس، پروپین یا تیل
+category.A15	روزمرہ کے اخراجات
+category.A16	اشیائے خوردونوش
+category.A17	ایندھن
+category.A18	ذاتی خرچ
+category.A19	ریستوران
+category.A20	طبی اخراجات
+category.A21	لباس
+category.A22	گھریلو سامان
+category.A23	ہنگامی حالات کے لیے ذخائر
+category.A24	ہنگامی فنڈ
+category.A25	گاڑی کی مرمت
+category.A26	گھر کی دیکھ بھال
+category.A27	گاڑی کا بیمہ
+category.A28	زندگی کا بیمہ
+category.A29	صحت کا بیمہ
+category.A30	سالگرہ
+category.A31	کرسمس
+category.A32	بچت کے اہداف
+category.A33	گاڑی کی تبدیلی
+category.A34	تعطیلات
+category.A35	قرضے
+category.A36	گاڑی کی قسط
+category.A37	تعلیمی قرض کی قسط
+category.A38	ذاتی قرض کی قسط
+Checking	جاری کھاتہ
+Savings	بچت کھاتہ
+Credit Card	کریڈٹ کارڈ
+Cash	نقد
+Line of Credit	قرض کی سہولت
+PayPal	پے پال
+Merchant Account	تجارتی کھاتہ
+Investment Account	سرمایہ کاری کا کھاتہ
+Mortgage	رہن
+Other Asset	دیگر اثاثہ
+Other Liability	دیگر واجب الادا رقم
+Budget account	بجٹ میں شامل کھاتہ
+Arabic	عربی
+Open from Google Drive…	Google Drive سے کھولیں…
+Open iCloud Drive budget…	iCloud Drive بجٹ کھولیں…
+Sync now	ابھی ہم آہنگ کریں
+Cloud accounts	کلاؤڈ اکاؤنٹس
+Sign out of	سائن آؤٹ کریں:
+synced	ہم آہنگ
+syncing…	ہم آہنگ ہو رہا ہے…
+read-only	صرف پڑھنے کے لیے
+Budget updated from	بجٹ اپ ڈیٹ ہوا:
+OK	ٹھیک ہے
+Upload to	اپ لوڈ کریں:
+Move to	منتقل کریں:
+Pair with mobile over Wi-Fi…	وائی فائی کے ذریعے فون جوڑیں…
+On your phone, open Wi-Fi Sync and scan this code.	فون پر وائی فائی ہم آہنگی کھولیں اور یہ کوڈ اسکین کریں۔
+OR	یا
+Rose	گلابی
+Gold	سنہری
+Use system language	سسٹم کی زبان استعمال کریں
+Formats	فارمیٹس
+Saved in the budget, so every device shows amounts and dates this way.	بجٹ میں محفوظ ہوتا ہے، اس لیے ہر آلہ رقوم اور تاریخیں اسی طرح دکھاتا ہے۔
+Numbers	اعداد
+Dates	تاریخیں
+How amounts and dates will look.	رقوم اور تاریخیں ایسی دکھیں گی۔
+This computer	یہ کمپیوٹر
+Only changes how Jolly Budget looks here.	صرف یہاں Jolly Budget کی شکل بدلتا ہے۔
+Time	وقت
+Sync	ہم آہنگی
+Keep this budget up to date on your other devices.	اس بجٹ کو اپنے دوسرے آلات پر تازہ رکھیں۔
+Synced with	ہم آہنگ:
+Syncing now…	ہم آہنگ ہو رہا ہے…
+Last synced at	آخری ہم آہنگی:
+Waiting for the first sync.	پہلی ہم آہنگی کا انتظار ہے۔
+In your Dropbox folder	آپ کے Dropbox فولڈر میں
+The Dropbox desktop app keeps it in sync.	Dropbox ڈیسک ٹاپ ایپ اسے ہم آہنگ رکھتی ہے۔
+In iCloud Drive	iCloud Drive میں
+macOS keeps it in sync.	macOS اسے ہم آہنگ رکھتا ہے۔
+Only on this computer	صرف اس کمپیوٹر پر
+Upload it to sync with your phone and other computers.	اپنے فون اور دوسرے کمپیوٹرز کے ساتھ ہم آہنگی کے لیے اسے اپ لوڈ کریں۔
+Using the Dropbox desktop app?	Dropbox ڈیسک ٹاپ ایپ استعمال کرتے ہیں؟
+Copy to your Dropbox folder	اپنے Dropbox فولڈر میں کاپی کریں
+Nothing has changed.	کچھ نہیں بدلا۔
+Quick Budget	فوری بجٹ
+Amount budgeted last month	پچھلے مہینے بجٹ کی گئی رقم
+Outflows last month	پچھلے مہینے کے اخراجات
+Average outflows for last year	پچھلے سال کے اوسط اخراجات
+Total scheduled outflows this month	اس مہینے کے کل طے شدہ اخراجات
+Updated {0} empty allocations.	{0} خالی مختص رقوم اپ ڈیٹ ہوئیں۔
+Average outflows for last {0} months	گزشتہ {0} مہینوں کے اوسط اخراجات
+Average outflows for last year (only {0} months available)	پچھلے سال کے اوسط اخراجات (صرف {0} مہینے دستیاب)
+Balance to {0}	بیلنس {0} تک
+Load Another Version	دوسرا ورژن لوڈ کریں
+There are no backups available yet	ابھی کوئی بیک اپ دستیاب نہیں
+Make a Fresh Start…	نئے سرے سے شروع کریں…
+Load the version saved on {0}?	{0} کو محفوظ کیا گیا ورژن لوڈ کریں؟
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	پہلے موجودہ بجٹ کا بیک اپ بنایا جاتا ہے، تاکہ آپ اسے اسی مینو سے دوبارہ لوڈ کر سکیں۔ دوسرے آلات اگلی بار بجٹ کھولنے پر منتخب ورژن لوڈ کریں گے۔
+Load This Version	یہ ورژن لوڈ کریں
+Make a fresh start with your budget	اپنا بجٹ نئے سرے سے شروع کریں
+Delete everything before:	اس سے پہلے سب کچھ حذف کریں:
+ALL DATES	تمام تاریخیں
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	آپ کے اکاؤنٹس، شیڈول شدہ لین دین اور بجٹ کیٹیگریز محفوظ رہیں گی اور تمام لین دین اور بجٹ ڈیٹا حذف ہو جائے گا۔ اس طرح آپ ساری ترتیب دوبارہ کیے بغیر آج سے بجٹ بنا سکتے ہیں۔ موجودہ بجٹ کی ایک کاپی محفوظ کی جائے گی تاکہ بعد میں ضرورت ہو تو کام آئے۔
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	اکاؤنٹ بیلنس صرف رکھے گئے لین دین کو شمار کریں گے۔ بعد میں ہر اکاؤنٹ کو ری کنسائل کر کے اس کا بیلنس مقرر کریں۔
+Make a Fresh Start	نئے سرے سے شروع کریں
+Loaded the version saved on {0}.	{0} کو محفوظ کیا گیا ورژن لوڈ ہو گیا۔
+Erased all transactions and budget data prior to {0}.	{0} سے پہلے کے تمام لین دین اور بجٹ ڈیٹا مٹا دیا گیا۔
+Erased all transactions and budget data.	تمام لین دین اور بجٹ ڈیٹا مٹا دیا گیا۔
+A copy was saved as "{0}".	کاپی "{0}" کے نام سے محفوظ کی گئی۔
+Move to Group	گروپ میں منتقل کریں
+Category moved.	کیٹیگری منتقل ہو گئی۔
+Category group moved.	کیٹیگری گروپ منتقل ہو گیا۔
+Account moved.	اکاؤنٹ منتقل ہو گیا۔
+Transfer updated.	ٹرانسفر اپ ڈیٹ ہو گیا۔
+{0} transactions	{0} لین دین
+Move Up	اوپر لے جائیں
+Move Down	نیچے لے جائیں
+Light	ہلکا
+Dark	گہرا
+High Contrast	زیادہ کنٹراسٹ
+Active budget	فعال بجٹ
+Activity	سرگرمی
+Add Account	کھاتا شامل کریں
+All transactions	تمام لین دین
+Amount needed: {0}	درکار رقم: {0}
+Browse for a budget snapshot	بجٹ کی محفوظ نقل تلاش کریں
+Budget name	بجٹ کا نام
+Changes synced.	تبدیلیاں ہم وقت ہو گئیں۔
+Cleared	تصفیہ شدہ
+Could not enter scheduled transactions: {0}	طے شدہ لین دین درج نہیں ہو سکے: {0}
+Could not open or save that budget.	یہ بجٹ کھولا یا محفوظ نہیں کیا جا سکا۔
+Could not select a budget archive.	بجٹ کی آرکائیو فائل منتخب نہیں کی جا سکی۔
+Cover Overspending	زائد اخراجات پورے کریں
+Create a new budget	نیا بجٹ بنائیں
+Delete	حذف کریں
+Download	ڈاؤن لوڈ کریں
+Dropbox Sync	ڈراپ باکس سے ہم وقتی
+Edit	ترمیم کریں
+Edit Scheduled Transfer	طے شدہ منتقلی میں ترمیم کریں
+Edit budget	بجٹ میں ترمیم کریں
+End pairing	جوڑا بنانا ختم کریں
+Enter a budget name.	بجٹ کا نام درج کریں۔
+Enter a name for your first account.	اپنے پہلے کھاتے کا نام درج کریں۔
+Enter due transactions	واجب الادا لین دین درج کریں
+Entered scheduled transactions ({0}). They’re waiting for approval.	طے شدہ لین دین درج ہو گئے ({0})۔ یہ منظوری کے منتظر ہیں۔
+Expected a YNAB 4 budget snapshot.	YNAB 4 بجٹ کی محفوظ نقل درکار ہے۔
+First account name	پہلے کھاتے کا نام
+Flag	نشان
+Go	جائیں
+Hidden Categories	پوشیدہ زمرے
+Hide Category	زمرہ چھپائیں
+IP address	آئی پی پتہ
+Needs approval	منظوری درکار ہے
+New Budget…	نیا بجٹ…
+New transaction	نیا لین دین
+No matches	کوئی مماثلت نہیں
+No matching transactions	کوئی مماثل لین دین نہیں
+No transactions this month	اس ماہ کوئی لین دین نہیں
+No transfer	کوئی منتقلی نہیں
+None due	کوئی لین دین واجب الادا نہیں
+Note	نوٹ
+On-Budget Accounts	بجٹ میں شامل کھاتے
+Open Recent	حالیہ بجٹ کھولیں
+Open a budget on this device	اس آلے پر موجود بجٹ کھولیں
+Open from Dropbox	Dropbox سے کھولیں
+Open from Google Drive	Google Drive سے کھولیں
+Open from iCloud Drive	iCloud Drive سے کھولیں
+Opened {0}.	بجٹ «{0}» کھول دیا گیا۔
+Pair manually	دستی طور پر جوڑیں
+Passcode	رسائی کوڈ
+Pending sync	ہم وقتی کا انتظار ہے
+Reconciled	مطابقت شدہ
+Restore a budget from ZIP	ZIP فائل سے بجٹ بحال کریں
+Restore budget ZIP…	ZIP سے بجٹ بحال کریں…
+Saved budgets	محفوظ بجٹ
+Scan desktop QR code	کمپیوٹر کا QR کوڈ اسکین کریں
+Search transactions	لین دین تلاش کریں
+Set allocation	مختص رقم مقرر کریں
+Set up your budget	اپنا بجٹ ترتیب دیں
+Settings	ترتیبات
+Split	تقسیم کریں
+Start pairing	جوڑا بنانا شروع کریں
+Sync with a computer over Wi-Fi	وائی فائی سے کمپیوٹر کے ساتھ ہم وقت کریں
+System default	نظام کی طے شدہ ترتیب
+The budget file is larger than 64 MB.	بجٹ کی فائل 64 ایم بی سے بڑی ہے۔
+Transaction	لین دین
+Transactions	لین دین
+Transfer to	اس کھاتے میں منتقل کریں
+Try again	دوبارہ کوشش کریں
+Uncleared	غیر تصفیہ شدہ
+Unhide Category	زمرہ دوبارہ دکھائیں
+Upload	اپ لوڈ کریں
+Waiting for desktop…	کمپیوٹر کا انتظار ہے…
+Wi-Fi Sync	وائی فائی سے ہم وقتی
+Amount to cover {0}	پورا کرنے کی رقم: {0}
+Budget refreshed from Dropbox.	بجٹ Dropbox سے تازہ کر دیا گیا۔
+Budget refreshed from iCloud Drive.	بجٹ iCloud Drive سے تازہ کر دیا گیا۔
+Budget refreshed.	بجٹ تازہ کر دیا گیا۔
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	اس کمپیوٹر کا ترتیبات کا فولڈر نہیں ملا، اس لیے کلاؤڈ سائن اِن محفوظ نہیں کیے جا سکتے۔
+Choose a payee to rename it or combine others into it.	کسی فریق کا نام بدلنے یا دوسروں کو اس میں ضم کرنے کے لیے اسے منتخب کریں۔
+Choose where to restore the budget	منتخب کریں کہ بجٹ کہاں بحال کیا جائے
+Close all master categories	زمروں کے تمام گروپ سمیٹیں
+Cloud budgets	کلاؤڈ بجٹ
+Cloud sync failed: {0}	کلاؤڈ ہم وقتی ناکام ہو گئی: {0}
+Combine payees	فریقوں کو ضم کریں
+Copy to Dropbox with a new name	نئے نام کے ساتھ Dropbox میں کاپی کریں
+Could not set up this computer’s budget identity.	اس کمپیوٹر کی بجٹ شناخت ترتیب نہیں دی جا سکی۔
+Cover Overspending…	زائد اخراجات پورے کریں…
+Deleted {0}.	{0} حذف کر دیا گیا۔
+Downloading the budget from {0}…	{0} سے بجٹ ڈاؤن لوڈ ہو رہا ہے…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Dropbox میں سائن اِن کے لیے فائلوں تک رسائی والی Dropbox ایپ کی ایپ کلید درکار ہے۔ Jolly Budget شروع کرنے سے پہلے OB_DROPBOX_APP_KEY سیٹ کریں۔
+Edit Account	کھاتے میں ترمیم کریں
+Edit Account…	کھاتے میں ترمیم کریں…
+End Wi-Fi pairing before opening another budget.	کوئی اور بجٹ کھولنے سے پہلے وائی فائی جوڑا ختم کریں۔
+Enter details manually	تفصیلات خود درج کریں
+Export budget and register	بجٹ اور رجسٹر برآمد کریں
+Export budget and register (CSV, QIF)…	بجٹ اور رجسٹر برآمد کریں (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	اپنے ویب براؤزر میں Dropbox سائن اِن مکمل کریں۔
+Finish signing in to Google Drive in your web browser.	اپنے ویب براؤزر میں Google Drive سائن اِن مکمل کریں۔
+Looking for budgets in {0}…	{0} میں بجٹ تلاش کیے جا رہے ہیں…
+Master category	زمروں کا گروپ
+Mobile budget synced.	موبائل بجٹ ہم وقت ہو گیا۔
+Month note saved.	مہینے کا نوٹ محفوظ ہو گیا۔
+New Budget	نیا بجٹ
+No category can cover the shortfall in this view.	اس منظر میں کوئی زمرہ کمی پوری نہیں کر سکتا۔
+On your phone, open Wi-Fi Sync and choose Start pairing.	اپنے فون پر وائی فائی سے ہم وقتی کھولیں اور جوڑا بنانا شروع کریں منتخب کریں۔
+Only a category no transaction uses can be deleted.	صرف وہ زمرہ حذف کیا جا سکتا ہے جسے کوئی لین دین استعمال نہ کرتا ہو۔
+Only an empty master category can be deleted.	صرف زمروں کا خالی گروپ حذف کیا جا سکتا ہے۔
+Open Dropbox budget…	Dropbox بجٹ کھولیں…
+Open all master categories	زمروں کے تمام گروپ پھیلائیں
+Payee Settings	فریق کی ترتیبات
+Phone IP address	فون کا آئی پی پتہ
+Phone passcode	فون کا رسائی کوڈ
+Rename	نام بدلیں
+Rename, Note or Delete…	نام بدلیں، نوٹ یا حذف کریں…
+Renamed to {0}.	نام بدل کر {0} کر دیا گیا۔
+Restore budget ZIP	ZIP سے بجٹ بحال کریں
+Scan QR code	QR کوڈ اسکین کریں
+Sign in to {0} from the File menu to sync this budget.	یہ بجٹ ہم وقت کرنے کے لیے فائل مینو سے {0} میں سائن اِن کریں۔
+Signed out of {0}.	{0} سے سائن آؤٹ ہو گئے۔
+Syncing…	ہم وقت ہو رہا ہے…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	بجٹ اب {0} {1} میں ہے۔ Jolly Budget نے کلاؤڈ کاپی کھول لی ہے اور اسے ہم وقت رکھتا ہے۔ یہی کاپی استعمال کرتے رہیں؛ اس کمپیوٹر پر موجود اصل اب اپ ڈیٹ نہیں ہوتی۔
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	اس سے بجٹ {0} {1} میں اپ لوڈ ہو جائے گا اور {2} کے بجائے وہیں ہم وقت ہو گا۔ {2} والی کاپی باقی رہے گی، لیکن اسے اس کمپیوٹر کی تبدیلیاں نہیں ملیں گی۔ اپنے دوسرے آلات بھی نئی کاپی پر منتقل کریں، ورنہ دونوں کاپیاں ایک دوسرے سے مختلف ہوتی جائیں گی۔
+Undo	واپس کریں
+Uploading the budget to {0}…	بجٹ {0} پر اپ لوڈ ہو رہا ہے…
+Apply	لاگو کریں
+Swap with Payees	فریقوں کے ساتھ تبادلہ کریں
++ Line	+ سطر
+Close {0}?	کیا {0} بند کریں؟
+The account will move to Closed Accounts. Its transactions remain in the budget.	اکاؤنٹ بند اکاؤنٹس میں چلا جائے گا۔ اس کے لین دین بجٹ میں رہیں گے۔
+Imported and matched with a transaction you entered: approve it to accept the match	درآمد کیا گیا اور آپ کے درج کردہ لین دین سے ملایا گیا: میل قبول کرنے کے لیے اسے منظور کریں
+Entered automatically: approve it to accept it	خودکار طور پر درج ہوا: قبول کرنے کے لیے اسے منظور کریں
+Open from Yandex Disk	Yandex Disk سے کھولیں
+Open from Yandex Disk…	Yandex Disk سے کھولیں…
+Finish signing in to Yandex Disk in your web browser.	اپنے ویب براؤزر میں Yandex Disk سائن اِن مکمل کریں۔
+Sync Yandex Disk now	ابھی Yandex Disk سے مطابقت پذیر کریں
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Yandex Disk /jolly-budget میں YNAB کا کوئی بجٹ نہیں ملا۔
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	اپنے بجٹ کا ‎.ynab4‎ فولڈر Yandex Disk /jolly-budget میں رکھیں، اپ لوڈ مکمل ہونے کا انتظار کریں اور دوبارہ کوشش کریں۔
+Save a Version	ایک ورژن محفوظ کریں
+Version saved.	ورژن محفوظ ہو گیا۔
+Open as a copy	نقل کے طور پر کھولیں
+Open from Dropbox account…	Dropbox اکاؤنٹ سے کھولیں…
+Open from local Dropbox folder…	مقامی Dropbox فولڈر سے کھولیں…
+(No Category)	(کوئی زمرہ نہیں)
+1 transaction	1 لین دین
+Add a New Rename Rule	نام بدلنے کا نیا اصول شامل کریں
+Approve	منظور کریں
+Autocomplete (all payees):	خودکار تکمیل (تمام فریق):
+Automatically categorize this payee as:	اس فریق کو خودکار طور پر اس زمرے میں رکھیں:
+Categorize As	زمرے میں رکھیں
+Category changed.	زمرہ بدل دیا گیا۔
+Changed the category of {0} transactions.	{0} لین دین کا زمرہ بدل دیا گیا۔
+Click to rename	نام بدلنے کے لیے کلک کریں
+Combine {0} into {1}? Their transactions will be renamed.	{0} کو {1} میں ضم کریں؟ ان کے لین دین کے نام بدل دیے جائیں گے۔
+Combined {0} payees.	{0} فریق ضم کر دیے گئے۔
+Contains	شامل ہے
+Ends with	اس پر ختم ہوتا ہے
+For one transaction dated in the future.	آئندہ تاریخ والے ایک لین دین کے لیے۔
+Imported transactions can't be renamed to a transfer.	درآمد شدہ لین دین کا نام منتقلی میں نہیں بدلا جا سکتا۔
+Imported transactions named like this get this payee from now on.	اب سے اس طرح کے نام والے درآمد شدہ لین دین کو یہ فریق ملے گا۔
+Is	برابر ہے
+List and Autocomplete this payee	اس فریق کو دکھائیں اور خودکار تکمیل کریں
+Make recurring…	بار بار ہونے والا بنائیں…
+Match	ملائیں
+Matched. Approve it to accept the match.	ملا دیا گیا۔ ملاپ قبول کرنے کے لیے اسے منظور کریں۔
+Matches: {0}	مماثل: {0}
+Move to account	کھاتے میں منتقل کریں
+Move to scheduler…	طے شدہ میں منتقل کریں…
+Moved 1 transaction.	1 لین دین منتقل کیا گیا۔
+Moved to Scheduled Transactions.	طے شدہ لین دین میں منتقل کر دیا گیا۔
+Moved {0} transactions.	{0} لین دین منتقل کیے گئے۔
+No other payee matches these rules.	کوئی اور فریق ان اصولوں سے مماثل نہیں۔
+Nothing to change.	بدلنے کے لیے کچھ نہیں۔
+Nothing was moved.	کچھ منتقل نہیں ہوا۔
+Only the rule is added; no payee changes name.	صرف اصول شامل ہوتا ہے؛ کسی فریق کا نام نہیں بدلتا۔
+Payee saved.	فریق محفوظ ہو گیا۔
+Payee settings…	فریق کی ترتیبات…
+Payees renamed: {0}	جن فریقوں کے نام بدلے: {0}
+Reject (Delete)	مسترد کریں (حذف)
+Remove this rule	یہ اصول ہٹائیں
+Rename Existing Payees	موجودہ فریقوں کے نام بدلیں
+Rename Like Payees	ملتے جلتے فریقوں کے نام بدلیں
+Rename imported transactions to {0} if payee:	درآمد شدہ لین دین کا نام {0} کر دیں اگر فریق:
+Rename like payees…	ملتے جلتے فریقوں کے نام بدلیں…
+Rename payees that	ان فریقوں کے نام بدلیں جو
+Rename rules saved.	نام بدلنے کے اصول محفوظ ہو گئے۔
+Starts with	اس سے شروع ہوتا ہے
+That payee no longer exists.	یہ فریق اب موجود نہیں۔
+Their old names become rename rules.	ان کے پرانے نام، نام بدلنے کے اصول بن جاتے ہیں۔
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	ایک درآمد شدہ اور ایک ہاتھ سے درج کیا گیا لین دین منتخب کریں، ایک ہی کھاتے میں اور ایک ہی رقم کے۔
+Transfer payees can't be combined.	منتقلی کے فریق ضم نہیں کیے جا سکتے۔
+Transfers don't get a category automatically.	منتقلیوں کو خودکار طور پر زمرہ نہیں ملتا۔
+Unmatch	ملاپ ختم کریں
+Unmatched.	ملاپ ختم کر دیا گیا۔
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	بند ہونے پر یہ فریق ٹائپ کرتے وقت تجویز نہیں ہوتا۔ اس کے لین دین ویسے ہی رہتے ہیں۔
+Rename them to	ان کا نام بدل کر
+(used in {0})	({0} میں استعمال)
+{0} left where they were (reconciled, or a transfer that can't move there).	{0} اپنی جگہ رہے (تصدیق شدہ، یا ایسی منتقلی جو وہاں نہیں جا سکتی)۔
+{0} payees will become one:	{0} فریق ایک بن جائیں گے:
+Back	واپس
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	اسٹوریج فراہم کنندہ کی ڈیسک ٹاپ ایپ میں ہم آہنگی کی حالت دیکھیں اور پورا بجٹ آف لائن دستیاب کریں۔ تفصیلات: {0}
+Close guide	گائیڈ بند کریں
+Cloud sync	کلاؤڈ ہم آہنگی
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	کلاؤڈ ہم آہنگی شروع نہیں ہو سکی۔ ایپ کی ترتیبات کا فولڈر دیکھیں اور کلاؤڈ اکاؤنٹس سے دوبارہ سائن ان کریں۔
+Details	تفصیلات
+Dismiss	ہٹائیں
+Edit balance	بیلنس میں ترمیم کریں
+Is {0} your starting balance?	کیا {0} آپ کا ابتدائی بیلنس ہے؟
+Keep zero balance	صفر بیلنس رکھیں
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	یقینی بنائیں کہ آپ نے درست اکاؤنٹ میں سائن ان کیا ہے اور مکمل ‎.ynab4 پیکیج اپنے jolly-budget فولڈر میں ہے۔
+Personal/Family	ذاتی/خاندانی
+Small Business	چھوٹا کاروبار
+Start walkthrough	تعارفی دورہ شروع کریں
+Starting categories	ابتدائی زمرے
+Step {0} of {1}	مرحلہ {0} از {1}
+Take a short tour of categories, accounts, and planning your first month.	زمروں، کھاتوں اور اپنے پہلے مہینے کی منصوبہ بندی کا مختصر دورہ کریں۔
+The app settings folder is unavailable.	ایپ کی ترتیبات کا فولڈر دستیاب نہیں۔
+You can keep this balance or go back and enter another amount.	آپ یہ بیلنس رکھ سکتے ہیں یا واپس جا کر کوئی اور رقم درج کر سکتے ہیں۔
+Your new budget is ready	آپ کا نیا بجٹ تیار ہے
+Date of Current Balance:	موجودہ بقایا کی تاریخ:
+You can always change this later	آپ اسے بعد میں کبھی بھی بدل سکتے ہیں
+Select an Account Type…	کھاتے کی قسم منتخب کریں…
+This account should affect my budget	یہ کھاتہ میرے بجٹ پر اثر ڈالے
+This account should not affect my budget	یہ کھاتہ میرے بجٹ پر اثر نہ ڈالے
+Edit category	زمرے میں ترمیم کریں
+Hide this category	یہ زمرہ چھپائیں
+Delete this category	یہ زمرہ حذف کریں
+Delete Note	نوٹ حذف کریں
+Click to add a note here	یہاں نوٹ شامل کرنے کے لیے کلک کریں
+Edit Payees	فریقوں میں ترمیم کریں
+Budget Categories	بجٹ کے زمرے
+What date do you want to reconcile against?	آپ کس تاریخ کے مطابق تطبیق کرنا چاہتے ہیں؟
+What is your account balance on that date?	اس تاریخ کو آپ کے کھاتے میں کتنا بقایا ہے؟
+Fill in all empty budget cells with:	بجٹ کے تمام خالی خانے اس سے بھریں:
+Remove Flag	نشان ہٹائیں
+Create a New Account	نیا کھاتہ شامل کریں
+Budget Account	بجٹ میں شامل کھاتہ
+Off-Budget	بجٹ سے باہر کا کھاتہ
+Add Category	زمرہ شامل کریں
+Memorized Payees	محفوظ فریق
+Budget values used last month	پچھلے مہینے بجٹ کی گئی رقم
+Average outflows for the last {0} months	گزشتہ {0} مہینوں کے اوسط اخراجات
+Average outflows for the last year	پچھلے سال کے اوسط اخراجات
+Name:	نام:
+Current Balance:	موجودہ بقایا:
+Type:	قسم:
+Go to Accounts	کھاتوں پر جائیں
+Go to Budget	بجٹ پر جائیں
+Go to Reports	رپورٹس پر جائیں
+Go to Payee Settings	فریق کی ترتیبات پر جائیں
+Help	مدد
+User Guide (English)	صارف گائیڈ (انگریزی)
+Getting Started	آغاز کریں
+About {0}	{0} کے بارے میں
+Quit {0}	{0} بند کریں
+Hide {0}	{0} چھپائیں
+Hide Others	دوسرے چھپائیں
+Services	سروسز
+Window	ونڈو
+Minimize	چھوٹا کریں
+Zoom	زوم
+Meet your budget	اپنے بجٹ سے واقف ہوں
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	مختص رقم وہ ہے جو آپ مختص کرتے ہیں۔ خارج شدہ رقوم وہ ہیں جو آپ خرچ کرتے ہیں۔ بقایا وہ ہے جو بچ جاتا ہے۔
+Choose your categories	اپنے زمرے منتخب کریں
+Expand a group to see its categories. Use + to add a group or category.	گروپ کے زمرے دیکھنے کے لیے اسے کھولیں۔ گروپ یا زمرہ شامل کرنے کے لیے + استعمال کریں۔
+Add your first account	اپنا پہلا کھاتہ شامل کریں
+Add an on-budget account with its current balance and date to continue.	جاری رکھنے کے لیے موجودہ بقایا اور تاریخ کے ساتھ بجٹ کا کھاتہ شامل کریں۔
+Check the starting balance	ابتدائی بقایا دیکھ لیں
+Check the account’s starting balance in its register.	کھاتے کا ابتدائی بقایا اس کے رجسٹر میں دیکھ لیں۔
+Give Every Dollar a Job	ہر روپے کو کام دیں
+Assign money in the Budgeted column, starting with what you need before payday.	مختص رقم کے کالم میں رقم مختص کریں، اور تنخواہ سے پہلے کی ضروریات سے شروع کریں۔
+Save for a Rainy Day	مشکل وقت کے لیے بچت کریں
+Set aside a little each month for future bills. Unspent amounts carry forward.	آنے والے بلوں کے لیے ہر ماہ تھوڑی رقم الگ رکھیں۔ خرچ نہ ہونے والی رقم آگے منتقل ہو جاتی ہے۔
+Roll with the Punches	حالات کے مطابق ڈھل جائیں
+Open an overspent category’s balance and use Cover Overspending to move money.	اضافی خرچ والے زمرے کا بقایا کھولیں اور رقم منتقل کرنے کے لیے ”اضافی خرچ پورا کریں“ استعمال کریں۔
+Live on Last Month’s Income	پچھلے مہینے کی آمدنی پر گزارہ کریں
+After covering this month’s bills, set aside what you can for next month.	اس مہینے کے بل پورے کرنے کے بعد اگلے مہینے کے لیے جتنا ہو سکے الگ رکھیں۔
+Next	اگلا
+Account saved.	کھاتہ محفوظ ہو گیا۔
+Category saved.	زمرہ محفوظ ہو گیا۔
+Scheduled transaction saved.	طے شدہ لین دین محفوظ ہو گیا۔
+Scheduled transaction deleted.	طے شدہ لین دین حذف ہو گیا۔
+Transaction added.	لین دین شامل ہو گیا۔
+Transactions approved: {0}	منظور شدہ لین دین: {0}
+Transactions updated: {0}	اپ ڈیٹ شدہ لین دین: {0}
+Transactions deleted: {0}	حذف شدہ لین دین: {0}
+Transactions restored: {0}	بحال شدہ لین دین: {0}
+Account closed.	کھاتہ بند ہو گیا۔
+Account reopened.	کھاتہ دوبارہ کھل گیا۔
+Category hidden.	زمرہ چھپا دیا گیا۔
+Category restored.	زمرہ بحال ہو گیا۔
+Budgeted {0} in {1}.	{1} میں {0} مختص کیے گئے۔
+Covered {0} from another category.	{0} دوسرے زمرے سے پورے کیے گئے۔
+Moved {0} between categories.	{0} زمروں کے درمیان منتقل کیے گئے۔
+Overspending will come out of next month’s Available to Budget.	اضافی خرچ اگلے مہینے کی دستیاب رقم سے منہا ہو گا۔
+Overspending will carry forward in this category.	اضافی خرچ اس زمرے میں آگے منتقل ہو گا۔
+Exported to {0}.	{0} میں برآمد ہو گیا۔
+Could not export: {0}	برآمد نہیں ہو سکا: {0}
+Could not import: {0}	درآمد نہیں ہو سکا: {0}
+Could not read {0}.	{0} پڑھا نہیں جا سکا۔
+No transactions to import in {0}.	{0} میں درآمد کے لیے کوئی لین دین نہیں ہے۔
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget اس فائل کی تاریخیں نہیں پڑھ سکتا۔ MM/DD/YYYY، DD/MM/YYYY یا YYYY/MM/DD استعمال کریں۔
+Open a budget before importing a bank file.	بینک فائل درآمد کرنے سے پہلے بجٹ کھولیں۔
+Transactions to import: {0}	درآمد ہونے والے لین دین: {0}
+Choose an account…	کھاتہ منتخب کریں…
+Reconciled transactions: {0}. Reconciled up to {1}.	تطبیق شدہ لین دین: {0}۔ {1} تک تطبیق ہو گئی۔
+A balance adjustment was added for the difference.	فرق کے لیے بقایا کی درستی شامل کر دی گئی۔
+Could not restore the budget ZIP: {0}	ZIP سے بجٹ بحال نہیں ہو سکا: {0}
+Could not create the budget: {0}	بجٹ نہیں بن سکا: {0}
+Pick an account.	کوئی کھاتہ منتخب کریں۔
+Pick the account to transfer to.	وہ کھاتہ منتخب کریں جس میں منتقل کرنا ہے۔
+Choose how often it repeats.	منتخب کریں کہ یہ کتنی بار دہرایا جائے۔
+Enter an outflow or an inflow.	خارج شدہ یا وارد شدہ رقم درج کریں۔
+Enter the amount to transfer as an outflow.	منتقلی کی رقم خارج شدہ رقم کے طور پر درج کریں۔
+Enter a signed amount on each split line.	تقسیم کی ہر سطر میں علامت کے ساتھ رقم درج کریں۔
+Split amounts must add up to {0}.	تقسیم شدہ رقوم کا مجموعہ {0} ہونا چاہیے۔
+The date should look like {0}.	تاریخ اس طرح ہونی چاہیے: {0}۔
+Give the account a name.	کھاتے کو نام دیں۔
+This transaction has changed. Open it again to edit it.	یہ لین دین بدل گیا ہے۔ ترمیم کے لیے اسے دوبارہ کھولیں۔
+Cleared: click to mark uncleared	تصدیق شدہ: غیر تصدیق شدہ کرنے کے لیے کلک کریں
+Uncleared: click to mark cleared	غیر تصدیق شدہ: تصدیق شدہ کرنے کے لیے کلک کریں
+Edit Scheduled Transaction	طے شدہ لین دین میں ترمیم کریں
+Save and add another	محفوظ کریں اور ایک اور شامل کریں
+To account…	اس کھاتے میں…
+From account…	اس کھاتے سے…
+Bank:	بینک:
+Yours:	آپ کا:
+No spending in this timeframe	اس مدت میں کوئی خرچ نہیں
+Could not save: {0}	محفوظ نہیں ہو سکا: {0}
+Saved to {0}.	{0} میں محفوظ ہو گیا۔
+Could not open cloud budgets	کلاؤڈ بجٹ نہیں کھل سکے
+Could not download the budget	بجٹ ڈاؤن لوڈ نہیں ہو سکا
+Could not upload the budget	بجٹ اپ لوڈ نہیں ہو سکا
+The provider did not authorize this connection. Sign in again and approve access in your browser.	فراہم کنندہ نے اس کنکشن کی اجازت نہیں دی۔ دوبارہ سائن ان کریں اور براؤزر میں رسائی کی منظوری دیں۔
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	فراہم کنندہ نے رسائی سے انکار کر دیا۔ دیکھ لیں کہ آپ کو بجٹ پڑھنے اور لکھنے کی اجازت ہے، یا اس کے مالک اکاؤنٹ سے سائن ان کریں۔
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	اس نام کا بجٹ پہلے سے کلاؤڈ میں ہے۔ موجودہ نقل کھولیں، یا اپ لوڈ کرنے سے پہلے مقامی بجٹ کو دوسرا نام دیں۔
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	ایک ضروری فائل نہیں ملی۔ دیکھ لیں کہ مکمل ‎.ynab4 پیکیج کلاؤڈ میں موجود ہے اور اسے منتقل یا حذف نہیں کیا گیا۔
+The provider has run out of storage. Free space in your cloud account, then try again.	فراہم کنندہ کی جگہ ختم ہو گئی ہے۔ اپنے کلاؤڈ اکاؤنٹ میں جگہ خالی کر کے دوبارہ کوشش کریں۔
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	فراہم کنندہ عارضی طور پر دستیاب نہیں یا درخواستیں محدود کر رہا ہے۔ تھوڑا انتظار کر کے دوبارہ کوشش کریں۔
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget فراہم کنندہ تک نہیں پہنچ سکا۔ انٹرنیٹ کنکشن دیکھ کر دوبارہ کوشش کریں۔
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Jolly Budget کے کام کے دوران کلاؤڈ بجٹ بدل گیا۔ دوسرے آلات کی ہم آہنگی مکمل ہونے دیں، پھر دوبارہ کوشش کریں۔
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	براؤزر Jolly Budget پر واپس نہیں آیا۔ سائن ان کی دوسری ونڈوز بند کر کے دوبارہ کوشش کریں۔ اگر فراہم کنندہ ری ڈائریکٹ کی خرابی بتائے تو تفصیلات سپورٹ کو بھیجیں۔
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget اس کمپیوٹر پر نہیں لکھ سکا۔ ڈسک کی جگہ دیکھیں اور یہ بھی کہ آپ بجٹ یا ترتیبات کے فولڈر میں لکھ سکتے ہیں۔
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	کلاؤڈ کا عمل غیر متوقع طور پر رک گیا۔ دوبارہ کوشش کریں۔ اگر پھر ایسا ہو تو تفصیلات سپورٹ کو بھیجیں۔
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	دیکھ لیں کہ آپ اپنے کلاؤڈ اکاؤنٹ میں بجٹ کھول سکتے ہیں، پھر دوبارہ کوشش کریں۔ مسئلہ برقرار رہے تو تفصیلات سپورٹ کو بھیجیں۔
+Open a cloud budget	کلاؤڈ بجٹ کھولیں
+No budgets found	کوئی بجٹ نہیں ملا
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Jolly Budget سے بجٹ اپ لوڈ کریں اور ہر آلے پر ایک ہی Google اکاؤنٹ سے سائن ان کریں۔
+Check cloud folder	کلاؤڈ فولڈر دیکھیں
+Move cloud budget	کلاؤڈ بجٹ منتقل کریں
+Find existing budget	موجودہ بجٹ تلاش کریں
+Sign in again	دوبارہ سائن ان کریں
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Jolly Budget کا مشترکہ iCloud فولڈر دستیاب نہیں۔ اس Mac پر iCloud Drive فعال کریں اور اسی Apple اکاؤنٹ کے ساتھ اپنے iPhone یا iPad پر Jolly Budget کھولیں۔
+Enter the phone’s local IPv4 address.	فون کا مقامی IPv4 پتہ درج کریں۔
+Enter the eight-character passcode shown on the phone.	فون پر دکھایا گیا آٹھ حروف کا رسائی کوڈ درج کریں۔
+Wi-Fi pairing expired.	Wi-Fi جوڑے کی میعاد ختم ہو گئی۔
+Could not open the user guide.	صارف گائیڈ نہیں کھل سکی۔
+Previous topic	پچھلا موضوع
+Saving…	محفوظ ہو رہا ہے…
+Rename budget	بجٹ کا نام بدلیں
+My budget	میرا بجٹ
+This budget is read-only.	یہ بجٹ صرف پڑھنے کے لیے ہے۔
+The cloud upload is still pending.	کلاؤڈ اپ لوڈ ابھی باقی ہے۔
+The synced budget changed. This transaction is outside the current filter.	ہم آہنگ بجٹ بدل گیا۔ یہ لین دین موجودہ فلٹر سے باہر ہے۔
+Enter at least two splits that add up to the transaction amount.	کم از کم دو حصے درج کریں جن کا مجموعہ لین دین کی رقم کے برابر ہو۔
+Frequency unavailable	تکرار دستیاب نہیں
+Getting location…	مقام معلوم ہو رہا ہے…
+Find nearby	قریب تلاش کریں
+No saved payees are nearby.	قریب کوئی محفوظ فریق نہیں ہے۔
+No saved payee locations for this budget.	اس بجٹ کے لیے فریقوں کے کوئی مقامات محفوظ نہیں ہیں۔
+Location saved for {0} on this device.	{0} کا مقام اس آلے پر محفوظ ہو گیا۔
+Could not complete the location action. You can still choose or enter a payee.	مقام کا عمل مکمل نہیں ہو سکا۔ آپ پھر بھی فریق منتخب یا درج کر سکتے ہیں۔
+Remove from ZIP copy	ZIP نقل سے ہٹائیں
+Remove transaction from the exported copy?	برآمد شدہ نقل سے لین دین ہٹائیں؟
+iCloud Drive is not available.	iCloud Drive دستیاب نہیں ہے۔
+A different budget with the same name already exists in /jolly-budget.	‎/jolly-budget میں اسی نام کا ایک اور بجٹ پہلے سے موجود ہے۔
+category.MasterCategory/__PreYNABDebtMaster__	بجٹ بنانا شروع کرنے سے پہلے کا قرض
+Turquoise	فیروزی
+Indigo	نیل
+Graphite	گریفائٹ
+Sign in to {0}…	{0} میں سائن اِن کریں…
+Stop syncing…	ہم وقت سازی روکیں…
+Stop syncing this budget	اس بجٹ کی ہم وقت سازی روکیں
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	یہ آپ کے منتخب کردہ فولڈر میں ایک نقل محفوظ کر کے اسے کھولے گا۔ {0} میں موجود نقل وہیں رہے گی، لیکن اسے اس کمپیوٹر کی تبدیلیاں مزید نہیں ملیں گی۔
+Changes made on other devices since the last sync aren’t included.	آخری ہم وقت سازی کے بعد دوسرے آلات پر کی گئی تبدیلیاں شامل نہیں ہیں۔
+Signed in to {0}.	{0} میں سائن اِن ہو گئے۔
+This budget is now only on this computer, in {0}.	یہ بجٹ اب صرف اس کمپیوٹر پر ہے، {0} میں۔
+Choose folder…	فولڈر منتخب کریں…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	ایسا فولڈر منتخب کریں جسے Dropbox یا iCloud Drive ہم وقت نہ کرتا ہو۔

@@ -1,0 +1,780 @@
+Language	Kieli
+Settings	Asetukset
+Budget	Budjetti
+Reports	Raportit
+File	Tiedosto
+Appearance	Ulkoasu
+All Accounts	Kaikki tilit
+Budget Accounts	Budjettiin kuuluvat tilit
+Off-Budget Accounts	Budjetin ulkopuoliset tilit
+Saved budgets	Tallennetut budjetit
+Active budget	Aktiivinen budjetti
+Set up your budget	Määritä budjettisi
+Open a budget on this device	Avaa tällä laitteella oleva budjetti
+Sync with a computer over Wi-Fi	Synkronoi tietokoneen kanssa Wi-Fi-yhteydellä
+Open from Google Drive	Avaa Google Drivesta
+Open from Dropbox	Avaa Dropboxista
+Open from iCloud Drive	Avaa iCloud Drivesta
+Restore a budget from ZIP	Palauta budjetti ZIP-tiedostosta
+Create a new budget	Luo uusi budjetti
+Browse for a budget snapshot	Etsi tallennettu budjettikopio
+First account name	Ensimmäisen tilin nimi
+Budget name	Budjetin nimi
+Enter a name for your first account.	Anna ensimmäisen tilisi nimi.
+Enter a budget name.	Anna budjetin nimi.
+Could not open or save that budget.	Budjettia ei voitu avata tai tallentaa.
+Open Budget…	Avaa budjetti…
+Open Budget	Avaa budjetti
+Opened {0}.	Budjetti ”{0}” avattiin.
+Budget Properties	Budjetin asetukset
+Save	Tallenna
+Save Changes	Tallenna muutokset
+Cancel	Peruuta
+Close	Sulje
+Delete	Poista
+Edit	Muokkaa
+Categories	Kategoriat
+Category	Kategoria
+Account	Tili
+Budgeted	Budjetoitu
+Balance	Saldo
+Available to Budget	Budjetoitavissa
+Overbudgeted	Budjetti ylitetty
+Not Budgeted in {0}	Budjetoimatta, {0}
+Overspent in {0}	Ylitykset, {0}
+Budgeted in {0}	Budjetoitu, {0}
+Income for {0}	Tulot, {0}
+Month year	{0} {1}
+Short month year	{0} {1}
+{0} to {1}	{0}–{1}
+Transaction	Tapahtuma
+New transaction	Uusi tapahtuma
+Edit Transactions	Muokkaa tapahtumia
+Needs approval	Odottaa hyväksyntää
+Date	Päivämäärä
+Amount	Summa
+Payee	Maksunsaaja
+Memo	Muistiinpano
+Currency	Valuutta
+System default	Järjestelmän oletus
+Wi-Fi Sync	Wi-Fi-synkronointi
+Scan desktop QR code	Skannaa tietokoneen QR-koodi
+Pair manually	Yhdistä manuaalisesti
+IP address	IP-osoite
+Passcode	Pääsykoodi
+Try again	Yritä uudelleen
+Sync now	Synkronoi nyt
+Net Worth	Nettovarallisuus
+category.MasterCategory/__Hidden__	Piilotetut kategoriat
+category.A4	Lahjoitukset
+category.A5	Kymmenykset
+category.A6	Hyväntekeväisyys
+category.A7	Kuukausittaiset laskut
+category.A8	Vuokra tai asuntolaina
+category.A9	Puhelin
+category.A10	Internet
+category.A11	Kaapeli-TV
+category.A12	Sähkö
+category.A13	Vesi
+category.A14	Maakaasu, propaani tai lämmitysöljy
+category.A15	Arjen menot
+category.A16	Ruokaostokset
+category.A17	Polttoaine
+category.A18	Omat menot
+category.A19	Ravintolat
+category.A20	Terveydenhoitomenot
+category.A21	Vaatteet
+category.A22	Kotitaloustarvikkeet
+category.A23	Säästöt yllättäviin menoihin
+category.A24	Hätävara
+category.A25	Auton korjaukset
+category.A26	Kodin kunnossapito
+category.A27	Autovakuutus
+category.A28	Henkivakuutus
+category.A29	Sairausvakuutus
+category.A30	Syntymäpäivät
+category.A31	Joulu
+category.A32	Säästötavoitteet
+category.A33	Auton vaihto
+category.A34	Loma
+category.A35	Velat
+category.A36	Autolainan lyhennys
+category.A37	Opintolainan lyhennys
+category.A38	Henkilökohtaisen lainan lyhennys
+month.Jan	tammi
+month.Feb	helmi
+month.Mar	maalis
+month.Apr	huhti
+month.May.short	touko
+month.Jun	kesä
+month.Jul	heinä
+month.Aug	elo
+month.Sep	syys
+month.Oct	loka
+month.Nov	marras
+month.Dec	joulu
+month.January	tammikuu
+month.February	helmikuu
+month.March	maaliskuu
+month.April	huhtikuu
+month.May	toukokuu
+month.June	kesäkuu
+month.July	heinäkuu
+month.August	elokuu
+month.September	syyskuu
+month.October	lokakuu
+month.November	marraskuu
+month.December	joulukuu
+Closed Accounts	Suljetut tilit
+Import transactions…	Tuo tapahtumia…
+Export budget ZIP…	Vie budjetti ZIP-tiedostoon…
+Budget Properties…	Budjetin asetukset…
+Reload	Lataa uudelleen
+Blue	Sininen
+Forest	Metsänvihreä
+Plum	Luumunvioletti
+Custom accent…	Mukautettu korostusväri…
+Ready.	Valmis.
+Budget formats saved.	Budjetin muodot tallennettiin.
+Search currencies	Etsi valuuttoja
+Import transactions	Tuo tapahtumia
+Choose statement…	Valitse tiliote…
+Skip this guide next time	Ohita opas seuraavalla kerralla
+Import	Tuo
+Hide reconciled	Piilota täsmäytetyt
+All Dates	Kaikki päivät
+This Month	Tämä kuukausi
+Last Month	Viime kuukausi
+This Year	Tämä vuosi
+Show	Näytä
+Show all	Näytä kaikki
+Outflow	Meno
+Inflow	Tulo
+Done	Valmis
+Check number	Sekin numero
+Add a new transaction	Lisää uusi tapahtuma
+Make a transfer	Tee tilisiirto
+Scheduled Transactions	Ajastetut tapahtumat
+Cleared Balance	Kirjattu saldo
+Uncleared Transactions	Kirjaamattomat tapahtumat
+Working Balance	Laskennallinen saldo
+Reconcile Account	Täsmäytä tili
+Spending By Category	Menot kategorioittain
+Spending By Payee	Menot maksunsaajittain
+Spending Trends	Menojen kehitys
+Income v. Expense	Tulot ja menot
+Debts	Velat
+Assets	Varat
+Month	Kuukausi
+Export	Vie
+Timeframe:	Ajanjakso:
+Categories:	Kategoriat:
+Payees:	Maksunsaajat:
+Accounts:	Tilit:
+All Categories	Kaikki kategoriat
+All Payees	Kaikki maksunsaajat
+Outflows	Menot
+Move money	Siirrä rahaa
+Move Money…	Siirrä rahaa…
+Search	Hae
+Add	Lisää
+Approve Transaction	Hyväksy tapahtuma
+Calculator	Laskin
+Close Account…	Sulje tili…
+Close account	Sulje tili
+Create Account	Luo tili
+Delete Scheduled Transaction	Poista ajastettu tapahtuma
+Edit Transaction…	Muokkaa tapahtumaa…
+Import Preview	Tuonnin esikatselu
+Mark as Cleared	Merkitse kirjatuksi
+Mark as Uncleared	Merkitse kirjaamattomaksi
+Name	Nimi
+Reconcile	Täsmäytä
+Reopen Account	Avaa tili uudelleen
+Type	Tyyppi
+Use amount	Käytä summaa
+Uncategorized	Luokittelematon
+Choose category	Valitse kategoria
+Search payees	Etsi maksunsaajia
+Choose date	Valitse päivämäärä
+Previous month	Edellinen kuukausi
+Next month	Seuraava kuukausi
+Calculate amount	Laske summa
+Signed amount	Etumerkillinen summa
+No flag	Ei merkintää
+Red	Punainen
+Orange	Oranssi
+Yellow	Keltainen
+Green	Vihreä
+Purple	Violetti
+Last Year	Viime vuosi
+Custom	Mukautettu
+Open all	Laajenna kaikki
+Close all	Tiivistä kaikki
+Income	Tulot
+Expenses	Menot
+Total	Yhteensä
+Choose destination	Valitse kohde
+Move	Siirrä
+Enter a positive amount.	Anna positiivinen summa.
+Enter a valid amount.	Anna kelvollinen summa.
+Enter a valid date.	Anna kelvollinen päivämäärä.
+Cannot divide by zero.	Nollalla ei voi jakaa.
+Enter a second amount.	Anna toinen summa.
+Result is out of range.	Tulos on sallitun alueen ulkopuolella.
+Enter a nonnegative amount.	Anna nolla tai positiivinen summa.
+Transaction saved.	Tapahtuma tallennettiin.
+Jan	tammi
+January	tammikuu
+Feb	helmi
+February	helmikuu
+Mar	maalis
+March	maaliskuu
+Apr	huhti
+April	huhtikuu
+May	toukokuu
+Jun	kesä
+June	kesäkuu
+Jul	heinä
+July	heinäkuu
+Aug	elo
+August	elokuu
+Sep	syys
+September	syyskuu
+Oct	loka
+October	lokakuu
+Nov	marras
+November	marraskuu
+Dec	joulu
+December	joulukuu
+Start pairing	Aloita pariliitos
+End pairing	Lopeta pariliitos
+Waiting for desktop…	Odotetaan tietokonetta…
+Pending sync	Odottaa synkronointia
+Dropbox Sync	Dropbox-synkronointi
+Changes synced.	Muutokset synkronoitiin.
+Sync	Synkronoi
+Last synced at	Viimeisin synkronointi
+Waiting for the first sync.	Odotetaan ensimmäistä synkronointia.
+Syncing now…	Synkronoidaan…
+Open from Google Drive…	Avaa Google Drivesta…
+Open iCloud Drive budget…	Avaa budjetti iCloud Drivesta…
+Upload	Lähetä
+Download	Lataa
+The budget file is larger than 64 MB.	Budjettitiedosto on yli 64 Mt.
+Expected a YNAB 4 budget snapshot.	Tarvitaan tallennettu kopio YNAB 4 -budjetista.
+Could not select a budget archive.	Budjettiarkistoa ei voitu valita.
+No matches	Ei osumia
+No matching transactions	Ei vastaavia tapahtumia
+No transactions this month	Ei tapahtumia tässä kuussa
+Search transactions	Etsi tapahtumia
+All transactions	Kaikki tapahtumat
+Cleared	Kirjattu
+Uncleared	Kirjaamaton
+Reconciled	Täsmäytetty
+Account moved.	Tili siirrettiin.
+Category moved.	Kategoria siirrettiin.
+Category group moved.	Kategoriaryhmä siirrettiin.
+Transfer updated.	Siirto päivitettiin.
+Add a master category	Lisää kategoriaryhmä
+Added {0}.	Lisättiin {0}.
+All Income Sources	Kaikki tulolähteet
+All Other Categories	Kaikki muut kategoriat
+All Other Payees	Kaikki muut maksunsaajat
+Amount budgeted last month	Viime kuussa budjetoitu summa
+Arabic	Arabia
+Average outflows for last year	Keskimääräiset menot viimeiseltä 12 kuukaudelta
+Average outflows for last year (only {0} months available)	Keskimääräiset menot viimeiseltä 12 kuukaudelta (tietoja {0} kuukaudelta)
+Average outflows for last {0} months	Keskimääräiset menot viimeiseltä {0} kuukaudelta
+Balance to {0}	Saldo päivään {0} asti
+Budget account	Budjettiin kuuluva tili
+Budget updated from	Budjetin päivityslähde
+Copy to your Dropbox folder	Kopioi Dropbox-kansioosi
+Custom accent	Mukautettu korostusväri
+Dark	Tumma
+Dates	Päivämäärät
+Dates are written as	Päivämäärän esitysmuoto
+Delete everything before:	Poista kaikki tiedot ennen:
+Erased all transactions and budget data prior to {0}.	Kaikki päivää {0} edeltävät tapahtumat ja budjettitiedot poistettiin.
+Erased all transactions and budget data.	Kaikki tapahtumat ja budjettitiedot poistettiin.
+Every 3 months	3 kuukauden välein
+Every 4 months	4 kuukauden välein
+Every 4 weeks	4 viikon välein
+Every other year	Joka toinen vuosi
+Export edited ZIP	Vie muokattu ZIP-tiedosto
+Formats	Muodot
+Frequency…	Toistuvuus…
+From {0} · {1}	Alkaen {0} · {1}
+From:	Alkaen:
+Through:	Asti:
+Gold	Kultainen
+High Contrast	Suuri kontrasti
+How amounts and dates will look.	Summien ja päivämäärien esikatselu.
+Import transactions from a bank file	Tuo tapahtumia pankin tiedostosta
+Import transactions from a bank file (OFX, QFX, QIF or CSV)	Tuo tapahtumia pankin tiedostosta (OFX, QFX, QIF tai CSV)
+In iCloud Drive	iCloud Drivessa
+In your Dropbox folder	Dropbox-kansiossasi
+Income for next month	Tulo ensi kuulle
+Income for this month	Tulo tälle kuulle
+Latest 3 Months	Viimeiset 3 kuukautta
+Light	Vaalea
+Load This Version	Lataa tämä versio
+Load the version saved on {0}?	Ladataanko {0} tallennettu versio?
+Loaded the version saved on {0}.	{0} tallennettu versio ladattiin.
+Make a Fresh Start	Aloita alusta
+Memos:	Muistiinpanot:
+Merchant Account	Kauppiastili
+Move to	Siirrä kohteeseen
+Nothing has changed.	Mikään ei muuttunut.
+Numbers	Luvut
+OR	TAI
+Only on this computer	Vain tällä tietokoneella
+Outflows last month	Viime kuun menot
+Pair with mobile over Wi-Fi…	Yhdistä puhelimeen Wi-Fi-yhteydellä…
+PayPal	PayPal
+Rose	Ruusunpunainen
+Save this report as a CSV file	Tallenna raportti CSV-tiedostona
+Search All Accounts	Hae kaikilta tileiltä
+Sign out of	Kirjaudu ulos palvelusta
+Spending	Menot
+Split memo	Jaetun tapahtuman muistiinpano
+Synced with	Synkronoitu palvelun kanssa
+There are no backups available yet	Varmuuskopioita ei vielä ole
+This computer	Tämä tietokone
+This needs a category	Valitse kategoria
+Time	Kellonaika
+Total scheduled outflows this month	Tämän kuun ajastetut menot yhteensä
+Transfer : {0}	Siirto: {0}
+Twice a year	Kaksi kertaa vuodessa
+Updated {0} empty allocations.	Päivitetyt tyhjät varaukset: {0}.
+Upload to	Lähetä kohteeseen
+Using the Dropbox desktop app?	Käytätkö Dropboxin työpöytäsovellusta?
+macOS keeps it in sync.	macOS synkronoi budjetin.
+read-only	vain luku
+synced	synkronoitu
+syncing…	synkronoidaan…
+{0} of {1} Categories	Kategoriat: {0}/{1}
+{0} of {1} Payees	Maksunsaajat: {0}/{1}
+{0} transactions	Tapahtumia: {0}
+ Split (Multiple Categories)…	 Jaa useaan kategoriaan…
+(none)	(ei mitään)
+(remembered)	(muistettu)
+A copy was saved as "{0}".	Kopio tallennettiin nimellä ”{0}”.
+ALL DATES	KAIKKI PÄIVÄT
+Activity	Tapahtumat
+Add Account	Lisää tili
+Add a Category	Lisää kategoria
+Add a Master Category	Lisää kategoriaryhmä
+Add split line	Lisää jaettu rivi
+Remove split line	Poista jaettu rivi
+Amount needed: {0}	Tarvittava summa: {0}
+Cash	Käteinen
+Category…	Kategoria…
+Checking	Käyttötili
+Choose saved payee	Valitse tallennettu maksunsaaja
+Clear search	Tyhjennä haku
+Cloud accounts	Pilvipalvelutilit
+Cover Overspending	Kata budjettiylitys
+Credit Card	Luottokortti
+Daily	Päivittäin
+Edit Scheduled Transfer	Muokkaa ajastettua siirtoa
+Edit budget	Muokkaa budjettia
+Enter due transactions	Kirjaa erääntyneet tapahtumat
+Every other month	Joka toinen kuukausi
+Every other week	Joka toinen viikko
+Export budget ZIP	Vie budjetti ZIP-tiedostoon
+Export report	Vie raportti
+Flag	Merkintä
+Frequency	Toistuvuus
+Go	Siirry
+Hidden Categories	Piilotetut kategoriat
+Hide Category	Piilota kategoria
+Import Transactions	Tuo tapahtumia
+Import successful	Tuonti onnistui
+Investment Account	Sijoitustili
+Line of Credit	Luottolimiitti
+Load Another Version	Lataa toinen versio
+Make a Fresh Start…	Aloita alusta…
+Monthly	Kuukausittain
+Mortgage	Asuntolaina
+Move Down	Siirrä alas
+Move Up	Siirrä ylös
+Move to Group	Siirrä ryhmään
+Net Income	Nettotulot
+New Budget…	Uusi budjetti…
+No transfer	Ei siirtoa
+None due	Ei erääntyneitä tapahtumia
+Note	Muistiinpano
+OK	OK
+Once	Kerran
+Open Recent	Avaa viimeisin budjetti
+Other Asset	Muu omaisuus
+Other Liability	Muu velka
+Quick Budget	Pikabudjetointi
+Restore budget ZIP…	Palauta budjetti ZIP-tiedostosta…
+Savings	Säästötili
+Schedule a new transaction	Ajasta uusi tapahtuma
+Schedule a transfer	Ajasta siirto
+Search {0}	Hae kohteesta {0}
+Select All	Valitse kaikki
+Select None	Poista kaikki valinnat
+Set allocation	Aseta varaus
+Show reconciled	Näytä täsmäytetyt
+Split	Jaa
+Timeframe	Ajanjakso
+Total Expenses	Menot yhteensä
+Total Income	Tulot yhteensä
+Total Spending	Kulutus yhteensä
+Transactions	Tapahtumat
+Transfer	Siirto
+Transfer to	Siirrä kohteeseen
+Twice a month	Kaksi kertaa kuussa
+Unhide Category	Näytä kategoria uudelleen
+Use system language	Käytä järjestelmän kieltä
+Weekly	Viikoittain
+Yearly	Vuosittain
+into:	kohteeseen:
+Account balances will only count the transactions you keep. Reconcile each account afterwards to set its balance.	Saldoissa huomioidaan vain säilytetyt tapahtumat. Täsmäytä sitten jokainen tili saldon määrittämiseksi.
+Carry overspending forward (red arrow)	Siirrä ylitys seuraavaan kuukauteen (punainen nuoli)
+Choose an account and check the date format in the import preview.	Valitse tili ja tarkista päivämäärän muoto tuonnin esikatselussa.
+Could not enter scheduled transactions: {0}	Ajastettuja tapahtumia ei voitu kirjata: {0}
+Download a statement from your bank or credit card provider.	Lataa tiliote pankistasi tai luottokortin myöntäjältä.
+Enter a six-digit hex color.	Anna kuusinumeroinen heksadesimaalinen värikoodi.
+Enter the balance and date from your statement. Cleared transactions on or before that date are marked reconciled, and any difference is entered as an adjustment.	Syötä tiliotteen saldo ja päivämäärä. Viimeistään tuona päivänä kirjatut tapahtumat merkitään täsmäytetyiksi, ja mahdollinen erotus kirjataan oikaisuksi.
+Entered scheduled transactions ({0}). They’re waiting for approval.	Ajastetut tapahtumat kirjattiin ({0}), ja ne odottavat hyväksyntää.
+Fr	Pe
+Keep this budget up to date on your other devices.	Synkronoi budjetti muiden laitteidesi kanssa.
+Make a fresh start with your budget	Aloita budjetointi alusta
+Mo	Ma
+Negative for outflow, positive for inflow	Negatiivinen menolle, positiivinen tulolle
+On your phone, open Wi-Fi Sync and scan this code.	Avaa puhelimen Wi-Fi-synkronointi ja skannaa koodi.
+On-Budget Accounts	Budjettiin kuuluvat tilit
+Only changes how Jolly Budget looks here.	Muuttaa Jolly Budgetin ulkoasua vain tällä laitteella.
+Open a YNAB 4 budget (.ynab4)	Avaa YNAB 4 -budjetti (.ynab4)
+Recommended when your bank offers either format.	Suositellaan, jos pankkisi tarjoaa molemmat muodot.
+Sa	La
+Saved in the budget, so every device shows amounts and dates this way.	Muodot tallennetaan budjettiin, joten summat ja päivämäärät näkyvät samalla tavalla kaikissa laitteissa.
+Su	Su
+Take overspending from next month	Kata ylitys seuraavan kuukauden varoista
+Th	To
+The Dropbox desktop app keeps it in sync.	Dropboxin työpöytäsovellus synkronoi budjetin.
+The budget as it is now is backed up first, so you can load it again from this menu. Other devices load the version you choose the next time they open the budget.	Nykyinen budjetti varmuuskopioidaan ensin, jotta sen voi ladata uudelleen tästä valikosta. Muut laitteet lataavat valitsemasi version, kun budjetti avataan seuraavan kerran.
+Tu	Ti
+Upload it to sync with your phone and other computers.	Lähetä budjetti palveluun synkronoidaksesi sen puhelimen ja muiden tietokoneiden kanssa.
+We	Ke
+Your accounts, scheduled transactions and budget categories will be saved and all transactions and budget data will be deleted. This allows you to start budgeting from today without having to do all that setup again. A copy of your current budget will be saved in case you need it later.	Tilit, ajastetut tapahtumat ja budjettikategoriat säilytetään. Muut tapahtumat ja budjettitiedot poistetaan. Voit aloittaa alusta tästä päivästä samoilla asetuksilla. Nykyisestä budjetista tallennetaan kopio myöhempää tarvetta varten.
+Amount to cover {0}	Katettava summa: {0}
+Budget refreshed from Dropbox.	Budjetti päivitetty Dropboxista.
+Budget refreshed from iCloud Drive.	Budjetti päivitetty iCloud Drivesta.
+Budget refreshed.	Budjetti päivitetty.
+Can’t find this computer’s settings folder, so cloud sign-ins can’t be saved.	Tämän tietokoneen asetuskansiota ei löydy, joten pilvikirjautumisia ei voi tallentaa.
+Choose a payee to rename it or combine others into it.	Valitse maksunsaaja nimetäksesi sen uudelleen tai yhdistääksesi muita siihen.
+Choose where to restore the budget	Valitse, minne budjetti palautetaan
+Close all master categories	Kutista kaikki kategoriaryhmät
+Cloud budgets	Pilvibudjetit
+Cloud sync failed: {0}	Pilvisynkronointi epäonnistui: {0}
+Combine payees	Yhdistä maksunsaajia
+Copy to Dropbox with a new name	Kopioi Dropboxiin uudella nimellä
+Could not set up this computer’s budget identity.	Tämän tietokoneen budjetti-identiteettiä ei voitu määrittää.
+Cover Overspending…	Kata budjettiylitys…
+Deleted {0}.	{0} poistettu.
+Downloading the budget from {0}…	Ladataan budjettia palvelusta {0}…
+Dropbox sign-in needs the app key of a Dropbox app with file access. Set OB_DROPBOX_APP_KEY before starting Jolly Budget.	Dropbox-kirjautuminen vaatii sellaisen Dropbox-sovelluksen sovellusavaimen, jolla on pääsy tiedostoihin. Aseta OB_DROPBOX_APP_KEY ennen Jolly Budgetin käynnistämistä.
+Edit Account	Muokkaa tiliä
+Edit Account…	Muokkaa tiliä…
+End Wi-Fi pairing before opening another budget.	Lopeta Wi-Fi-pariliitos ennen kuin avaat toisen budjetin.
+Enter details manually	Syötä tiedot käsin
+Export budget and register	Vie budjetti ja tilikirja
+Export budget and register (CSV, QIF)…	Vie budjetti ja tilikirja (CSV, QIF)…
+Finish signing in to Dropbox in your web browser.	Viimeistele Dropbox-kirjautuminen selaimessa.
+Finish signing in to Google Drive in your web browser.	Viimeistele Google Drive -kirjautuminen selaimessa.
+Looking for budgets in {0}…	Etsitään budjetteja palvelusta {0}…
+Master category	Kategoriaryhmä
+Mobile budget synced.	Mobiilibudjetti synkronoitu.
+Month note saved.	Kuukauden muistiinpano tallennettu.
+New Budget	Uusi budjetti
+No category can cover the shortfall in this view.	Mikään tämän näkymän kategoria ei voi kattaa vajetta.
+On your phone, open Wi-Fi Sync and choose Start pairing.	Avaa puhelimessa Wi-Fi-synkronointi ja valitse Aloita pariliitos.
+Only a category no transaction uses can be deleted.	Vain kategorian, jota mikään tapahtuma ei käytä, voi poistaa.
+Only an empty master category can be deleted.	Vain tyhjän kategoriaryhmän voi poistaa.
+Open Dropbox budget…	Avaa Dropbox-budjetti…
+Open all master categories	Laajenna kaikki kategoriaryhmät
+Payee Settings	Maksunsaaja-asetukset
+Phone IP address	Puhelimen IP-osoite
+Phone passcode	Puhelimen pääsykoodi
+Rename	Nimeä uudelleen
+Rename, Note or Delete…	Nimeä uudelleen, muistiinpano tai poista…
+Renamed to {0}.	Nimetty uudelleen: {0}.
+Restore budget ZIP	Palauta budjetti ZIP-tiedostosta
+Scan QR code	Skannaa QR-koodi
+Sign in to {0} from the File menu to sync this budget.	Kirjaudu palveluun {0} Tiedosto-valikosta synkronoidaksesi tämän budjetin.
+Signed out of {0}.	Kirjauduttu ulos palvelusta {0}.
+Syncing…	Synkronoidaan…
+The budget is now in {0} {1}. Jolly Budget has opened the cloud copy and keeps it in sync. Keep using this copy; the original on this computer is no longer updated.	Budjetti on nyt kohteessa {0} {1}. Jolly Budget on avannut pilvikopion ja pitää sen synkronoituna. Jatka tämän kopion käyttöä; tämän tietokoneen alkuperäistä ei enää päivitetä.
+This uploads the budget to {0} {1} and syncs it there instead of {2}. The copy in {2} stays, but stops getting this computer’s changes. Move your other devices to the new copy too, or the two will drift apart.	Budjetti lähetetään kohteeseen {0} {1} ja synkronoidaan siellä palvelun {2} sijaan. Kopio palvelussa {2} säilyy, mutta se ei enää saa muutoksia tältä tietokoneelta. Siirrä myös muut laitteesi uuteen kopioon, muuten kopiot erkanevat toisistaan.
+Undo	Kumoa
+Uploading the budget to {0}…	Lähetetään budjettia palveluun {0}…
+Apply	Käytä
+Swap with Payees	Vaihda maksunsaajien kanssa
++ Line	+ rivi
+Close {0}?	Suljetaanko {0}?
+The account will move to Closed Accounts. Its transactions remain in the budget.	Tili siirtyy suljettuihin tileihin. Sen tapahtumat jäävät budjettiin.
+Imported and matched with a transaction you entered: approve it to accept the match	Tuotu ja yhdistetty syöttämääsi tapahtumaan: hyväksy se, jos haluat hyväksyä yhdistämisen
+Entered automatically: approve it to accept it	Syötetty automaattisesti: hyväksy se, jos haluat pitää sen
+Open from Yandex Disk	Avaa Yandex Disksta
+Open from Yandex Disk…	Avaa Yandex Disksta…
+Finish signing in to Yandex Disk in your web browser.	Viimeistele Yandex Disk -kirjautuminen selaimessa.
+Sync Yandex Disk now	Synkronoi Yandex Disk nyt
+No YNAB budgets were found in Yandex Disk /jolly-budget.	Yandex Diskn kansiosta /jolly-budget ei löytynyt YNAB-budjetteja.
+Put your budget’s .ynab4 folder in Yandex Disk /jolly-budget, wait for it to finish uploading, and try again.	Siirrä budjetin .ynab4-kansio kohteeseen Yandex Disk /jolly-budget. Odota, että lähetys valmistuu, ja yritä uudelleen.
+Save a Version	Tallenna versio
+Version saved.	Versio tallennettu.
+Open as a copy	Avaa kopiona
+Open from Dropbox account…	Avaa Dropbox-tililtä…
+Open from local Dropbox folder…	Avaa paikallisesta Dropbox-kansiosta…
+(No Category)	(Ei kategoriaa)
+1 transaction	Tapahtumia: 1
+Add a New Rename Rule	Lisää uudelleennimeämissääntö
+Approve	Hyväksy
+Autocomplete (all payees):	Automaattinen täydennys (kaikki maksunsaajat):
+Automatically categorize this payee as:	Luokittele tämä maksunsaaja automaattisesti kategoriaan:
+Categorize As	Luokittele kategoriaan
+Category changed.	Kategoria muutettu.
+Changed the category of {0} transactions.	Kategoria muutettu tapahtumille: {0}.
+Click to rename	Nimeä uudelleen napsauttamalla
+Combine {0} into {1}? Their transactions will be renamed.	Yhdistetäänkö {0} maksunsaajaan {1}? Niiden tapahtumat nimetään uudelleen.
+Combined {0} payees.	Yhdistettyjä maksunsaajia: {0}.
+Contains	Sisältää
+Ends with	Päättyy
+For one transaction dated in the future.	Yhdelle tapahtumalle, jonka päivämäärä on tulevaisuudessa.
+Imported transactions can't be renamed to a transfer.	Tuotuja tapahtumia ei voi nimetä uudelleen siirroksi.
+Imported transactions named like this get this payee from now on.	Tällaisen nimiset tuodut tapahtumat saavat tästä lähtien tämän maksunsaajan.
+Is	On
+List and Autocomplete this payee	Näytä ja täydennä tämä maksunsaaja automaattisesti
+Make recurring…	Tee toistuvaksi…
+Match	Yhdistä pariksi
+Matched. Approve it to accept the match.	Yhdistetty pariksi. Hyväksy tapahtuma hyväksyäksesi parin.
+Matches: {0}	Osumat: {0}
+Move to account	Siirrä tilille
+Move to scheduler…	Siirrä ajastettuihin…
+Moved 1 transaction.	1 tapahtuma siirretty.
+Moved to Scheduled Transactions.	Siirretty ajastettuihin tapahtumiin.
+Moved {0} transactions.	Siirrettyjä tapahtumia: {0}.
+No other payee matches these rules.	Mikään muu maksunsaaja ei vastaa näitä sääntöjä.
+Nothing to change.	Ei muutettavaa.
+Nothing was moved.	Mitään ei siirretty.
+Only the rule is added; no payee changes name.	Vain sääntö lisätään; minkään maksunsaajan nimi ei muutu.
+Payee saved.	Maksunsaaja tallennettu.
+Payee settings…	Maksunsaajan asetukset…
+Payees renamed: {0}	Uudelleennimetyt maksunsaajat: {0}
+Reject (Delete)	Hylkää (poista)
+Remove this rule	Poista tämä sääntö
+Rename Existing Payees	Nimeä olemassa olevat maksunsaajat uudelleen
+Rename Like Payees	Nimeä samankaltaiset maksunsaajat uudelleen
+Rename imported transactions to {0} if payee:	Nimeä tuodut tapahtumat nimellä {0}, jos maksunsaaja:
+Rename like payees…	Nimeä samankaltaiset maksunsaajat uudelleen…
+Rename payees that	Nimeä uudelleen maksunsaajat, joiden nimi
+Rename rules saved.	Uudelleennimeämissäännöt tallennettu.
+Starts with	Alkaa
+That payee no longer exists.	Tätä maksunsaajaa ei ole enää.
+Their old names become rename rules.	Niiden vanhoista nimistä tulee uudelleennimeämissääntöjä.
+Tick one imported transaction and one entered by hand, in the same account and for the same amount.	Valitse yksi tuotu ja yksi käsin syötetty tapahtuma samalta tililtä ja samalla summalla.
+Transfer payees can't be combined.	Siirtojen maksunsaajia ei voi yhdistää.
+Transfers don't get a category automatically.	Siirrot eivät saa kategoriaa automaattisesti.
+Unmatch	Pura pari
+Unmatched.	Pari purettu.
+When this is off, the payee isn't suggested while you type. Its transactions stay as they are.	Kun tämä on pois päältä, maksunsaajaa ei ehdoteta kirjoittaessa. Sen tapahtumat pysyvät ennallaan.
+Rename them to	Uusi nimi
+(used in {0})	(käytössä: {0})
+{0} left where they were (reconciled, or a transfer that can't move there).	Jäi paikalleen: {0} (kirjattuja tai siirtoja, joita ei voi siirtää sinne).
+{0} payees will become one:	Yhdeksi yhdistettäviä maksunsaajia: {0}
+Back	Takaisin
+Check the sync status in the storage provider’s desktop app and make the complete budget available offline. Details: {0}	Tarkista synkronoinnin tila tallennuspalvelun työpöytäsovelluksessa ja aseta koko budjetti saataville offline-tilassa. Tiedot: {0}
+Close guide	Sulje opas
+Cloud sync	Pilvisynkronointi
+Cloud sync could not start. Check the app settings folder and sign in again from Cloud accounts.	Pilvisynkronointia ei voitu käynnistää. Tarkista sovelluksen asetuskansio ja kirjaudu uudelleen Pilvipalvelutilit-kohdassa.
+Details	Tiedot
+Dismiss	Ohita
+Edit balance	Muokkaa saldoa
+Is {0} your starting balance?	Onko {0} aloitussaldosi?
+Keep zero balance	Pidä saldo nollassa
+Make sure you signed in to the right account and that the complete .ynab4 package is in its jolly-budget folder.	Varmista, että kirjauduit oikealle tilille ja että koko .ynab4-paketti on omassa jolly-budget-kansiossaan.
+Personal/Family	Henkilökohtainen/perhe
+Small Business	Pienyritys
+Start walkthrough	Aloita esittely
+Starting categories	Aloituskategoriat
+Step {0} of {1}	Vaihe {0}/{1}
+Take a short tour of categories, accounts, and planning your first month.	Lyhyt esittely kategorioista, tileistä ja ensimmäisen kuukauden suunnittelusta.
+The app settings folder is unavailable.	Sovelluksen asetuskansio ei ole käytettävissä.
+You can keep this balance or go back and enter another amount.	Voit pitää tämän saldon tai palata ja syöttää toisen summan.
+Your new budget is ready	Uusi budjettisi on valmis
+Date of Current Balance:	Nykyisen saldon päivämäärä:
+You can always change this later	Voit muuttaa tätä myöhemmin milloin tahansa
+Select an Account Type…	Valitse tilin tyyppi…
+This account should affect my budget	Tämä tili vaikuttaa budjettiini
+This account should not affect my budget	Tämä tili ei vaikuta budjettiini
+Edit category	Muokkaa kategoriaa
+Hide this category	Piilota tämä kategoria
+Delete this category	Poista tämä kategoria
+Delete Note	Poista muistiinpano
+Click to add a note here	Lisää muistiinpano napsauttamalla tästä
+Edit Payees	Muokkaa maksunsaajia
+Budget Categories	Budjetin kategoriat
+What date do you want to reconcile against?	Minkä päivämäärän mukaan haluat täsmäyttää?
+What is your account balance on that date?	Mikä on tilin saldo kyseisenä päivänä?
+Fill in all empty budget cells with:	Täytä kaikki tyhjät budjettisolut:
+Remove Flag	Poista merkintä
+Create a New Account	Lisää uusi tili
+Budget Account	Budjettiin kuuluva tili
+Off-Budget	Budjetin ulkopuolinen tili
+Add Category	Lisää kategoria
+Memorized Payees	Tallennetut maksunsaajat
+Budget values used last month	Viime kuussa budjetoitu summa
+Average outflows for the last {0} months	Keskimääräiset menot viimeiseltä {0} kuukaudelta
+Average outflows for the last year	Keskimääräiset menot viimeiseltä 12 kuukaudelta
+Name:	Nimi:
+Current Balance:	Nykyinen saldo:
+Type:	Tyyppi:
+Go to Accounts	Siirry tileihin
+Go to Budget	Siirry budjettiin
+Go to Reports	Siirry raportteihin
+Go to Payee Settings	Siirry maksunsaaja-asetuksiin
+Help	Ohje
+User Guide (English)	Käyttöopas (englanniksi)
+Getting Started	Näin pääset alkuun
+About {0}	Tietoja: {0}
+Quit {0}	Lopeta {0}
+Hide {0}	Kätke {0}
+Hide Others	Kätke muut
+Services	Palvelut
+Window	Ikkuna
+Minimize	Pienennä
+Zoom	Zoomaa
+Meet your budget	Tutustu budjettiisi
+Budgeted is what you assign. Outflows is what you spend. Balance is what’s left.	Budjetoitu on se, minkä jaat. Menot on se, minkä käytät. Saldo on se, mitä jää.
+Choose your categories	Valitse kategoriasi
+Expand a group to see its categories. Use + to add a group or category.	Laajenna ryhmä, niin näet sen kategoriat. Lisää ryhmä tai kategoria painikkeella +.
+Add your first account	Lisää ensimmäinen tilisi
+Add an on-budget account with its current balance and date to continue.	Jatka lisäämällä budjettitili, jolla on nykyinen saldo ja päivämäärä.
+Check the starting balance	Tarkista alkusaldo
+Check the account’s starting balance in its register.	Tarkista tilin alkusaldo sen rekisteristä.
+Give Every Dollar a Job	Anna jokaiselle eurolle tehtävä
+Assign money in the Budgeted column, starting with what you need before payday.	Jaa rahaa Budjetoitu-sarakkeessa aloittaen siitä, mitä tarvitset ennen palkkapäivää.
+Save for a Rainy Day	Säästä pahan päivän varalle
+Set aside a little each month for future bills. Unspent amounts carry forward.	Laita joka kuukausi vähän syrjään tulevia laskuja varten. Käyttämättä jäänyt raha siirtyy eteenpäin.
+Roll with the Punches	Mukaudu yllätyksiin
+Open an overspent category’s balance and use Cover Overspending to move money.	Avaa ylittyneen kategorian saldo ja siirrä rahaa toiminnolla Kata budjettiylitys.
+Live on Last Month’s Income	Elä viime kuun tuloilla
+After covering this month’s bills, set aside what you can for next month.	Kun tämän kuun laskut on katettu, laita syrjään ensi kuuta varten sen verran kuin voit.
+Next	Seuraava
+Account saved.	Tili tallennettu.
+Category saved.	Kategoria tallennettu.
+Scheduled transaction saved.	Ajastettu tapahtuma tallennettu.
+Scheduled transaction deleted.	Ajastettu tapahtuma poistettu.
+Transaction added.	Tapahtuma lisätty.
+Transactions approved: {0}	Hyväksyttyjä tapahtumia: {0}
+Transactions updated: {0}	Päivitettyjä tapahtumia: {0}
+Transactions deleted: {0}	Poistettuja tapahtumia: {0}
+Transactions restored: {0}	Palautettuja tapahtumia: {0}
+Account closed.	Tili suljettu.
+Account reopened.	Tili avattu uudelleen.
+Category hidden.	Kategoria piilotettu.
+Category restored.	Kategoria palautettu.
+Budgeted {0} in {1}.	Budjetoitu {0} ({1}).
+Covered {0} from another category.	Toisesta kategoriasta katettiin {0}.
+Moved {0} between categories.	Kategorioiden välillä siirrettiin {0}.
+Overspending will come out of next month’s Available to Budget.	Ylitys vähennetään ensi kuun budjetoitavissa olevasta summasta.
+Overspending will carry forward in this category.	Ylitys siirtyy eteenpäin tässä kategoriassa.
+Exported to {0}.	Viety kohteeseen {0}.
+Could not export: {0}	Vienti epäonnistui: {0}
+Could not import: {0}	Tuonti epäonnistui: {0}
+Could not read {0}.	Kohdetta {0} ei voitu lukea.
+No transactions to import in {0}.	Tiedostossa {0} ei ole tuotavia tapahtumia.
+Jolly Budget can’t read the dates in this file. Use MM/DD/YYYY, DD/MM/YYYY or YYYY/MM/DD.	Jolly Budget ei pysty lukemaan tämän tiedoston päivämääriä. Käytä muotoa MM/DD/YYYY, DD/MM/YYYY tai YYYY/MM/DD.
+Open a budget before importing a bank file.	Avaa budjetti ennen pankkitiedoston tuomista.
+Transactions to import: {0}	Tuotavia tapahtumia: {0}
+Choose an account…	Valitse tili…
+Reconciled transactions: {0}. Reconciled up to {1}.	Täsmäytettyjä tapahtumia: {0}. Täsmäytetty {1} asti.
+A balance adjustment was added for the difference.	Erotukselle lisättiin saldon oikaisu.
+Could not restore the budget ZIP: {0}	Budjettia ei voitu palauttaa ZIP-tiedostosta: {0}
+Could not create the budget: {0}	Budjettia ei voitu luoda: {0}
+Pick an account.	Valitse tili.
+Pick the account to transfer to.	Valitse tili, jolle siirrät.
+Choose how often it repeats.	Valitse, kuinka usein tämä toistuu.
+Enter an outflow or an inflow.	Anna meno tai tulo.
+Enter the amount to transfer as an outflow.	Anna siirrettävä summa menona.
+Enter a signed amount on each split line.	Anna jokaiselle jaon riville etumerkillinen summa.
+Split amounts must add up to {0}.	Jaettujen summien yhteissumman on oltava {0}.
+The date should look like {0}.	Päivämäärän pitää olla muodossa {0}.
+Give the account a name.	Anna tilille nimi.
+This transaction has changed. Open it again to edit it.	Tämä tapahtuma on muuttunut. Avaa se uudelleen muokataksesi sitä.
+Cleared: click to mark uncleared	Kirjattu: merkitse kirjaamattomaksi napsauttamalla
+Uncleared: click to mark cleared	Kirjaamaton: merkitse kirjatuksi napsauttamalla
+Edit Scheduled Transaction	Muokkaa ajastettua tapahtumaa
+Save and add another	Tallenna ja lisää toinen
+To account…	Tilille…
+From account…	Tililtä…
+Bank:	Pankki:
+Yours:	Sinun:
+No spending in this timeframe	Ei kulutusta tällä ajanjaksolla
+Could not save: {0}	Tallennus epäonnistui: {0}
+Saved to {0}.	Tallennettu kohteeseen {0}.
+Could not open cloud budgets	Pilvibudjetteja ei voitu avata
+Could not download the budget	Budjettia ei voitu ladata
+Could not upload the budget	Budjettia ei voitu lähettää
+The provider did not authorize this connection. Sign in again and approve access in your browser.	Palveluntarjoaja ei valtuuttanut tätä yhteyttä. Kirjaudu uudelleen sisään ja hyväksy käyttöoikeus selaimessa.
+The provider refused access. Check that you have permission to read and write the budget, or sign in with the account that owns it.	Palveluntarjoaja epäsi pääsyn. Tarkista, että sinulla on oikeus lukea ja kirjoittaa budjettia, tai kirjaudu sisään tilillä, joka omistaa sen.
+A budget with this name is already in the cloud. Open the existing copy, or give the local budget another name before uploading.	Tämänniminen budjetti on jo pilvessä. Avaa olemassa oleva kopio tai anna paikalliselle budjetille toinen nimi ennen lähettämistä.
+A required file could not be found. Check that the complete .ynab4 package is available in the cloud and hasn’t been moved or deleted.	Tarvittavaa tiedostoa ei löytynyt. Tarkista, että koko .ynab4-paketti on pilvessä eikä sitä ole siirretty tai poistettu.
+The provider has run out of storage. Free space in your cloud account, then try again.	Palveluntarjoajan tallennustila on täynnä. Vapauta tilaa pilvitililläsi ja yritä uudelleen.
+The provider is temporarily unavailable or limiting requests. Wait a moment, then try again.	Palveluntarjoaja ei ole tilapäisesti käytettävissä tai rajoittaa pyyntöjä. Odota hetki ja yritä uudelleen.
+Jolly Budget couldn’t reach the provider. Check your internet connection, then try again.	Jolly Budget ei saanut yhteyttä palveluntarjoajaan. Tarkista internetyhteys ja yritä uudelleen.
+The cloud budget changed while Jolly Budget was working. Let other devices finish syncing, then try again.	Pilvibudjetti muuttui, kun Jolly Budget käsitteli sitä. Anna muiden laitteiden synkronoida loppuun ja yritä uudelleen.
+The browser didn’t return to Jolly Budget. Close any other sign-in windows and try again. If the provider reports a redirect error, share the details with support.	Selain ei palannut Jolly Budgetiin. Sulje muut kirjautumisikkunat ja yritä uudelleen. Jos palveluntarjoaja ilmoittaa uudelleenohjausvirheestä, välitä tiedot tukeen.
+Jolly Budget couldn’t write to this computer. Check available disk space and that you can write to the budget or app settings folder.	Jolly Budget ei voinut kirjoittaa tälle tietokoneelle. Tarkista levytila ja se, että voit kirjoittaa budjetti- tai asetuskansioon.
+The cloud operation stopped unexpectedly. Try again. If it stops again, share the details with support.	Pilvitoiminto keskeytyi odottamatta. Yritä uudelleen. Jos se toistuu, välitä tiedot tukeen.
+Check that you can open the budget in your cloud account, then try again. If the problem continues, share the details with support.	Tarkista, että voit avata budjetin pilvitililläsi, ja yritä uudelleen. Jos ongelma jatkuu, välitä tiedot tukeen.
+Open a cloud budget	Avaa pilvibudjetti
+No budgets found	Budjetteja ei löytynyt
+Upload the budget from Jolly Budget and sign in with the same Google account on each device.	Lähetä budjetti Jolly Budgetista ja kirjaudu jokaisella laitteella samalla Google-tilillä.
+Check cloud folder	Tarkista pilvikansio
+Move cloud budget	Siirrä pilvibudjetti
+Find existing budget	Etsi olemassa oleva budjetti
+Sign in again	Kirjaudu uudelleen
+The shared Jolly Budget iCloud folder isn’t available. Enable iCloud Drive on this Mac and open Jolly Budget on your iPhone or iPad with the same Apple Account.	Jolly Budgetin jaettu iCloud-kansio ei ole käytettävissä. Ota iCloud Drive käyttöön tällä Macilla ja avaa Jolly Budget iPhonessa tai iPadissa samalla Apple-tilillä.
+Enter the phone’s local IPv4 address.	Anna puhelimen paikallinen IPv4-osoite.
+Enter the eight-character passcode shown on the phone.	Anna puhelimessa näkyvä kahdeksanmerkkinen pääsykoodi.
+Wi-Fi pairing expired.	Wi-Fi-pariliitos on vanhentunut.
+Could not open the user guide.	Käyttöopasta ei voitu avata.
+Previous topic	Edellinen aihe
+Saving…	Tallennetaan…
+Rename budget	Nimeä budjetti uudelleen
+My budget	Oma budjettini
+This budget is read-only.	Tämä budjetti on vain luettavissa.
+The cloud upload is still pending.	Lähetys pilveen odottaa vielä.
+The synced budget changed. This transaction is outside the current filter.	Synkronoitu budjetti on muuttunut. Tämä tapahtuma ei kuulu nykyiseen suodattimeen.
+Enter at least two splits that add up to the transaction amount.	Anna vähintään kaksi osaa, joiden summa vastaa tapahtuman summaa.
+Frequency unavailable	Toistuvuus ei ole käytettävissä
+Getting location…	Haetaan sijaintia…
+Find nearby	Etsi läheltä
+No saved payees are nearby.	Lähellä ei ole tallennettuja maksunsaajia.
+No saved payee locations for this budget.	Tälle budjetille ei ole tallennettu maksunsaajien sijainteja.
+Location saved for {0} on this device.	Maksunsaajan {0} sijainti tallennettiin tälle laitteelle.
+Could not complete the location action. You can still choose or enter a payee.	Sijaintitoimintoa ei voitu suorittaa loppuun. Voit silti valita tai kirjoittaa maksunsaajan.
+Remove from ZIP copy	Poista ZIP-kopiosta
+Remove transaction from the exported copy?	Poistetaanko tapahtuma viedystä kopiosta?
+iCloud Drive is not available.	iCloud Drive ei ole käytettävissä.
+A different budget with the same name already exists in /jolly-budget.	Kansiossa /jolly-budget on jo toinen samanniminen budjetti.
+category.MasterCategory/__PreYNABDebtMaster__	Velka ennen kuin aloitat budjetinrakennuksen
+Turquoise	Turkoosi
+Indigo	Indigo
+Graphite	Grafiitti
+Sign in to {0}…	Kirjaudu palveluun {0}…
+Stop syncing…	Lopeta synkronointi…
+Stop syncing this budget	Lopeta tämän budjetin synkronointi
+This saves a copy in a folder you choose and opens it. The copy in {0} stays there, but no longer gets this computer’s changes.	Valitsemaasi kansioon tallennetaan kopio, joka avataan. Kopio palvelussa {0} säilyy, mutta se ei enää saa tämän tietokoneen muutoksia.
+Changes made on other devices since the last sync aren’t included.	Muilla laitteilla viimeisimmän synkronoinnin jälkeen tehdyt muutokset eivät ole mukana.
+Signed in to {0}.	Kirjauduttu palveluun {0}.
+This budget is now only on this computer, in {0}.	Tämä budjetti on nyt vain tällä tietokoneella: {0}.
+Choose folder…	Valitse kansio…
+Choose a folder that Dropbox or iCloud Drive doesn’t sync.	Valitse kansio, jota Dropbox tai iCloud Drive ei synkronoi.

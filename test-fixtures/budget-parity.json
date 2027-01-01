@@ -1,0 +1,275 @@
+{
+  "budget": {
+    "accounts": [
+      {
+        "entityId": "checking",
+        "entityType": "account",
+        "accountName": "Checking",
+        "accountType": "Checking",
+        "onBudget": true
+      },
+      {
+        "entityId": "savings",
+        "entityType": "account",
+        "accountName": "Savings",
+        "accountType": "Checking",
+        "onBudget": true
+      }
+    ],
+    "masterCategories": [
+      {
+        "entityId": "group",
+        "entityType": "masterCategory",
+        "name": "Living",
+        "subCategories": [
+          {
+            "entityId": "food",
+            "entityType": "subCategory",
+            "name": "Food"
+          },
+          {
+            "entityId": "rent",
+            "entityType": "subCategory",
+            "name": "Rent"
+          },
+          {
+            "entityId": "other",
+            "entityType": "subCategory",
+            "name": "Other"
+          }
+        ]
+      }
+    ],
+    "monthlyBudgets": [
+      {
+        "entityId": "nov",
+        "entityType": "monthlyBudget",
+        "month": "2026-11-01",
+        "monthlySubCategoryBudgets": [
+          {
+            "entityId": "nov-food",
+            "entityType": "monthlySubCategoryBudget",
+            "categoryId": "food",
+            "budgeted": 100
+          },
+          {
+            "entityId": "nov-rent",
+            "entityType": "monthlySubCategoryBudget",
+            "categoryId": "rent",
+            "budgeted": 50,
+            "overspendingHandling": "Confined"
+          },
+          {
+            "entityId": "nov-other",
+            "entityType": "monthlySubCategoryBudget",
+            "categoryId": "other",
+            "budgeted": 20
+          }
+        ]
+      }
+    ],
+    "transactions": [
+      {
+        "entityId": "pay",
+        "entityType": "transaction",
+        "accountId": "checking",
+        "date": "2026-11-12",
+        "amount": 500,
+        "categoryId": "Category/__ImmediateIncome__",
+        "cleared": "Reconciled"
+      },
+      {
+        "entityId": "next-pay",
+        "entityType": "transaction",
+        "accountId": "checking",
+        "date": "2026-11-12",
+        "amount": 80,
+        "categoryId": "Category/__DeferredIncome__"
+      },
+      {
+        "entityId": "groceries",
+        "entityType": "transaction",
+        "accountId": "checking",
+        "date": "2026-11-12",
+        "amount": -30,
+        "categoryId": "food"
+      },
+      {
+        "entityId": "split",
+        "entityType": "transaction",
+        "accountId": "checking",
+        "date": "2026-11-12",
+        "amount": -45,
+        "categoryId": "Category/__Split__",
+        "subTransactions": [
+          {
+            "entityId": "split-1",
+            "entityType": "subTransaction",
+            "amount": -20,
+            "categoryId": "food"
+          },
+          {
+            "entityId": "split-2",
+            "entityType": "subTransaction",
+            "amount": -25,
+            "categoryId": "other"
+          }
+        ]
+      },
+      {
+        "entityId": "rent-payment",
+        "entityType": "transaction",
+        "accountId": "checking",
+        "date": "2026-11-12",
+        "amount": -70,
+        "categoryId": "rent"
+      },
+      {
+        "entityId": "deleted",
+        "entityType": "transaction",
+        "accountId": "checking",
+        "date": "2026-11-12",
+        "amount": -999,
+        "categoryId": "food",
+        "isTombstone": true
+      }
+    ]
+  },
+  "pending": [
+    {
+      "id": "pending-split",
+      "account": "checking",
+      "date": "2026-12-04",
+      "amount": -65000,
+      "payee": "Store",
+      "memo": "",
+      "cleared": false,
+      "splits": [
+        {
+          "amount": -60000,
+          "category": "food",
+          "memo": ""
+        },
+        {
+          "amount": -5000,
+          "category": "other",
+          "memo": ""
+        }
+      ]
+    },
+    {
+      "id": "pending-transfer",
+      "account": "checking",
+      "date": "2026-12-05",
+      "amount": -40000,
+      "payee": "",
+      "memo": "",
+      "cleared": false,
+      "targetAccount": "savings"
+    }
+  ],
+  "posted": [
+    {
+      "entityId": "pending-split",
+      "entityType": "transaction",
+      "accountId": "checking",
+      "date": "2026-12-04",
+      "amount": -65,
+      "categoryId": "Category/__Split__",
+      "subTransactions": [
+        {
+          "entityId": "pending-1",
+          "entityType": "subTransaction",
+          "amount": -60,
+          "categoryId": "food"
+        },
+        {
+          "entityId": "pending-2",
+          "entityType": "subTransaction",
+          "amount": -5,
+          "categoryId": "other"
+        }
+      ]
+    },
+    {
+      "entityId": "pending-transfer",
+      "entityType": "transaction",
+      "accountId": "checking",
+      "date": "2026-12-05",
+      "amount": -40,
+      "targetAccountId": "savings",
+      "transferTransactionId": "pending-transfer-peer"
+    },
+    {
+      "entityId": "pending-transfer-peer",
+      "entityType": "transaction",
+      "accountId": "savings",
+      "date": "2026-12-05",
+      "amount": 40,
+      "targetAccountId": "checking",
+      "transferTransactionId": "pending-transfer"
+    }
+  ],
+  "cases": [
+    {
+      "month": "2026-11",
+      "includePending": false,
+      "available": 330000,
+      "categoryBalances": {
+        "food": 50000,
+        "rent": -20000,
+        "other": -5000
+      },
+      "accountTotals": {
+        "checking": [
+          500000,
+          -65000
+        ],
+        "savings": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "month": "2026-12",
+      "includePending": false,
+      "available": 405000,
+      "categoryBalances": {
+        "food": 50000,
+        "rent": -20000,
+        "other": 0
+      },
+      "accountTotals": {
+        "checking": [
+          500000,
+          -65000
+        ],
+        "savings": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "month": "2026-12",
+      "includePending": true,
+      "available": 405000,
+      "categoryBalances": {
+        "food": -10000,
+        "rent": -20000,
+        "other": -5000
+      },
+      "accountTotals": {
+        "checking": [
+          500000,
+          -170000
+        ],
+        "savings": [
+          0,
+          40000
+        ]
+      }
+    }
+  ]
+}
